@@ -1,0 +1,21 @@
+.gradle/
+.worktrees/
+**/build/
+reference/
+run/
+runs/
+.idea/
+*.iml
+__pycache__/
+logs/
+
+# Agent tooling: local only, never committed
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+GEMINI.md
+.mcp.json
+.claude/
+.codex/
+.cursor/
+.agents/

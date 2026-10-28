@@ -1,0 +1,18 @@
+OrthLib is a private Orthrus Research development project. No public release license is selected here.
+
+The initial presentation catalog and resource service are adapted from the
+Signal project (MenuMod), commit 7f3783c19aeb548cc1a1b24c11102340db93cee8,
+targets/cleanroom-0.7.7. Source and change provenance are recorded in docs/.
+Signal artwork, fonts, audio, shaders and binaries are not bundled.
+
+The Gradle wrapper comes from CleanroomMC/CleanroomModTemplate commit
+dde6fdf8b120f8cc1af4884be4574c24d2cc0019. Gradle is licensed under Apache-2.0;
+its wrapper scripts retain their original notices.
+
+Cleanroom and external libraries are resolved as dependencies under their own
+licenses; their implementations are not copied into the OrthLib artifact.
+
+The reusable validation, state, execution, quantity and development-test contracts
+are independent implementations informed by the GTCEu backport work. GTCEu,
+GTCEu Modern, AE2 and MUI implementations and assets are not bundled. Design
+references and ownership boundaries are recorded in docs/ and docs/provenance/.

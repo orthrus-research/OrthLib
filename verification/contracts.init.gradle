@@ -1,0 +1,16 @@
+gradle.projectsEvaluated {
+    def target = gradle.rootProject
+    target.tasks.register('writeContractProbeClasspath') {
+        dependsOn target.tasks.named('jar'), target.project(':core').tasks.named('jar'),
+                target.project(':testkit').tasks.named('jar')
+        doLast {
+            def exported = [target.tasks.named('jar').get().archiveFile.get().asFile,
+                            target.project(':core').tasks.named('jar').get().archiveFile.get().asFile,
+                            target.project(':testkit').tasks.named('jar').get().archiveFile.get().asFile]
+            def dependencies = (target.sourceSets.main.compileClasspath + target.sourceSets.main.runtimeClasspath)
+                    .files.findAll { it.isFile() }
+            target.layout.buildDirectory.file('contract-probe-classpath.txt').get().asFile.text =
+                    (exported + dependencies).unique().collect { it.absolutePath }.join(File.pathSeparator)
+        }
+    }
+}

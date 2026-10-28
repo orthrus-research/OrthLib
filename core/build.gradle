@@ -1,0 +1,39 @@
+plugins { id 'java-library' }
+
+group = rootProject.group
+version = rootProject.version
+base.archivesName = 'orthlib-core'
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    withSourcesJar()
+}
+
+dependencies {
+    // Align standalone parsing/tests with the library supplied by the pinned Cleanroom release.
+    api 'com.google.code.gson:gson:2.14.0'
+    compileOnly 'org.jspecify:jspecify:1.0.0'
+    testCompileOnly 'org.jspecify:jspecify:1.0.0'
+    testImplementation 'org.junit.jupiter:junit-jupiter:6.0.3'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+    options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
+}
+
+test {
+    useJUnitPlatform()
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}
+
+tasks.register('writeVerificationClasspath') {
+    inputs.files(configurations.runtimeClasspath)
+    outputs.file(layout.buildDirectory.file('verification-classpath.txt'))
+    doLast {
+        layout.buildDirectory.file('verification-classpath.txt').get().asFile.text =
+            configurations.runtimeClasspath.asPath
+    }
+}

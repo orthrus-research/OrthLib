@@ -1,0 +1,86 @@
+plugins {
+    id 'java-library'
+    id 'com.cleanroommc.cleanroomgradle'
+}
+
+group = 'dev.orthlib'
+version = mod_version
+base.archivesName = 'orthlib'
+
+allprojects {
+    repositories { mavenCentral() }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    withSourcesJar()
+}
+
+evaluationDependsOn(':core')
+
+dependencies {
+    implementation cleanroom.userdev(cleanroom_version)
+    implementation project(':core')
+    compileOnly 'org.jspecify:jspecify:1.0.0'
+    testCompileOnly 'org.jspecify:jspecify:1.0.0'
+    testImplementation 'org.junit.jupiter:junit-jupiter:6.0.3'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+def constantsDirectory = layout.buildDirectory.dir('generated/sources/orthlib')
+tasks.register('generateModConstants') {
+    inputs.properties(modVersion: project.version, cleanroomVersion: cleanroom_version)
+    outputs.dir(constantsDirectory)
+    doLast {
+        def destination = constantsDirectory.get().file('dev/orthlib/OrthLibBuild.java').asFile
+        destination.parentFile.mkdirs()
+        destination.setText("""package dev.orthlib;
+
+final class OrthLibBuild {
+    static final String VERSION = \"${project.version}\";
+    static final String CLEANROOM = \"${cleanroom_version}\";
+    private OrthLibBuild() {}
+}
+""", 'UTF-8')
+    }
+}
+sourceSets.main.java.srcDir(constantsDirectory)
+tasks.named('compileJava') { dependsOn 'generateModConstants' }
+tasks.named('sourcesJar') { dependsOn 'generateModConstants' }
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+    options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
+}
+
+processResources {
+    inputs.properties(version: project.version, cleanroom: cleanroom_version)
+    filesMatching('mcmod.info') {
+        expand(version: project.version, cleanroom: cleanroom_version)
+    }
+}
+
+jar {
+    // One runtime JAR; core also builds alone for consumers and dependency-isolation tests.
+    from(project(':core').sourceSets.main.output)
+    manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib',
+        'Implementation-Version': project.version, 'OrthLib-Java-Version': '25')
+    from('NOTICE') { into 'META-INF' }
+}
+
+sourcesJar {
+    from(project(':core').sourceSets.main.allSource)
+    from('NOTICE') { into 'META-INF' }
+}
+
+test {
+    useJUnitPlatform()
+    classpath += configurations._cleanroomUserdevNatives
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}
+
+tasks.named('check') { dependsOn ':core:check', ':testkit:check' }
+tasks.named('assemble') { dependsOn ':core:assemble', ':testkit:assemble' }
+

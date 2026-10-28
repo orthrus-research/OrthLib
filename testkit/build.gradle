@@ -1,0 +1,30 @@
+plugins { id 'java-library' }
+
+group = rootProject.group
+version = rootProject.version
+base.archivesName = 'orthlib-testkit'
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    withSourcesJar()
+}
+
+dependencies {
+    api project(':core')
+    testImplementation 'org.junit.jupiter:junit-jupiter:6.0.3'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+    options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
+}
+
+test {
+    useJUnitPlatform()
+    def temporaryDirectory = layout.buildDirectory.dir('test-tmp')
+    systemProperty 'java.io.tmpdir', temporaryDirectory.get().asFile.absolutePath
+    doFirst { temporaryDirectory.get().asFile.mkdirs() }
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}

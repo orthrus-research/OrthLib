@@ -1,0 +1,25 @@
+{
+    "capturedAtUtc": "2026-10-28T23:31:25.675569200Z",
+    "modularui": "3.1.6",
+    "cleanroom": "0.7.12-alpha",
+    "javaRelease": 25,
+    "compiler": "25.0.3+9-LTS",
+    "gradleVersion": "9.8.1",
+    "sourceSha256": "d54e710cb558256f996314d68bbb8f17a61e5c708902204360817495dd06d54f",
+    "resolvedCompileArtifacts": [
+        {
+            "file": "modularui-3.1.6-dev-deobf.jar",
+            "bytes": 2355518,
+            "sha256": "fb44ddd59e65541416d7f25d93430ec472044e6a34cea6455a3638fc29867602"
+        },
+        {
+            "file": "annotations-26.0.2.jar",
+            "bytes": 31170,
+            "sha256": "2037be378980d3ba9333e97955f3b2cde392aa124d04ca73ce2eee6657199297"
+        }
+    ],
+    "compilePassed": true,
+    "minecraftLaunched": false,
+    "runtimeQualified": false,
+    "productionDependencyAdded": false
+}

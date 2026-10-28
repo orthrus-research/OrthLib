@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "orthlib",
+    "name": "OrthLib",
+    "description": "Shared presentation contracts and resource services for Cleanroom consumers.",
+    "version": "${version}",
+    "mcversion": "1.12.2",
+    "authorList": ["OrthLib contributors"],
+    "dependencies": ["cleanroom@[${cleanroom},)"],
+    "requiredMods": ["cleanroom@[${cleanroom},)"],
+    "useDependencyInformation": false
+  }
+]

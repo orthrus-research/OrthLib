@@ -1,0 +1,249 @@
+{
+  "captured_at_utc": "2026-10-23T18:50:22.167327+00:00",
+  "scope": "Official release/template/API-source research for OrthLib; no builds, tests or native launches by this task.",
+  "components": {
+    "Cleanroom": {
+      "tag": "0.7.12-alpha",
+      "commit": "7b07a6d27c385a39b7d0c580bf35e4836a02813f",
+      "source_url": "https://github.com/CleanroomMC/Cleanroom/tree/7b07a6d27c385a39b7d0c580bf35e4836a02813f",
+      "release_api": "https://api.github.com/repos/CleanroomMC/Cleanroom/releases/latest",
+      "latest_tag_observed": "0.7.12-alpha",
+      "published_at": "2026-10-22T09:41:17Z",
+      "draft": false,
+      "prerelease": false,
+      "release_url": "https://github.com/CleanroomMC/Cleanroom/releases/tag/0.7.12-alpha",
+      "matches_requested_latest": true,
+      "local_path": "reference/Cleanroom",
+      "local_head": "7b07a6d27c385a39b7d0c580bf35e4836a02813f",
+      "local_status": "",
+      "clean": true,
+      "shallow": true
+    },
+    "CleanroomGradle": {
+      "tag": "0.22.1",
+      "commit": "25c9c5669a933e823a1bd2ba0f95d2dbafaf6a44",
+      "source_url": "https://github.com/CleanroomMC/CleanroomGradle/tree/25c9c5669a933e823a1bd2ba0f95d2dbafaf6a44",
+      "release_api": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/releases/latest",
+      "latest_tag_observed": "0.22.1",
+      "published_at": "2026-10-21T10:02:41Z",
+      "draft": false,
+      "prerelease": false,
+      "release_url": "https://github.com/CleanroomMC/CleanroomGradle/releases/tag/0.22.1",
+      "matches_requested_latest": true
+    },
+    "CleanroomModTemplate": {
+      "commit": "dde6fdf8b120f8cc1af4884be4574c24d2cc0019",
+      "source_url": "https://github.com/CleanroomMC/CleanroomModTemplate/tree/dde6fdf8b120f8cc1af4884be4574c24d2cc0019"
+    },
+    "Conventions": {
+      "tag": "1.4.4",
+      "commit": "bdc1ff0eb9286453dfbb5091ae68a04452ac8a4d",
+      "source_url": "https://github.com/CleanroomMC/Conventions/tree/bdc1ff0eb9286453dfbb5091ae68a04452ac8a4d",
+      "release_api": "https://api.github.com/repos/CleanroomMC/Conventions/releases/latest",
+      "latest_tag_observed": "1.4.4",
+      "published_at": "2026-10-21T23:49:03Z",
+      "draft": false,
+      "prerelease": false,
+      "release_url": "https://github.com/CleanroomMC/Conventions/releases/tag/1.4.4",
+      "matches_requested_latest": true
+    },
+    "Kirino-Engine": {
+      "commit": "4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6",
+      "relation": "Cleanroom 0.7.12-alpha submodule gitlink",
+      "source_url": "https://github.com/CleanroomMC/Kirino-Engine/tree/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6",
+      "local_path": "reference/Cleanroom/module/kirino",
+      "local_head": "4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6",
+      "local_status": "",
+      "clean": true,
+      "shallow": true
+    }
+  },
+  "recommended_build": {
+    "cleanroom": "0.7.12-alpha",
+    "cleanroomgradle_settings_plugin": "com.cleanroommc.cleanroomgradle.settings:0.22.1",
+    "project_plugin": "com.cleanroommc.cleanroomgradle",
+    "userdev_declaration": "implementation cleanroom.userdev('0.7.12-alpha')",
+    "resolved_userdev_coordinate": "com.cleanroommc:cleanroom-userdev:0.7.12-alpha",
+    "maven": "https://maven.cleanroommc.com",
+    "java_major": 25,
+    "template_gradle_wrapper": "9.8.1",
+    "template_pins_are_older": {
+      "cleanroom": "0.7.4-alpha",
+      "cleanroomgradle": "0.22.0",
+      "conventions": "1.4.0"
+    }
+  },
+  "java": {
+    "executable": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.3.9-hotspot\\bin\\java.exe",
+    "version_output": "openjdk version \"25.0.3\" 2026-04-21 LTS\nOpenJDK Runtime Environment Temurin-25.0.3+9 (build 25.0.3+9-LTS)\nOpenJDK 64-Bit Server VM Temurin-25.0.3+9 (build 25.0.3+9-LTS, mixed mode, sharing)"
+  },
+  "fetched_metadata_files": [
+    {
+      "url": "https://maven.cleanroommc.com/com/cleanroommc/cleanroom/maven-metadata.xml",
+      "sha256": "2cf4151b30401eaef5538241bc9a5c69543a0ba0ccc3beee0d66035cd0523595",
+      "bytes": 2970
+    },
+    {
+      "url": "https://maven.cleanroommc.com/com/cleanroommc/cleanroom-userdev/0.7.12-alpha/cleanroom-userdev-0.7.12-alpha.pom",
+      "sha256": "07c9d842ec99baf8b0b88bba413ce0c6d71c974022572dea79a3181bd52fb7f9",
+      "bytes": 124545
+    },
+    {
+      "url": "https://maven.cleanroommc.com/com/cleanroommc/cleanroom/0.7.12-alpha/cleanroom-0.7.12-alpha.pom",
+      "sha256": "7a0118394c70cf9f06ce6101b6ab8c10a495e5db65259b03f4ca97fd1bdc23ff",
+      "bytes": 23873
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/CleanroomModTemplate/dde6fdf8b120f8cc1af4884be4574c24d2cc0019/settings.gradle",
+      "sha256": "8c26f0a1ba25d520d9ecaedc634f228932917de8a2cc8553dc7c270b785b36c6",
+      "bytes": 231
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/CleanroomModTemplate/dde6fdf8b120f8cc1af4884be4574c24d2cc0019/build.gradle",
+      "sha256": "3590f9c334549196c2832e50f6ba030a9cab3aa9c32f2ecfda69f14c9419a03c",
+      "bytes": 2859
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/CleanroomModTemplate/dde6fdf8b120f8cc1af4884be4574c24d2cc0019/gradle.properties",
+      "sha256": "815e209e91c8acefb55341b4aceea647ad9a0bb6953be528ee5b2f91393c1d53",
+      "bytes": 2821
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/CleanroomModTemplate/dde6fdf8b120f8cc1af4884be4574c24d2cc0019/gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "3cbe35d0020d8393c73f4cc2572838d1db338dd27885dd4d88c46b4d28f762e0",
+      "bytes": 281
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/CleanroomModTemplate/dde6fdf8b120f8cc1af4884be4574c24d2cc0019/README.md",
+      "sha256": "46cc1ef25a9f956f5f66ec0a1efebeac2490326ad4235f51c61a77db2cd936bc",
+      "bytes": 821
+    }
+  ],
+  "document": {
+    "path": "docs/cleanroom-api-seams.md",
+    "sha256": "fb597cdfe73480d57af6799be4901694693460f15b26efe5030d28c5fede8008"
+  },
+  "source_anchor_checks": [
+    {
+      "url": "https://github.com/CleanroomMC/CleanroomModTemplate/blob/dde6fdf8b120f8cc1af4884be4574c24d2cc0019/gradle.properties",
+      "line_count": 74,
+      "valid": true,
+      "sha256": "815e209e91c8acefb55341b4aceea647ad9a0bb6953be528ee5b2f91393c1d53"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/CleanroomModTemplate/blob/dde6fdf8b120f8cc1af4884be4574c24d2cc0019/gradle/wrapper/gradle-wrapper.properties",
+      "line_count": 9,
+      "valid": true,
+      "sha256": "3cbe35d0020d8393c73f4cc2572838d1db338dd27885dd4d88c46b4d28f762e0"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/CleanroomModTemplate/blob/dde6fdf8b120f8cc1af4884be4574c24d2cc0019/build.gradle",
+      "line_count": 120,
+      "valid": true,
+      "sha256": "3590f9c334549196c2832e50f6ba030a9cab3aa9c32f2ecfda69f14c9419a03c"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/CleanroomGradle/blob/25c9c5669a933e823a1bd2ba0f95d2dbafaf6a44/src/main/java/com/cleanroommc/gradle/api/userdev/UserdevDependency.java#L43-L85",
+      "line_count": 136,
+      "valid": true,
+      "sha256": "0a649acc4e82db2eb846c06b400bbaec3b49b9e552851851ab5ab7daa87e93de"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/CleanroomGradle/blob/25c9c5669a933e823a1bd2ba0f95d2dbafaf6a44/src/main/java/com/cleanroommc/gradle/api/ext/CleanroomExtension.java#L91-L98",
+      "line_count": 215,
+      "valid": true,
+      "sha256": "d62ba39072ec6dda5c8cfccdeb6fa9e36cce997154e0e4dc6ccc429b4de5be7a"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Cleanroom/blob/7b07a6d27c385a39b7d0c580bf35e4836a02813f/module/forge/src/main/java/net/minecraftforge/client/resource/ISelectiveResourceReloadListener.java#L27-L45",
+      "line_count": 46,
+      "valid": true,
+      "sha256": "48d969f5bcd79d7f635f6586edf9225483b59c57601b65b605d0e354fdcb8781"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Cleanroom/blob/7b07a6d27c385a39b7d0c580bf35e4836a02813f/module/minecraft/patches/net/minecraft/client/resources/IResourceManagerReloadListener.java.patch#L6-L13",
+      "line_count": 14,
+      "valid": true,
+      "sha256": "f800a6b38e440493235ef5a5c3a1459889681c6a4a8faccbf33663d1469d3ffc"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Cleanroom/blob/7b07a6d27c385a39b7d0c580bf35e4836a02813f/module/minecraft/patches/net/minecraft/client/resources/SimpleReloadableResourceManager.java.patch#L23-L43",
+      "line_count": 43,
+      "valid": true,
+      "sha256": "3439ae25edc8f16142189789d184ebceb79b5437ecc995de9cfbdf98b5d715f9"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Cleanroom/blob/7b07a6d27c385a39b7d0c580bf35e4836a02813f/module/forge/src/main/java/net/minecraftforge/client/resource/VanillaResourceType.java#L25-L57",
+      "line_count": 58,
+      "valid": true,
+      "sha256": "c9bc637dd5e772e1676405585e7f3c689d1780b3fa01aa628ea8bbe0bf2f27c3"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Kirino-Engine/blob/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6/src/main/java/com/cleanroommc/kirino/utils/MinecraftResourceUtils.java#L254-L319",
+      "line_count": 321,
+      "valid": true,
+      "sha256": "ffbb79f8d1f4d67a1b8f919cdb5396ddd345d14311a22e654ee110a8788fc09c"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Cleanroom/blob/7b07a6d27c385a39b7d0c580bf35e4836a02813f/module/cleanroom/src/main/java/com/cleanroommc/cleanroom/cache/Cache.java#L26-L50",
+      "line_count": 223,
+      "valid": true,
+      "sha256": "55547362cd3246c803e007a6b2ef24ba956d469b956fe6f5c24de176bc1d7064"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Cleanroom/blob/7b07a6d27c385a39b7d0c580bf35e4836a02813f/module/cleanroom/src/main/java/com/cleanroommc/cleanroom/cache/Cache.java#L66-L151",
+      "line_count": 223,
+      "valid": true,
+      "sha256": "55547362cd3246c803e007a6b2ef24ba956d469b956fe6f5c24de176bc1d7064"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Kirino-Engine/blob/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6/src/main/java/com/cleanroommc/kirino/ui/simplegui/SimpleGuiRuntime.java#L11-L68",
+      "line_count": 70,
+      "valid": true,
+      "sha256": "9e4358727b2a99a9060143bf66b9002d2e196eb51dced7093ae475bddddfb8f2"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Kirino-Engine/blob/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6/docs/simplegui/simplegui_usage.md#L17-L20",
+      "line_count": 20,
+      "valid": true,
+      "sha256": "ce991b77013fef2818e09c0dc79d1b191ecbbd507a096803859cf47bc20cfa8e"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Kirino-Engine/blob/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6/src/main/java/com/cleanroommc/kirino/ui/simpletext/SimpleTextRuntime.java#L23-L82",
+      "line_count": 1011,
+      "valid": true,
+      "sha256": "f657d7f8da3bdf15de822081a9da654822f0c3d0a9143de85fae8590b2a8a16e"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Kirino-Engine/blob/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6/docs/simpletext/simpletext_usage.md#L12-L21",
+      "line_count": 136,
+      "valid": true,
+      "sha256": "431499cf773ad569a210f3e29d4231266443224a9c82ecc78692292438521d7f"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Kirino-Engine/blob/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6/src/main/java/com/cleanroommc/kirino/ui/font/McTtfFontManager.java#L79-L115",
+      "line_count": 380,
+      "valid": true,
+      "sha256": "6e7bff25fe1c9cdc03a2068e4c7668ab010413c2e8af6914ccc45caffebf3ff2"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Kirino-Engine/blob/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6/docs/entry_point.md#L8-L46",
+      "line_count": 63,
+      "valid": true,
+      "sha256": "bcff27198cbbbf7855923c3430b331b0adb3327b754491b4d704364535900e5f"
+    },
+    {
+      "url": "https://github.com/CleanroomMC/Kirino-Engine/blob/4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6/src/main/java/com/cleanroommc/kirino/KirinoClientCore.java#L58-L61",
+      "line_count": 828,
+      "valid": true,
+      "sha256": "b889dd961fedbce45982d38084e6e47d2863116dff0fca0f3da72f7ea15ff966"
+    }
+  ],
+  "invalid_source_anchors": [],
+  "source_heads_verified": true,
+  "builds_run": 0,
+  "tests_run": 0,
+  "native_clients_launched": 0,
+  "runtime_qualified": false,
+  "note": "Source checkout includes only the Kirino submodule; all other submodules remain uninitialized. Signal historical quality040 does not qualify OrthLib on 0.7.12."
+}

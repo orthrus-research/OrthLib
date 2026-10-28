@@ -1,0 +1,138 @@
+[
+  {
+    "path": "verification\\SignalCatalogProbe.java",
+    "sha256": "61f0c5e45da68286d12f08715ff69879b626365fa4d5086214947bef4cf09e32"
+  },
+  {
+    "path": "gradlew.bat",
+    "sha256": "31ec098bd961c460b62875950c3eff5c8213bcb0bbde38d769b88512877fd21f"
+  },
+  {
+    "path": "gradlew",
+    "sha256": "a5a5c199ba02189ae8c46a334223371a20599d9c298ef65e7540ede4a3f72d59"
+  },
+  {
+    "path": "gradle.properties",
+    "sha256": "0ef258bb06ea79d24ed9ae4f23988464163c19c1c7a7617d91a4326c7563b202"
+  },
+  {
+    "path": "settings.gradle",
+    "sha256": "469a9c899d7ac6278880aaad5707c96a2295645b44f08c240f3965a155f4bee9"
+  },
+  {
+    "path": "NOTICE",
+    "sha256": "9847c12e2507ab7d11057b14fae1d01113e75452a9fd75149df0422c81414476"
+  },
+  {
+    "path": "src\\main\\resources\\mcmod.info",
+    "sha256": "4d0db7a2b41a02884b1eb2dad9bba69ecbb1dd2902704c61d853a89d9d923afd"
+  },
+  {
+    "path": "src\\test\\java\\dev\\orthlib\\client\\presentation\\VisualResourceServiceTest.java",
+    "sha256": "a15c9dd0e8cd15d82f2511c879fcc9bfceea36c033b2aebd1d004b722387e46f"
+  },
+  {
+    "path": ".gradle\\vcs-1\\gc.properties",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "gradle\\wrapper\\gradle-wrapper.properties",
+    "sha256": "db7a6b948fb1e4fd362a4bd6ee3ef9cdb90967be4c403e45d75891f052d00965"
+  },
+  {
+    "path": ".gradle\\buildOutputCleanup\\cache.properties",
+    "sha256": "58e4ee4f35afba7f5f23db4c6f60128cfc65e8eada69dee2de7e6b8ce6578722"
+  },
+  {
+    "path": "core\\build.gradle",
+    "sha256": "cf5b04ab68e53e842cfdacbb21125fd5ec25f5526f792b2da5965ddb2f65c077"
+  },
+  {
+    "path": "build.gradle",
+    "sha256": "b53e793e44743f66986e8627b18c9ff953da82c457c25e7cfb06701aaf73156d"
+  },
+  {
+    "path": ".gradle\\9.8.1\\gc.properties",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src\\main\\java\\dev\\orthlib\\OrthLib.java",
+    "sha256": "48d92909be3a015c1be80c9ff3299f24837dcc53a99b03bd538673bc15b2da3c"
+  },
+  {
+    "path": "src\\main\\java\\dev\\orthlib\\client\\presentation\\VisualResourceService.java",
+    "sha256": "def6bfaf6feaed0d30fff92c0303afb3940ea770e8f62cda8b9f8ffab427d4b7"
+  },
+  {
+    "path": "src\\main\\java\\dev\\orthlib\\client\\presentation\\ResourceFailures.java",
+    "sha256": "7575ba63a5ae805b9b1f64ac78a73ba4335e5b9b2e3e0783d90ead216ed15447"
+  },
+  {
+    "path": "core\\src\\test\\java\\dev\\orthlib\\internal\\ReleaseBatchTest.java",
+    "sha256": "5e7db8f7dbeb3da0f77df04275e53338ba9f9ac280c5d0a8aa3a44d12e41d36d"
+  },
+  {
+    "path": "core\\src\\test\\java\\dev\\orthlib\\internal\\RegistrationHandleTest.java",
+    "sha256": "188e475709b4c9c1c5ad9285b7c4b82754ee4df1ff3657eb3aa22b472d5846b6"
+  },
+  {
+    "path": "core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\VisualCatalogTest.java",
+    "sha256": "0a3177ea608a11d4f1f038cd8d904e6d865ba43eefb4309afcb4a0a2c072e094"
+  },
+  {
+    "path": "core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\StyleCatalogTest.java",
+    "sha256": "b0a7b29a146a8a04abad3c045ea96bfe400fe7674a1c7d57c1b46226dacb54ee"
+  },
+  {
+    "path": "core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\RegistryIsolationTest.java",
+    "sha256": "77027ee14a00f936f14d5ea80d9b31b8a01c32e8bac9b5d41b25fffa34752682"
+  },
+  {
+    "path": "core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\ManifestDiagnosticsTest.java",
+    "sha256": "3670e24f7a896bd7cb1a85cece86f9f9620ea423c0aa64b71c876224b673ac0b"
+  },
+  {
+    "path": "core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\FaceAuthorizationTest.java",
+    "sha256": "50eb19cd487b2c39452d63559f9f2b301d6140457b1ca1e90dcdad0bc2b0b57a"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\internal\\RegistrationHandle.java",
+    "sha256": "a37a566c774b63e2bf33210501fa112355a2b9c2636fadf832def17d2dc0a671"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\internal\\ReleaseBatch.java",
+    "sha256": "1e1ff4247a53a73d1f90cf54e195aee0d3e5aff9d9388ee08dc718cfaffdf4a2"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\VisualSlot.java",
+    "sha256": "b0f91ab2d7e4293b63f25b6770199b76e8e2550f2ee6523c57bc776588b72b57"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\VisualRegistry.java",
+    "sha256": "b35b5d6737cd8dd70fc85963ab4a46d93a216c612cc8ec2e89fb6735cba2b019"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\VisualModule.java",
+    "sha256": "9050fd607192cbf0139a2634e0b253cfc87a0e4f216f7473a7ae3491c8a2ea48"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\VisualJson.java",
+    "sha256": "b1d2b934de6a3593d525c3180199fe8a90ba11e435c73e43eb01d1922a68d9dd"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\StyleToken.java",
+    "sha256": "40d6c5716cd3f2eb27dacc528eaf3d6972fe16be383528756dec20829d220260"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\package-info.java",
+    "sha256": "d53120c552511220ba2d11e602d3c2cfb38f9983cd6098eba48b29afe6b8f4c4"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\ManifestNode.java",
+    "sha256": "d60b0d0960013374911defb672374605bc5c32bdad07f58d4eddbe8a3f4aec7e"
+  },
+  {
+    "path": "core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\ManifestException.java",
+    "sha256": "d328907683503add94741dccbbb40f4d05f948a5bcf2616f2025f8151d913ad2"
+  }
+]
