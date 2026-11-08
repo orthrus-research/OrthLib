@@ -2,25 +2,52 @@
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
+import re
 import subprocess
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
-RIVEN = Path('<riven>')
+RIVEN_ROOT = os.environ.get('RIVEN_ROOT')
+if not RIVEN_ROOT:
+    raise SystemExit('Set RIVEN_ROOT to the Riven checkout (the directory containing dev/CubicChunks)')
+RIVEN = Path(RIVEN_ROOT).resolve()
 CUBATURE = RIVEN / 'dev/CubicChunks'
 OUT = Path(__file__).with_name('source-20261106.json')
+
+
+def redact(text):
+    '''Replace machine roots so recorded evidence is location-independent (<root>, <riven>).'''
+    for name, base in (('<riven>', RIVEN), ('<root>', ROOT)):
+        forms = {str(base), base.as_posix(), str(base).replace('\\', '\\\\')}
+        for form in sorted(forms, key=len, reverse=True):
+            text = re.sub(re.escape(form), name, text, flags=re.IGNORECASE)
+    return text
+
+
+DRIVE_PATH = re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/]")
+
+
+def redacted_json(value) -> str:
+    """Serialize value and fail loudly if any absolute drive path survives redaction."""
+    text = redact(json.dumps(value, indent=2)) + "\n"
+    leftover = DRIVE_PATH.search(text)
+    if leftover:
+        raise SystemExit("unredacted drive path in output near: " + text[leftover.start():leftover.start() + 60])
+    return text
+
 
 def git(root, *args):
     return subprocess.check_output(['git', '-C', str(root), *args], text=True).strip()
 
 def identity(root):
-    return {'path': str(root), 'head': git(root, 'rev-parse', 'HEAD'),
+    return {'path': Path(root).as_posix(), 'head': git(root, 'rev-parse', 'HEAD'),
             'status': git(root, 'status', '--porcelain=v1', '--untracked-files=normal')}
 
 def record(path):
     data = path.read_bytes()
-    return {'path': str(path), 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()}
+    return {'path': path.as_posix(), 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()}
 
 sources = {
     'riven': ['src/main/java/cc/orthrus/riven/RivenCommand.java',
@@ -85,6 +112,6 @@ result = {'schema': 1, 'capturedAtUtc': datetime.now(timezone.utc).isoformat(),
                     'u1ConsumerGap': 'not established'},
           'nativeLaunchPerformed': False, 'ownerSourcesChanged': False}
 with OUT.open('x', encoding='utf-8') as stream:
-    stream.write(json.dumps(result, indent=2) + '\n')
-print(json.dumps({'evidence': str(OUT), 'owner': before, 'sourceMatches': sum(row['matchesIgnoringLineEndings'] for row in source_matches),
+    stream.write(redacted_json(result))
+print(json.dumps({'evidence': redact(OUT.as_posix()), 'owner': json.loads(redact(json.dumps(before))), 'sourceMatches': sum(row['matchesIgnoringLineEndings'] for row in source_matches),
                   'sourceCount': len(source_matches)}))

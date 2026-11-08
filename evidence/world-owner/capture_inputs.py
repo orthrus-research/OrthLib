@@ -3,17 +3,43 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 from pathlib import Path
+import re
 import struct
 import subprocess
 import zipfile
 
 
 ROOT = Path(__file__).resolve().parents[2]
-RIVEN = Path("<riven>")
+RIVEN_ROOT = os.environ.get("RIVEN_ROOT")
+if not RIVEN_ROOT:
+    raise SystemExit("Set RIVEN_ROOT to the Riven checkout (the directory containing dev/CubicChunks)")
+RIVEN = Path(RIVEN_ROOT).resolve()
 OWNER = RIVEN / "dev/CubicChunks"
 COPIES = ROOT / ".local/owner-qualification/cubature-70ed8b1"
 OUTPUT = Path(__file__).with_name("cubature-inputs-20261106.json")
+
+
+def redact(text):
+    """Replace machine roots so recorded evidence is location-independent (<root>, <riven>)."""
+    for name, base in (("<riven>", RIVEN), ("<root>", ROOT)):
+        forms = {str(base), base.as_posix(), str(base).replace("\\", "\\\\")}
+        for form in sorted(forms, key=len, reverse=True):
+            text = re.sub(re.escape(form), name, text, flags=re.IGNORECASE)
+    return text
+
+
+DRIVE_PATH = re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/]")
+
+
+def redacted_json(value) -> str:
+    """Serialize value and fail loudly if any absolute drive path survives redaction."""
+    text = redact(json.dumps(value, indent=2)) + "\n"
+    leftover = DRIVE_PATH.search(text)
+    if leftover:
+        raise SystemExit("unredacted drive path in output near: " + text[leftover.start():leftover.start() + 60])
+    return text
 
 
 def digest(data: bytes) -> str:
@@ -91,8 +117,8 @@ def main() -> None:
             "doNotSubstitute": "cleanroom/build/cleanroom/libs artifacts and .local/builds/cubature-latest.json describe other bytes/commit."
         }
     }
-    OUTPUT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"output": OUTPUT.as_posix(), "javaSourcesMatched": len(matches),
+    OUTPUT.write_text(redacted_json(result), encoding="utf-8")
+    print(json.dumps({"output": redact(OUTPUT.as_posix()), "javaSourcesMatched": len(matches),
                       "classfileMajorCounts": versions, "nativeQualified": False}))
 
 
