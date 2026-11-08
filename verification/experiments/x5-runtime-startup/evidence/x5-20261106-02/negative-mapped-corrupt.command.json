@@ -1,0 +1,40 @@
+{
+  "argv": [
+    "<jdk>\\bin\\java.exe",
+    "-Xms256m",
+    "-Xmx256m",
+    "-XX:ActiveProcessorCount=2",
+    "-XX:+UseG1GC",
+    "-XX:+UseCompressedOops",
+    "-XX:-UseCompactObjectHeaders",
+    "-Dfile.encoding=UTF-8",
+    "-Duser.language=en",
+    "-Duser.country=US",
+    "-Duser.timezone=UTC",
+    "-XX:AOTMode=on",
+    "-XX:AOTCache=<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\corrupt-mapped.aot",
+    "-Xlog:aot=info,cds=info,aot+heap=info,class+load=info,class+path=info,gc=info",
+    "-cp",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\x5-consumers.jar;<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\orthlib-core.jar",
+    "RuntimeStartupProbe"
+  ],
+  "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02",
+  "startedAtUtc": "2026-11-07T02:09:58.390845+00:00",
+  "finishedAtUtc": "2026-11-07T02:09:58.428186+00:00",
+  "exitCode": 1,
+  "timedOut": false,
+  "elapsedMs": 36.4453,
+  "resourceError": null,
+  "stdout": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\negative-mapped-corrupt.stdout",
+    "bytes": 1065,
+    "modifiedAtNs": 1794017398427296500,
+    "sha256": "c81f35cfbe23d8ccff1f9c1866ca2749bac7c61eb3d3a0f92c836d4c4f34d258"
+  },
+  "stderr": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\negative-mapped-corrupt.stderr",
+    "bytes": 0,
+    "modifiedAtNs": 1794017398427296500,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

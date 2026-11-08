@@ -1,0 +1,91 @@
+// Explicit fresh native probe. No installation or user-owned instance is touched.
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+import java.security.MessageDigest
+
+gradle.projectsEvaluated {
+    def project = gradle.rootProject
+    def targetFile = project.file('verification/platform.json')
+    def target = new JsonSlurper().parse(targetFile)
+    def scenario = project.findProperty('orthlibNativeScenario')?.toString()
+    def runId = project.findProperty('orthlibNativeRunId')?.toString()
+    if (!(scenario in ['mui', 'base']) || runId == null || !(runId ==~ /[A-Za-z0-9][A-Za-z0-9._-]{0,79}/)) {
+        throw new GradleException('Use verification/native/launch.py with a fresh run identifier and mui/base scenario.')
+    }
+    def runRoot = project.file("run/native/${runId}").canonicalFile
+    if (!runRoot.toPath().startsWith(project.projectDir.canonicalFile.toPath())) {
+        throw new GradleException('Native run escapes the resident workspace.')
+    }
+    def sha256 = { File file ->
+        def digest = MessageDigest.getInstance('SHA-256')
+        file.withInputStream { stream ->
+            byte[] buffer = new byte[1024 * 1024]
+            int count
+            while ((count = stream.read(buffer)) >= 0) {
+                if (count > 0) digest.update(buffer, 0, count)
+            }
+        }
+        digest.digest().encodeHex().toString()
+    }
+    def describe = { File file -> [path: file.canonicalPath, bytes: file.length(), sha256: sha256(file)] }
+    project.tasks.named('runClient').configure {
+        dependsOn 'jar', 'nativeProbeJar'
+        if (scenario == 'mui') dependsOn 'muiJar'
+        workingDir(new File(runRoot, 'client'))
+        maxHeapSize = '2G'
+        systemProperty 'foundation.loadsall', 'true'
+        systemProperty 'orthlib.verify.enabled', 'true'
+        systemProperty 'orthlib.verify.runId', runId
+        systemProperty 'orthlib.verify.scenario', scenario
+        systemProperty 'orthlib.verify.output', new File(runRoot, 'evidence').absolutePath
+        systemProperty 'orthlib.verify.exit', 'true'
+        systemProperty 'orthlib.verify.targetId', target.id
+        systemProperty 'orthlib.verify.targetSha256', sha256(targetFile)
+        args '--width', '1280', '--height', '720'
+        doFirst {
+            def plan = new JsonSlurper().parse(new File(runRoot, 'launch.json'))
+            def platform = [id: target.id, sha256: sha256(targetFile)]
+            if (plan.schema != 2 || plan.runId != runId || plan.scenario != scenario ||
+                plan.platform != platform || plan.target != target) {
+                throw new GradleException('Native launch plan identity mismatch.')
+            }
+            def currentPaths = [] as Set
+            ['src', 'core/src', 'testkit/src', 'verification', 'gradle'].each { tree ->
+                project.fileTree(tree).matching { exclude '**/__pycache__/**', '**/*.pyc' }.files.each {
+                    currentPaths.add(it.canonicalPath)
+                }
+            }
+            ['build.gradle', 'settings.gradle', 'gradle.properties', 'core/build.gradle', 'testkit/build.gradle',
+             'gradlew', 'gradlew.bat'].each { currentPaths.add(project.file(it).canonicalPath) }
+            if (currentPaths != plan.sourceInputs.collect { new File(it.path).canonicalPath }.toSet()) {
+                throw new GradleException('Source inventory changed after preparing the native candidate.')
+            }
+            (plan.sourceInputs + plan.candidateArtifacts + plan.candidateArtifactSnapshots).each { input ->
+                def file = new File(input.path)
+                if (!file.isFile() || file.length() != input.bytes || sha256(file) != input.sha256) {
+                    throw new GradleException("Native input changed after preparation: ${input.path}")
+                }
+            }
+            def loose = (project.sourceSets.main.output.files + project.project(':core').sourceSets.main.output.files)
+                .collect { it.canonicalFile }.toSet()
+            loose.add(project.project(':core').tasks.named('jar').get().archiveFile.get().asFile.canonicalFile)
+            def runtime = classpath.files.findAll { !loose.contains(it.canonicalFile) }
+            runtime += project.tasks.named('jar').get().archiveFile.get().asFile
+            runtime += project.tasks.named('nativeProbeJar').get().archiveFile.get().asFile
+            if (scenario == 'mui') {
+                runtime += project.tasks.named('muiJar').get().archiveFile.get().asFile
+                runtime += project.configurations.muiRuntimeClasspath.files
+            }
+            runtime = runtime.collect { it.canonicalFile }.unique()
+            if (runtime.any { !it.isFile() }) {
+                throw new GradleException('Native classpath contains missing files or loose class directories.')
+            }
+            classpath = project.files(runtime)
+            def snapshot = [schema: 2, runId: runId, scenario: scenario, platform: platform,
+                checkedAtUtc: java.time.Instant.now().toString(), testedArtifactMapping: plan.testedArtifactMapping,
+                sourceInputs: plan.sourceInputs, candidateArtifacts: plan.candidateArtifacts,
+                resolvedRuntime: runtime.collect { describe(it) }]
+            new File(runRoot, 'evidence/prelaunch.json').setText(JsonOutput.prettyPrint(JsonOutput.toJson(snapshot)) + '\n', 'UTF-8')
+        }
+    }
+}

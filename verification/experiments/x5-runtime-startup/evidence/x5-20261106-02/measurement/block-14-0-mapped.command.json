@@ -1,0 +1,41 @@
+{
+  "argv": [
+    "<jdk>\\bin\\java.exe",
+    "-Xms256m",
+    "-Xmx256m",
+    "-XX:ActiveProcessorCount=2",
+    "-XX:+UseG1GC",
+    "-XX:+UseCompressedOops",
+    "-XX:-UseCompactObjectHeaders",
+    "-Dfile.encoding=UTF-8",
+    "-Duser.language=en",
+    "-Duser.country=US",
+    "-Duser.timezone=UTC",
+    "-XX:AOTMode=on",
+    "-XX:AOTCache=<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\positive-mapped.aot",
+    "-cp",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\x5-consumers.jar;<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\orthlib-core.jar",
+    "RuntimeStartupProbe"
+  ],
+  "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\measurement",
+  "startedAtUtc": "2026-11-07T02:10:23.854448+00:00",
+  "finishedAtUtc": "2026-11-07T02:10:23.935435+00:00",
+  "exitCode": 0,
+  "timedOut": false,
+  "elapsedMs": 78.9113,
+  "cpuMs": 109.375,
+  "peakWorkingSetBytes": 51732480,
+  "resourceError": null,
+  "stdout": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\measurement\\block-14-0-mapped.stdout",
+    "bytes": 2040,
+    "modifiedAtNs": 1794017423934768100,
+    "sha256": "2486217f2bd2aca03de0015ff895ad68dc3b226e9cacbb7e48a268a2cd2fe4de"
+  },
+  "stderr": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\measurement\\block-14-0-mapped.stderr",
+    "bytes": 0,
+    "modifiedAtNs": 1794017423934768100,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

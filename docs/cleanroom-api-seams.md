@@ -1,5 +1,10 @@
 # Official Cleanroom baseline and API seams
 
+This is the historical 0.7.12-alpha API investigation. The
+[master plan 2](master-plan-2.md) selects the Java 26/latest-release target and requires
+this seam map to be refreshed in P0. Earlier source findings and native receipts
+do not establish support on that new target.
+
 Verified 23 October 2026 from the official release API, Maven repository, tagged source and current template. This investigation cloned source and read files; it did not build OrthLib, run tests or launch a client. Machine-readable identities are in [cleanroom-provenance.json](../evidence/cleanroom-provenance.json).
 
 ## Build baseline
@@ -16,7 +21,7 @@ Verified 23 October 2026 from the official release API, Maven repository, tagged
 
 The template currently still pins Cleanroom `0.7.4-alpha` and CleanroomGradle `0.22.0`. Preserve its current build structure while deliberately updating those versions; blindly copying the version properties does not satisfy the latest-release requirement. Search-engine snippets describing Unimined and older releases were stale; the live official API/raw files above supersede them. Java 8 compatibility is outside OrthLib's requested target.
 
-The local JDK was read successfully: `C:\Program Files\Eclipse Adoptium\jdk-25.0.3.9-hotspot`, Temurin `25.0.3+9-LTS`. Existing Signal uses Java 25 but still targets Cleanroom `0.7.7-alpha`/CG `0.22.0`; its build is a donor, not the current loader baseline.
+The local JDK was read successfully: `<jdk>`, Temurin `25.0.3+9-LTS`. Existing Signal uses Java 25 but still targets Cleanroom `0.7.7-alpha`/CG `0.22.0`; its build is a donor, not the current loader baseline.
 
 Recommended essential settings, adapted from the current template:
 
@@ -58,7 +63,7 @@ For the eventual compiled mod metadata, declare Cleanroom as mandatory, e.g. `re
 Practical non-launch checks for the root's setup (not executed by this research task):
 
 ```powershell
-$env:JAVA_HOME = 'C:\Program Files\Eclipse Adoptium\jdk-25.0.3.9-hotspot'
+$env:JAVA_HOME = '<jdk>'
 .\gradlew.bat --version
 .\gradlew.bat tasks --all
 .\gradlew.bat dependencies --configuration compileClasspath

@@ -1,0 +1,429 @@
+{
+  "schema": 1,
+  "experiment": "X2",
+  "decision": "retain_scalar_production",
+  "kernelPromotionGate": "not_proved",
+  "gateFailures": [
+    "Calibration confidence noise exceeds registered limit",
+    "Calibration measured-iteration drift exceeds registered limit",
+    "1/adverse: tiny-case no-regression gate not proved",
+    "1/adverse: separated regression exceeds 10%",
+    "1/ordinary: tiny-case no-regression gate not proved",
+    "1/ordinary: separated regression exceeds 10%",
+    "7/adverse: tiny-case no-regression gate not proved",
+    "7/ordinary: tiny-case no-regression gate not proved",
+    "7/ordinary: separated regression exceeds 10%",
+    "257/adverse: no registered clear primary benefit",
+    "257/adverse: measured-iteration drift exceeds registered limit",
+    "257/ordinary: measured-iteration drift exceeds registered limit",
+    "4096/adverse: no registered clear primary benefit",
+    "4096/adverse: hot allocation above one byte/batch",
+    "4096/ordinary: no registered clear primary benefit",
+    "65536/adverse: hot allocation above one byte/batch",
+    "65536/adverse: measured-iteration drift exceeds registered limit",
+    "65536/ordinary: hot allocation above one byte/batch"
+  ],
+  "productionAdoption": false,
+  "parity": {
+    "status": "passed",
+    "cases": 22,
+    "pointsCompared": 139964,
+    "explicitRejections": 3,
+    "vectorBits": 256,
+    "vectorLanes": 4,
+    "java": "26.0.2.1+1"
+  },
+  "calibration": {
+    "status": "inconclusive",
+    "frozenBeforeComparisonAtUtc": "2026-11-06T22:20:59.287897+00:00",
+    "maximumRelativeConfidenceHalfWidth": 0.24496218004139614,
+    "maximumMeasuredIterationDrift": 0.7767939440817982,
+    "requiredClearBenefit": 0.4899243600827923,
+    "problems": [
+      "Calibration confidence noise exceeds registered limit",
+      "Calibration measured-iteration drift exceeds registered limit"
+    ],
+    "execution": {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "--add-modules=jdk.incubator.vector",
+        "-cp",
+        "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+        "org.openjdk.jmh.Main",
+        ".*TransformBench\\.scalar",
+        "-f",
+        "3",
+        "-wi",
+        "3",
+        "-i",
+        "5",
+        "-w",
+        "300ms",
+        "-r",
+        "300ms",
+        "-t",
+        "1",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\calibration.json",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgsAppend",
+        "--add-modules=jdk.incubator.vector -Xms256m -Xmx256m --illegal-final-field-mutation=deny",
+        "-p",
+        "count=7,257,65536"
+      ],
+      "exitCode": 0,
+      "seconds": 47.860089900001185,
+      "log": {
+        "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\calibration.log",
+        "bytes": 41999,
+        "sha256": "e5f9082a38697dc6b17d782ede90db22ef08ad45821744909c321658d9ca19f1"
+      }
+    },
+    "results": {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\calibration.json",
+      "bytes": 43619,
+      "sha256": "98c61d2dd47324355006335888429bd9dc4ae3af9fc9bead915662d3d0f093a7"
+    }
+  },
+  "results": [
+    {
+      "count": 1,
+      "distribution": "adverse",
+      "scalarNsPerBatch": 3.59649560115499,
+      "vectorNsPerBatch": 4.313718689830545,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        3.5091368890883334,
+        3.683854313221646
+      ],
+      "vectorConfidenceInterval": [
+        4.252299177909565,
+        4.3751382017515255
+      ],
+      "speedup": 0.8337343855160546,
+      "scalarNsPerPoint": 3.59649560115499,
+      "vectorNsPerPoint": 4.313718689830545,
+      "allocationBytesPerBatch": {
+        "scalar": 8.318528738259612e-05,
+        "vector": 9.978685487488727e-05
+      },
+      "clearPrimaryBenefit": null,
+      "tinyRegressionGate": false,
+      "separatedRegressionOverTenPercent": true,
+      "maximumMeasuredIterationDrift": 0.02908235584749951,
+      "retainedArrayPayloadBytes": 144
+    },
+    {
+      "count": 1,
+      "distribution": "ordinary",
+      "scalarNsPerBatch": 3.5365368648468243,
+      "vectorNsPerBatch": 4.337415641008268,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        3.512414220664877,
+        3.5606595090287714
+      ],
+      "vectorConfidenceInterval": [
+        4.226686266705433,
+        4.448145015311103
+      ],
+      "speedup": 0.8153557688616457,
+      "scalarNsPerPoint": 3.5365368648468243,
+      "vectorNsPerPoint": 4.337415641008268,
+      "allocationBytesPerBatch": {
+        "scalar": 8.189605424847766e-05,
+        "vector": 0.0001003153731224717
+      },
+      "clearPrimaryBenefit": null,
+      "tinyRegressionGate": false,
+      "separatedRegressionOverTenPercent": true,
+      "maximumMeasuredIterationDrift": 0.07142747309388321,
+      "retainedArrayPayloadBytes": 144
+    },
+    {
+      "count": 7,
+      "distribution": "adverse",
+      "scalarNsPerBatch": 335.8505049591495,
+      "vectorNsPerBatch": 339.84827494933745,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        285.6886975934739,
+        386.0123123248251
+      ],
+      "vectorConfidenceInterval": [
+        281.8988634214763,
+        397.7976864771986
+      ],
+      "speedup": 0.9882366035526179,
+      "scalarNsPerPoint": 47.97864356559278,
+      "vectorNsPerPoint": 48.549753564191064,
+      "allocationBytesPerBatch": {
+        "scalar": 0.0077815008653365466,
+        "vector": 0.007873665349666086
+      },
+      "clearPrimaryBenefit": null,
+      "tinyRegressionGate": false,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.12758535957935238,
+      "retainedArrayPayloadBytes": 432
+    },
+    {
+      "count": 7,
+      "distribution": "ordinary",
+      "scalarNsPerBatch": 7.217016655834076,
+      "vectorNsPerBatch": 9.025001100656256,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        7.0994747193769,
+        7.334558592291252
+      ],
+      "vectorConfidenceInterval": [
+        8.942153264055069,
+        9.107848937257444
+      ],
+      "speedup": 0.799669338024711,
+      "scalarNsPerPoint": 1.031002379404868,
+      "vectorNsPerPoint": 1.2892858715223223,
+      "allocationBytesPerBatch": {
+        "scalar": 0.00016712471888157186,
+        "vector": 0.00020901421526078922
+      },
+      "clearPrimaryBenefit": null,
+      "tinyRegressionGate": false,
+      "separatedRegressionOverTenPercent": true,
+      "maximumMeasuredIterationDrift": 0.026945195863410324,
+      "retainedArrayPayloadBytes": 432
+    },
+    {
+      "count": 64,
+      "distribution": "adverse",
+      "scalarNsPerBatch": 1855.567981341663,
+      "vectorNsPerBatch": 1815.3729168154844,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        1836.4479757384893,
+        1874.6879869448367
+      ],
+      "vectorConfidenceInterval": [
+        1793.4346245755357,
+        1837.311209055433
+      ],
+      "speedup": 1.02214149178599,
+      "scalarNsPerPoint": 28.993249708463484,
+      "vectorNsPerPoint": 28.365201825241943,
+      "allocationBytesPerBatch": {
+        "scalar": 0.0430038578074823,
+        "vector": 0.042067108990436385
+      },
+      "clearPrimaryBenefit": null,
+      "tinyRegressionGate": null,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.023352043626619846,
+      "retainedArrayPayloadBytes": 3168
+    },
+    {
+      "count": 64,
+      "distribution": "ordinary",
+      "scalarNsPerBatch": 54.19133484116911,
+      "vectorNsPerBatch": 16.208950214814713,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        53.86335629825797,
+        54.51931338408025
+      ],
+      "vectorConfidenceInterval": [
+        15.860133333854293,
+        16.557767095775134
+      ],
+      "speedup": 3.3432970132537716,
+      "scalarNsPerPoint": 0.8467396068932673,
+      "vectorNsPerPoint": 0.2532648471064799,
+      "allocationBytesPerBatch": {
+        "scalar": 0.00125406694612571,
+        "vector": 0.0003745346631581096
+      },
+      "clearPrimaryBenefit": null,
+      "tinyRegressionGate": null,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.06115595027147875,
+      "retainedArrayPayloadBytes": 3168
+    },
+    {
+      "count": 257,
+      "distribution": "adverse",
+      "scalarNsPerBatch": 8189.434086328974,
+      "vectorNsPerBatch": 7267.614917174345,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        7228.955021211815,
+        9149.913151446133
+      ],
+      "vectorConfidenceInterval": [
+        7209.911119405262,
+        7325.318714943427
+      ],
+      "speedup": 1.1268392973018215,
+      "scalarNsPerPoint": 31.8655022814357,
+      "vectorNsPerPoint": 28.278657265269825,
+      "allocationBytesPerBatch": {
+        "scalar": 0.19018266685225066,
+        "vector": 0.16854786624224222
+      },
+      "clearPrimaryBenefit": false,
+      "tinyRegressionGate": null,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.15441338080055508,
+      "retainedArrayPayloadBytes": 12432
+    },
+    {
+      "count": 257,
+      "distribution": "ordinary",
+      "scalarNsPerBatch": 222.0281983611674,
+      "vectorNsPerBatch": 67.67521980906399,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        214.52844024515306,
+        229.52795647718173
+      ],
+      "vectorConfidenceInterval": [
+        59.202267456912345,
+        76.14817216121564
+      ],
+      "speedup": 3.280790206335323,
+      "scalarNsPerPoint": 0.863922950821663,
+      "vectorNsPerPoint": 0.26332770353721396,
+      "allocationBytesPerBatch": {
+        "scalar": 0.005140325041111767,
+        "vector": 0.001567595105585034
+      },
+      "clearPrimaryBenefit": true,
+      "tinyRegressionGate": null,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.17215432412009263,
+      "retainedArrayPayloadBytes": 12432
+    },
+    {
+      "count": 4096,
+      "distribution": "adverse",
+      "scalarNsPerBatch": 116609.65001247499,
+      "vectorNsPerBatch": 113888.02339602007,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        115786.96977232464,
+        117432.33025262534
+      ],
+      "vectorConfidenceInterval": [
+        112729.68834874599,
+        115046.35844329416
+      ],
+      "speedup": 1.0238973909222313,
+      "scalarNsPerPoint": 28.4691528350769,
+      "vectorNsPerPoint": 27.804693211918963,
+      "allocationBytesPerBatch": {
+        "scalar": 2.7034423473907663,
+        "vector": 2.6381870040680706
+      },
+      "clearPrimaryBenefit": false,
+      "tinyRegressionGate": null,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.030290413368974794,
+      "retainedArrayPayloadBytes": 196704
+    },
+    {
+      "count": 4096,
+      "distribution": "ordinary",
+      "scalarNsPerBatch": 5019.514912056662,
+      "vectorNsPerBatch": 4530.061793513187,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        4774.101612731834,
+        5264.92821138149
+      ],
+      "vectorConfidenceInterval": [
+        3955.7887181993547,
+        5104.334868827019
+      ],
+      "speedup": 1.1080455721916083,
+      "scalarNsPerPoint": 1.2254675078263335,
+      "vectorNsPerPoint": 1.1059721175569304,
+      "allocationBytesPerBatch": {
+        "scalar": 0.1163195525633429,
+        "vector": 0.10505592130954101
+      },
+      "clearPrimaryBenefit": false,
+      "tinyRegressionGate": null,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.05691431805201753,
+      "retainedArrayPayloadBytes": 196704
+    },
+    {
+      "count": 65536,
+      "distribution": "adverse",
+      "scalarNsPerBatch": 2122053.792703438,
+      "vectorNsPerBatch": 1834846.165043362,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        1749533.3938282751,
+        2494574.191578601
+      ],
+      "vectorConfidenceInterval": [
+        1826924.3409713001,
+        1842767.9891154238
+      ],
+      "speedup": 1.1565295408039227,
+      "scalarNsPerPoint": 32.37997120213986,
+      "vectorNsPerPoint": 27.99753059453372,
+      "allocationBytesPerBatch": {
+        "scalar": 49.01051060868496,
+        "vector": 42.39506602325581
+      },
+      "clearPrimaryBenefit": null,
+      "tinyRegressionGate": null,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.5526674861143751,
+      "retainedArrayPayloadBytes": 3145824
+    },
+    {
+      "count": 65536,
+      "distribution": "ordinary",
+      "scalarNsPerBatch": 80035.47664794003,
+      "vectorNsPerBatch": 79511.0654686913,
+      "confidenceLevel": 0.999,
+      "scalarConfidenceInterval": [
+        78126.91459762049,
+        81944.03869825957
+      ],
+      "vectorConfidenceInterval": [
+        77101.31374988172,
+        81920.81718750088
+      ],
+      "speedup": 1.0065954490253337,
+      "scalarNsPerPoint": 1.2212444556875615,
+      "vectorNsPerPoint": 1.2132425761213883,
+      "allocationBytesPerBatch": {
+        "scalar": 1.8549395633292853,
+        "vector": 1.8422483697489787
+      },
+      "clearPrimaryBenefit": null,
+      "tinyRegressionGate": null,
+      "separatedRegressionOverTenPercent": false,
+      "maximumMeasuredIterationDrift": 0.03839934738848768,
+      "retainedArrayPayloadBytes": 3145824
+    }
+  ],
+  "maximumRetainedArrayPayloadBytes": 3145824,
+  "limits": [
+    "One Windows x64 hybrid CPU; no cross-CPU claim",
+    "Warm reusable arrays only",
+    "Timed kernels exclude API admission, object allocation, inverse preparation and native execution",
+    "No current admitted production batch consumer or installed incubator qualification"
+  ],
+  "finishedAtUtc": "2026-11-06T22:24:30.188794+00:00"
+}

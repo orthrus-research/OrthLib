@@ -1,0 +1,1270 @@
+{
+  "schema": 1,
+  "status": "failed-preparation",
+  "run": "x5-20261106-01",
+  "candidate": "<root>\\.worktrees\\qualification-coverage-12",
+  "profile": {
+    "schema": 1,
+    "id": "x5-exported-consumer-startup-01",
+    "registeredDate": "2026-11-06",
+    "runtimeVersion": "26.0.2.1+1",
+    "allowedCandidates": [
+      "qualification-coverage-11",
+      "qualification-coverage-12"
+    ],
+    "coreSha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f",
+    "defaultArchive": "<jdk>/bin/server/classes.jsa",
+    "arms": [
+      "baseline",
+      "mapped",
+      "streamed"
+    ],
+    "blocks": 30,
+    "scheduleSeed": 52251626,
+    "conditioningBlocks": 2,
+    "processTimeoutSeconds": 30,
+    "assemblyTimeoutSeconds": 120,
+    "bootstrapReplicates": 10000,
+    "bootstrapSeed": 51652226,
+    "confidence": 0.95,
+    "maximumBaselineRelativeCiHalfWidth": 0.05,
+    "maximumBaselineFirstLastThirdDrift": 0.1,
+    "minimumMedianImprovementFraction": 0.1,
+    "minimumMedianImprovementMs": 5.0,
+    "maximumMedianPeakWorkingSetRegression": 0.1,
+    "maximumMedianProcessCpuRegression": 0.1,
+    "runtimeFlags": [
+      "-Xms256m",
+      "-Xmx256m",
+      "-XX:ActiveProcessorCount=2",
+      "-XX:+UseG1GC",
+      "-XX:+UseCompressedOops",
+      "-XX:+UseCompressedClassPointers",
+      "-XX:-UseCompactObjectHeaders",
+      "-Dfile.encoding=UTF-8",
+      "-Duser.language=en",
+      "-Duser.country=US",
+      "-Duser.timezone=UTC"
+    ],
+    "geometryChecks": 8,
+    "meshChecks": [
+      "java26",
+      "material_channels_policy",
+      "six_face_winding_normals",
+      "nonunit_down_uv_mirror",
+      "explicit_cull_policy",
+      "transform_clears_cull",
+      "reflection_winding_uv_attachment",
+      "nonuniform_shear_normal",
+      "quad_defensive_copy",
+      "quad_vertices_immutable",
+      "definition_order_and_counts",
+      "definition_defensive_copy",
+      "definition_lists_immutable",
+      "inclusive_local_numeric_bounds",
+      "signed_zero_uv_preserved",
+      "reject_nonfinite_uv",
+      "reject_excess_coordinates_uv",
+      "reject_invalid_material_id",
+      "reject_tint_range",
+      "reject_wrong_vertex_count",
+      "reject_negative_material",
+      "reject_missing_material",
+      "reject_nonplanar",
+      "reject_duplicate",
+      "reject_collinear",
+      "reject_bowtie",
+      "reject_concave",
+      "reject_transform_outside_bound",
+      "double_geometry_native_precision_separate",
+      "reject_empty_definition",
+      "maximum_definition_budget",
+      "oversize_quad_list_before_traversal",
+      "oversize_material_before_quad_traversal",
+      "reject_missing_iterator_element",
+      "reject_extra_iterator_element",
+      "reject_null_elements"
+    ],
+    "cachedClassWitnesses": [
+      "RuntimeStartupProbe",
+      "GeometryConsumerProbe",
+      "MeshConsumerProbe",
+      "dev.orthlib.api.geometry.Point3",
+      "dev.orthlib.api.mesh.MeshDefinition"
+    ],
+    "nativeQualified": false,
+    "consumerFlagsImposed": false,
+    "jep522Attribution": false,
+    "crossCollectorTested": false,
+    "filesystemCache": "warm; no cache flush, cold-storage or reboot claim",
+    "primaryMetric": "fresh-process launch through both unchanged consumer checks and normal process exit"
+  },
+  "target": {
+    "schema": 1,
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "java": {
+      "major": 26,
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "runtimeVersion": "26.0.2.1+1",
+      "vendor": "Eclipse Adoptium",
+      "defaultHome": "<jdk>"
+    },
+    "cleanroom": {
+      "version": "0.7.14-alpha",
+      "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+    },
+    "cleanroomGradle": {
+      "version": "0.23.0",
+      "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+    },
+    "lwjgl": {
+      "version": "3.4.3"
+    },
+    "preview": false
+  },
+  "buildReceipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-12\\evidence\\p0\\coverage-build-12\\build.json",
+    "bytes": 153592,
+    "modifiedAtNs": 1794015428918492200,
+    "sha256": "49bd9c66e9c1a123cf3afeae423277422cc9a212152a4f0a3fb797c2257cf65d"
+  },
+  "sourceInputs": [
+    {
+      "path": "<root>\\verification\\experiments\\x5-runtime-startup\\run.py",
+      "bytes": 40096,
+      "modifiedAtNs": 1794016958697350700,
+      "sha256": "23331d07711e4f40498030b2514a635cab888fd77daa75f4bbc22f6c894fb17e"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x5-runtime-startup\\profile.json",
+      "bytes": 2789,
+      "modifiedAtNs": 1794016320723805200,
+      "sha256": "4634e03cfafa88f3f03550c5d93ef3c33adf4259d857620f7870dc30070c2e20"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x5-runtime-startup\\src\\RuntimeStartupProbe.java",
+      "bytes": 2146,
+      "modifiedAtNs": 1794016254910654400,
+      "sha256": "2a25e0345a71855ba91addd90d22fe493a556d16a5f58b068e60ab5e7b68df2a"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x5-runtime-startup\\test_run.py",
+      "bytes": 36733,
+      "modifiedAtNs": 1794017002626254900,
+      "sha256": "3c24eead3cb6f056e8ecc6da283a8c7269a8515d49882b64a4c239cc7ea713ed"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x5-runtime-startup\\aot_conditions.md",
+      "bytes": 11866,
+      "modifiedAtNs": 1794016957173524900,
+      "sha256": "278f8a08bfc1f03448fff842655a7818e8e517d33e2ed5a43d9ce32d4c5b8d96"
+    }
+  ],
+  "frozenInputs": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-12\\evidence\\p0\\coverage-build-12\\build.json",
+      "bytes": 153592,
+      "modifiedAtNs": 1794015428918492200,
+      "sha256": "49bd9c66e9c1a123cf3afeae423277422cc9a212152a4f0a3fb797c2257cf65d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-12\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 235382,
+      "modifiedAtNs": 1794015418771264900,
+      "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-12\\verification\\platform.json",
+      "bytes": 576,
+      "modifiedAtNs": 1793990071386897500,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-12\\verification\\GeometryConsumerProbe.java",
+      "bytes": 2711,
+      "modifiedAtNs": 1794001515805085900,
+      "sha256": "6930e45e7a1c119a9ad77446b8a97add6915c84e06cf3a153b3142adf7942c75"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-12\\verification\\MeshConsumerProbe.java",
+      "bytes": 12993,
+      "modifiedAtNs": 1794005206412606800,
+      "sha256": "79dc7b05c8d63a9decd2b1e58f751c82412e52e760b5a509dd6aeb58893e0b02"
+    }
+  ],
+  "jdkInputs": [
+    {
+      "path": "<jdk>\\release",
+      "bytes": 1626,
+      "modifiedAtNs": 1787122328000000000,
+      "sha256": "9558642a08830ee00c0d8f1f1dfcaf5e9331e4cbb89ce1d34a29728194e0a6cf"
+    },
+    {
+      "path": "<jdk>\\bin\\java.exe",
+      "bytes": 50296,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b"
+    },
+    {
+      "path": "<jdk>\\bin\\javac.exe",
+      "bytes": 24704,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7"
+    },
+    {
+      "path": "<jdk>\\bin\\server\\jvm.dll",
+      "bytes": 15873144,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "016c18055cc0bfa58500ddd3619b35f65b4b669e1cde2c6c5460c83d30fcfcda"
+    },
+    {
+      "path": "<jdk>\\lib\\modules",
+      "bytes": 149184152,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "368c2892d02a971bcc1302b3b627e196051f0e395a564835949cad087a9862e3"
+    },
+    {
+      "path": "<jdk>\\bin\\server\\classes.jsa",
+      "bytes": 16056320,
+      "modifiedAtNs": 1787121660000000000,
+      "sha256": "9e88d1274e5db3a7b8b7f4b02cfd72ab323bb22b86a941ad622d53c09c534696"
+    },
+    {
+      "path": "<jdk>\\bin\\server\\classes_coh.jsa",
+      "bytes": 16777216,
+      "modifiedAtNs": 1787121664000000000,
+      "sha256": "670af1d63af005bb9043976d2e0a80a804ae8287f0f44610b0b54b56ef72bd57"
+    },
+    {
+      "path": "<jdk>\\bin\\server\\classes_nocoops.jsa",
+      "bytes": 16515072,
+      "modifiedAtNs": 1787121662000000000,
+      "sha256": "d4e6d6fd61933382298307001425dc701823408544380e78cb2ef9e8e44654a7"
+    },
+    {
+      "path": "<jdk>\\bin\\server\\classes_nocoops_coh.jsa",
+      "bytes": 17235968,
+      "modifiedAtNs": 1787121666000000000,
+      "sha256": "f750b3b822e6ed3c90220b815f1a7d85b0f83967ce7be09feeaee3bead15e909"
+    },
+    {
+      "path": "<jdk>\\lib\\jfr\\default.jfc",
+      "bytes": 40831,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "34a8a2742707b7b7f4050703c6244e6854c9a844c27d45d2eb2008cfa5e2be9e"
+    },
+    {
+      "path": "<jdk>\\lib\\jfr\\profile.jfc",
+      "bytes": 40713,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "609917f7e8911e5c24217e0dd478c5929d59c942e3c2144459c8dc85842a03a8"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-console-l1-1-0.dll",
+      "bytes": 22072,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "88ace577a9c51061cb7d1a36babbbefa48212fadc838ffde98fdfff60de18386"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-console-l1-2-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "c062477ad3bfdc57b0cc402179637a214dab5045c8d644592c7decca7d18aa50"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-datetime-l1-1-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "1bd81dfd19204b44662510d9054852fb77c9f25c1088d647881c9b976cc16818"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-debug-l1-1-0.dll",
+      "bytes": 21944,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "591358eb4d1531e9563ee0813e4301c552ce364c912ce684d16576eabf195dc3"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll",
+      "bytes": 22096,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "d56ce7b1cd76108ad6c137326ec694a14c99d48c3d7b0ace8c3ff4d9bcee3ce8"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-fibers-l1-1-0.dll",
+      "bytes": 22072,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "91d249d7bc0e38ef6bcb17158b1fdc6dd8888dc086615c9b8b750b87e52a5fb3"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-fibers-l1-1-1.dll",
+      "bytes": 22072,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "fc9d86cec621383eab636ebc87ddd3f5c19a3cb2a33d97be112c051d0b275429"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-file-l1-1-0.dll",
+      "bytes": 26152,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "1ca895aba4e7435563a6b43e85eba67a0f8c74aa6a6a94d0fc48fa35535e2585"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-file-l1-2-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "4cadbc0c39da7c6722206fdcebd670abe5b8d261e7b041dd94f9397a89d1990d"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-file-l2-1-0.dll",
+      "bytes": 21960,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "93c624b366ba16c643fc8933070a26f03b073ad0cf7f80173266d67536c61989"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-handle-l1-1-0.dll",
+      "bytes": 21944,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "39095f59c41d76ec81bb2723d646fde4c148e7cc3402f4980d2ade95cb9c84f9"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-heap-l1-1-0.dll",
+      "bytes": 22072,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "8f105771b236dbcb859de271f0a6822ce1cb79c36988dd42c9e3f6f55c5f7eb9"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-interlocked-l1-1-0.dll",
+      "bytes": 22072,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "53b25e753ca785bf8b695d89dde5818a318890211dc992a89146f16658f0b606"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+      "bytes": 22080,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "a9b13a1cd1b8c19b0c6b4afcd5bb0dd29c0e2288231ac9e6db8510094ce68ba6"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "7f39ba298b41e4963047341288cab36b6a241835ee11ba4ad70f44dacd40906c"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-localization-l1-2-0.dll",
+      "bytes": 22080,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "6ee44dd0d8510dc024c9f7c79b1b9fa88c987b26b6beb6653ddd11751c34e5dc"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-memory-l1-1-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "0512a35316ec9180437f86696a84c5c06a7e4e82e050055a656e5bf9fca206f9"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll",
+      "bytes": 22096,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "c05f1fffe3b5a2738ea54ce9485cca026fb9635f982626fba1e1dcc531897273"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll",
+      "bytes": 21968,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "c4eca98c3c67b6395d5b005b00ac1eb0318b86b23aa71035a44c2b1602befba9"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-processthreads-l1-1-0.dll",
+      "bytes": 22096,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "5ccb89e93d67bc3288d4e84649c5346e66e15e3d7cd65d989daf3f4cb584be9a"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-processthreads-l1-1-1.dll",
+      "bytes": 22072,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "4ad565a8ba3ef0ea8ab87221ad11f83ee0bc844ce236607958406663b407333e"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-profile-l1-1-0.dll",
+      "bytes": 22080,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "7809160932f44e59b021699f5bc68799eb7293ee1fa926d6fcca3c3445302e61"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "bytes": 21960,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "9dc1e91e71c7c054854bd1487cb4e6946d82c9f463430f1c4e8d1471005172b1"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-string-l1-1-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "60fc31d2a0c634412f529dba76af3b9bf991352877c6dae528186d3935704cfd"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-synch-l1-1-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "3a72b4f29f39a265d32ad12f0ce15dbf60129c840e10d84d427829ede45e78ad"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-synch-l1-2-0.dll",
+      "bytes": 22080,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "efc1e4460984a73cf47a3def033af1c8f3b1dbc1a56cd27781d3aacf3e3330cb"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll",
+      "bytes": 22072,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "b203d862ddef1dd62bf623fc866c7f7a9c317c1c2ae30d1f52cb41f955b5698e"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-sysinfo-l1-2-0.dll",
+      "bytes": 22080,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "2703635d835396afd0f138d7c73751afe7e33a24f4225d08c1690b0a371932c0"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-timezone-l1-1-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "33f4fddc181066fce06b2227bded813f95e94ed1f3d785e982c6b6b56c510c57"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-core-util-l1-1-0.dll",
+      "bytes": 21944,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "6eda016742a6171205a387a14b3c0b331841567740376f56768f8c151724207d"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-conio-l1-1-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "b762061b688aae679afe788904d2c9970f74a7dac98f3b42463d08f25e483d3f"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-convert-l1-1-0.dll",
+      "bytes": 26056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "ebb2ae5535a64f65daeab8235585114fc9dd2cf1a49f5852d446250b998b6ae4"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-environment-l1-1-0.dll",
+      "bytes": 22080,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "17d63275d00bdd8670422b95bd264c532998e0a1b041079e54fce4b6b7a55819"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll",
+      "bytes": 22056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "9a9e2a65a281644e368d0f272b95ba5f6b445d1c35910d06056c5ebeb77402db"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-heap-l1-1-0.dll",
+      "bytes": 22096,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "bab9ac3ec83e380ae51e4295ef3bf2c738627812d3a49d1e713661abbc8dc57a"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-locale-l1-1-0.dll",
+      "bytes": 22080,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "bd14c67ea28e21d6257ad780a37122c9b5773f69e693f5db6bffaee4d839526e"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-math-l1-1-0.dll",
+      "bytes": 30248,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "606d66d82db562ea7979179d06486a0f94d079941d26b80a1e2c49d29959df6f"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-multibyte-l1-1-0.dll",
+      "bytes": 30248,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "95f49efbe8107786733fa7c474025cf3fee0ac632f240367b296c736d06572aa"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-private-l1-1-0.dll",
+      "bytes": 75328,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "1bc82bed6143d2bf1b6b08a7809f4a5e29317d6fddd338a7da3c0223522e4bbf"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-process-l1-1-0.dll",
+      "bytes": 22096,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "f6156b1020380ec4f0e48577ebedaaef5fb1ab1f337d8b4e72e6a33a7567a9cc"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-runtime-l1-1-0.dll",
+      "bytes": 26152,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "c5902934d026d7e15fbe9917d474f3322846a41a25e66f4b2b1f758801879f4b"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-stdio-l1-1-0.dll",
+      "bytes": 26168,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "a9c5a153d8c0286f9b41a2b1c65854ad9e6471b8755b7de87bae4470e60bcab6"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-string-l1-1-0.dll",
+      "bytes": 26176,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "25b8f83a7767211b11132775a0e27a45aa4ec8ab4e6572599f9c172ae3606b40"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-time-l1-1-0.dll",
+      "bytes": 22096,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "7c7f6393f06de11750adb09cc5698ae55cd9fb27b2e51e207286feb1b5b2b156"
+    },
+    {
+      "path": "<jdk>\\bin\\api-ms-win-crt-utility-l1-1-0.dll",
+      "bytes": 21952,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "d8ba5f17b9ffcbf3aeaf3fa1da226832d2fa90f81acce0cd669464e76ce434ac"
+    },
+    {
+      "path": "<jdk>\\bin\\attach.dll",
+      "bytes": 30328,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "e845aa924b5a111de67b3844685f6135f7b8f3b91e86ae0000c9f29ef9a76275"
+    },
+    {
+      "path": "<jdk>\\bin\\awt.dll",
+      "bytes": 1428096,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+    },
+    {
+      "path": "<jdk>\\bin\\dt_shmem.dll",
+      "bytes": 37496,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "f0e81054baf7227376dff04dc6a3e1ee6c5dd120552f53bb00f9e7591964aa25"
+    },
+    {
+      "path": "<jdk>\\bin\\dt_socket.dll",
+      "bytes": 36992,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "426bac237d19820b6d4d8eab484022e868c8b0ac7bdbac285961d9be30754207"
+    },
+    {
+      "path": "<jdk>\\bin\\extnet.dll",
+      "bytes": 24696,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+    },
+    {
+      "path": "<jdk>\\bin\\fontmanager.dll",
+      "bytes": 993920,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "25b5978f582e56490fc8543b11bf26a9abd97b91503aa32c12e6660ce9855a1d"
+    },
+    {
+      "path": "<jdk>\\bin\\freetype.dll",
+      "bytes": 561280,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "4f2d4501910a97da9d5ea3d6a5f2cc811515861d2b6fb57cbfb86bf976eef235"
+    },
+    {
+      "path": "<jdk>\\bin\\instrument.dll",
+      "bytes": 52352,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "01cb8ba70266a6ce6199d03aa0e43156c0eeab43ca3d02bab4248f8c36cb4708"
+    },
+    {
+      "path": "<jdk>\\bin\\j2gss.dll",
+      "bytes": 52352,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "8911d9004db4b9cb589aaf3256a7d7f2d7e3e74268ab0cd0da06267dd7be538f"
+    },
+    {
+      "path": "<jdk>\\bin\\j2pcsc.dll",
+      "bytes": 26744,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "10ab0f082eaec35e983335e90ad0a7c82473a5f798b1872e934e22b8a12f44ef"
+    },
+    {
+      "path": "<jdk>\\bin\\j2pkcs11.dll",
+      "bytes": 82048,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "df4b187fc931f164ea977ec98cba5d48bb833433d83f5814a82fe4584fdff83f"
+    },
+    {
+      "path": "<jdk>\\bin\\jaas.dll",
+      "bytes": 28792,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "c93916816c238a81127d938a08c512ff8041ea5ea027a9f6f5b04a47464ae0b7"
+    },
+    {
+      "path": "<jdk>\\bin\\java.dll",
+      "bytes": 115832,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "8793cfcc0970142b73771a5e469a6d292d8bbd57999a158aec566bfc6b316903"
+    },
+    {
+      "path": "<jdk>\\bin\\javaaccessbridge.dll",
+      "bytes": 311928,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "7d17360d158457920a251ba6b31a9ac35e8340dce07038f546e6bcf1af6d856c"
+    },
+    {
+      "path": "<jdk>\\bin\\javajpeg.dll",
+      "bytes": 180856,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "824f8dab3af0d30ebce6b2652b3ab03641cb12e4ebe278e407f566f3c66a00be"
+    },
+    {
+      "path": "<jdk>\\bin\\jawt.dll",
+      "bytes": 21632,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "d9811ec6774d44ab37d0810176e302e2bbd0cb0f3e781f48660886f3990b6f32"
+    },
+    {
+      "path": "<jdk>\\bin\\jdwp.dll",
+      "bytes": 239736,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "9d80964699a2cdd93fb8530f246e4c3b0e908369b8a424690f9a07409ca66f59"
+    },
+    {
+      "path": "<jdk>\\bin\\jimage.dll",
+      "bytes": 33408,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+    },
+    {
+      "path": "<jdk>\\bin\\jli.dll",
+      "bytes": 84608,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "2e635dcb9ae8655d672c24ac234bde56e6d823773cbd779c5f2710ff3a875aaa"
+    },
+    {
+      "path": "<jdk>\\bin\\jpackage.dll",
+      "bytes": 136824,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "8ab6122b627cad4bdd58b38e51fa677e8b9a93a40a1cbf85ac51417932701929"
+    },
+    {
+      "path": "<jdk>\\bin\\jsound.dll",
+      "bytes": 61048,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "92c6512c5af313cc0b6c54a62088af7a61166421d14a9829a4c736ccf040fa0b"
+    },
+    {
+      "path": "<jdk>\\bin\\jsvml.dll",
+      "bytes": 869496,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "8c4a13fb2da347c16917894ef832a5c86715107a155ad524645095a22f1edc6e"
+    },
+    {
+      "path": "<jdk>\\bin\\lcms.dll",
+      "bytes": 260224,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "cffe6a4837c544460d5116d143704a14ab6c13f3272492fb41a6587bddee6418"
+    },
+    {
+      "path": "<jdk>\\bin\\management.dll",
+      "bytes": 29816,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+    },
+    {
+      "path": "<jdk>\\bin\\management_agent.dll",
+      "bytes": 25208,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "2989db497860f3f0aff7385a1e59e71d99e656ee980525fd1c15fea9f2f89eb2"
+    },
+    {
+      "path": "<jdk>\\bin\\management_ext.dll",
+      "bytes": 36472,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+    },
+    {
+      "path": "<jdk>\\bin\\mlib_image.dll",
+      "bytes": 521344,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "d41b9937f71c875f32b6f365a6da21582ccd1204ac1e3eca7f73c66bbd6458f1"
+    },
+    {
+      "path": "<jdk>\\bin\\msvcp140.dll",
+      "bytes": 575056,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+    },
+    {
+      "path": "<jdk>\\bin\\net.dll",
+      "bytes": 61048,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+    },
+    {
+      "path": "<jdk>\\bin\\nio.dll",
+      "bytes": 81536,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+    },
+    {
+      "path": "<jdk>\\bin\\prefs.dll",
+      "bytes": 25720,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "8e6914c496ffe84a65e3e98d316eb2d7bdd09f3aa6839b52208088fbe9b79f6c"
+    },
+    {
+      "path": "<jdk>\\bin\\rmi.dll",
+      "bytes": 21112,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "4be90b01e40614bbe7fc45a65a64f5c42cece6c571ecfd4c6d0e1a315c05c262"
+    },
+    {
+      "path": "<jdk>\\bin\\saproc.dll",
+      "bytes": 39552,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "db04a0e6383e8344ee4995c1c46772cbe5ca61032008ac491586e008d71ebf56"
+    },
+    {
+      "path": "<jdk>\\bin\\splashscreen.dll",
+      "bytes": 214144,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "67915c7fb084386affe06a00259bd8011ecc036ebb29ebb1361b1c1e3bd40577"
+    },
+    {
+      "path": "<jdk>\\bin\\sspi_bridge.dll",
+      "bytes": 45184,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "a494587a59370b7f860e71458338c43bf8631ab91e99d8b6e94ff8257f86f76c"
+    },
+    {
+      "path": "<jdk>\\bin\\sunmscapi.dll",
+      "bytes": 49792,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+    },
+    {
+      "path": "<jdk>\\bin\\syslookup.dll",
+      "bytes": 28800,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+    },
+    {
+      "path": "<jdk>\\bin\\ucrtbase.dll",
+      "bytes": 1361448,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "2e5fb14b7bf8540278f3614a12f0226e56a7cc9e64b81cbd976c6fcf2f71cbfb"
+    },
+    {
+      "path": "<jdk>\\bin\\vcruntime140.dll",
+      "bytes": 119888,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "02c6aa0e6e624411a9f19b0360a7865ab15908e26024510e5c38a9c08362c35a"
+    },
+    {
+      "path": "<jdk>\\bin\\vcruntime140_1.dll",
+      "bytes": 49640,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "7dd9aa02e271c68ca6d5f18d651d23a15d7259715af43326578f7dde27f37637"
+    },
+    {
+      "path": "<jdk>\\bin\\verify.dll",
+      "bytes": 54912,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "de32099f2cf6e9daed2567357b99950f3a7e19082120acc31abbaf4f76aea18c"
+    },
+    {
+      "path": "<jdk>\\bin\\w2k_lsa_auth.dll",
+      "bytes": 32376,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "f952e14bd44c4c493aa44496a279daf667a77a71a83f1e4c7588ec0d0a5ab3a9"
+    },
+    {
+      "path": "<jdk>\\bin\\windowsaccessbridge-64.dll",
+      "bytes": 72320,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "d3c756b76dcd17e0aff0232604fce6aa5bf7b2f489ed4c8eb99757c80bc31bc5"
+    },
+    {
+      "path": "<jdk>\\bin\\zip.dll",
+      "bytes": 82048,
+      "modifiedAtNs": 1787121658000000000,
+      "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+    }
+  ],
+  "java": "<jdk>\\bin\\java.exe",
+  "environmentRemoved": {
+    "JAVA_TOOL_OPTIONS": {
+      "present": false,
+      "valueSha256": null
+    },
+    "_JAVA_OPTIONS": {
+      "present": false,
+      "valueSha256": null
+    },
+    "JDK_JAVA_OPTIONS": {
+      "present": false,
+      "valueSha256": null
+    },
+    "JDK_AOT_VM_OPTIONS": {
+      "present": false,
+      "valueSha256": null
+    },
+    "CLASSPATH": {
+      "present": false,
+      "valueSha256": null
+    }
+  },
+  "host": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "processorIdentifier": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logicalProcessors": 32
+  },
+  "core": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\orthlib-core.jar",
+    "bytes": 235382,
+    "modifiedAtNs": 1794017095590002900,
+    "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+  },
+  "coreClasses": {
+    "dev/orthlib/api/animation/SampledTrack$Interpolator.class": "cd1f8d38ce7e20457ffaabcbc033300e013492d056d7309cfc3bcdff60c63c6f",
+    "dev/orthlib/api/animation/SampledTrack$Key.class": "9b227eff0f8f9868af8284ebbba7a5fdf49249663d9c077544fa058df83dd194",
+    "dev/orthlib/api/animation/SampledTrack.class": "21eb545dd69c17011742bd16ed29957ef678538bae0949513a38bff8de13d330",
+    "dev/orthlib/api/animation/package-info.class": "8c04bc5d29074e1812a42a677c9f6fed4d2d080c5671562f8815741974986403",
+    "dev/orthlib/api/change/ChangePlan$Failure.class": "5a9bf637bed35046d1b0abafee50a0464c3edd9e2541ecccb175c30774171a1a",
+    "dev/orthlib/api/change/ChangePlan$Outcome.class": "7d25098468f04ee6a0dda37f08d583ed872fecd7dd13de317c07891b87bb4af2",
+    "dev/orthlib/api/change/ChangePlan$Phase.class": "d4ba36d8fd076fa13eaca15bd083846a59c1180f6b7dd2e92d005b0b17a95c16",
+    "dev/orthlib/api/change/ChangePlan$Result.class": "fd2de1213a0eff2a02c348d5f94a4fd75420746c9ad83c55a9acd33e6747ea1f",
+    "dev/orthlib/api/change/ChangePlan.class": "d272bf093974303b08e231093ccb4f6a01189ba43188b72477f0411579f5ba5d",
+    "dev/orthlib/api/change/PreparedChange.class": "2ce8d6baf36c947b9dac1e1afcc01339f841b0c97f7f2efa85fdafd89a42395b",
+    "dev/orthlib/api/diagnostics/StatusCapture$Frame.class": "32973e6798fdfdc299a47cfae3c2c446005a5f08fe807fb547bbbee71dcb372e",
+    "dev/orthlib/api/diagnostics/StatusCapture.class": "6600f2add64973fa0e257109a92e365d2129fd41526d2ed0d343effb6c027898",
+    "dev/orthlib/api/diagnostics/StatusSnapshot$BooleanValue.class": "daca995b12afb74a401a4faaf86a9594ee266ea53ad1a1ebfb8ad584b19f8f21",
+    "dev/orthlib/api/diagnostics/StatusSnapshot$DecimalValue.class": "2f5c938a598c0720b3e7918d4abc4e46d792dda87fe154e4f53c5846faf5238c",
+    "dev/orthlib/api/diagnostics/StatusSnapshot$Detail.class": "122cc1e092d4ce27b740c3361e2aa7e01ab3344b7079fd5fba64573733256d7a",
+    "dev/orthlib/api/diagnostics/StatusSnapshot$IntegerValue.class": "7f48feb4f0dd0af0b6f291ec47250309a54b17da663b1dc3e53a43de14220e1d",
+    "dev/orthlib/api/diagnostics/StatusSnapshot$Scalar.class": "c0c2ea6b23f3a21fd79677e8c7a436ed0ab15a5fa442b489311ad62fd0613cef",
+    "dev/orthlib/api/diagnostics/StatusSnapshot$Text.class": "8b40b53761145d9a75fc4fc04bd36d4431b1dcd80dedeb01ac338dc6ce61dc1c",
+    "dev/orthlib/api/diagnostics/StatusSnapshot.class": "dd625638c40beb29ce2cf9ef8cac93458894445651bd4082cf41b5486489138a",
+    "dev/orthlib/api/diagnostics/package-info.class": "335ebb1bc03b604700117c0fc873c83e77efc85cff0f5a0b0f2520b235bdd080",
+    "dev/orthlib/api/document/DocumentLoader$Decoder.class": "c843267ff0c136ec1f017221b0a40e59c26288664af03db449111b879efc439c",
+    "dev/orthlib/api/document/DocumentLoader$Limits.class": "5774d14af6a2620f1cb64c58d93b897869a34d837babea960410f6a5d4d25538",
+    "dev/orthlib/api/document/DocumentLoader$Loaded.class": "88589fe972dbe5aceb468838c062c0f5c3534c9e0c7c543762023e9ff78e7250",
+    "dev/orthlib/api/document/DocumentLoader$Migration.class": "3849fb96fcb375112c9cc641cddae88a51886f9e329d7481f2e0f812822d074c",
+    "dev/orthlib/api/document/DocumentLoader$Step.class": "24c9746858cfc7e34ec39cd1e9bbb7b53e5893bb7c6308bb16e290f007be6cfc",
+    "dev/orthlib/api/document/DocumentLoader$Utf8Reader.class": "5fa7bae227e5cbfbbbdbea4be07b277174e631ae66a0e223c0d68bcf3bf021a2",
+    "dev/orthlib/api/document/DocumentLoader$Versioned.class": "759a125a5955d54c83054246abf072afb97e8b1cc4418d935181789e0d4c5179",
+    "dev/orthlib/api/document/DocumentLoader.class": "0ff49757a1fa2e94b5910084937d2df97e2fa1288cb5a8378b7c87301d0f667c",
+    "dev/orthlib/api/document/package-info.class": "eccab8e7d61c4837bfffd6976a4786791b93e4433639bd25a1376a86c52f9ee8",
+    "dev/orthlib/api/editing/EditFailureException$Phase.class": "9afa836343e01f0a9e654898c5e1f75076ab14e4f0d266afcca96af42340530a",
+    "dev/orthlib/api/editing/EditFailureException$StateEffect.class": "28ed3035d6d75999d8cda144307fe8da98ac9ed1be43a2f94d6c83477e45a7bf",
+    "dev/orthlib/api/editing/EditFailureException.class": "a33df831acaa1c587b3a8a4770385fac3e5fb9ef913f4b8b3d00fbffd6412163",
+    "dev/orthlib/api/editing/SnapshotEditSession$1.class": "e6b322744ac401c40363bf5bc7de07eec88c75d9c15d77621a074e1c1ad168bf",
+    "dev/orthlib/api/editing/SnapshotEditSession$Disposition.class": "2cc3d9a01e1894e77ce39a1677b9f8e0af2e5203ad0cab74907a9ba5687e7466",
+    "dev/orthlib/api/editing/SnapshotEditSession$EditResult.class": "83de3c6fbdae594b34b6812025c363ae9329c6a64593e89fe10f6ca12f56e0de",
+    "dev/orthlib/api/editing/SnapshotEditSession$SnapshotPolicy.class": "f5f6b3622a01da2a02ac0f4ae3ad10778bb462471c43c76f2a823c608593839d",
+    "dev/orthlib/api/editing/SnapshotEditSession$Stager.class": "eb2a2d09cf21d212927049201879b50a030fd40463a9c7c01bc4b595f0dee99f",
+    "dev/orthlib/api/editing/SnapshotEditSession$State.class": "b727ad914d2b47ae89f97faf0a310fb8d7b4ee7c64b16d97428c65aa81292cd8",
+    "dev/orthlib/api/editing/SnapshotEditSession$Validation.class": "8d35fd29e91cb692b63900ea1d7b48795ac36d62d9ada6797778fcf484456b89",
+    "dev/orthlib/api/editing/SnapshotEditSession$Validator.class": "1c8bbc98f1b4109c97bc3ea2d1513f5e647a0f11c1df428754f3e57174b90dd3",
+    "dev/orthlib/api/editing/SnapshotEditSession.class": "92f12d1726f725effdc1cf192e4641bbcd8ab5d00d56e03e27c0afd721fb2dbc",
+    "dev/orthlib/api/editing/package-info.class": "06ca6b774aff508d5253d6387d7b750a0732b2caad2da0d62b8f0cc9bc3f1bd3",
+    "dev/orthlib/api/geometry/Affine3.class": "0f6a5a40590cd93920506eb751bbd0f8e9a3e73e3893db2795fd0922c26c5a56",
+    "dev/orthlib/api/geometry/Bounds3.class": "a6db173b69062f88be3357ef7e7cae54278fa404cbffad6d7b7c12c58d861a64",
+    "dev/orthlib/api/geometry/BoxFace.class": "f05eb756cb68dc9d03acd68c9dd18e8c2f5619458b91e7cbd8954b9fefe00d56",
+    "dev/orthlib/api/geometry/IndexedShape.class": "36d59e3d1e6e5627205c843fd53b48ebc7ce2af28b543e9246bdf390e4e63412",
+    "dev/orthlib/api/geometry/PickResult$Hit.class": "7355d5a8cee0c14247983a494c271b009ac1f339a0bb9d9066eeaeb873712c9f",
+    "dev/orthlib/api/geometry/PickResult$Miss.class": "3c604478d47d4a8338a240064e61b7c18ef1e6cdb38e975fffd5705421355b9c",
+    "dev/orthlib/api/geometry/PickResult.class": "c4fa49fa7dbff1c6a837246e7554ed6af04750bac496e22cbe475d823054ce5d",
+    "dev/orthlib/api/geometry/Point3.class": "b7c827bfb29074ddaafc4db065a58cb80c9305421cb469ad3e178aa3789b5b81",
+    "dev/orthlib/api/geometry/Segment3.class": "e7109a6a057e61de30038817d8ed49ca94f11f55ed39b64d5697f65c8abda5eb",
+    "dev/orthlib/api/geometry/ShapeHit.class": "1b85066967085131cf23305fae5d5cfd2ce7da81750873a488df3a84979a8779",
+    "dev/orthlib/api/geometry/ShapeSet$Crossing.class": "61ef3daa0077f02e615bf19d9232e44c3ed33f43bfcfed6bb0936bf839fac7a6",
+    "dev/orthlib/api/geometry/ShapeSet.class": "92f9352999e37045a629c217d5f266f0fc9805842ceda87adfa2e552eda9d838",
+    "dev/orthlib/api/geometry/package-info.class": "8db8ee3225f05c20ef04f5dde14a127b96f64aa1c7e450cff8e2169a9f7dc393",
+    "dev/orthlib/api/mesh/MeshDefinition.class": "9dcf4539a4201d4a41122c7181eb020d2cb075cfdd688fdcef4b7656b98b4ab0",
+    "dev/orthlib/api/mesh/MeshInputs.class": "06281b7fabb0a6be61f8f5bb3f0afda6a25c230e8bf814d270a217aac0bacbbf",
+    "dev/orthlib/api/mesh/MeshMaterial.class": "1de4cc0d02dfcb15a291e3568bc38985376b943c9d99e8f1d3259ca041ffbd77",
+    "dev/orthlib/api/mesh/MeshQuad$1.class": "33a14fd522b845ba463d7432d4f96aba363496cd0b9f0e5b21eb6999ef7f3f91",
+    "dev/orthlib/api/mesh/MeshQuad.class": "98d6e32d62a2e2bf433576afdf9676b926d93febd4ade647cbe3f79b69ab797e",
+    "dev/orthlib/api/mesh/MeshVertex.class": "3576d115f739dbcabd6d0468e2aa006d314f4b2b1ee29fb59fd983d95be2cfda",
+    "dev/orthlib/api/mesh/package-info.class": "7cef22a12f3486b4e92fff6cc58f7cf2f578d43fce2df4d9e4ee6bc006a54182",
+    "dev/orthlib/api/ownership/GuardedOwner$ActionOutcome.class": "25604d6d96473508e0bc7b4af9a204274175f63a79510a0e9be679d7b9b504f6",
+    "dev/orthlib/api/ownership/GuardedOwner$Match.class": "bd22dec5f1df0d24bb4ebb35e9d11749b5cf0dc6f58c70d08af2bc2fd4befc0f",
+    "dev/orthlib/api/ownership/GuardedOwner.class": "f4868c214e1bce9aa740feb5ee88afdf477104c785ee1679fe1cded2fc6742aa",
+    "dev/orthlib/api/ownership/ObservedHandle.class": "07e550ecb98e58e357e41d998109035186e70b69f14609b84835630266192017",
+    "dev/orthlib/api/ownership/OwnerIdentity.class": "6ee7681d695177985bbae6c9ad524ffccbded2d51f4557e9230d58358eb3dec7",
+    "dev/orthlib/api/ownership/ResourceScope$CleanupException.class": "02a2e54181d87dae5e938224ae9752627d9e8412effbb136dfd2b135786bcdd7",
+    "dev/orthlib/api/ownership/ResourceScope$Entry.class": "70ea437354d108f539336a793df5577f692bfb131dc1949c3937e48490ae9ff5",
+    "dev/orthlib/api/ownership/ResourceScope$Lease.class": "0aca47f5667d8e946dc5827b609393401b4267d75260747f05076d8da715cc87",
+    "dev/orthlib/api/ownership/ResourceScope$Snapshot.class": "990650c795bed011f9b8e92ad00c874876f664f1f53c79ec43ff3461db6faedd",
+    "dev/orthlib/api/ownership/ResourceScope.class": "af4787c5cd8109267e53ff1a3d6724eb8f4b4c307341b41e9e46d88ae30153b9",
+    "dev/orthlib/api/ownership/package-info.class": "758795d9eb99f89ce58a9283d84e8f5de7334a6c734fad624df1b5f49620b0ce",
+    "dev/orthlib/api/persistence/AtomicFiles$Effect.class": "84892ecaf149ba53f51cf8c49762edd198465475dfaf732a5d465abbfde90d84",
+    "dev/orthlib/api/persistence/AtomicFiles$NativeOperations$1.class": "55f203cd7afa7b3206bf3f831d7e84fec40e495dc3bfebb72897ccc0d12fdfed",
+    "dev/orthlib/api/persistence/AtomicFiles$NativeOperations.class": "2f9651afc7db1a07ac2213369fe8138d8add99ec630d43a6981578322e7455c2",
+    "dev/orthlib/api/persistence/AtomicFiles$Operations.class": "797329a432670496080d5b34fbd8b9def50b8bf6ce1616c5715a5ec314182ac7",
+    "dev/orthlib/api/persistence/AtomicFiles$Output.class": "fefbb2eba8b8356b2ebb363b0dda97f917f93998de57225c9782f87eb6d0d6cc",
+    "dev/orthlib/api/persistence/AtomicFiles$Phase.class": "0e5ed18f723408f4bf28953c4a2c6269539063ab20f291deeec220105094f8f9",
+    "dev/orthlib/api/persistence/AtomicFiles$Replacement.class": "063f7ffce046c65546023234032f528a1b6518bff5898ad0c354e3e9a7f09ace",
+    "dev/orthlib/api/persistence/AtomicFiles$ReplacementException.class": "c28b4d99ca4da61477b9b2a2b111a9e0ceee3377374d6fed65855f57430b642c",
+    "dev/orthlib/api/persistence/AtomicFiles.class": "ec5cbb8a31070e839ec3f0bde7c293c184cbcc35e4368a73bc59cd048095ebb5",
+    "dev/orthlib/api/persistence/package-info.class": "1c5f76a6b38731e3e41b1daad0b0bbf092c41006b0faedfc5e0ea7789d3eb467",
+    "dev/orthlib/api/presentation/JsonBudgetReader.class": "12fbd50841d557dc60c8de42778436acf837787984fa8c5d4115717b8072e62a",
+    "dev/orthlib/api/presentation/ManifestException.class": "23fc1873432c708c76ae232a88689d8e86d0e26618736aac451156ba9d136bf7",
+    "dev/orthlib/api/presentation/ManifestNode.class": "42571da51f6c10436238cf82795189f94ea7c899ea600196f3df8cbf5854fc3a",
+    "dev/orthlib/api/presentation/StyleToken$Kind.class": "4190f951608dc9114323a8eadc5db861a722353b5f061bfded29dd958abee682",
+    "dev/orthlib/api/presentation/StyleToken.class": "0ae1b75e1929af4e420d7ca69ebcd1959cc68559083f1fc8eb9ac2a3aa7dbffc",
+    "dev/orthlib/api/presentation/VisualJson$1.class": "13e397c6e79d0401d01cdabae0734d241ebf08faea8d6aec3814957c0e8c27e9",
+    "dev/orthlib/api/presentation/VisualJson$Bindings.class": "eb03b2498fcaa6c70e59ccd0d32012833dd84539d2be11192438d842e432cb97",
+    "dev/orthlib/api/presentation/VisualJson$StyleBindings.class": "19220b538017b875673614e515b9ba5b4d00fbda763fbb9514cab5d894c5710e",
+    "dev/orthlib/api/presentation/VisualJson.class": "0f3b6774c82c761135e62b313fc594de4c152d64cadd53b44912011f7b9a5e56",
+    "dev/orthlib/api/presentation/VisualModule.class": "1512156db3dc4ba91206dc5ecf92c39c3ef64e4696bdb3681428c0034a8145da",
+    "dev/orthlib/api/presentation/VisualRegistry$Entry.class": "92fccd0709079f22d3894d5e803968648b6c4122e8fbd885a4e988fb22f75ecb",
+    "dev/orthlib/api/presentation/VisualRegistry$Snapshot.class": "65db66c4f429961f6d110418eefdf76959e987a9df59dc4ee5d4f89d8820ffb5",
+    "dev/orthlib/api/presentation/VisualRegistry.class": "8ee392d88977aa845d8dd344dd0ebe9d67c6d47c244a588405f63290dcd9b2c1",
+    "dev/orthlib/api/presentation/VisualSlot$Region.class": "5b4ce62cf3e7baa4d3f206ad39a367517acbad634b236f7d630105efb17b8ec8",
+    "dev/orthlib/api/presentation/VisualSlot.class": "7ad3d9ccf5cc96880d84518141c8bcabb701d03cdeda61759184b4fe99bc0437",
+    "dev/orthlib/api/presentation/package-info.class": "3fba8ea8bf9892f283f3cf7b113d3f4d68a52f4ba89c0a0b2fb9a63c4f973a33",
+    "dev/orthlib/api/quantity/OwnedRemainder$Cause.class": "d062188ac63d80ca1f2e5c5c2f20a7f13d631d1db43832859080f033ebc05310",
+    "dev/orthlib/api/quantity/OwnedRemainder$Snapshot.class": "2d000789ca49870fe5ffdb355a5bcbb05a9e083421d197de5eee356146ec962a",
+    "dev/orthlib/api/quantity/OwnedRemainder$State.class": "7e6f7590f405db238727d72e71b68db02da490217721a6483034f5df15518f48",
+    "dev/orthlib/api/quantity/OwnedRemainder.class": "206f46132fda3b1dba3fd46fb8a148c453f76b78ed8a5b73c6e5ec327083908b",
+    "dev/orthlib/api/quantity/Quantity.class": "9425982d3809da4307a14129ac5f4083f2d9d8e4d4ec83a748d1fabb8fc8e3bd",
+    "dev/orthlib/api/rules/Rule$Constant.class": "0b93435a20b242ed869c0cf9c43914345757c3cf4e32d90d92bf384aaf1a43ab",
+    "dev/orthlib/api/rules/Rule$Junction.class": "2a28d21fb57aa855c638c2d08a46bd280ce489377b514d49ff04889adffc53fa",
+    "dev/orthlib/api/rules/Rule$Leaf.class": "e4e5e15c50d7c784c44e3ee2116f89178aba6aef33be20141404ecede45cff48",
+    "dev/orthlib/api/rules/Rule$Negation.class": "8554ae5e476f36f5169ca39610b08def0c6aa055b6c97ddb7139b7267e8ebede",
+    "dev/orthlib/api/rules/Rule.class": "ee800970f304c7709ec65a289dcfcf6a075778c65e6350a883f089df59c1ae2d",
+    "dev/orthlib/api/rules/RuleEvaluation$Observation.class": "6fae66ad8b840fdb1b5ad39c9d44854a8a53a0fbe7f4e86f693e3705ed6bd097",
+    "dev/orthlib/api/rules/RuleEvaluation.class": "7c7334a85caf8a26f38399c11a08898109ef61c3b73982ce0dc042fbbd86f8e4",
+    "dev/orthlib/api/rules/RuleEvaluationException.class": "8a7d35fc0d68a30c839ae344d5ec5938d9986e601db6637ac0b72a7c95563851",
+    "dev/orthlib/api/rules/RulePlan$1.class": "ea0fec3402f53ef800db386f1941decb56affc58d5abbd750560e42fc5adee93",
+    "dev/orthlib/api/rules/RulePlan$NodeDepth.class": "01f2101489080e9ddbae35299e12eeb4d2b72058dd1d9c9a1bd7714990b3014d",
+    "dev/orthlib/api/rules/RulePlan.class": "8aa5661fbf1c079b8df65ee1cd3274aba91772532295b8db4ef6d4b0091b544b",
+    "dev/orthlib/api/rules/RuleState.class": "c7c86a266bec675986f3b6b3b1dd6c6ba3e5895ad3173fd2c3eac93707290452",
+    "dev/orthlib/api/rules/package-info.class": "bd100f0ab3de24ce906b520403c30d6f16d57fd56eb6ced8d488b10c7341406d",
+    "dev/orthlib/api/scheduling/LatestTaskGate$Snapshot.class": "088651b2e605dd6bd6cf0df5f4a9f819f8678dd9dfcfa9c3739b7cb6844b207c",
+    "dev/orthlib/api/scheduling/LatestTaskGate$Ticket.class": "e084f2d7169cbc2c8335626e0a9d5c4d8fdb87354cc704a7ea7ca2fc63788cc4",
+    "dev/orthlib/api/scheduling/LatestTaskGate.class": "fff4c090b7ec80b5c36bf1edf34d1b0aa9a5669faa490dd2350ed6c00e1e4243",
+    "dev/orthlib/api/scheduling/WakeGate$Attempt.class": "92c2dbc93ea8709b93d5e3afcf121c0d60a2e65ddc9b745318958c1e6a8ea258",
+    "dev/orthlib/api/scheduling/WakeGate$Outcome.class": "90ee730bf2aedc191401a294ac41b10dbb039e31bcb5d809ac754999ae21fa93",
+    "dev/orthlib/api/scheduling/WakeGate.class": "6766f1789930df681f9de18f4cc91be291c45cea4ef8e941eb2ca8459b83c297",
+    "dev/orthlib/api/scheduling/package-info.class": "c18eaa99531ba4dbd1f1e2ba24f339e23a8767ef8484ddc6168d4b696ee7b6c2",
+    "dev/orthlib/api/transform/OwnedValuePolicy.class": "e722f258184aa37dee3f12832774c18e334de4f6ecb66c18d77af1f8c2a02f01",
+    "dev/orthlib/api/transform/TransformAttempt$Abort.class": "44b1f3136e2c7e07969a57522a1caa87da37c076d4c233fd787ded86d7344669",
+    "dev/orthlib/api/transform/TransformAttempt.class": "c7f0a3984ecc0926738a9cec0ce42a696c16b0ad778022c456fa42fde9859749",
+    "dev/orthlib/api/transform/TransformDecision$Cancel.class": "6f7102533fca7243aaad2b90ea0b5842e61e53355c52ebc044e61ce0800cc870",
+    "dev/orthlib/api/transform/TransformDecision$Continue.class": "cd3d2165d0de4e4ba54e80ff39bbbd5652c548bb469f9a616651d7831bd92d6f",
+    "dev/orthlib/api/transform/TransformDecision.class": "62e540f3f9908389d739f545ab1c981afb4343b380745ce5efb146b367edb20f",
+    "dev/orthlib/api/transform/TransformPipeline.class": "185222e0f7e1d9811a6c0a545c37c0c234e8063fdc0f0bbbfb00a3abc2f76f58",
+    "dev/orthlib/api/transform/TransformResult$Failure.class": "97e33c589f6c3e22037a33fd4e8148fc28d4a8ccf3da43d7d0af511aa3dd63b6",
+    "dev/orthlib/api/transform/TransformResult$Phase.class": "9677a85b004a915aba5a3af4906dbc233284e430861e195d9a681d34b33d87e6",
+    "dev/orthlib/api/transform/TransformResult$Status.class": "6362aa525487086beec4a4ad472433a74219be6cf4e6c97b924895cfd3a10da3",
+    "dev/orthlib/api/transform/TransformResult$Success.class": "d44880f7c36bb439b3240761b553291964b79ef0d9808511a68aa87c9aa4b78e",
+    "dev/orthlib/api/transform/TransformResult.class": "a620a673ffc1cb3b5b524b7b492be4bc10d65264a0a87d49e231de6d14ebe957",
+    "dev/orthlib/api/transform/TransformStep.class": "72942139dc19a0d4eaadf0e1dde5c9c8d146cc83c174eb8817c389eac5414ebc",
+    "dev/orthlib/api/transform/package-info.class": "3629aca43dc4799e2de5a28118b4f6c4f7fa2f7012b68d0cc6744f69e607d7fd",
+    "dev/orthlib/api/validation/BoundedReader.class": "2af91e345aeb2ddcee291093070596361295cb57ffd7d6bddba3f1a14ba1242b",
+    "dev/orthlib/api/validation/DecodeBudget.class": "8bf7cd1be3bca7bda25f52e7014c666ddce7f1ff587a7d75cad7485eb306b5ad",
+    "dev/orthlib/api/validation/DecodeException.class": "c42d631d73d6e7417b88f88421264067de81fb2180de8c65c78feb1f04cb804a",
+    "dev/orthlib/api/validation/DecodeLimits.class": "40d81451c2d55e72642d1bf79bc291b14c331e9ad1b9eb32d785bc907012c423",
+    "dev/orthlib/api/validation/DecodePath.class": "30ccf9d467d6a6f214850c06e9553e8cb7583080a2300a31393bd77fcaa9f8c7",
+    "dev/orthlib/api/validation/DecodeProblem$Code.class": "227d171040f50f7d7a212f9f0fa449d626bc915c948a998594eefac4ab953ec1",
+    "dev/orthlib/api/validation/DecodeProblem.class": "3c7e5233bfaa6eb7b83eec2fbab0fe9e74701cbd8588815735a67b02053a3db9",
+    "dev/orthlib/api/validation/DecodeResult$Rejected.class": "12f8c883ce1fed9da88c947b19e875abe318c57d566f6ff54b32d132c3cc9744",
+    "dev/orthlib/api/validation/DecodeResult$Success.class": "5ba3ef07329e0955cf5418f9c2548db4a2868a3c1e1e6cd02d10374ce2af67fa",
+    "dev/orthlib/api/validation/DecodeResult.class": "ee152b5f31be36dfa3926acdc520dfda4b1249c18305aee98cb81be240848520",
+    "dev/orthlib/api/validation/RejectedData$Complete.class": "5093947d755024bb259051743dc8280581dee2382644e543dda91152da36996c",
+    "dev/orthlib/api/validation/RejectedData$None.class": "e987420605ec380506a6f3ee2913ecaf5a9b91591de4fa9b5273371f5dd95f02",
+    "dev/orthlib/api/validation/RejectedData$Omitted.class": "3a5be8fe160c67a54f15328499e7d3bcf68f9e914d15a9ae48ad034f04fefe66",
+    "dev/orthlib/api/validation/RejectedData$Reason.class": "f041eb4834edd1a0c1f3367d1ba8c188f9c4b2acb3a46b48b68d6f1b6116fe3f",
+    "dev/orthlib/api/validation/RejectedData.class": "3b3b615efb1fb751e7d66910ed4def4dd99ff674836ebaa10c1e975101923290",
+    "dev/orthlib/api/validation/package-info.class": "7a80598dce25aaae64754aa606d70162ab5813f9d1f91a45be22756d1ac6763a",
+    "dev/orthlib/api/world/BlockPosition.class": "ffc4a29fcacacd3ccea3aedc7ac50b962e50e54039c069b4b7317ef5d710c168",
+    "dev/orthlib/api/world/BlockVolume.class": "ce67b934ec26bb343bafd41aaf1d9f000aeaaf88416d56f64afcc70c89586734",
+    "dev/orthlib/api/world/VerticalQuery$Cancelled.class": "b028311125a6b7b7bcdebacbfcdb2beb5bfdd82fc845afc432a6470239e155f7",
+    "dev/orthlib/api/world/VerticalQuery$CompleteMiss.class": "8333077edda2d9d02bc411e487179fe6da4ce4b3a135b4b1981cad477ef54cb7",
+    "dev/orthlib/api/world/VerticalQuery$Direction.class": "6865caa57430b241deabf94faaa6f4573020a6029c6b1c123c71408567cf6211",
+    "dev/orthlib/api/world/VerticalQuery$Exhausted.class": "f4e3b32ce1726f1a0e3be0a229357a3c7532a1b9b0dc72ed9491abcc5f8ad96f",
+    "dev/orthlib/api/world/VerticalQuery$Limit.class": "ee9813694c3981a90852457111a58ec1060906fac47da6b4b19106589c6ea6cd",
+    "dev/orthlib/api/world/VerticalQuery$Limits.class": "c562728352f766aa1189606f4ef5aa5a2580338d3df2194d1fda0da1f4952e82",
+    "dev/orthlib/api/world/VerticalQuery$Match.class": "b99558345d798d289ccb4b97801748b584e57a6ec06ec1ef5bb231890b226bc3",
+    "dev/orthlib/api/world/VerticalQuery$Outside.class": "930690b4b114da15b3d65eb29c8d1f81cdd59317c245c68562895e75c9463bac",
+    "dev/orthlib/api/world/VerticalQuery$OutsideReason.class": "f261173efff2517cb4dc3c75accc5e64934bb5171416644e99b1874f06de1a7a",
+    "dev/orthlib/api/world/VerticalQuery$Request.class": "d3f647de8df03695b33d3bc88014ffd4811b330c455e94f16706febd66bb5038",
+    "dev/orthlib/api/world/VerticalQuery$Result.class": "19732229a9979852de85860f513580511a035cd659e1f07ed37f4d910113257c",
+    "dev/orthlib/api/world/VerticalQuery$Stale.class": "6e215e64c129b832aaf1680132bd04e4d8afd119c1d8a54b9ee9c4a1129c6241",
+    "dev/orthlib/api/world/VerticalQuery$Unavailable.class": "29c9ec5151347378e6fef49d03ec155648ceec857e951b4b42cc0126322c6bb2",
+    "dev/orthlib/api/world/VerticalQuery$Work.class": "16f1463a8afad7dd33bfca794e94b07f049720a43b9d983f4b4f76812041cab0",
+    "dev/orthlib/api/world/VerticalQuery.class": "3fcb158bfcda722c1700ff6bc2f37d95a0b29195bd81eb6bf0d573242429a6e9",
+    "dev/orthlib/api/world/WorldObservations$Cell.class": "e1df3f67648608db6b06b289f43f81c57145436c0963af2b48f8b61503085464",
+    "dev/orthlib/api/world/WorldObservations$Exhausted.class": "b60ef63b7f871b9014892410bc983b04a79e1430f4da786dea645a159b0fe374",
+    "dev/orthlib/api/world/WorldObservations$Known.class": "0c11e8d61c9b47d553eaba651ea00af42baddaceb86eda2e62e45ea56982bacc",
+    "dev/orthlib/api/world/WorldObservations$Limit.class": "5cddf8043bb4134afe023b29cf287adcdc0c296d7d7a9aad166afec850ac8e6b",
+    "dev/orthlib/api/world/WorldObservations$Limits.class": "8ed67bb0cbf0485e31cdb121ad7e6e141aacd9589be262449761063c5bbb6a40",
+    "dev/orthlib/api/world/WorldObservations$Missing.class": "55d56e53dbbb7ba81ec15ec71f3c74816f9d25f7a699c55daf7f2da3d17f58de",
+    "dev/orthlib/api/world/WorldObservations$MissingReason.class": "9286018857060e2920c4761d5577e76a1c2e8f70fb5d5b20309b860f53e1b17e",
+    "dev/orthlib/api/world/WorldObservations$Outside.class": "e66c3063b17cb06547c2d1cc6f01b291a502de3aaa776f19cbec6367848b5cb5",
+    "dev/orthlib/api/world/WorldObservations$Present.class": "1b1d97002d6e1a048a07cf49225ce87e4e97ea26372d3e0d95abfc08d7f03d22",
+    "dev/orthlib/api/world/WorldObservations$Reader.class": "263a049b9517329663b16a7fc5e67fee3fa5821f6c9f411fbbe8121c711dc698",
+    "dev/orthlib/api/world/WorldObservations$Result.class": "a3f8bbb3c675ef4cfea6732961484f4984f9eec5f66df1935279659e8c461cb4",
+    "dev/orthlib/api/world/WorldObservations$Snapshot.class": "d35a58ef0c6561a708ba1dce6c75ce68862d679835817767e44f0c801484e397",
+    "dev/orthlib/api/world/WorldObservations$Stale.class": "c829207e600a41ddb693215ee165d16766e14e6ccf420182761e2e4f40007cd5",
+    "dev/orthlib/api/world/WorldObservations$Unavailable.class": "5c5d0f6a689089cc707719010f520765a3b0d3b1714bb47aea0a20c1df7b6957",
+    "dev/orthlib/api/world/WorldObservations$Work.class": "33caf644c931962add21f0894c866a0f9da5de0d2e4378ab5556b56f239ff93b",
+    "dev/orthlib/api/world/WorldObservations.class": "49f836aacde89ea01ded3381e10173ad9ac9beea25d06b274b418f44b1149980",
+    "dev/orthlib/internal/RegistrationHandle$1.class": "d02cbedc77310e2e0fb5b5dda34aa324d4f1238040ac07d88d30ddc93dcd35d7",
+    "dev/orthlib/internal/RegistrationHandle.class": "2115bcf6917816312af63513ef9ca7056ab898d36cd596e32bb856133b2f10c7",
+    "dev/orthlib/internal/ReleaseBatch$Release.class": "429f71b09a0a28dd8d384313182fb8555d06cf60755b406e2d5a2c79e54e706b",
+    "dev/orthlib/internal/ReleaseBatch.class": "3df2fc405dcc5e47e9279c7a31099f84e3ea8d73ce2f377862d213442fba8e58"
+  },
+  "commands": [
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-version"
+      ],
+      "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01",
+      "startedAtUtc": "2026-11-07T02:04:56.268010+00:00",
+      "finishedAtUtc": "2026-11-07T02:04:56.324605+00:00",
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedMs": 47.3771,
+      "resourceError": null,
+      "stdout": {
+        "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\java-version.stdout",
+        "bytes": 0,
+        "modifiedAtNs": 1794017096324179200,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\java-version.stderr",
+        "bytes": 191,
+        "modifiedAtNs": 1794017096324179200,
+        "sha256": "6c7402be2a9ee368774dde15382348b0ccbb91d7c9d39c50abc80f8234ebdd4d"
+      }
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\javac.exe",
+        "--release",
+        "26",
+        "-encoding",
+        "UTF-8",
+        "-proc:none",
+        "-sourcepath",
+        "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\empty-sourcepath",
+        "-classpath",
+        "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\orthlib-core.jar",
+        "-d",
+        "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\classes",
+        "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\sources\\GeometryConsumerProbe.java",
+        "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\sources\\MeshConsumerProbe.java",
+        "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\sources\\RuntimeStartupProbe.java"
+      ],
+      "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01",
+      "startedAtUtc": "2026-11-07T02:04:56.329350+00:00",
+      "finishedAtUtc": "2026-11-07T02:04:56.954655+00:00",
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedMs": 624.6644,
+      "resourceError": null,
+      "stdout": {
+        "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\compile.stdout",
+        "bytes": 0,
+        "modifiedAtNs": 1794017096953621700,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\compile.stderr",
+        "bytes": 0,
+        "modifiedAtNs": 1794017096953621700,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "caches": {},
+  "registeredDocument": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\registered-document.md",
+    "bytes": 9370,
+    "modifiedAtNs": 1794017095589494300,
+    "sha256": "f71073c4256dacbb67791b458d223e5f9c5a8b3320b0c4c4e9d058832e9c558d"
+  },
+  "schedule": [
+    [
+      "mapped",
+      "baseline",
+      "streamed"
+    ],
+    [
+      "mapped",
+      "baseline",
+      "streamed"
+    ],
+    [
+      "streamed",
+      "baseline",
+      "mapped"
+    ],
+    [
+      "baseline",
+      "streamed",
+      "mapped"
+    ],
+    [
+      "mapped",
+      "baseline",
+      "streamed"
+    ],
+    [
+      "mapped",
+      "baseline",
+      "streamed"
+    ],
+    [
+      "baseline",
+      "streamed",
+      "mapped"
+    ],
+    [
+      "streamed",
+      "mapped",
+      "baseline"
+    ],
+    [
+      "mapped",
+      "streamed",
+      "baseline"
+    ],
+    [
+      "baseline",
+      "streamed",
+      "mapped"
+    ],
+    [
+      "streamed",
+      "mapped",
+      "baseline"
+    ],
+    [
+      "baseline",
+      "streamed",
+      "mapped"
+    ],
+    [
+      "streamed",
+      "mapped",
+      "baseline"
+    ],
+    [
+      "streamed",
+      "mapped",
+      "baseline"
+    ],
+    [
+      "mapped",
+      "streamed",
+      "baseline"
+    ],
+    [
+      "streamed",
+      "baseline",
+      "mapped"
+    ],
+    [
+      "mapped",
+      "baseline",
+      "streamed"
+    ],
+    [
+      "mapped",
+      "streamed",
+      "baseline"
+    ],
+    [
+      "streamed",
+      "baseline",
+      "mapped"
+    ],
+    [
+      "baseline",
+      "mapped",
+      "streamed"
+    ],
+    [
+      "streamed",
+      "baseline",
+      "mapped"
+    ],
+    [
+      "baseline",
+      "mapped",
+      "streamed"
+    ],
+    [
+      "mapped",
+      "streamed",
+      "baseline"
+    ],
+    [
+      "baseline",
+      "streamed",
+      "mapped"
+    ],
+    [
+      "baseline",
+      "mapped",
+      "streamed"
+    ],
+    [
+      "streamed",
+      "baseline",
+      "mapped"
+    ],
+    [
+      "baseline",
+      "mapped",
+      "streamed"
+    ],
+    [
+      "mapped",
+      "streamed",
+      "baseline"
+    ],
+    [
+      "streamed",
+      "mapped",
+      "baseline"
+    ],
+    [
+      "baseline",
+      "mapped",
+      "streamed"
+    ]
+  ],
+  "startedAtUtc": "2026-11-07T02:04:56.267952+00:00",
+  "consumerClasses": {
+    "GeometryConsumerProbe$Meaning.class": "496f2df572ee7a1f1ca92e907097ce95fc5ea41707cdf0923ea4069d3552a439",
+    "GeometryConsumerProbe.class": "d7d040c2ebbd394a193090fb9ad33423aad5f2ee0207ec3fcf32e02a4a76e893",
+    "MeshConsumerProbe$1.class": "4664150a7e981917110d8425445b7770a05ea519ba315b3cb4ddef87858133fe",
+    "MeshConsumerProbe$2.class": "4776a3e3a6f39c77658c0dfc73dbe44e994c80475cc649633fde47fd886dfe60",
+    "MeshConsumerProbe$3.class": "cb329e0b69e2d9406232e2c2a77284a225ba1d3777da059780c8442c6ec667a9",
+    "MeshConsumerProbe$4.class": "7fe1358075776e307768d5ccf092f358c581587c8acbe90ecf8dc82aef84dde4",
+    "MeshConsumerProbe.class": "3f44d6b29fff37ac1fab5ece0d9688c34d21cf0df07591b00b8e94f2dfe910fa",
+    "RuntimeStartupProbe.class": "cf825ce506aa3fba33a2c7af0202fde96802e50b1786bd3ed4d2fed8b0bb2814"
+  },
+  "consumer": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\x5-consumers.jar",
+    "bytes": 31593,
+    "modifiedAtNs": 1794017096998856800,
+    "sha256": "2f485c0db91d8a6f64fab59eb5790e6b5865337f55a824ec1d5d8fd36e7dd82d"
+  },
+  "classpath": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\x5-consumers.jar;<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\orthlib-core.jar",
+  "error": "Unexpected command exit: baseline-oracle"
+}

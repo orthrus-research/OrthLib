@@ -1,6 +1,6 @@
 # Development test kit
 
-The separate `orthlib-testkit` Java 25 artifact is for development and verification. It is not embedded in the mod or core jars. Its tests run through the root `check` task.
+The separate `orthlib-testkit` Java 26 artifact is for development and verification. It is not embedded in the mod or core jars. Its tests run through the root `check` task.
 
 `ParityProbe` compares selected identities, result digests, lifecycle order and caller-defined input fingerprints before exposing timing. It repeats those comparisons during measured passes and discards all timings after drift or mutation. Results separate measured, rejected and aborted runs. The ordered corpus digest includes each case identity and input fingerprint; measurements from different digests must not be pooled. Copying, fingerprints and the completeness of observations are consumer responsibilities. The simple aggregate timings are not warmed, forked statistical benchmarks or evidence of Minecraft performance.
 

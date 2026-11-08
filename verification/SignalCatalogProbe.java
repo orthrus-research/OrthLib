@@ -27,7 +27,7 @@ import java.util.Objects;
 import java.util.Set;
 
 /**
- * Independent Java 25 consumer of the built OrthLib core JAR and Gson only.
+ * Independent Java 26 consumer of the built OrthLib core JAR and Gson only.
  * Argument: Signal's src/main/resources directory. Reads five JSON files only.
  * Establishes current data compatibility, not a Signal migration or runtime qualification.
  */

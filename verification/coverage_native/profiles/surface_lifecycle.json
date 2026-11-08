@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "name": "coverage-surface_lifecycle",
+  "group": "surface_lifecycle",
+  "enabled": true,
+  "artifactClassifier": "coverage-probe",
+  "extensions": [],
+  "activeProcessorCount": 2,
+  "checks": [
+    "coverage_root_loaded",
+    "coverage_exact_java",
+    "coverage_exact_cleanroom",
+    "coverage_mapping_srg",
+    "coverage_optional_absent",
+    "coverage_context",
+    "coverage_lwjgl",
+    "coverage_integrated_world",
+    "coverage_real_client_world",
+    "coverage_scene_completed",
+    "coverage_world_retired",
+    "coverage_main_menu_return",
+    "coverage_native_capture",
+    "coverage_no_gl_error",
+    "coverage_surface_lifecycle_lifecycle_depth_inventory",
+    "coverage_surface_lifecycle_lifecycle_depth_order",
+    "coverage_surface_lifecycle_lifecycle_depth_regions",
+    "coverage_surface_lifecycle_lifecycle_depth_state",
+    "coverage_surface_lifecycle_lifecycle_cover_transitions",
+    "coverage_surface_lifecycle_lifecycle_cover_stale",
+    "coverage_surface_lifecycle_lifecycle_cover_outputs",
+    "coverage_surface_lifecycle_lifecycle_damage_callbacks",
+    "coverage_surface_lifecycle_lifecycle_damage_fresh",
+    "coverage_surface_lifecycle_lifecycle_damage_state",
+    "coverage_surface_lifecycle_lifecycle_stale_atlas",
+    "coverage_surface_lifecycle_lifecycle_reload_identity",
+    "coverage_surface_lifecycle_lifecycle_reader_retirement",
+    "coverage_surface_lifecycle_lifecycle_plan_retirement",
+    "coverage_surface_lifecycle_lifecycle_atlas_borrowed"
+  ],
+  "cases": [
+    "depth_before_far_first",
+    "depth_before_near_first",
+    "depth_after_far_first",
+    "depth_after_near_first",
+    "present_written",
+    "old_present_absent_rejected",
+    "absence_omitted",
+    "old_present_replacement_rejected",
+    "replacement_written",
+    "damage_before",
+    "damage_after",
+    "stale_atlas_rejected"
+  ],
+  "screenshots": [
+    "screenshots/surface_lifecycle-depth_before_far_first.png",
+    "screenshots/surface_lifecycle-depth_before_near_first.png",
+    "screenshots/surface_lifecycle-damage_before.png",
+    "screenshots/surface_lifecycle-damage_world_before.png",
+    "screenshots/surface_lifecycle-depth_after_far_first.png",
+    "screenshots/surface_lifecycle-depth_after_near_first.png",
+    "screenshots/surface_lifecycle-damage_after.png",
+    "screenshots/surface_lifecycle-damage_world_after.png",
+    "screenshots/main-menu.png"
+  ],
+  "captureShapes": {
+    "screenshots/surface_lifecycle-depth_before_far_first.png": [
+      128,
+      128
+    ],
+    "screenshots/surface_lifecycle-depth_before_near_first.png": [
+      128,
+      128
+    ],
+    "screenshots/surface_lifecycle-damage_before.png": [
+      128,
+      128
+    ],
+    "screenshots/surface_lifecycle-damage_world_before.png": [
+      960,
+      540
+    ],
+    "screenshots/surface_lifecycle-depth_after_far_first.png": [
+      128,
+      128
+    ],
+    "screenshots/surface_lifecycle-depth_after_near_first.png": [
+      128,
+      128
+    ],
+    "screenshots/surface_lifecycle-damage_after.png": [
+      128,
+      128
+    ],
+    "screenshots/surface_lifecycle-damage_world_after.png": [
+      960,
+      540
+    ],
+    "screenshots/main-menu.png": [
+      960,
+      540
+    ]
+  },
+  "artifacts": [
+    "data/surface_lifecycle-cases.json"
+  ],
+  "requiredClasses": [
+    "dev.orthlib.verification.coverage.surface_lifecycle.SurfaceLifecycleScenario",
+    "dev.orthlib.verification.coverage.surface_lifecycle.SurfaceLifecycleScenario$LifecycleTile",
+    "dev.orthlib.verification.coverage.surface_lifecycle.SurfaceLifecycleScenario$Renderer",
+    "dev.orthlib.verification.coverage.surface_lifecycle.LifecycleModels",
+    "dev.orthlib.verification.coverage.surface_lifecycle.LifecycleModels$Generation",
+    "dev.orthlib.verification.coverage.surface_lifecycle.DepthCapture",
+    "dev.orthlib.client.mesh.MeshPlan",
+    "net.minecraft.client.renderer.BlockModelRenderer",
+    "net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher"
+  ],
+  "matrixGroups": [
+    "R3-08",
+    "R3-09",
+    "R3-11",
+    "R3-13"
+  ],
+  "scope": "C09/C10/C12 finite consumer supplement: independently reconstructed opaque depth/color overlap before and after one native reload; concrete cover-state admission and destroy-stage-six native dispatch. Private client readers and all plans retire after world teardown. Native world captures are separate from owned diagnostic FBOs; arbitrary inherited state, final lighting-color parity, donor migration and full R3 completion remain unqualified."
+}

@@ -1,6 +1,6 @@
 # Observations, diagnostic capture and validated editing
 
-These three Java 25 core packages provide consumer-owned state contracts without
+These three Java 26 core packages provide consumer-owned state contracts without
 Minecraft, GL, loader, GTCEu or MUI types. They do not change the presentation
 registry, registration leases (closeable registration handles) or client resource-service semantics.
 
@@ -139,12 +139,18 @@ MUI packets and GL ownership remain consumer behavior. Existing OrthLib
 `RegistrationHandle` and `ReleaseBatch` informed the one-shot detach/release and
 failure-provenance rules; their implementation and semantics are unchanged.
 
+Current compilation and runtime requirements are pinned to Java 26 in the
+[platform manifest](../verification/platform.json). The [implementation handoff](master-plan-2-completion.md)
+links current aggregate regression evidence; older results below retain their
+original toolchain and artifact identities.
+
 Tests cover observation freshness and thread ordering, strict immutable status
 bounds, nested capture restoration, rejected-edit conservation, accepted-edit
 publication order, reset, alias rejection, staged resource cleanup, operational
-phase/effect reporting, reentrancy and fatal-error propagation. After coordinator
-source review, a fresh JDK 25 `:core:cleanTest :core:test --no-build-cache
---no-configuration-cache --rerun-tasks` run passed 60 tests in 11 suites, with no
+phase/effect reporting, reentrancy and fatal-error propagation. At the historical
+checkpoint, after coordinator source review, a JDK 25
+`:core:cleanTest :core:test --no-build-cache --no-configuration-cache --rerun-tasks`
+run passed 60 tests in 11 suites, with no
 failures, errors or skips: 36 new tests and 24 existing core tests. The test compile
 reported the existing unused try-resource warning and one test-only warning for
 the fixture's broad `AutoCloseable.close()` signature. This establishes core

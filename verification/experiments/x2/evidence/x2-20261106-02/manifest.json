@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "experiment": "X2",
+  "state": "reported",
+  "preparedAtUtc": "2026-11-06T22:20:05.586468+00:00",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "jdk": {
+    "home": "<jdk>",
+    "properties": {
+      "java.runtime.version": "26.0.2.1+1",
+      "java.vendor": "Eclipse Adoptium",
+      "java.version": "26.0.2.1"
+    },
+    "compiler": "javac 26.0.2.1",
+    "javaExecutableSha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+    "javacExecutableSha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7"
+  },
+  "host": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logicalCpus": 32,
+    "cpu": {
+      "Name": "13th Gen Intel(R) Core(TM) i9-13900K",
+      "NumberOfCores": 24,
+      "NumberOfLogicalProcessors": 32
+    }
+  },
+  "sourceInputs": {
+    "verification\\experiments\\x2\\Parity.java": "3bc493c1c5c284b29115b95e0ad995fb29c095bca2ec1538c86d7204f716558b",
+    "verification\\experiments\\x2\\run.py": "ad67f020e39192b071abb924a46d1d1afb2bd565ca56da05ed7ba93d4630ed3e",
+    "verification\\experiments\\x2\\TransformBench.java": "e20b1a197ec11635e7cea0be5510779f0a0bd4609c7623fe6afd4dae03071476",
+    "verification\\experiments\\x2\\TransformKernels.java": "f0bec73e62ea00a6474d330544177f08f0e86fe9088e2ea1c42afab0669ab941"
+  },
+  "profile": {
+    "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\registered-profile.md",
+    "bytes": 6201,
+    "sha256": "b32dd80ed192eeb7350d9cc345e26ba06055b0ebb9cc75a50379dfd0de4d6092"
+  },
+  "coreOrigin": {
+    "path": "<root>\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+    "bytes": 224312,
+    "sha256": "88ad70336ad34953de3f5161286a835565ae765a167113c12c1e8d19dfeeae90"
+  },
+  "coreCopy": {
+    "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar",
+    "bytes": 224312,
+    "sha256": "88ad70336ad34953de3f5161286a835565ae765a167113c12c1e8d19dfeeae90"
+  },
+  "dependencies": [
+    {
+      "name": "jmh-core",
+      "url": "https://repo.maven.apache.org/maven2/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar",
+      "publishedSha1": "896f27e49105b35ea1964319c83d12082e7a79ef",
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar",
+      "bytes": 552986,
+      "sha256": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+    },
+    {
+      "name": "jmh-processor",
+      "url": "https://repo.maven.apache.org/maven2/org/openjdk/jmh/jmh-generator-annprocess/1.37/jmh-generator-annprocess-1.37.jar",
+      "publishedSha1": "da93888682df163144edf9b13d2b78e54166063a",
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar",
+      "bytes": 30881,
+      "sha256": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+    },
+    {
+      "name": "jopt-simple",
+      "url": "https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+      "publishedSha1": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c",
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar",
+      "bytes": 78146,
+      "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+    },
+    {
+      "name": "commons-math3",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar",
+      "publishedSha1": "e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf",
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar",
+      "bytes": 2213560,
+      "sha256": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+    },
+    {
+      "name": "jspecify",
+      "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+      "publishedSha1": "7425a601c1c7ec76645a78d22b8c6a627edee507",
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+      "bytes": 3819,
+      "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+    }
+  ],
+  "compilation": {
+    "argv": [
+      "<jdk>\\bin\\javac.exe",
+      "--release",
+      "26",
+      "--add-modules",
+      "jdk.incubator.vector",
+      "-Xlint:all,-processing",
+      "-cp",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+      "-processorpath",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+      "-processor",
+      "org.openjdk.jmh.generators.BenchmarkProcessor",
+      "-d",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes",
+      "<root>\\verification\\experiments\\x2\\Parity.java",
+      "<root>\\verification\\experiments\\x2\\TransformBench.java",
+      "<root>\\verification\\experiments\\x2\\TransformKernels.java"
+    ],
+    "exitCode": 0,
+    "seconds": 1.2047781999863219,
+    "log": {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "benchmarkEnumeration": {
+    "argv": [
+      "<jdk>\\bin\\java.exe",
+      "--add-modules=jdk.incubator.vector",
+      "-cp",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+      "org.openjdk.jmh.Main",
+      "-l"
+    ],
+    "exitCode": 0,
+    "seconds": 0.13462329999310896,
+    "log": {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\benchmarks.log",
+      "bytes": 168,
+      "sha256": "473def7a54a9002c839291fb3976f9bdda01393f8bc2fb25a3365d728bbad875"
+    }
+  },
+  "parity": {
+    "status": "passed",
+    "cases": 22,
+    "pointsCompared": 139964,
+    "explicitRejections": 3,
+    "vectorBits": 256,
+    "vectorLanes": 4,
+    "java": "26.0.2.1+1"
+  },
+  "parityRun": {
+    "argv": [
+      "<jdk>\\bin\\java.exe",
+      "--add-modules=jdk.incubator.vector",
+      "--illegal-final-field-mutation=deny",
+      "-cp",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+      "dev.orthlib.experiment.x2.Parity"
+    ],
+    "exitCode": 0,
+    "seconds": 0.19671769998967648,
+    "log": {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\parity.log",
+      "bytes": 188,
+      "sha256": "c8ebf83980c221979aaec6216bf5fbadda36d83e7f5da28ba6ad6cc2764ede98"
+    }
+  },
+  "classpath": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+  "classes": [
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_jmhType.class",
+      "bytes": 307,
+      "sha256": "abec4c9bcdf81eb900de6f30b5280efce64f461dd2d4f09f15485df73f25b51d"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_jmhType.java",
+      "bytes": 128,
+      "sha256": "3186858bd340b77178790a4c3370b66a539b40b954779679bacf461018ba8b83"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_jmhType_B1.class",
+      "bytes": 4644,
+      "sha256": "9ccd0161a7635cb59edf4dca27ca5612165c8fde622dbd0ba0196f2843f980f6"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_jmhType_B1.java",
+      "bytes": 2402,
+      "sha256": "2562aa5d2894f0e9b0f9991d7b3d74a4dd0d260b13b446b6dcca535959be5886"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_jmhType_B2.class",
+      "bytes": 1331,
+      "sha256": "28a6c27bd489332f6d0869eb4e4563631f6df98be97439d04d7224903b7114da"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_jmhType_B2.java",
+      "bytes": 1653,
+      "sha256": "6d27dad111736dc006671cf6b34f8501db661f7232ac0b50660c457df3c224c6"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_jmhType_B3.class",
+      "bytes": 4669,
+      "sha256": "14976b7875bc4c2e4fc402ec12ccb860eaaca2b071408daa7e436754f4bb88e9"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_jmhType_B3.java",
+      "bytes": 2339,
+      "sha256": "c1dd76b4faa197e7c365e9ac8981219a4926d5965a3c03caf75a412988d8b3b9"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_scalar_jmhTest.class",
+      "bytes": 12664,
+      "sha256": "14d6a80226d6ac57c22a5dac014c3cea6d207016e091e98f2a50fb26d1f25983"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_scalar_jmhTest.java",
+      "bytes": 17883,
+      "sha256": "b4893805b94cd521d38592a715980007837a93cedc040bbae502c2df73cb9619"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_vector_jmhTest.class",
+      "bytes": 12664,
+      "sha256": "82a4dd1e53261da58132c5b3cd2115959c8d9e0366c64b2cbea266f660adfdf0"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\jmh_generated\\TransformBench_vector_jmhTest.java",
+      "bytes": 17883,
+      "sha256": "eb71e256da1e41a0f111e967369bacfe6736753520cc6dc33bf057addd2faa17"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\Parity.class",
+      "bytes": 3660,
+      "sha256": "ad39110ca2c982fc38abe95f869107e8ca54943ad0b10b98f36dc458b8f8ef0d"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\TransformBench.class",
+      "bytes": 3456,
+      "sha256": "4c22cadfedefd14391aca5a056f6bef2e0a9e4da3d0674ec1e1816c250a516b3"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\dev\\orthlib\\experiment\\x2\\TransformKernels.class",
+      "bytes": 2233,
+      "sha256": "7e74607143e987c3fa3c089df34e30625a12e8dea1fa99d3814252fd3f2379d4"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\META-INF\\BenchmarkList",
+      "bytes": 768,
+      "sha256": "2456d0d7ff3446dfce80a14d783d6bd992936498d3b1d63bd66eebc9c1782623"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes\\META-INF\\CompilerHints",
+      "bytes": 312,
+      "sha256": "12525a18047b2c926913899b07710083603f3d4a28860ff1a7fdf185b9cc1461"
+    }
+  ],
+  "productionChanged": false,
+  "installedQualification": false,
+  "calibration": {
+    "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\calibrated-rule.json",
+    "bytes": 2468,
+    "sha256": "136a16fd42d37fff2cc3a75a27e43e8c7d5878cc1ca9b9c6223ef41b8215622f"
+  },
+  "measurement": {
+    "argv": [
+      "<jdk>\\bin\\java.exe",
+      "--add-modules=jdk.incubator.vector",
+      "-cp",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+      "org.openjdk.jmh.Main",
+      ".*TransformBench\\.(scalar|vector)",
+      "-f",
+      "3",
+      "-wi",
+      "3",
+      "-i",
+      "5",
+      "-w",
+      "300ms",
+      "-r",
+      "300ms",
+      "-t",
+      "1",
+      "-prof",
+      "gc",
+      "-foe",
+      "true",
+      "-rf",
+      "json",
+      "-rff",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\comparison.json",
+      "-jvm",
+      "<jdk>\\bin\\java.exe",
+      "-jvmArgsAppend",
+      "--add-modules=jdk.incubator.vector -Xms256m -Xmx256m --illegal-final-field-mutation=deny"
+    ],
+    "exitCode": 0,
+    "seconds": 190.28305009999895,
+    "log": {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\comparison.log",
+      "bytes": 162518,
+      "sha256": "6d13384ff3a2db75a4cba9de6bd0bb28d47a6cc64a7c3fdee7a30a53a3b5f1de"
+    }
+  },
+  "measurementResults": {
+    "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\comparison.json",
+    "bytes": 174578,
+    "sha256": "cb88e774d24914ac3cc4b4a65c4f77ca5fc5a2f1fb79e62ed6eef008d886aa74"
+  },
+  "decision": {
+    "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\decision.json",
+    "bytes": 15102,
+    "sha256": "c3bb48ad8553f55f3d9f525dd34b8f4737195a4793d8813aa66c3df213af092e"
+  }
+}

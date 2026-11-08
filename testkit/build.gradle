@@ -5,7 +5,6 @@ version = rootProject.version
 base.archivesName = 'orthlib-testkit'
 
 java {
-    toolchain.languageVersion = JavaLanguageVersion.of(25)
     withSourcesJar()
 }
 
@@ -17,7 +16,7 @@ dependencies {
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-    options.release = 25
+    options.release = rootProject.orthlibPlatform.java.major as int
     options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
 }
 

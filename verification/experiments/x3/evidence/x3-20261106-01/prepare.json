@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "run": "x3-20261106-01",
+  "preparedAtUtc": "2026-11-06T22:11:31.477173+00:00",
+  "sourceInputs": {
+    "verification\\experiments\\x3\\profile.json": "632a5e1c5a367b29efc62219337271793aa623a0b85b99f597aff9c6bcc9696b",
+    "verification\\experiments\\x3\\run.py": "46aa4af3929737b13122aff0225bbbac06a522b4e6a59ba5dcc1fa63b16829dc",
+    "verification\\platform.json": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+    "verification\\experiments\\x3\\src\\x3\\LazyDataBenchmark.java": "a7046d6be6b7ad0602c13284eff4441aae4049a803ffc4b7c6fe1d9d0a8c1bb2",
+    "verification\\experiments\\x3\\src\\x3\\LazyDataOracles.java": "3941e5e229adf8c1564d8fd1740a5d643a10586b1c1e9f3da883e2ca53fa6a4e",
+    "verification\\experiments\\x3\\src\\x3\\LazyGeneration.java": "eaa4169ead26829b23d992640fbe8b5bfb45f94ebef7aa4d278a73aac73898a3",
+    "verification\\experiments\\x3\\src\\x3\\Reference.java": "50a6011e1497e49535a732429fe4e7c854631205092dc2929f60153e169918ee"
+  },
+  "javaHome": "<jdk>",
+  "javaVersion": "openjdk version \"26.0.2.1\" 2026-08-18\nOpenJDK Runtime Environment Temurin-26.0.2.1+1 (build 26.0.2.1+1)\nOpenJDK 64-Bit Server VM Temurin-26.0.2.1+1 (build 26.0.2.1+1, mixed mode, sharing)\n",
+  "javaExecutableSha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+  "javacExecutableSha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7",
+  "jdkReleaseSha256": "9558642a08830ee00c0d8f1f1dfcaf5e9331e4cbb89ce1d34a29728194e0a6cf",
+  "host": {
+    "system": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "processorIdentifier": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logicalProcessors": 32
+  },
+  "dependencies": [
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar",
+      "sha256": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+      "sha256": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar",
+      "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+      "sha256": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+    }
+  ],
+  "artifact": {
+    "path": "verification\\experiments\\x3\\build\\x3-20261106-01\\x3-lazy-data.jar",
+    "sha256": "e9a8ead7a939d3bb35bf1b2533f3de9c8879bde6556e52979092a972bb2d1622"
+  },
+  "classfileVersions": {
+    "x3/LazyDataBenchmark$Cold.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/LazyDataBenchmark$Hot.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/LazyDataBenchmark$Input.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/LazyDataBenchmark.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/LazyDataOracles$Batch.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/LazyDataOracles$CapturedInput.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/LazyDataOracles.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/LazyGeneration.class": {
+      "major": 70,
+      "minor": 65535
+    },
+    "x3/Reference$Cached.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/Reference$Eager.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/Reference$Generation.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/Reference$Kind.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/Reference$Table.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/Reference.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Cold_jmhType.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Cold_jmhType_B1.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Cold_jmhType_B2.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Cold_jmhType_B3.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Hot_jmhType.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Hot_jmhType_B1.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Hot_jmhType_B2.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Hot_jmhType_B3.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Input_jmhType.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Input_jmhType_B1.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Input_jmhType_B2.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_Input_jmhType_B3.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_firstRead_jmhTest.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_generationAndFirstRead_jmhTest.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_jmhType.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_jmhType_B1.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_jmhType_B2.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_jmhType_B3.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_tenPercentUse_jmhTest.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_unusedGeneration_jmhTest.class": {
+      "major": 70,
+      "minor": 0
+    },
+    "x3/jmh_generated/LazyDataBenchmark_warmRead_jmhTest.class": {
+      "major": 70,
+      "minor": 0
+    }
+  },
+  "runtimeFlags": [
+    "--enable-preview",
+    "-Xms512m",
+    "-Xmx512m",
+    "-XX:+UseG1GC"
+  ],
+  "commands": [
+    {
+      "args": [
+        "<jdk>\\bin\\java.exe",
+        "-version"
+      ],
+      "startedAtUtc": "2026-11-06T22:11:24.824117+00:00",
+      "finishedAtUtc": "2026-11-06T22:11:24.970936+00:00",
+      "exitCode": 0,
+      "log": "verification\\experiments\\x3\\evidence\\x3-20261106-01\\java-version.log",
+      "logSha256": "6c7402be2a9ee368774dde15382348b0ccbb91d7c9d39c50abc80f8234ebdd4d"
+    },
+    {
+      "args": [
+        "<jdk>\\bin\\javac.exe",
+        "--release",
+        "26",
+        "-encoding",
+        "UTF-8",
+        "-d",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\classes",
+        "<root>\\verification\\experiments\\x3\\src\\x3\\Reference.java"
+      ],
+      "startedAtUtc": "2026-11-06T22:11:24.984995+00:00",
+      "finishedAtUtc": "2026-11-06T22:11:25.767820+00:00",
+      "exitCode": 0,
+      "log": "verification\\experiments\\x3\\evidence\\x3-20261106-01\\compile-reference.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "args": [
+        "<jdk>\\bin\\javac.exe",
+        "--enable-preview",
+        "--release",
+        "26",
+        "-encoding",
+        "UTF-8",
+        "-cp",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\classes;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+        "-processorpath",
+        "<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+        "-processor",
+        "org.openjdk.jmh.generators.BenchmarkProcessor",
+        "-s",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\generated",
+        "-d",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\classes",
+        "<root>\\verification\\experiments\\x3\\src\\x3\\LazyDataBenchmark.java",
+        "<root>\\verification\\experiments\\x3\\src\\x3\\LazyDataOracles.java",
+        "<root>\\verification\\experiments\\x3\\src\\x3\\LazyGeneration.java"
+      ],
+      "startedAtUtc": "2026-11-06T22:11:25.768493+00:00",
+      "finishedAtUtc": "2026-11-06T22:11:27.734764+00:00",
+      "exitCode": 0,
+      "log": "verification\\experiments\\x3\\evidence\\x3-20261106-01\\compile-preview.log",
+      "logSha256": "5157f48502c0782b16b98b650c78bc4ed77c7231e256b63b1d443fae80e8b570"
+    },
+    {
+      "args": [
+        "<jdk>\\bin\\jar.exe",
+        "--create",
+        "--file",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\x3-lazy-data.jar",
+        "-C",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\classes",
+        "."
+      ],
+      "startedAtUtc": "2026-11-06T22:11:27.747650+00:00",
+      "finishedAtUtc": "2026-11-06T22:11:28.258669+00:00",
+      "exitCode": 0,
+      "log": "verification\\experiments\\x3\\evidence\\x3-20261106-01\\package.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "args": [
+        "<jdk>\\bin\\java.exe",
+        "--enable-preview",
+        "-Xms512m",
+        "-Xmx512m",
+        "-XX:+UseG1GC",
+        "-cp",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\x3-lazy-data.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+        "x3.LazyDataOracles"
+      ],
+      "startedAtUtc": "2026-11-06T22:11:28.258854+00:00",
+      "finishedAtUtc": "2026-11-06T22:11:29.314806+00:00",
+      "exitCode": 0,
+      "log": "verification\\experiments\\x3\\evidence\\x3-20261106-01\\oracles-0.json",
+      "logSha256": "b74bbf7ef17479b0ad149703f3ea91557acd7f159dd3872f44ed58bfbdd8a98f"
+    },
+    {
+      "args": [
+        "<jdk>\\bin\\java.exe",
+        "--enable-preview",
+        "-Xms512m",
+        "-Xmx512m",
+        "-XX:+UseG1GC",
+        "-cp",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\x3-lazy-data.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+        "x3.LazyDataOracles"
+      ],
+      "startedAtUtc": "2026-11-06T22:11:29.320207+00:00",
+      "finishedAtUtc": "2026-11-06T22:11:30.361435+00:00",
+      "exitCode": 0,
+      "log": "verification\\experiments\\x3\\evidence\\x3-20261106-01\\oracles-1.json",
+      "logSha256": "ddb53d9d331146356e48164577612f4cabcebb834ec2a551b08857ee6099d931"
+    },
+    {
+      "args": [
+        "<jdk>\\bin\\java.exe",
+        "--enable-preview",
+        "-Xms512m",
+        "-Xmx512m",
+        "-XX:+UseG1GC",
+        "-cp",
+        "<root>\\verification\\experiments\\x3\\build\\x3-20261106-01\\x3-lazy-data.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+        "x3.LazyDataOracles"
+      ],
+      "startedAtUtc": "2026-11-06T22:11:30.369456+00:00",
+      "finishedAtUtc": "2026-11-06T22:11:31.468806+00:00",
+      "exitCode": 0,
+      "log": "verification\\experiments\\x3\\evidence\\x3-20261106-01\\oracles-2.json",
+      "logSha256": "e36c888292cf006876a3844c238755e645b2ee49bef8496a5b2fa41410531ace"
+    }
+  ],
+  "productionChanged": false,
+  "measurementStatus": "waiting for quiet window"
+}

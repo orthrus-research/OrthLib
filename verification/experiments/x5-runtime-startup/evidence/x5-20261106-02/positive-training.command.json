@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "<jdk>\\bin\\java.exe",
+    "-Xms256m",
+    "-Xmx256m",
+    "-XX:ActiveProcessorCount=2",
+    "-XX:+UseG1GC",
+    "-XX:+UseCompressedOops",
+    "-XX:-UseCompactObjectHeaders",
+    "-Dfile.encoding=UTF-8",
+    "-Duser.language=en",
+    "-Duser.country=US",
+    "-Duser.timezone=UTC",
+    "-XX:AOTMode=record",
+    "-XX:AOTConfiguration=<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\positive.aotconf",
+    "-cp",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\x5-consumers.jar;<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\orthlib-core.jar",
+    "RuntimeStartupProbe"
+  ],
+  "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02",
+  "startedAtUtc": "2026-11-07T02:09:55.457039+00:00",
+  "finishedAtUtc": "2026-11-07T02:09:55.857566+00:00",
+  "exitCode": 0,
+  "timedOut": false,
+  "elapsedMs": 390.366,
+  "resourceError": null,
+  "stdout": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\positive-training.stdout",
+    "bytes": 2170,
+    "modifiedAtNs": 1794017395856885100,
+    "sha256": "460742c190a7c3b89069217af5bca09254235f84138259ecd5f640a98360f634"
+  },
+  "stderr": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\positive-training.stderr",
+    "bytes": 0,
+    "modifiedAtNs": 1794017395857398500,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

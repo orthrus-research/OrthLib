@@ -1,48 +1,67 @@
 # Focused verification
 
-Run the build and export the standalone core runtime classpath:
+All active verification uses the exact Java 26 JDK, Cleanroom release and supplied
+LWJGL version declared in `platform.json`. Stop source edits during a build or
+native run. Use a fresh run identifier for every invocation.
+
+Capture the aggregate build, including the actual optional MUI adapter tests:
 
 ```powershell
-.\gradlew.bat build :core:writeVerificationClasspath
-python verification\inspect_artifacts.py --signal <signal-checkout>
+python verification/build_receipt.py --profile all --run-id build-all-<fresh-id>
+python verification/inspect_infrastructure.py --profile all --run-id consumer-all-<fresh-id>
 ```
 
-Run the independent Signal data consumer against built JARs (JDK 25):
+The build harness selects and verifies the pinned JDK, forces the required build
+tasks, and writes an immutable `evidence/p0/<run-id>/build.json` with source,
+platform, compiler, artifact and fresh test-report identities. Root/core/testkit
+can also be checked independently with `--profile root` on both commands. A
+scoped pass does not establish that the aggregate build passed.
+
+The infrastructure inspector checks classfile 70.0, metadata, packaging and core
+dependency isolation, then compiles an exported core consumer with `--release 26`
+and runs it in two fresh JVMs with final-field mutation denied. It writes a fresh
+`evidence/p0/<run-id>/infrastructure.json`. Existing JUnit XML is recorded only as
+an unqualified observation; `standalonePassed` remains null. Build qualification
+comes from the separate build receipt bound to that build's inputs and outputs.
+
+`inspect_artifacts.py` is a deprecated delegate to the current inspector. Its
+former `--signal` option is rejected. The MUI compile sketch and its init script
+are retired: use the actual adapter's `muiTest` task or the aggregate build above.
+The retired properties file is not consumed and defines no supported target.
+
+Native userdev presentation checks have a separate [harness](native/README.md).
+Installed client/server qualification has its own [harness](installed/README.md).
+Neither build inspection nor a standalone consumer run qualifies Minecraft,
+physical input, human visual acceptance or a full pack.
+
+## Optional Signal JSON fixture
+
+The reference fixture is independent of build qualification. From the pinned JDK,
+compile it against the exported core and Gson:
 
 ```powershell
-$orthClasspath = (Resolve-Path 'core\build\libs\orthlib-core-0.2.0-dev.jar').Path + ';' +
+$orthJavaHome = (Get-Content verification/platform.json -Raw | ConvertFrom-Json).java.defaultHome
+$env:JAVA_HOME = $orthJavaHome
+.\gradlew.bat :core:jar :core:writeVerificationClasspath
+$orthVersion = (Get-Content gradle.properties -Raw | ConvertFrom-StringData).mod_version
+$orthCoreJar = Join-Path 'core\build\libs' ('orthlib-core-' + $orthVersion + '.jar')
+$orthClasspath = (Resolve-Path -LiteralPath $orthCoreJar).Path + ';' +
     (Get-Content 'core\build\verification-classpath.txt' -Raw).Trim()
-New-Item -ItemType Directory -Force 'build\verification' | Out-Null
-javac --release 25 -cp $orthClasspath -d build\verification verification\SignalCatalogProbe.java
-java -cp ('build\verification;' + $orthClasspath) SignalCatalogProbe `
-    '<signal-checkout>\targets\cleanroom-0.7.7\src\main\resources'
+$orthProbe = Join-Path 'build\verification' ('signal-catalog-' + [guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Path $orthProbe | Out-Null
+& "$orthJavaHome\bin\javac.exe" --release 26 -cp $orthClasspath -d $orthProbe verification\SignalCatalogProbe.java
+& "$orthJavaHome\bin\java.exe" --illegal-final-field-mutation=deny -cp ($orthProbe + ';' + $orthClasspath) `
+    SignalCatalogProbe '<fixture-checkout>\src\main\resources'
 ```
 
-The source directory is an explicit external fixture, not a build dependency.
-The probe reads five JSON manifests and does not load Signal classes, artwork,
-fonts, GL or Minecraft. It checks source counts and records, both palettes,
-consumer-approved faces, defaults, null/reset semantics and lease removal.
-The current fixture is pinned in `evidence/signal-catalog-probe.json`.
+Use an explicitly supplied source fixture; do not modify or launch the original
+Signal installation. The probe reads five JSON manifests without loading Signal
+classes, artwork, fonts, GL or Minecraft. It checks source records and palettes,
+consumer-approved faces, defaults, null/reset semantics and lease removal. This
+fixture does not establish a legacy API compatibility commitment or migrate
+Signal.
 
-`inspect_artifacts.py` checks exported class versions, packaging, core dependency
-isolation, test XML counts and Signal checkout status. It reads the current local
-artifact outputs and writes only `evidence/reusable-contracts-artifacts.json`.
-
-## MUI baseline compile probe
-
-On JDK 25, run:
-
-```powershell
-.\gradlew.bat -I verification\mui-baseline.init.gradle verifyMuiBaseline
-```
-
-This opt-in init script reads `mui-baseline.properties`, resolves the published
-MUI dependency through CleanroomGradle and compiles `MuiBaselineProbe.java`
-against the actual OrthLib classes and Cleanroom compile classpath. It records
-compiler and artifact identities in `evidence/mui-compile-probe.json`. MUI's
-published JetBrains annotation version is included explicitly; optional mod
-transitives are disabled. No probe or MUI classes enter the production JAR.
-
-The probe covers public theme lookup, panel theme assignment, drawable/image
-binding, native label color and panel construction. It is never invoked and
-does not test rendering, Mixin application, input, reload or client/server sync.
+Existing receipts such as `evidence/reusable-contracts-artifacts.json`,
+`evidence/consumer-infrastructure.json`, `evidence/signal-catalog-probe.json` and
+`evidence/mui-compile-probe.json` are historical evidence for their recorded
+inputs. Preserve them unchanged; they do not qualify the current target.

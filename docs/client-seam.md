@@ -33,13 +33,13 @@ rework or preserving its legacy API is outside OrthLib's current scope.
 | --- | --- |
 | OrthLib core | Immutable visual module/slot/style contracts, validated JSON layering, atomic leased registry; no Minecraft client or optional-mod types. |
 | OrthLib client backend | Resource-manager traversal, per-instance cache/epoch, client-thread ownership, image backend seam, opt-in selective reload callback. |
-| Future MUI adapter | Translate approved visual contracts to MUI drawables/theme APIs and preserve MUI panel/layout lifetimes. Any MUI types remain in that adapter. |
+| Optional MUI adapter | Translate approved visual contracts to retained MUI drawables/color suppliers and native theme selection. MUI types stay in the separately packaged adapter; panels/layout remain consumer-owned. |
 | Future CEu adapter | Admit exact CEu machine/cover UI contexts and map their approved slots/style roles. Leave machine values, synchronization, recipes and actions with CEu. |
 | Signal after its separate rework | Built-in catalog, theme choices, faces, art, palettes, native owner allowlists, menu bootstrap, interception hooks, background/music/media and product behavior. |
 
 Concrete source constraints support this split:
 
-The selected future adapter baseline is now exact CleanroomMC MUI 3.1.6; see
+The selected adapter baseline is exact CleanroomMC MUI 3.1.6; see
 [the version decision](mui-baseline.md). The source comparisons below preserve
 their inspected revisions and do not establish a wider supported version range.
 

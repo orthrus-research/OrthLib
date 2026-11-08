@@ -1,0 +1,59 @@
+{
+  "status": "inconclusive",
+  "frozenBeforeComparisonAtUtc": "2026-11-06T22:20:59.287897+00:00",
+  "maximumRelativeConfidenceHalfWidth": 0.24496218004139614,
+  "maximumMeasuredIterationDrift": 0.7767939440817982,
+  "requiredClearBenefit": 0.4899243600827923,
+  "problems": [
+    "Calibration confidence noise exceeds registered limit",
+    "Calibration measured-iteration drift exceeds registered limit"
+  ],
+  "execution": {
+    "argv": [
+      "<jdk>\\bin\\java.exe",
+      "--add-modules=jdk.incubator.vector",
+      "-cp",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\classes;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\orthlib-core-0.5.0-dev.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-core-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jmh-generator-annprocess-1.37.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jopt-simple-5.0.4.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\commons-math3-3.6.1.jar;<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\deps\\jspecify-1.0.0.jar",
+      "org.openjdk.jmh.Main",
+      ".*TransformBench\\.scalar",
+      "-f",
+      "3",
+      "-wi",
+      "3",
+      "-i",
+      "5",
+      "-w",
+      "300ms",
+      "-r",
+      "300ms",
+      "-t",
+      "1",
+      "-prof",
+      "gc",
+      "-foe",
+      "true",
+      "-rf",
+      "json",
+      "-rff",
+      "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\calibration.json",
+      "-jvm",
+      "<jdk>\\bin\\java.exe",
+      "-jvmArgsAppend",
+      "--add-modules=jdk.incubator.vector -Xms256m -Xmx256m --illegal-final-field-mutation=deny",
+      "-p",
+      "count=7,257,65536"
+    ],
+    "exitCode": 0,
+    "seconds": 47.860089900001185,
+    "log": {
+      "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\calibration.log",
+      "bytes": 41999,
+      "sha256": "e5f9082a38697dc6b17d782ede90db22ef08ad45821744909c321658d9ca19f1"
+    }
+  },
+  "results": {
+    "path": "<root>\\verification\\experiments\\x2\\runs\\x2-20261106-02\\calibration.json",
+    "bytes": 43619,
+    "sha256": "98c61d2dd47324355006335888429bd9dc4ae3af9fc9bead915662d3d0f093a7"
+  }
+}

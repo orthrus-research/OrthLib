@@ -3,16 +3,61 @@ plugins {
     id 'com.cleanroommc.cleanroomgradle'
 }
 
+ext.orthlibPlatform = new groovy.json.JsonSlurper().parse(file('verification/platform.json'))
+ext.cleanroom_version = orthlibPlatform.cleanroom.version
+if (orthlibPlatform.schema != 1 || orthlibPlatform.java.major != 26 || orthlibPlatform.preview != false) {
+    throw new GradleException('The production build requires the pinned Java 26 platform without preview features.')
+}
+if (System.getProperty('java.runtime.version') != orthlibPlatform.java.runtimeVersion ||
+        System.getProperty('java.vendor') != orthlibPlatform.java.vendor) {
+    throw new GradleException("Run Gradle with ${orthlibPlatform.java.vendor} ${orthlibPlatform.java.runtimeVersion}; " +
+        "observed ${System.getProperty('java.vendor')} ${System.getProperty('java.runtime.version')}.")
+}
+
 group = 'dev.orthlib'
 version = mod_version
 base.archivesName = 'orthlib'
 
 allprojects {
     repositories { mavenCentral() }
+    plugins.withId('java') {
+        java.toolchain {
+            languageVersion = JavaLanguageVersion.of(rootProject.orthlibPlatform.java.major as int)
+            vendor = JvmVendorSpec.ADOPTIUM
+        }
+        tasks.withType(JavaCompile).configureEach {
+            doFirst {
+                def selected = javaCompiler.get().metadata
+                if (selected.javaRuntimeVersion != rootProject.orthlibPlatform.java.runtimeVersion) {
+                    throw new GradleException("Compiler JDK differs from the platform lock: ${selected.javaRuntimeVersion}")
+                }
+            }
+        }
+    }
+    tasks.withType(Test).configureEach {
+        if (name == 'test') {
+            // Owned fixtures must not depend on reflective writes to final fields.
+            jvmArgs '--illegal-final-field-mutation=deny'
+        }
+        doFirst {
+            if (javaLauncher.get().metadata.javaRuntimeVersion != rootProject.orthlibPlatform.java.runtimeVersion) {
+                throw new GradleException('Test launcher JDK differs from the platform lock.')
+            }
+            def ioDirectory = new File(temporaryDir, 'io')
+            ioDirectory.mkdirs()
+            systemProperty 'java.io.tmpdir', ioDirectory.absolutePath
+        }
+    }
+}
+
+repositories {
+    maven {
+        url = 'https://maven.cleanroommc.com'
+        content { includeModule('com.cleanroommc', 'modularui') }
+    }
 }
 
 java {
-    toolchain.languageVersion = JavaLanguageVersion.of(25)
     withSourcesJar()
 }
 
@@ -50,7 +95,7 @@ tasks.named('sourcesJar') { dependsOn 'generateModConstants' }
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-    options.release = 25
+    options.release = orthlibPlatform.java.major as int
     options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
 }
 
@@ -65,7 +110,8 @@ jar {
     // One runtime JAR; core also builds alone for consumers and dependency-isolation tests.
     from(project(':core').sourceSets.main.output)
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib',
-        'Implementation-Version': project.version, 'OrthLib-Java-Version': '25')
+        'Implementation-Version': project.version, 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+        'OrthLib-Platform': orthlibPlatform.id)
     from('NOTICE') { into 'META-INF' }
 }
 
@@ -83,4 +129,308 @@ test {
 
 tasks.named('check') { dependsOn ':core:check', ':testkit:check' }
 tasks.named('assemble') { dependsOn ':core:assemble', ':testkit:assemble' }
+
+// Optional integration: none of these dependencies enter the root mod or core JAR.
+sourceSets {
+    platformProbe {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+    programProbe {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath + sourceSets.platformProbe.output
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath + sourceSets.platformProbe.output
+    }
+    renderProbe {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath + sourceSets.platformProbe.output
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath + sourceSets.platformProbe.output
+    }
+    chunkProbe {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+    meshProbe {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+    coverageProbe {
+        java.srcDir('verification/r3/src')
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+    cubature {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+    cubatureTest {
+        compileClasspath += sourceSets.cubature.output + sourceSets.cubature.compileClasspath
+        runtimeClasspath += sourceSets.cubature.output + sourceSets.cubature.runtimeClasspath
+    }
+    worldProbe {
+        compileClasspath += sourceSets.cubature.output + sourceSets.cubature.compileClasspath + sourceSets.platformProbe.output
+        runtimeClasspath += sourceSets.cubature.output + sourceSets.cubature.runtimeClasspath + sourceSets.platformProbe.output
+    }
+    mui {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+    muiTest {
+        compileClasspath += sourceSets.mui.output + sourceSets.mui.compileClasspath
+        runtimeClasspath += sourceSets.mui.output + sourceSets.mui.runtimeClasspath
+    }
+    nativeProbe {
+        compileClasspath += sourceSets.mui.output + sourceSets.mui.compileClasspath
+        runtimeClasspath += sourceSets.mui.output + sourceSets.mui.runtimeClasspath
+    }
+}
+
+dependencies {
+    muiImplementation(deobf('com.cleanroommc:modularui:3.1.6')) { transitive = false }
+    muiCompileOnly 'org.jetbrains:annotations:26.0.2'
+    muiTestImplementation 'org.junit.jupiter:junit-jupiter:6.0.3'
+    muiTestRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+// Optional owner integration is explicitly requested via cubatureBuild. Its exact
+// external artifact is independently qualified; the regular/root builds do not require it.
+def cubatureInput = providers.gradleProperty('orthlibCubatureJar').orElse(
+    layout.projectDirectory.file('.local/owner-qualification/cubature-70ed8b1/Cubature-cleanroom.jar').asFile.absolutePath)
+dependencies {
+    cubatureCompileOnly files(cubatureInput)
+    cubatureTestImplementation files(cubatureInput)
+    worldProbeCompileOnly files(cubatureInput)
+    cubatureTestImplementation 'org.junit.jupiter:junit-jupiter:6.0.3'
+    cubatureTestRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.register('verifyCubatureIdentity') {
+    inputs.file(cubatureInput)
+    doLast {
+        def input = file(cubatureInput.get())
+        def actual = java.security.MessageDigest.getInstance('SHA-256').digest(input.bytes).encodeHex().toString()
+        if (actual != '8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826') {
+            throw new GradleException('Cubature input differs from the qualified owner artifact lock.')
+        }
+    }
+}
+tasks.named('compileCubatureJava') { dependsOn 'verifyCubatureIdentity' }
+tasks.register('cubatureTest', Test) {
+    testClassesDirs = sourceSets.cubatureTest.output.classesDirs
+    classpath = sourceSets.cubatureTest.runtimeClasspath + configurations._cleanroomUserdevNatives
+    useJUnitPlatform()
+    jvmArgs '--illegal-final-field-mutation=deny', '--enable-native-access=ALL-UNNAMED'
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}
+def cubatureJar = tasks.register('cubatureJar', Jar) {
+    archiveClassifier = 'cubature-mcp'
+    from sourceSets.cubature.output
+    from('NOTICE') { into 'META-INF' }
+    manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib Cubature integration',
+        'Implementation-Version': project.version, 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+        'OrthLib-Platform': orthlibPlatform.id)
+}
+def reobfCubatureJar = extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+    .classes('reobfCubatureJar', cubatureJar) {
+        archiveClassifier.set('cubature')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(sourceSets.cubature.compileClasspath)
+    }
+tasks.register('cubatureSourcesJar', Jar) {
+    archiveClassifier = 'cubature-sources'
+    from sourceSets.cubature.allSource
+    from('NOTICE') { into 'META-INF' }
+}
+tasks.register('cubatureBuild') {
+    group = 'build'
+    description = 'Qualifies the exact optional Cubature adapter at source/JVM level.'
+    dependsOn 'cubatureTest', reobfCubatureJar, 'cubatureSourcesJar'
+}
+
+configurations {
+    muiPublishedRuntime { canBeConsumed = false; transitive = false }
+    muiPublishedDevelopment { canBeConsumed = false; transitive = false }
+}
+dependencies {
+    muiPublishedRuntime 'com.cleanroommc:modularui:3.1.6'
+    muiPublishedDevelopment 'com.cleanroommc:modularui:3.1.6:dev'
+}
+tasks.register('verifyMuiIdentity') {
+    description = 'Verifies the exact official MUI binaries selected by the integration baseline.'
+    inputs.files(configurations.muiPublishedRuntime, configurations.muiPublishedDevelopment)
+    doLast {
+        def expected = [
+            (configurations.muiPublishedRuntime.singleFile):
+                '4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54',
+            (configurations.muiPublishedDevelopment.singleFile):
+                'd9cb400fa2e57ae527adbb91180549f756cc3bcf3d23dcc51064cb1d8d3c5398'
+        ]
+        expected.each { file, digest ->
+            def actual = java.security.MessageDigest.getInstance('SHA-256').digest(file.bytes).encodeHex().toString()
+            if (actual != digest) throw new GradleException("MUI baseline binary identity differs: ${file.name}")
+        }
+    }
+}
+tasks.named('compileMuiJava') { dependsOn 'verifyMuiIdentity' }
+
+tasks.register('muiTest', Test) {
+    description = 'Tests the optional MUI adapter against the exact supported external API.'
+    testClassesDirs = sourceSets.muiTest.output.classesDirs
+    classpath = sourceSets.muiTest.runtimeClasspath + configurations._cleanroomUserdevNatives
+    useJUnitPlatform()
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}
+
+tasks.register('muiJar', Jar) {
+    archiveClassifier = 'mui-mcp'
+    from sourceSets.mui.output
+    from('NOTICE') { into 'META-INF' }
+    manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib MUI integration',
+        'Implementation-Version': project.version, 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+        'OrthLib-Platform': orthlibPlatform.id,
+        'OrthLib-MUI-Baseline': '3.1.6-f2aa7210')
+}
+
+def reobfMuiJar = extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+    .classes('reobfMuiJar', tasks.named('muiJar')) {
+        archiveClassifier.set('mui')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(sourceSets.mui.compileClasspath)
+    }
+
+tasks.register('muiSourcesJar', Jar) {
+    archiveClassifier = 'mui-sources'
+    from sourceSets.mui.allSource
+    from('NOTICE') { into 'META-INF' }
+}
+
+tasks.register('nativeProbeJar', Jar) {
+    archiveClassifier = 'native-probe'
+    from sourceSets.nativeProbe.output
+    manifest.attributes('ModType': 'CRL')
+}
+
+tasks.register('platformProbeJar', Jar) {
+    archiveClassifier = 'platform-probe-mcp'
+    from sourceSets.platformProbe.output
+    manifest.attributes('ModType': 'CRL', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+        'OrthLib-Platform': orthlibPlatform.id)
+}
+def reobfPlatformProbeJar = extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+    .classes('reobfPlatformProbeJar', tasks.named('platformProbeJar')) {
+        archiveClassifier.set('platform-probe')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(sourceSets.platformProbe.compileClasspath)
+    }
+
+tasks.register('worldProbeJar', Jar) {
+    dependsOn 'verifyCubatureIdentity'
+    archiveClassifier = 'world-probe-mcp'
+    // Installed alongside the separately built platform probe, adapter and exact owner.
+    from sourceSets.worldProbe.output
+    manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib World Probe',
+        'Implementation-Version': '1', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+        'OrthLib-Platform': orthlibPlatform.id)
+}
+extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+    .classes('reobfWorldProbeJar', tasks.named('worldProbeJar')) {
+        archiveClassifier.set('world-probe')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(sourceSets.worldProbe.compileClasspath)
+    }
+
+tasks.register('chunkProbeJar', Jar) {
+    archiveClassifier = 'chunk-probe-mcp'
+    from sourceSets.chunkProbe.output
+    manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib Chunk Probe',
+        'Implementation-Version': '1', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+        'OrthLib-Platform': orthlibPlatform.id)
+}
+extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+    .classes('reobfChunkProbeJar', tasks.named('chunkProbeJar')) {
+        archiveClassifier.set('chunk-probe')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(sourceSets.chunkProbe.compileClasspath)
+    }
+
+tasks.register('meshProbeJar', Jar) {
+    archiveClassifier = 'mesh-probe-mcp'
+    from sourceSets.meshProbe.output
+    manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib Mesh Probe',
+        'Implementation-Version': '1', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+        'OrthLib-Platform': orthlibPlatform.id)
+}
+extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+    .classes('reobfMeshProbeJar', tasks.named('meshProbeJar')) {
+        archiveClassifier.set('mesh-probe')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(sourceSets.meshProbe.compileClasspath)
+    }
+
+tasks.register('coverageProbeJar', Jar) {
+    archiveClassifier = 'coverage-probe-mcp'
+    from sourceSets.coverageProbe.output
+    manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib Coverage Probe',
+        'Implementation-Version': '1', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+        'OrthLib-Platform': orthlibPlatform.id)
+}
+extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+    .classes('reobfCoverageProbeJar', tasks.named('coverageProbeJar')) {
+        archiveClassifier.set('coverage-probe')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(sourceSets.coverageProbe.compileClasspath)
+    }
+
+extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+    .classes('reobfNativeProbeJar', tasks.named('nativeProbeJar')) {
+        archiveClassifier.set('native-probe-srg')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(sourceSets.nativeProbe.compileClasspath)
+    }
+
+['program', 'render'].each { capability ->
+    def fixture = sourceSets.getByName("${capability}Probe")
+    def archive = tasks.register("${capability}ProbeJar", Jar) {
+        archiveClassifier = "${capability}-probe-mcp"
+        from sourceSets.platformProbe.output
+        from fixture.output
+        manifest.attributes('ModType': 'CRL', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
+            'OrthLib-Platform': orthlibPlatform.id)
+    }
+    extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+        .classes("reobf${capability.capitalize()}ProbeJar", archive) {
+            archiveClassifier.set("${capability}-probe")
+            map.setFrom(tasks.named('reobfJar').map { it.map })
+            libraries.setFrom(fixture.compileClasspath)
+        }
+}
+
+tasks.register('rootCheck') {
+    group = 'verification'
+    description = 'Checks root, core and testkit independently of the optional MUI adapter.'
+    dependsOn 'test', ':core:check', ':testkit:check'
+}
+tasks.register('rootAssemble') {
+    group = 'build'
+    description = 'Assembles root, core and testkit without optional adapters or fixtures.'
+    dependsOn 'jar', 'reobfJar', 'sourcesJar', ':core:assemble', ':testkit:assemble'
+}
+tasks.register('rootBuild') {
+    group = 'build'
+    dependsOn 'rootCheck', 'rootAssemble'
+}
+
+tasks.named('check') { dependsOn 'muiTest' }
+// Renamer registers every remapped archive with assemble. Keep the normal build
+// limited to shipped root/core/testkit and MUI; owner adapters and native fixtures
+// have explicit build/qualification tasks and must not become mandatory inputs.
+tasks.named('assemble') {
+    setDependsOn(['jar', 'reobfJar', 'sourcesJar', ':core:assemble', ':testkit:assemble',
+                  reobfMuiJar, 'muiSourcesJar'])
+}
+
+cleanroom {
+    runs {
+        client { configure { maxHeapSize = '2G'; systemProperty 'foundation.loadsall', 'true' } }
+        server { configure { maxHeapSize = '2G'; systemProperty 'foundation.loadsall', 'true' } }
+    }
+}
 

@@ -1,6 +1,6 @@
 # Core execution contracts
 
-These Java 25 APIs are caller-driven and loader-free. They do not schedule work,
+These Java 26 APIs are caller-driven and loader-free. They do not schedule work,
 register listeners, read world state, consume resources or commit external effects.
 Minecraft, Cleanroom, GTCEu, AE2 and UI objects belong in consumer adapters.
 
@@ -94,7 +94,12 @@ rule truth tables and structural budgets, ordered transformations, copy/validati
 failures, identity memoization, reentrant hooks, fatal errors and thread guards.
 They do not establish native consumer integration or whole-pack performance.
 
-Verified on Temurin JDK 25.0.3 with
+Current compilation and runtime requirements are pinned to Java 26 in the
+[platform manifest](../verification/platform.json). The [implementation handoff](master-plan-2-completion.md)
+links current aggregate regression evidence; older results below retain their
+original toolchain and artifact identities.
+
+The historical checkpoint was verified on Temurin JDK 25.0.3 with
 `gradlew.bat --no-build-cache :core:cleanTest :core:test`: 79 tests across 13 suites
 passed, with no failures, errors or skips (55 contract tests and 24 existing core
 tests). This is standalone core compilation and test evidence; the command does

@@ -1,5 +1,11 @@
 # Reusable contract scope
 
+Historical baseline, identified explicitly during the 7 November 2026 closeout.
+The Java 25 requirements, commands and results below describe that earlier
+checkpoint. They are not instructions for the current checkout. Current
+implementation and verification use the exact Java 26 target in
+[Master Plan 2](master-plan-2.md) and the [verification guide](../verification/README.md).
+
 This change adds the shared ownership, validation and lifecycle contracts identified while implementing the GregTech Modern backports. OrthLib owns the resulting Java 25 APIs. GregTech, AE2, MUI, recipe policy and world access remain outside the core library.
 
 The starting project is preserved at `61953d3b3b25c24b237d893cecbee9b58ae7ddbd`. Its baseline and new contracts are covered by the [integrated verification checkpoint](reusable-contracts-validation.md).

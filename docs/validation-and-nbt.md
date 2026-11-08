@@ -102,7 +102,12 @@ material ownership belong to the consuming adapter or mod.
 
 ## Verification boundary
 
-The fresh Java 25 build (`--no-build-cache :core:cleanTest cleanTest build`) passed
+Current compilation and runtime requirements are pinned to Java 26 in the
+[platform manifest](../verification/platform.json). The [implementation handoff](master-plan-2-completion.md)
+links current aggregate regression evidence; older results below retain their
+original toolchain and artifact identities.
+
+The historical Java 25 build (`--no-build-cache :core:cleanTest cleanTest build`) passed
 36 core tests and 27 root tests, with no failures or skips. The 24 new tests cover
 exact boundaries, virtual oversized Readers, escaped and chunked JSON, exact NBT
 types, cycles, all array widths, modified-UTF sizes, version dispatch, defensive

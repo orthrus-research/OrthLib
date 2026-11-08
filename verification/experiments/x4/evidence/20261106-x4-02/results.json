@@ -1,0 +1,106 @@
+{
+  "corpus": {
+    "seed": 53020261106,
+    "randomSamplesPerPrimitive": 8192,
+    "doubles": 8285,
+    "longs": 8222,
+    "ints": 8210
+  },
+  "groups": {
+    "bounded-count": {
+      "checks": 8285,
+      "outcomeSha256": "19379ffdaf75a33b232adbf2efca497b9eb99abc421528e30178a3f046f5fdd8"
+    },
+    "double-float": {
+      "checks": 8285,
+      "outcomeSha256": "39e8fcb191357981192f6341910ae890e2eb3f6b263525134c7a59357895c957"
+    },
+    "double-int": {
+      "checks": 8285,
+      "outcomeSha256": "afcdd0b1443aa2d3d56693678fc9531bdbab8bd53fa3ab7539792032b4936a8e"
+    },
+    "finite-float": {
+      "checks": 8285,
+      "outcomeSha256": "983d35bb265e7fccc24ccfb2d8626bf2f894941a2c7ed80fcab00f92785c87fc"
+    },
+    "g1-coordinate": {
+      "checks": 8285,
+      "outcomeSha256": "ee3b0490dff9d78e01b568ea1d30bff6507a06096b0342a39d18da7e887ef56a"
+    },
+    "g1-difference": {
+      "checks": 8274,
+      "outcomeSha256": "6dc8226aa7702509c38ee8787c9e064da8433b3cd0c6c603e7ed11bc5b83b3e1"
+    },
+    "g1-fraction": {
+      "checks": 8285,
+      "outcomeSha256": "cff14bd5a97e7690c838a6b7f327e63bd2e9e2f191795b8c5a2a399d7222ff20"
+    },
+    "g1-interpolation": {
+      "checks": 8285,
+      "outcomeSha256": "7c3e8ca478de3d48dc038d38c99c29576c07afa9b4198ed6ddbf2ddadc6ad90b"
+    },
+    "g1-reach": {
+      "checks": 8285,
+      "outcomeSha256": "143b448c17e7cbefca45543bcbfc3abc8a5092840ab2126e4f962d0472520d7d"
+    },
+    "harness-self-check": {
+      "checks": 1,
+      "outcomeSha256": "268b33c104e98f8abfb4eb4d8e391900af3368c81ae83ad05f732042251cc7f5"
+    },
+    "int-float": {
+      "checks": 8210,
+      "outcomeSha256": "eadf525d7d96214142aa6e8f42a40b990259a745767c31120219af2e2ebb475f"
+    },
+    "long-double": {
+      "checks": 8222,
+      "outcomeSha256": "9b2618721ba427ff83738276252b0499c54a048cba80c767e952431bf25db7c9"
+    },
+    "long-int": {
+      "checks": 8222,
+      "outcomeSha256": "1cf6f4796ca72eeb6d3bc763776992328304cc1c7fe6f4ec930c6dcb9ac73f6b"
+    },
+    "named-boundaries": {
+      "checks": 32,
+      "outcomeSha256": "ede4b7f3cc86412680a77d28125d39fd8bb5301db264cfe7f088fadd9ed1f221"
+    },
+    "selector-static-type": {
+      "checks": 16,
+      "outcomeSha256": "aeff47b39d93a0b65489ac2149b2217bc807c65a38df32b8e280baacabb6ea0f"
+    }
+  },
+  "namedCases": {
+    "coordinate-negative-zero": "value:0x8000000000000000",
+    "hit-fraction-canonical-zero": "value:0x0",
+    "segment-start-negative-zero": "value:0x8000000000000000",
+    "coordinate-fraction-preserved": "value:0x3fb999999999999a",
+    "coordinate-nan": "reject:java.lang.IllegalArgumentException:Coordinates must be finite",
+    "overflowing-difference": "reject:java.lang.IllegalArgumentException:Coordinate difference overflows",
+    "tiny-positive-reach": "value:0x1",
+    "infinite-reach": "reject:java.lang.IllegalArgumentException:Reach must be finite and positive",
+    "fraction-above-one": "reject:java.lang.IllegalArgumentException:Invalid hit fraction",
+    "int-negative-zero": "reject:java.lang.IllegalArgumentException:Not an exact int",
+    "int-positive-zero": "value:0x0",
+    "int-fraction-reject": "reject:java.lang.IllegalArgumentException:Not an exact int",
+    "int-maximum": "value:0x41dfffffffc00000",
+    "int-above-maximum": "reject:java.lang.IllegalArgumentException:Not an exact int",
+    "int-nan": "reject:java.lang.IllegalArgumentException:Not an exact int",
+    "int-infinity": "reject:java.lang.IllegalArgumentException:Not an exact int",
+    "float-negative-zero": "value:0x8000000000000000",
+    "float-nan-language-exact": "value:0x7ff8000000000000",
+    "float-infinity-language-exact": "value:0x7ff0000000000000",
+    "float-nan-domain-rejected": "reject:java.lang.IllegalArgumentException:Not finite",
+    "float-infinity-domain-rejected": "reject:java.lang.IllegalArgumentException:Not finite",
+    "float-overflow": "reject:java.lang.IllegalArgumentException:Not an exact float",
+    "float-underflow": "reject:java.lang.IllegalArgumentException:Not an exact float",
+    "float-rounding": "reject:java.lang.IllegalArgumentException:Not an exact float",
+    "float-exact-fraction": "value:0x3fe0000000000000",
+    "int-float-roundtrip-trap": "reject:java.lang.IllegalArgumentException:Not an exact float",
+    "long-double-roundtrip-trap": "reject:java.lang.IllegalArgumentException:Not an exact double",
+    "long-double-exact-power": "value:0x4340000000000000",
+    "long-double-adjacent-inexact": "reject:java.lang.IllegalArgumentException:Not an exact double",
+    "count-maximum": "value:0x40f0000000000000",
+    "count-over-budget": "reject:java.lang.IllegalArgumentException:Invalid shape budget",
+    "explicit-unboxing-allows-exact-int": "value:0x3ff0000000000000"
+  },
+  "totalChecks": 99257
+}

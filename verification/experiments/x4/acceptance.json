@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "experiment": "X4 exact numeric decoding",
+  "registeredAt": "2026-11-06",
+  "feature": "Java 26 primitive patterns, fourth preview",
+  "productionAdoption": false,
+  "reference": "Current ordinary G1 Point3, Segment3 and ShapeHit source, compiled without preview",
+  "candidate": "Guarded double patterns for the existing G1 finite, fraction, difference and reach admission",
+  "exploratoryOnly": "Exact double-to-int, double-to-float, long-to-int, int-to-float and long-to-double conversion; G1 has no such narrowing decoder",
+  "oracles": [
+    "G1 returned double raw bits and IllegalArgumentException type/message must agree exactly",
+    "Exact narrowing must reject overflow and rounding without a truncation or saturation fallback",
+    "Negative zero is distinct from positive zero; NaN conversion compares classification, not payload",
+    "Finite float admission remains distinct from language-level exact conversion",
+    "Object/Number primitive patterns do not coerce arbitrary Number implementations"
+  ],
+  "corpus": {"seed": 53020261106, "randomSamplesPerPrimitive": 8192, "boundaryNeighbors": true},
+  "limits": {"compileTimeoutSeconds": 60, "executionTimeoutSeconds": 60, "jvmHeapMiB": 256},
+  "tolerance": "None: exact outcome and bit parity for finite results, canonical NaN classification only",
+  "decisionGate": "Adopt only for demonstrated clarity/correctness improvement at an existing callsite; no speedup claim",
+  "promotionStillRequired": ["compiler", "tests", "remapper", "exported consumer", "installed client", "installed server", "actual launch flags"],
+  "evidenceBoundary": "Standalone Java experiment; no production build, remapper, loader, client/server or full-pack qualification"
+}

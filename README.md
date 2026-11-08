@@ -2,34 +2,78 @@
 
 **Status:** private and forthcoming. No license is granted yet; see [NOTICE](NOTICE).
 
-OrthLib is a **Cleanroom-required Minecraft 1.12.2 mod/library**, starting with
-OrthLib-owned presentation, validation and lifecycle contracts. It targets
-**Cleanroom 0.7.12-alpha, CleanroomGradle 0.22.1 and Java 25**. These were verified
-against the official releases on 23 October 2026. Gradle is pinned to 9.8.1 with
-the official distribution checksum.
+OrthLib is a **CleanroomMC-only Minecraft 1.12.2 mod/library**, starting with
+OrthLib-owned presentation, validation and lifecycle contracts. Its platform
+policy pins **Java 26, the latest released CleanroomMC and its supplied LWJGL
+3.x**, with no support for earlier targets or other loaders.
+
+The [master plan 2](docs/master-plan-2.md) sequences rendering, geometry and world
+services around that policy; the [critique](docs/master-plan-critique.md) explains
+the revision. The selected target is **Temurin 26.0.2.1+1, Cleanroom 0.7.14-alpha
+and CleanroomGradle 0.23.0**, pinned in [the platform manifest](verification/platform.json).
+The build and verification harness now use that target. Earlier Java 25 receipts
+remain historical evidence only. Gradle remains
+pinned to 9.8.1 with the official distribution checksum.
 
 The library provides immutable visual contracts, atomic leased registration,
 bounded decoding, guarded state changes and consumer-owned execution policies.
 Absolute-time [animation sampling](docs/animation-sampling.md) supports immutable
 consumer values without owning a clock or depending on Minecraft/MUI.
-Signal menus, MUI widgets, GTCEu machine behavior and renderers belong to future consumers.
+An optional MUI adapter supplies retained image/region/color bindings through
+public native APIs. Screens, widgets, content and machine behavior remain consumer-owned.
+
+The current capability slice adds context-owned shader programs, local indexed
+picking, bounded world observations and ordered support queries. Its
+[qualification report](docs/capabilities-validation.md) separates exported-core,
+installed client and dedicated-server evidence.
+
+The mesh slice adds bounded geometry/material descriptions and atlas-bound native
+models with explicit request admission. Its [qualification report](docs/mesh-validation.md)
+records actual chunk output, cancellation, reload and measured construction costs.
+The measured decision retains native model construction. The [rendering coverage
+report](docs/rendering-coverage-validation.md) records all fourteen supplemental
+native checks and the completed library-scope source reconciliation.
+
+The [completion audit](docs/master-plan-2-closeout.md) records the subsequent
+ray-admission repair, current artifact identity, and fresh exported and installed
+regressions. The [implementation handoff](docs/master-plan-2-completion.md) maps
+the completed plan and its conditional boundaries.
 
 
 ## Build
 
-Use JDK 25:
+Use the exact Temurin JDK recorded in the platform manifest. The build rejects
+a different runtime vendor/build and compiles production classes with `--release 26`:
 
 ```powershell
+$env:JAVA_HOME = '<jdk>'
+$env:PATH = "$env:JAVA_HOME\bin;$env:PATH"
 .\gradlew.bat build
 ```
 
-The runtime artifact is `build/libs/orthlib-0.2.0-dev.jar`. It embeds the core
-classes; install only that JAR for the mod. `core/build/libs/orthlib-core-0.2.0-dev.jar`
+`rootBuild` builds and tests root/core/testkit independently of optional MUI.
+The aggregate `build` also compiles and tests the MUI adapter. For a fresh build
+receipt binding sources, target, artifacts and test reports, use
+`python verification/build_receipt.py --run-id <fresh-run-id> --profile all`.
+
+The active development candidate is `build/libs/orthlib-0.5.0-dev.jar`. It embeds the core
+classes; install only that JAR for the mod. `core/build/libs/orthlib-core-0.5.0-dev.jar`
 is the separately testable data library, not an additional mod to install beside
 OrthLib. A matching sources JAR is produced. Dependencies are resolved through
 the declared repositories; no local Signal/MUI/GTCEu binary is required to build.
-`testkit/build/libs/orthlib-testkit-0.2.0-dev.jar` is a separate development library;
+`testkit/build/libs/orthlib-testkit-0.5.0-dev.jar` is a separate development library;
 it is excluded from both runtime artifacts.
+
+Consumers using the optional MUI bridge also install
+`build/libs/orthlib-0.5.0-dev-mui.jar` and exact external CleanroomMC MUI 3.1.6.
+The adapter is absent from the root/core artifacts and has no automatic hooks.
+The build verifies the official MUI archive hashes and produces separate MCP
+development and remapped installable artifacts. See the [integration example](docs/mui-integration.md).
+
+The optional Cubature adapter uses a separately verified owner artifact and
+`cubatureBuild`; it is not required by the aggregate build. See
+[Cubature integration](docs/cubature-integration.md) for its exact input, build
+and runtime contract.
 
 The containing mod requires Cleanroom. The core's loader independence supports
 ordinary JVM tests and tooling; it is not a promise of Java 8 or stock Forge support.
@@ -44,14 +88,29 @@ ordinary JVM tests and tooling; it is not a promise of Java 8 or stock Forge sup
 | Common mod entrypoint | Cleanroom dependency and metadata; no client service initialization or client linkage. |
 | `core`, validation | Decode budgets, bounded readers, typed success/rejection and owned rejected data. |
 | `core`, ownership/diagnostics/editing | Incarnation/revision observations, passive bounded status, nested capture and validated snapshot publication. |
+| `core`, ownership/scheduling | Resource scopes with identity-safe early-release leases and reverse cleanup; latest-request admission and cooperative cancellation without an executor. |
 | `core`, change/quantity | Prepared reversible settings edits and exact partial-transfer remainders with explicit uncertain ownership. |
 | `core`, scheduling/rules/transform | Wake/retry gates, three-state rules and owned attempt-scoped transformations. |
 | `dev.orthlib.minecraft.nbt` | Exact-tag, versioned decoding of already-materialized native trees, validated before copying. |
+| `core`, document/persistence | Bounded original-byte loading, strict UTF-8, explicit forward migration and required-atomic single-file replacement. |
+| `core`, geometry | Bounded surface picking over ordered indexed boxes with explicit inside-origin, tie and affine-transform semantics. |
+| `core`, mesh | Immutable bounded planar quads, materials and descriptions with explicit transform and culling policy. |
+| `core`, world | Bounded owner-thread observations and complete-prefix vertical queries with typed unavailable, exhausted, cancelled and stale outcomes. |
+| `dev.orthlib.client.program` | Context-owned program replacement, complete typed uniforms, nested generation pins and explicit retirement. |
+| `dev.orthlib.client.mesh` | Atlas-bound native models and request admission into host-owned buffers; native lighting, cancellation and upload retain their owners. |
+| Optional `mui` artifact | Dynamic approved image/region/color bindings, explicit native theme selection and native fallbacks; no widget or texture ownership. |
+| Optional `cubature` artifact | Loaded-only block-state observations through the exact qualified owner's public provider APIs. |
 | `testkit` | Parity-before-timing, fresh-process checkpoints, conservation and region visibility checks. |
 
 API boundaries and examples: [validation and NBT](docs/validation-and-nbt.md),
 [state and editing](docs/core-state-contracts.md), [changes and quantities](docs/changes-and-quantities.md),
 [execution contracts](docs/core-execution-contracts.md), and [development test kit](docs/testkit.md).
+New consumer examples: [resource/task lifetimes](docs/resource-task-lifetimes.md),
+[documents and persistence](docs/documents-and-persistence.md), and
+[MUI integration](docs/mui-integration.md). Capability examples cover
+[program resources](docs/program-resources.md), [local picking](docs/local-picking.md),
+[mesh execution](docs/mesh-execution.md) and [world observation](docs/world-observation.md). The development APIs remain subject
+to review before a stable release; consumer migrations are separate work.
 
 FACE tokens require a consumer-supplied allowlist. OrthLib owns no font IDs,
 palette, artwork, menu configuration or native-screen interception policy.
@@ -75,37 +134,49 @@ task. OrthLib is not required to preserve Signal's existing facades, types or
 IDs. Any compatibility adapter is a decision for the future Signal rework.
 Consumer catalogs, themes, fonts and image backends stay with their consumer.
 
-MUI integration belongs in a separate adapter translating approved visuals to
+MUI integration lives in a separate adapter translating approved visuals to
 MUI's theme/drawable APIs while respecting panel and resize ownership. GTCEu
 integration maps exact machine/cover UI contexts; machine state, actions,
 recipes and synchronization stay in GTCEu. The inspected projects use different
 MUI versions, so none of those types appear in this first API.
 
 The selected adapter baseline is **CleanroomMC ModularUI 3.1.6** for 1.12.2,
-used as an external dependency. Its public theme/drawable/panel API compiles
-against OrthLib on Java 25 and Cleanroom 0.7.12-alpha. The opt-in verification
-task adds no production MUI dependency. See [the MUI decision](docs/mui-baseline.md)
-for archive/fork context, exact identities and remaining runtime checks.
+used as an external dependency of the optional integration. Its public
+theme/drawable/panel API compiles against OrthLib on the pinned Java 26 and
+Cleanroom target. The root mod and core remain independent of MUI. See
+[the MUI decision](docs/mui-baseline.md) for archive/fork context and exact
+identities, and [implementation status](docs/implementation-status.md)
+for the actual checked artifacts and scope.
 
 Use shipped Cleanroom APIs where sufficient. The initial resource service uses
 the selective reload API inherited by Cleanroom; it needs no Mixin. For future
 persistent caches or text drawing, evaluate Cleanroom's Cache and shipped Kirino
-APIs before adding another implementation. See [the pinned API map](docs/cleanroom-api-seams.md).
+APIs before adding another implementation. See [the current API audit](docs/p0-api-seams.md).
 
 ## Validation
 
-A clean `gradlew build` passes **184 tests** (146 core, 27 mod and client resource, 11 test kit)
-with no failures or skips and no compiler warnings under `-Xlint:all`. The exported core JAR
-separately compiled a consumer that checked Signal's actual catalog and both themes:
-**23 modules, 291 slots, 14 style tokens, 107 native routes and 3,493 checks**. These checks
-exercise a reference data fixture, not a migrated Signal runtime or a commitment to preserve
-Signal's existing API.
+Root/core/testkit and exported core consumers run with final-field mutation
+denied. Artifact inspection requires ordinary
+classfiles **70.0**, exact loader metadata, embedded core identity and no platform
+or optional-adapter linkage in core.
 
-Artifact inspection verifies Java 25 classfiles, `ModType: CRL`, embedded core classes and no
-Minecraft/Forge/Cleanroom/GL/Signal/GTCEu linkage in core. An exported consumer probe checks the
-published contracts, including a source-bound handoff between two JVM processes. Neither probe
-launches a Minecraft client or server; native persistence, GL behavior and full-pack
-compatibility require separate qualification.
+[P0 validation](docs/p0-validation.md) records the qualified 0.4.0-dev platform
+checkpoint. The 0.5 [capability](docs/capabilities-validation.md),
+[native world](docs/world-native-validation.md) and
+[live chunk](docs/chunk-native-validation.md) reports bind the new services and
+rendering seams to their exact artifacts. [The implementation ledger](docs/implementation-status.md)
+tracks remaining gates; an earlier artifact's pass does not qualify a new
+candidate. Installed SRG client/server checks use the separate
+[installed-runtime harness](verification/installed/README.md); the retained
+[native presentation harness](verification/native/README.md) exercises MCP
+development JARs through userdev. Neither path implies full-pack qualification
+or human acceptance. Earlier [infrastructure receipts](evidence/consumer-infrastructure.json)
+and [validation report](docs/consumer-infrastructure-validation.md) remain historical.
+
+The original extraction's separate Signal data fixture checked **23 modules,
+291 slots, 14 style tokens, 107 native routes and 3,493 checks**. Those historical
+reference-data results are not a migrated Signal runtime or a promise to preserve
+Signal's existing API. The retained original records follow:
 
 Evidence: [build log](evidence/reusable-contracts-build.log),
 [artifact, source and test checks](evidence/reusable-contracts-artifacts.json),
@@ -122,4 +193,7 @@ The extraction derives from the Signal repository at
 `targets/cleanroom-0.7.7`. [Extraction notes](docs/signal-core-extraction.md)
 record the mapping and API changes. The tagged Cleanroom reference is under
 `reference/Cleanroom` and is excluded from Git. No public publishing or release
-license is configured; see [NOTICE](NOTICE).
+license is configured; see [NOTICE](NOTICE). The new independently authored
+contracts and public-API integration are mapped in
+[consumer infrastructure provenance](docs/provenance/consumer-infrastructure.md)
+and [0.5 capability provenance](docs/provenance/capabilities-0.5.md).

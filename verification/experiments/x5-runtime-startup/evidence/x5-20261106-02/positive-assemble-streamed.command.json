@@ -1,0 +1,41 @@
+{
+  "argv": [
+    "<jdk>\\bin\\java.exe",
+    "-Xms256m",
+    "-Xmx256m",
+    "-XX:ActiveProcessorCount=2",
+    "-XX:+UseG1GC",
+    "-XX:+UseCompressedOops",
+    "-XX:-UseCompactObjectHeaders",
+    "-Dfile.encoding=UTF-8",
+    "-Duser.language=en",
+    "-Duser.country=US",
+    "-Duser.timezone=UTC",
+    "-XX:+UnlockDiagnosticVMOptions",
+    "-XX:+AOTStreamableObjects",
+    "-XX:AOTMode=create",
+    "-XX:AOTConfiguration=<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\positive.aotconf",
+    "-XX:AOTCache=<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\positive-streamed.aot",
+    "-cp",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\x5-consumers.jar;<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\orthlib-core.jar"
+  ],
+  "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02",
+  "startedAtUtc": "2026-11-07T02:09:56.302232+00:00",
+  "finishedAtUtc": "2026-11-07T02:09:56.618350+00:00",
+  "exitCode": 0,
+  "timedOut": false,
+  "elapsedMs": 315.5856,
+  "resourceError": null,
+  "stdout": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\positive-assemble-streamed.stdout",
+    "bytes": 408,
+    "modifiedAtNs": 1794017396618013500,
+    "sha256": "50acc067c96e39d89fec334ee2ba1feeb962bcb2b8ec5d79db4a68c3a7c0f6a1"
+  },
+  "stderr": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\positive-assemble-streamed.stderr",
+    "bytes": 0,
+    "modifiedAtNs": 1794017396618013500,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

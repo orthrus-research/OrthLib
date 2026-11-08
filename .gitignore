@@ -1,4 +1,5 @@
 .gradle/
+.local/
 .worktrees/
 **/build/
 reference/
@@ -19,3 +20,12 @@ GEMINI.md
 .codex/
 .cursor/
 .agents/
+
+# Raw run output: kept locally, not committed (summaries are)
+evidence/**/*.log
+evidence/**/*.png
+evidence/**/*.zip
+verification/**/*.log
+verification/**/*.zip
+verification/**/*.stdout
+verification/**/*.stderr

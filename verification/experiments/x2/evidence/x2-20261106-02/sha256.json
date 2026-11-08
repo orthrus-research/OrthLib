@@ -1,0 +1,18 @@
+{
+  "benchmarks.log": "473def7a54a9002c839291fb3976f9bdda01393f8bc2fb25a3365d728bbad875",
+  "calibrated-rule.json": "136a16fd42d37fff2cc3a75a27e43e8c7d5878cc1ca9b9c6223ef41b8215622f",
+  "calibration.json": "98c61d2dd47324355006335888429bd9dc4ae3af9fc9bead915662d3d0f093a7",
+  "calibration.log": "e5f9082a38697dc6b17d782ede90db22ef08ad45821744909c321658d9ca19f1",
+  "comparison.json": "cb88e774d24914ac3cc4b4a65c4f77ca5fc5a2f1fb79e62ed6eef008d886aa74",
+  "comparison.log": "6d13384ff3a2db75a4cba9de6bd0bb28d47a6cc64a7c3fdee7a30a53a3b5f1de",
+  "compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "decision.json": "c3bb48ad8553f55f3d9f525dd34b8f4737195a4793d8813aa66c3df213af092e",
+  "manifest.json": "604a7ddde27504ccc450bc3df4aa3eeb011bd610c3cc105d411da6badb80e3fd",
+  "parity.log": "c8ebf83980c221979aaec6216bf5fbadda36d83e7f5da28ba6ad6cc2764ede98",
+  "platform.json": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+  "registered-profile.md": "b32dd80ed192eeb7350d9cc345e26ba06055b0ebb9cc75a50379dfd0de4d6092",
+  "sources/Parity.java": "3bc493c1c5c284b29115b95e0ad995fb29c095bca2ec1538c86d7204f716558b",
+  "sources/run.py": "ad67f020e39192b071abb924a46d1d1afb2bd565ca56da05ed7ba93d4630ed3e",
+  "sources/TransformBench.java": "e20b1a197ec11635e7cea0be5510779f0a0bd4609c7623fe6afd4dae03071476",
+  "sources/TransformKernels.java": "f0bec73e62ea00a6474d330544177f08f0e86fe9088e2ea1c42afab0669ab941"
+}

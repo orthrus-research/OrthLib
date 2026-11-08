@@ -1,0 +1,786 @@
+{
+  "schema": 1,
+  "run": "x3-20261106-02",
+  "analyzedAtUtc": "2026-11-06T22:19:37.431257+00:00",
+  "analysisSourceSha256": "072ae91a7e7d1ec1defc6371ffc37eaf7f4849cb74f7b89d5a3920be6fa6cee8",
+  "jmhSha256": "a50b153cc48a07fd640c6c1e71aaf9918a2bdf29c245e6d139bba8019340fb76",
+  "rows": [
+    {
+      "workload": "firstRead",
+      "entries": 16,
+      "kind": "EAGER",
+      "nsPerOperation": 15.312770785951923,
+      "jmhError": 0.12993571581572932,
+      "confidenceInterval": [
+        15.182835070136193,
+        15.442706501767653
+      ],
+      "relativeError": 0.00848544771106569,
+      "allocatedBytesPerOperation": 120.00102934899601,
+      "forkMeanScores": [
+        15.227022064767137,
+        15.362220091668501,
+        15.349070201420123
+      ],
+      "iterationScoreMedian": 15.284580119184255,
+      "iterationScoreMin": 15.109788273895441,
+      "iterationScoreMax": 15.57336834128102,
+      "sampleCount": 15
+    },
+    {
+      "workload": "firstRead",
+      "entries": 16,
+      "kind": "CACHED",
+      "nsPerOperation": 37.72003295343904,
+      "jmhError": 1.5731386569690957,
+      "confidenceInterval": [
+        36.146894296469945,
+        39.29317161040813
+      ],
+      "relativeError": 0.0417056543643785,
+      "allocatedBytesPerOperation": 152.00127488680616,
+      "forkMeanScores": [
+        39.442687777125315,
+        37.06402698282583,
+        36.65338410036597
+      ],
+      "iterationScoreMedian": 36.973319704974145,
+      "iterationScoreMin": 36.482303604749745,
+      "iterationScoreMax": 41.30302041706196,
+      "sampleCount": 15
+    },
+    {
+      "workload": "firstRead",
+      "entries": 16,
+      "kind": "LAZY",
+      "nsPerOperation": 53.96634846141129,
+      "jmhError": 6.392726786935056,
+      "confidenceInterval": [
+        47.573621674476236,
+        60.35907524834635
+      ],
+      "relativeError": 0.11845764942770186,
+      "allocatedBytesPerOperation": 168.00181665849914,
+      "forkMeanScores": [
+        49.20961005837861,
+        61.36157234876097,
+        51.32786297709427
+      ],
+      "iterationScoreMedian": 50.730657345540706,
+      "iterationScoreMin": 48.62803048664268,
+      "iterationScoreMax": 64.64149214161192,
+      "sampleCount": 15
+    },
+    {
+      "workload": "firstRead",
+      "entries": 4096,
+      "kind": "EAGER",
+      "nsPerOperation": 25.900700178883714,
+      "jmhError": 1.7944747590301307,
+      "confidenceInterval": [
+        24.106225419853583,
+        27.695174937913844
+      ],
+      "relativeError": 0.06928286674246464,
+      "allocatedBytesPerOperation": 16440.11162662759,
+      "forkMeanScores": [
+        25.808862151221923,
+        25.366654121029672,
+        26.526584264399553
+      ],
+      "iterationScoreMedian": 25.419864391625065,
+      "iterationScoreMin": 24.518357550596782,
+      "iterationScoreMax": 31.487481150808463,
+      "sampleCount": 15
+    },
+    {
+      "workload": "firstRead",
+      "entries": 4096,
+      "kind": "CACHED",
+      "nsPerOperation": 4744.447756953222,
+      "jmhError": 503.6533450472215,
+      "confidenceInterval": [
+        4240.794411906,
+        5248.1011020004435
+      ],
+      "relativeError": 0.10615636863301797,
+      "allocatedBytesPerOperation": 16472.111187664395,
+      "forkMeanScores": [
+        4488.826044904811,
+        4511.507649348476,
+        5233.009576606382
+      ],
+      "iterationScoreMedian": 4528.383347709629,
+      "iterationScoreMin": 4443.415062338203,
+      "iterationScoreMax": 6017.580408622456,
+      "sampleCount": 15
+    },
+    {
+      "workload": "firstRead",
+      "entries": 4096,
+      "kind": "LAZY",
+      "nsPerOperation": 4797.365222988006,
+      "jmhError": 288.89634095868354,
+      "confidenceInterval": [
+        4508.468882029323,
+        5086.261563946689
+      ],
+      "relativeError": 0.06021979305939655,
+      "allocatedBytesPerOperation": 16488.113050046297,
+      "forkMeanScores": [
+        4737.968498201476,
+        4976.662103838764,
+        4677.465066923778
+      ],
+      "iterationScoreMedian": 4692.806163444723,
+      "iterationScoreMin": 4547.113633929528,
+      "iterationScoreMax": 5432.81724181795,
+      "sampleCount": 15
+    },
+    {
+      "workload": "generationAndFirstRead",
+      "entries": 16,
+      "kind": "EAGER",
+      "nsPerOperation": 13.858511217113968,
+      "jmhError": 1.2057955651031196,
+      "confidenceInterval": [
+        12.652715652010848,
+        15.064306782217088
+      ],
+      "relativeError": 0.08700758300892196,
+      "allocatedBytesPerOperation": 104.00032259875347,
+      "forkMeanScores": [
+        14.668262882193604,
+        12.88998551407969,
+        14.017285255068611
+      ],
+      "iterationScoreMedian": 13.649853516499892,
+      "iterationScoreMin": 12.457778690470661,
+      "iterationScoreMax": 16.261981872312045,
+      "sampleCount": 15
+    },
+    {
+      "workload": "generationAndFirstRead",
+      "entries": 16,
+      "kind": "CACHED",
+      "nsPerOperation": 18.611229445779276,
+      "jmhError": 4.5433143196264245,
+      "confidenceInterval": [
+        14.067915126152851,
+        23.154543765405702
+      ],
+      "relativeError": 0.2441168291897435,
+      "allocatedBytesPerOperation": 104.00043303866383,
+      "forkMeanScores": [
+        17.476475000242203,
+        22.029767102926833,
+        16.3274462341688
+      ],
+      "iterationScoreMedian": 16.189275965244335,
+      "iterationScoreMin": 14.445347555999064,
+      "iterationScoreMax": 27.415360799694433,
+      "sampleCount": 15
+    },
+    {
+      "workload": "generationAndFirstRead",
+      "entries": 16,
+      "kind": "LAZY",
+      "nsPerOperation": 41.14330512586711,
+      "jmhError": 4.062793150090005,
+      "confidenceInterval": [
+        37.0805119757771,
+        45.20609827595712
+      ],
+      "relativeError": 0.09874736941188754,
+      "allocatedBytesPerOperation": 152.00095700080902,
+      "forkMeanScores": [
+        42.308979170157826,
+        42.96760062487017,
+        38.15333558257332
+      ],
+      "iterationScoreMedian": 39.64325215592837,
+      "iterationScoreMin": 38.030668373028035,
+      "iterationScoreMax": 50.93860954178609,
+      "sampleCount": 15
+    },
+    {
+      "workload": "generationAndFirstRead",
+      "entries": 4096,
+      "kind": "EAGER",
+      "nsPerOperation": 4577.792066487964,
+      "jmhError": 162.74572512599084,
+      "confidenceInterval": [
+        4415.046341361973,
+        4740.537791613955
+      ],
+      "relativeError": 0.035551139667828496,
+      "allocatedBytesPerOperation": 16424.106945706975,
+      "forkMeanScores": [
+        4561.892878211508,
+        4603.491411563214,
+        4567.991909689169
+      ],
+      "iterationScoreMedian": 4539.7765935025445,
+      "iterationScoreMin": 4388.895706417729,
+      "iterationScoreMax": 5061.717696250337,
+      "sampleCount": 15
+    },
+    {
+      "workload": "generationAndFirstRead",
+      "entries": 4096,
+      "kind": "CACHED",
+      "nsPerOperation": 5135.09790022306,
+      "jmhError": 489.8147816815848,
+      "confidenceInterval": [
+        4645.283118541475,
+        5624.912681904644
+      ],
+      "relativeError": 0.0953856754435603,
+      "allocatedBytesPerOperation": 16425.439865815995,
+      "forkMeanScores": [
+        5509.843361265311,
+        4948.0416848373325,
+        4947.40865456654
+      ],
+      "iterationScoreMedian": 5074.521906303754,
+      "iterationScoreMin": 4605.089054627319,
+      "iterationScoreMax": 5890.438200269842,
+      "sampleCount": 15
+    },
+    {
+      "workload": "generationAndFirstRead",
+      "entries": 4096,
+      "kind": "LAZY",
+      "nsPerOperation": 4647.2460704017885,
+      "jmhError": 427.82326318085984,
+      "confidenceInterval": [
+        4219.422807220929,
+        5075.069333582648
+      ],
+      "relativeError": 0.09205952443655978,
+      "allocatedBytesPerOperation": 16472.207507715997,
+      "forkMeanScores": [
+        4752.96032618953,
+        4406.648288327218,
+        4782.129596688616
+      ],
+      "iterationScoreMedian": 4455.435957418457,
+      "iterationScoreMin": 4362.823625183527,
+      "iterationScoreMax": 5777.428912232098,
+      "sampleCount": 15
+    },
+    {
+      "workload": "tenPercentUse",
+      "entries": 16,
+      "kind": "EAGER",
+      "nsPerOperation": 19.9188143528232,
+      "jmhError": 4.929059686884387,
+      "confidenceInterval": [
+        14.989754665938815,
+        24.847874039707587
+      ],
+      "relativeError": 0.2474574841441687,
+      "allocatedBytesPerOperation": 120.00046355940157,
+      "forkMeanScores": [
+        16.538738295298025,
+        24.24705228920432,
+        18.970652473967252
+      ],
+      "iterationScoreMedian": 17.86859679859981,
+      "iterationScoreMin": 15.713588583293234,
+      "iterationScoreMax": 30.574095143500887,
+      "sampleCount": 15
+    },
+    {
+      "workload": "tenPercentUse",
+      "entries": 16,
+      "kind": "CACHED",
+      "nsPerOperation": 8.748309975764927,
+      "jmhError": 2.557136043819262,
+      "confidenceInterval": [
+        6.191173931945666,
+        11.305446019584188
+      ],
+      "relativeError": 0.29230057587158975,
+      "allocatedBytesPerOperation": 58.40020372689034,
+      "forkMeanScores": [
+        8.247191022065511,
+        10.910552634601647,
+        7.087186270627628
+      ],
+      "iterationScoreMedian": 8.29606111183424,
+      "iterationScoreMin": 5.706471417298772,
+      "iterationScoreMax": 14.87364831702606,
+      "sampleCount": 15
+    },
+    {
+      "workload": "tenPercentUse",
+      "entries": 16,
+      "kind": "LAZY",
+      "nsPerOperation": 11.913100171053886,
+      "jmhError": 1.0362008466811592,
+      "confidenceInterval": [
+        10.876899324372726,
+        12.949301017735046
+      ],
+      "relativeError": 0.08697994911508347,
+      "allocatedBytesPerOperation": 74.40027707021655,
+      "forkMeanScores": [
+        11.474385272979816,
+        11.662130030673897,
+        12.602785209507948
+      ],
+      "iterationScoreMedian": 11.682510988699667,
+      "iterationScoreMin": 11.111450197112166,
+      "iterationScoreMax": 15.060129449481597,
+      "sampleCount": 15
+    },
+    {
+      "workload": "tenPercentUse",
+      "entries": 4096,
+      "kind": "EAGER",
+      "nsPerOperation": 5117.505120438803,
+      "jmhError": 486.1394525719363,
+      "confidenceInterval": [
+        4631.365667866867,
+        5603.644573010739
+      ],
+      "relativeError": 0.09499540130020467,
+      "allocatedBytesPerOperation": 16440.119586256398,
+      "forkMeanScores": [
+        5377.442120394529,
+        4960.87082145068,
+        5014.202419471198
+      ],
+      "iterationScoreMedian": 5034.6201472556895,
+      "iterationScoreMin": 4564.92795389049,
+      "iterationScoreMax": 6231.861042183623,
+      "sampleCount": 15
+    },
+    {
+      "workload": "tenPercentUse",
+      "entries": 4096,
+      "kind": "CACHED",
+      "nsPerOperation": 488.88262618609497,
+      "jmhError": 57.46147689864987,
+      "confidenceInterval": [
+        431.4211492874451,
+        546.3441030847448
+      ],
+      "relativeError": 0.11753634476013665,
+      "allocatedBytesPerOperation": 1690.4113846864186,
+      "forkMeanScores": [
+        538.5498638696583,
+        462.0535640821439,
+        466.04445060648277
+      ],
+      "iterationScoreMedian": 468.0746066576404,
+      "iterationScoreMin": 443.85623234698255,
+      "iterationScoreMax": 620.4936620297967,
+      "sampleCount": 15
+    },
+    {
+      "workload": "tenPercentUse",
+      "entries": 4096,
+      "kind": "LAZY",
+      "nsPerOperation": 492.08629906227776,
+      "jmhError": 48.74744251614637,
+      "confidenceInterval": [
+        443.3388565461314,
+        540.8337415784241
+      ],
+      "relativeError": 0.0990627916465867,
+      "allocatedBytesPerOperation": 1706.4114953415942,
+      "forkMeanScores": [
+        454.96841978825137,
+        487.50355876227735,
+        533.7869186363046
+      ],
+      "iterationScoreMedian": 471.94378730671013,
+      "iterationScoreMin": 446.0916014698909,
+      "iterationScoreMax": 600.6971485742871,
+      "sampleCount": 15
+    },
+    {
+      "workload": "unusedGeneration",
+      "entries": 16,
+      "kind": "EAGER",
+      "nsPerOperation": 19.06275744849516,
+      "jmhError": 3.8970262355306655,
+      "confidenceInterval": [
+        15.165731212964493,
+        22.959783684025822
+      ],
+      "relativeError": 0.2044314022281337,
+      "allocatedBytesPerOperation": 120.00044411878706,
+      "forkMeanScores": [
+        18.70868086726184,
+        21.325244831282237,
+        17.1543466469414
+      ],
+      "iterationScoreMedian": 18.590178442132004,
+      "iterationScoreMin": 14.074233012267959,
+      "iterationScoreMax": 26.678347771902228,
+      "sampleCount": 15
+    },
+    {
+      "workload": "unusedGeneration",
+      "entries": 16,
+      "kind": "CACHED",
+      "nsPerOperation": 5.321316550856803,
+      "jmhError": 0.5122047824763164,
+      "confidenceInterval": [
+        4.809111768380487,
+        5.8335213333331195
+      ],
+      "relativeError": 0.09625527396859046,
+      "allocatedBytesPerOperation": 48.000123794635634,
+      "forkMeanScores": [
+        5.245944202964053,
+        5.3919424936126585,
+        5.326062955993697
+      ],
+      "iterationScoreMedian": 5.182725692827719,
+      "iterationScoreMin": 4.800273983276742,
+      "iterationScoreMax": 6.318790229863075,
+      "sampleCount": 15
+    },
+    {
+      "workload": "unusedGeneration",
+      "entries": 16,
+      "kind": "LAZY",
+      "nsPerOperation": 11.231160478450976,
+      "jmhError": 2.7049455640796514,
+      "confidenceInterval": [
+        8.526214914371325,
+        13.936106042530627
+      ],
+      "relativeError": 0.24084292707504104,
+      "allocatedBytesPerOperation": 64.00026125059688,
+      "forkMeanScores": [
+        9.873694987463356,
+        13.731343790283693,
+        10.08844265760588
+      ],
+      "iterationScoreMedian": 10.668871616623477,
+      "iterationScoreMin": 8.49197950122049,
+      "iterationScoreMax": 15.77941810750426,
+      "sampleCount": 15
+    },
+    {
+      "workload": "unusedGeneration",
+      "entries": 4096,
+      "kind": "EAGER",
+      "nsPerOperation": 4802.418791944583,
+      "jmhError": 369.53191820559863,
+      "confidenceInterval": [
+        4432.886873738985,
+        5171.950710150181
+      ],
+      "relativeError": 0.0769470415252912,
+      "allocatedBytesPerOperation": 16440.111894328464,
+      "forkMeanScores": [
+        4847.741741599632,
+        5056.969944670713,
+        4502.544689563404
+      ],
+      "iterationScoreMedian": 4652.076469769384,
+      "iterationScoreMin": 4480.19921386457,
+      "iterationScoreMax": 5603.682271509378,
+      "sampleCount": 15
+    },
+    {
+      "workload": "unusedGeneration",
+      "entries": 4096,
+      "kind": "CACHED",
+      "nsPerOperation": 5.338392315279665,
+      "jmhError": 0.7088915637093702,
+      "confidenceInterval": [
+        4.629500751570295,
+        6.0472838789890355
+      ],
+      "relativeError": 0.1327912078848842,
+      "allocatedBytesPerOperation": 48.000124221451514,
+      "forkMeanScores": [
+        4.80463232724061,
+        5.5439135948778295,
+        5.666631023720555
+      ],
+      "iterationScoreMedian": 5.231287910541438,
+      "iterationScoreMin": 4.436636678123724,
+      "iterationScoreMax": 6.681632378079602,
+      "sampleCount": 15
+    },
+    {
+      "workload": "unusedGeneration",
+      "entries": 4096,
+      "kind": "LAZY",
+      "nsPerOperation": 10.999033624722598,
+      "jmhError": 3.2231156790362325,
+      "confidenceInterval": [
+        7.775917945686365,
+        14.22214930375883
+      ],
+      "relativeError": 0.2930362601848598,
+      "allocatedBytesPerOperation": 64.00025599792393,
+      "forkMeanScores": [
+        14.290382706674324,
+        9.451136412356629,
+        9.255581755136841
+      ],
+      "iterationScoreMedian": 10.135451879168217,
+      "iterationScoreMin": 8.345999713285275,
+      "iterationScoreMax": 17.575629044038045,
+      "sampleCount": 15
+    },
+    {
+      "workload": "warmRead",
+      "entries": 16,
+      "kind": "EAGER",
+      "nsPerOperation": 0.7475383219646502,
+      "jmhError": 0.010340474465290257,
+      "confidenceInterval": [
+        0.7371978474993599,
+        0.7578787964299405
+      ],
+      "relativeError": 0.013832701496979896,
+      "allocatedBytesPerOperation": 1.7332801420507085e-05,
+      "forkMeanScores": [
+        0.7567104377075828,
+        0.7452829648095382,
+        0.7406215633768297
+      ],
+      "iterationScoreMedian": 0.745470545841997,
+      "iterationScoreMin": 0.7333187685141104,
+      "iterationScoreMax": 0.7718140728903643,
+      "sampleCount": 15
+    },
+    {
+      "workload": "warmRead",
+      "entries": 16,
+      "kind": "CACHED",
+      "nsPerOperation": 0.7877632616059523,
+      "jmhError": 0.08672039809135074,
+      "confidenceInterval": [
+        0.7010428635146015,
+        0.8744836596973031
+      ],
+      "relativeError": 0.11008433918911188,
+      "allocatedBytesPerOperation": 1.825557931302245e-05,
+      "forkMeanScores": [
+        0.7246944560982136,
+        0.8903147398029332,
+        0.74828058891671
+      ],
+      "iterationScoreMedian": 0.7462000911503777,
+      "iterationScoreMin": 0.709937798748134,
+      "iterationScoreMax": 0.9662064843896191,
+      "sampleCount": 15
+    },
+    {
+      "workload": "warmRead",
+      "entries": 16,
+      "kind": "LAZY",
+      "nsPerOperation": 1.127529038748108,
+      "jmhError": 0.07664288481711905,
+      "confidenceInterval": [
+        1.050886153930989,
+        1.204171923565227
+      ],
+      "relativeError": 0.06797420038264859,
+      "allocatedBytesPerOperation": 2.6127250635820243e-05,
+      "forkMeanScores": [
+        1.1616849852573115,
+        1.150495823338423,
+        1.0704063076485897
+      ],
+      "iterationScoreMedian": 1.105892446261438,
+      "iterationScoreMin": 1.063456007590902,
+      "iterationScoreMax": 1.292547831234402,
+      "sampleCount": 15
+    },
+    {
+      "workload": "warmRead",
+      "entries": 4096,
+      "kind": "EAGER",
+      "nsPerOperation": 0.7897952912130868,
+      "jmhError": 0.08919236755020264,
+      "confidenceInterval": [
+        0.7006029236628841,
+        0.8789876587632894
+      ],
+      "relativeError": 0.11293099432538721,
+      "allocatedBytesPerOperation": 1.8320530351435963e-05,
+      "forkMeanScores": [
+        0.7413174357560652,
+        0.7404694889590349,
+        0.8875989489241598
+      ],
+      "iterationScoreMedian": 0.7437567629138344,
+      "iterationScoreMin": 0.7289925209934845,
+      "iterationScoreMax": 0.9898620966142175,
+      "sampleCount": 15
+    },
+    {
+      "workload": "warmRead",
+      "entries": 4096,
+      "kind": "CACHED",
+      "nsPerOperation": 0.7629604094706658,
+      "jmhError": 0.05579320728781493,
+      "confidenceInterval": [
+        0.7071672021828509,
+        0.8187536167584807
+      ],
+      "relativeError": 0.07312726400380813,
+      "allocatedBytesPerOperation": 1.769295852982964e-05,
+      "forkMeanScores": [
+        0.7476031953420273,
+        0.81227661740139,
+        0.7290014156685803
+      ],
+      "iterationScoreMedian": 0.7367649281979154,
+      "iterationScoreMin": 0.7097245986688033,
+      "iterationScoreMax": 0.8827280924965624,
+      "sampleCount": 15
+    },
+    {
+      "workload": "warmRead",
+      "entries": 4096,
+      "kind": "LAZY",
+      "nsPerOperation": 1.0678785090540728,
+      "jmhError": 0.006391562424130223,
+      "confidenceInterval": [
+        1.0614869466299426,
+        1.074270071478203
+      ],
+      "relativeError": 0.005985289871402948,
+      "allocatedBytesPerOperation": 2.4759686907805292e-05,
+      "forkMeanScores": [
+        1.0700347762167552,
+        1.069788892856163,
+        1.0638118580892997
+      ],
+      "iterationScoreMedian": 1.0674022946352009,
+      "iterationScoreMin": 1.0600984834349985,
+      "iterationScoreMax": 1.0829827502794867,
+      "sampleCount": 15
+    }
+  ],
+  "comparisons": [
+    {
+      "workload": "firstRead",
+      "entries": 16,
+      "bestOrdinary": "EAGER",
+      "lazyOverBestOrdinary": 3.524270637611876,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": true,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "firstRead",
+      "entries": 4096,
+      "bestOrdinary": "EAGER",
+      "lazyOverBestOrdinary": 185.221449221639,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": true,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "generationAndFirstRead",
+      "entries": 16,
+      "bestOrdinary": "EAGER",
+      "lazyOverBestOrdinary": 2.9688113305460235,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": true,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "generationAndFirstRead",
+      "entries": 4096,
+      "bestOrdinary": "EAGER",
+      "lazyOverBestOrdinary": 1.0151719437897293,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": true,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "tenPercentUse",
+      "entries": 16,
+      "bestOrdinary": "CACHED",
+      "lazyOverBestOrdinary": 1.3617601804298478,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": false,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "tenPercentUse",
+      "entries": 4096,
+      "bestOrdinary": "CACHED",
+      "lazyOverBestOrdinary": 1.0065530511918075,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": true,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "unusedGeneration",
+      "entries": 16,
+      "bestOrdinary": "CACHED",
+      "lazyOverBestOrdinary": 2.110598076831683,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": false,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "unusedGeneration",
+      "entries": 4096,
+      "bestOrdinary": "CACHED",
+      "lazyOverBestOrdinary": 2.060364427177995,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": false,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "warmRead",
+      "entries": 16,
+      "bestOrdinary": "EAGER",
+      "lazyOverBestOrdinary": 1.5083227248935969,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": true,
+      "benefitIntervalsDisjoint": false
+    },
+    {
+      "workload": "warmRead",
+      "entries": 4096,
+      "bestOrdinary": "CACHED",
+      "lazyOverBestOrdinary": 1.3996512739041809,
+      "eligibleTenPercentBenefit": false,
+      "noiseWithinTwentyPercent": true,
+      "benefitIntervalsDisjoint": false
+    }
+  ],
+  "selectionGates": [
+    {
+      "entries": 16,
+      "totalFirstUseWithinTwentyPercentOfCached": false,
+      "totalFirstUseLazyOverCached": 2.2106709954724533,
+      "warmWithinRegisteredRegressionLimit": true,
+      "warmLazyMinusBestOrdinaryNs": 0.37999071678345786,
+      "warmLazyOverBestOrdinary": 1.5083227248935969,
+      "gateMeasurementNoiseWithinTwentyPercent": false,
+      "eligibleGenerationWorkloadBenefits": [],
+      "cpuCandidateMeetsAllRegisteredGates": false
+    },
+    {
+      "entries": 4096,
+      "totalFirstUseWithinTwentyPercentOfCached": true,
+      "totalFirstUseLazyOverCached": 0.9049965863747058,
+      "warmWithinRegisteredRegressionLimit": true,
+      "warmLazyMinusBestOrdinaryNs": 0.304918099583407,
+      "warmLazyOverBestOrdinary": 1.3996512739041809,
+      "gateMeasurementNoiseWithinTwentyPercent": true,
+      "eligibleGenerationWorkloadBenefits": [],
+      "cpuCandidateMeetsAllRegisteredGates": false
+    }
+  ],
+  "interpretation": "Iteration distributions are averages, not per-call latency percentiles. firstRead excludes construction from timing; use generationAndFirstRead for total cost. No production/native adoption follows automatically."
+}

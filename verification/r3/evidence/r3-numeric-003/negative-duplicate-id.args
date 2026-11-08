@@ -1,0 +1,5 @@
+"--illegal-final-field-mutation=deny"
+"-cp"
+"<root>\\verification\\r3\\build\\r3-numeric-003\\classes;<root>\\verification\\r3\\build\\r3-numeric-003\\exported-core.jar"
+"dev.orthlib.verification.r3.R3NumericProbe"
+"duplicate-id"

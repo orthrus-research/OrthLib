@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "java": {
+    "major": 26,
+    "classfileMajor": 70,
+    "classfileMinor": 0,
+    "runtimeVersion": "26.0.2.1+1",
+    "vendor": "Eclipse Adoptium",
+    "defaultHome": "<jdk>"
+  },
+  "cleanroom": {
+    "version": "0.7.14-alpha",
+    "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+  },
+  "cleanroomGradle": {
+    "version": "0.23.0",
+    "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+  },
+  "lwjgl": {"version": "3.4.3"},
+  "preview": false
+}

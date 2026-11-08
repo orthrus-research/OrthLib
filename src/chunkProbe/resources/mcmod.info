@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "orthlib_chunk_probe",
+    "name": "OrthLib Native Chunk Probe",
+    "description": "Isolated live-world native chunk verification fixture.",
+    "version": "1",
+    "mcversion": "1.12.2",
+    "authorList": ["Orthrus Research"],
+    "dependencies": ["orthlib"]
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "experiment": "X3 lazy immutable generation metadata",
+  "registeredBeforeImplementation": "2026-11-06",
+  "javaRuntime": "26.0.2.1+1",
+  "productionChanges": false,
+  "previewScope": "isolated experiment artifact only",
+  "reference": "bounded immutable CPU metadata lookup table; generation replaced wholesale",
+  "strategies": ["EAGER", "CACHED", "LAZY"],
+  "entries": [16, 4096],
+  "jmh": {
+    "version": "1.37",
+    "forks": 3,
+    "warmupIterations": 3,
+    "warmupSeconds": 0.2,
+    "measurementIterations": 5,
+    "measurementSeconds": 0.3,
+    "mode": "AverageTime",
+    "timeUnit": "NANOSECONDS",
+    "profiler": "gc",
+    "heap": "512m fixed",
+    "collector": "G1",
+    "threads": 1,
+    "quietWindowRequired": true,
+    "workloads": ["unusedGeneration", "generationAndFirstRead", "firstRead", "warmRead", "tenPercentUse"]
+  },
+  "contentionOracleThreads": 8,
+  "retention": {
+    "generations": 128,
+    "capturedInputBytesPerGeneration": 65536,
+    "tablePayloadBytesPerGeneration": 16384,
+    "maximumCapturedInputPayloadBytes": 8388608,
+    "maximumInitializedTablePayloadBytes": 2097152,
+    "measurement": "bounded weak-reference collection observations plus JMH gc.alloc.rate.norm; wrapper/object overhead reported separately where available"
+  },
+  "selection": {
+    "correctness": "zero parity, publication, duplicate-success, generation-identity or ownership violations",
+    "benefit": "at least 10 percent improvement over the best ordinary strategy for the relevant generation workload with nonoverlapping JMH 99.9 percent confidence intervals",
+    "regression": "no more than 20 percent first-use total regression versus ordinary cached when deferral is claimed beneficial; warm access must not exceed best ordinary by both 20 percent and 1ns",
+    "noise": "overlapping intervals or relative error above 20 percent are inconclusive, never a speed claim",
+    "default": "retain the simplest ordinary strategy absent demonstrated workload benefit; no production preview adoption from this CPU-only experiment",
+    "promotion": "actual compiler, remapper, exported consumer, installed client/server route and flags remain separate requirements"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "<jdk>\\bin\\javac.exe",
+    "--release",
+    "26",
+    "-encoding",
+    "UTF-8",
+    "-proc:none",
+    "-sourcepath",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\empty-sourcepath",
+    "-classpath",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\orthlib-core.jar",
+    "-d",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\classes",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\sources\\GeometryConsumerProbe.java",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\sources\\MeshConsumerProbe.java",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\sources\\RuntimeStartupProbe.java"
+  ],
+  "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02",
+  "startedAtUtc": "2026-11-07T02:09:54.667753+00:00",
+  "finishedAtUtc": "2026-11-07T02:09:55.287683+00:00",
+  "exitCode": 0,
+  "timedOut": false,
+  "elapsedMs": 619.2125,
+  "resourceError": null,
+  "stdout": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\compile.stdout",
+    "bytes": 0,
+    "modifiedAtNs": 1794017395286685600,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\compile.stderr",
+    "bytes": 0,
+    "modifiedAtNs": 1794017395287193200,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

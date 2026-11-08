@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "world",
+  "enabled": true,
+  "serverChecks": [
+    "world_fixture_type", "world_counting_generator", "world_counting_storage", "world_counting_io_exercised", "world_native_provider", "world_known_air",
+    "world_negative_seam", "world_y4096_distinct", "world_missing_cube", "world_complete_52",
+    "world_middle_gap", "world_lower_gap", "world_min_height", "world_max_height",
+    "world_outside_zero_calls", "world_budget_zero_calls", "world_same_world_edit", "world_wrong_thread",
+    "world_retired_world", "world_no_load_generation", "world_query_up_gap", "world_query_down_gap", "world_public_seam_counts"
+  ],
+  "clientChecks": [
+    "world_detached_boundary", "world_native_provider", "world_known_air", "world_negative_seam",
+    "world_y4096_distinct", "world_missing_cube", "world_complete_52", "world_middle_gap",
+    "world_lower_gap", "world_min_height", "world_max_height", "world_outside_zero_calls",
+    "world_budget_zero_calls", "world_same_world_edit", "world_wrong_thread", "world_retired_world",
+    "world_no_load_generation", "world_cube_replacement", "world_blank_cube_unavailable", "world_cleanup",
+    "world_query_up_gap", "world_query_down_gap", "world_public_seam_counts", "world_inactive_cube", "world_placeholder_rejected"
+  ],
+  "serverWindows": [
+    "knownAir", "y4096", "missing", "complete52", "middleGap", "lowerGap",
+    "queryUpGap", "queryDownGap", "minHeight", "maxHeight", "outside", "budget", "sameWorldEdit", "retiredWorld"
+  ],
+  "clientWindows": [
+    "knownAir", "y4096", "missing", "complete52", "middleGap", "lowerGap",
+    "queryUpGap", "queryDownGap", "minHeight", "maxHeight", "outside", "budget", "sameWorldEdit", "retiredWorld"
+  ],
+  "clientBoundary": "Detached native WorldClient/provider on the actual client thread; no network, player, world join or rendering qualification.",
+  "counterBoundary": "Public storage/generator calls and CubeEvent.Load publication; server exposes loadedCubeCount, client uses -1 for unavailable map count. Method-entry selection is qualified separately by exact source and adapter tests."
+}

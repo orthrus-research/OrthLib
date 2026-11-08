@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "<jdk>\\bin\\java.exe",
+    "-version"
+  ],
+  "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02",
+  "startedAtUtc": "2026-11-07T02:09:54.594391+00:00",
+  "finishedAtUtc": "2026-11-07T02:09:54.661106+00:00",
+  "exitCode": 0,
+  "timedOut": false,
+  "elapsedMs": 57.3197,
+  "resourceError": null,
+  "stdout": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\java-version.stdout",
+    "bytes": 0,
+    "modifiedAtNs": 1794017394660471800,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\java-version.stderr",
+    "bytes": 191,
+    "modifiedAtNs": 1794017394660978200,
+    "sha256": "6c7402be2a9ee368774dde15382348b0ccbb91d7c9d39c50abc80f8234ebdd4d"
+  }
+}

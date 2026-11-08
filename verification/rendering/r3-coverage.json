@@ -1,0 +1,2528 @@
+{
+  "schema": 1,
+  "kind": "orthlib-r3-closure-registration",
+  "registeredAt": "2026-11-06",
+  "status": "registered-incomplete",
+  "platformLock": "verification/platform.json",
+  "consumer": {
+    "root": "<gtceur>",
+    "head": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+    "dirty": true,
+    "identityRule": "Exact selected file hashes, not HEAD alone."
+  },
+  "inputs": {
+    "evidence\\rendering-obligations\\r0-inventory-20261106-03\\obligations.json": {
+      "sha256": "0b5921c1f9b0502c4376b79e06d3a78570798b4ffad4b69906d3fd8879536a18",
+      "bytes": 10311166
+    },
+    "evidence\\rendering-obligations\\r0-inventory-20261106-03\\primary-workflows.json": {
+      "sha256": "ebc59ea6b21dddcbb81fe9f895dec3a10d174cc90d590fc037e2300c682dcd2f",
+      "bytes": 17418
+    },
+    "verification\\platform.json": {
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+      "bytes": 576
+    }
+  },
+  "inventoryAccounting": {
+    "sourceRows": 4668,
+    "historicalBinaryRows": 2866,
+    "metadataFiles": 4,
+    "reviewedPrimaryWorkflows": 13,
+    "rule": "Maps every reviewed primary workflow and declared behavior group. Does not semantically close every occurrence, infer current reachability from historical binaries, or replace the preserved inventory."
+  },
+  "sourcePins": {
+    "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java": {
+      "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S01117",
+        "S01118",
+        "S01119",
+        "S01120",
+        "S01121",
+        "S01122",
+        "S01123",
+        "S01124",
+        "S01125",
+        "S01126",
+        "S01127",
+        "S01128",
+        "S01129",
+        "S01130",
+        "S01131",
+        "S01132",
+        "S01133",
+        "S01134",
+        "S01135",
+        "S01136",
+        "S01137",
+        "S01138",
+        "S01139",
+        "S01140",
+        "S01141",
+        "S01142",
+        "S01143",
+        "S01144",
+        "S01145",
+        "S01146",
+        "S01147",
+        "S01148",
+        "S01149",
+        "S01150",
+        "S01151",
+        "S01152",
+        "S01153",
+        "S01154",
+        "S01155",
+        "S01156",
+        "S01157",
+        "S01158",
+        "S01159",
+        "S01160",
+        "S01161",
+        "S01162",
+        "S01163",
+        "S01164",
+        "S01165",
+        "S01166",
+        "S01167",
+        "S01168",
+        "S01169",
+        "S01170",
+        "S01171",
+        "S01172",
+        "S01173",
+        "S01174",
+        "S01175",
+        "S01176",
+        "S01177",
+        "S01178",
+        "S01179",
+        "S01180",
+        "S01181",
+        "S01182",
+        "S01183",
+        "S01184",
+        "S01185",
+        "S01186",
+        "S01187",
+        "S01188",
+        "S01189",
+        "S01190",
+        "S01191",
+        "S01192",
+        "S01193",
+        "S01194",
+        "S01195",
+        "S01196",
+        "S01197",
+        "S01198",
+        "S01199"
+      ]
+    },
+    "src/main/java/gregtech/api/metatileentity/MetaTileEntity.java": {
+      "sha256": "7b0b4b935d5d31166259aad1bbd71583e60619837a370995885af51be389cf98",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00315",
+        "S00316",
+        "S00317",
+        "S00318",
+        "S00319",
+        "S00320",
+        "S00321",
+        "S00322",
+        "S00323",
+        "S00324",
+        "S00325",
+        "S00326",
+        "S00327",
+        "S00328",
+        "S00329",
+        "S00330",
+        "S00331",
+        "S00332",
+        "S00333",
+        "S00334",
+        "S00335",
+        "S00336",
+        "S00337",
+        "S00338",
+        "S00339",
+        "S00340",
+        "S00341",
+        "S00342",
+        "S00343",
+        "S00344",
+        "S00345",
+        "S00346",
+        "S00347",
+        "S00348",
+        "S00349",
+        "S00350",
+        "S00351",
+        "S00352",
+        "S00353",
+        "S00354",
+        "S00355",
+        "S00356",
+        "S00357",
+        "S00358",
+        "S00359",
+        "S00360",
+        "S00361",
+        "S00362",
+        "S00363",
+        "S00364",
+        "S00365",
+        "S00366",
+        "S00367",
+        "S00368",
+        "S00369",
+        "S00370",
+        "S00371",
+        "S00372",
+        "S00373",
+        "S00374",
+        "S00375",
+        "S00376",
+        "S00377",
+        "S00378",
+        "S00379",
+        "S00380",
+        "S00381",
+        "S00382",
+        "S00383",
+        "S00384",
+        "S00385",
+        "S00386",
+        "S00387",
+        "S00388",
+        "S00389"
+      ]
+    },
+    "src/main/java/gregtech/api/metatileentity/IFastRenderMetaTileEntity.java": {
+      "sha256": "789beb5a33f792f2ea8e1acbb17d3d9f79b5fa4c002412f95b7704901dad66fa",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00307",
+        "S00308",
+        "S00309",
+        "S00310",
+        "S00311",
+        "S00312",
+        "S00313",
+        "S00314"
+      ]
+    },
+    "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java": {
+      "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S01412",
+        "S01413",
+        "S01414",
+        "S01415",
+        "S01416",
+        "S01417",
+        "S01418",
+        "S01419",
+        "S01420",
+        "S01421",
+        "S01422",
+        "S01423",
+        "S01424",
+        "S01425",
+        "S01426",
+        "S01427",
+        "S01428",
+        "S01429",
+        "S01430",
+        "S01431",
+        "S01432",
+        "S01433",
+        "S01434",
+        "S01435",
+        "S01436",
+        "S01437",
+        "S01438",
+        "S01439",
+        "S01440",
+        "S01441",
+        "S01442",
+        "S01443",
+        "S01444",
+        "S01445",
+        "S01446",
+        "S01447",
+        "S01448",
+        "S01449",
+        "S01450",
+        "S01451",
+        "S01452",
+        "S01453",
+        "S01454",
+        "S01455",
+        "S01456",
+        "S01457",
+        "S01458",
+        "S01459",
+        "S01460",
+        "S01461",
+        "S01462",
+        "S01463",
+        "S01464",
+        "S01465",
+        "S01466",
+        "S01467",
+        "S01468",
+        "S01469",
+        "S01470",
+        "S01471",
+        "S01472",
+        "S01473",
+        "S01474",
+        "S01475",
+        "S01476",
+        "S01477",
+        "S01478",
+        "S01479",
+        "S01480",
+        "S01481",
+        "S01482",
+        "S01483",
+        "S01484",
+        "S01485",
+        "S01486",
+        "S01487",
+        "S01488",
+        "S01489",
+        "S01490",
+        "S01491",
+        "S01492",
+        "S01493",
+        "S01494",
+        "S01495",
+        "S01496",
+        "S01497",
+        "S01498",
+        "S01499",
+        "S01500",
+        "S01501",
+        "S01502",
+        "S01503",
+        "S01504",
+        "S01505",
+        "S01506",
+        "S01507",
+        "S01508",
+        "S01509",
+        "S01510",
+        "S01511",
+        "S01512",
+        "S01513",
+        "S01514",
+        "S01515",
+        "S01516",
+        "S01517",
+        "S01518",
+        "S01519",
+        "S01520",
+        "S01521",
+        "S01522",
+        "S01523",
+        "S01524",
+        "S01525",
+        "S01526",
+        "S01527",
+        "S01528",
+        "S01529",
+        "S01530",
+        "S01531",
+        "S01532",
+        "S01533",
+        "S01534",
+        "S01535",
+        "S01536",
+        "S01537",
+        "S01538",
+        "S01539",
+        "S01540",
+        "S01541",
+        "S01542",
+        "S01543",
+        "S01544",
+        "S01545",
+        "S01546",
+        "S01547",
+        "S01548",
+        "S01549",
+        "S01550",
+        "S01551",
+        "S01552",
+        "S01553",
+        "S01554",
+        "S01555",
+        "S01556",
+        "S01557",
+        "S01558",
+        "S01559",
+        "S01560",
+        "S01561",
+        "S01562",
+        "S01563",
+        "S01564",
+        "S01565",
+        "S01566",
+        "S01567",
+        "S01568",
+        "S01569",
+        "S01570",
+        "S01571",
+        "S01572",
+        "S01573",
+        "S01574",
+        "S01575",
+        "S01576",
+        "S01577",
+        "S01578",
+        "S01579",
+        "S01580",
+        "S01581",
+        "S01582",
+        "S01583",
+        "S01584",
+        "S01585",
+        "S01586",
+        "S01587",
+        "S01588",
+        "S01589",
+        "S01590",
+        "S01591",
+        "S01592",
+        "S01593",
+        "S01594",
+        "S01595",
+        "S01596",
+        "S01597",
+        "S01598",
+        "S01599",
+        "S01600",
+        "S01601",
+        "S01602",
+        "S01603",
+        "S01604",
+        "S01605",
+        "S01606",
+        "S01607",
+        "S01608",
+        "S01609",
+        "S01610",
+        "S01611",
+        "S01612",
+        "S01613",
+        "S01614",
+        "S01615",
+        "S01616",
+        "S01617",
+        "S01618",
+        "S01619",
+        "S01620",
+        "S01621"
+      ]
+    },
+    "src/main/java/gregtech/client/renderer/pipe/CableRenderer.java": {
+      "sha256": "376cb26af5a13b03888537f7d41535b7c4def03902687a988b496c06db410eff",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S01359",
+        "S01360",
+        "S01361",
+        "S01362",
+        "S01363",
+        "S01364",
+        "S01365",
+        "S01366",
+        "S01367",
+        "S01368",
+        "S01369",
+        "S01370",
+        "S01371",
+        "S01372",
+        "S01373",
+        "S01374",
+        "S01375"
+      ]
+    },
+    "src/main/java/gregtech/client/renderer/pipe/FluidPipeRenderer.java": {
+      "sha256": "5407f3d011805b39badf272e0a1826b4d5decfe27aacbd51a67bc1dadca72fbc",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S01376",
+        "S01377",
+        "S01378",
+        "S01379",
+        "S01380",
+        "S01381"
+      ]
+    },
+    "src/main/java/gregtech/client/renderer/texture/Textures.java": {
+      "sha256": "d8d2b8b7c6929b15db1ea2e9d0147f27fdd4abbe93291c8aeb35fa6bbf34cfbd",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S02000",
+        "S02001",
+        "S02002",
+        "S02003",
+        "S02004",
+        "S02005",
+        "S02006",
+        "S02007",
+        "S02008",
+        "S02009",
+        "S02010",
+        "S02011",
+        "S02012",
+        "S02013",
+        "S02014",
+        "S02015",
+        "S02016",
+        "S02017",
+        "S02018",
+        "S02019",
+        "S02020",
+        "S02021",
+        "S02022",
+        "S02023",
+        "S02024",
+        "S02025",
+        "S02026",
+        "S02027",
+        "S02028",
+        "S02029",
+        "S02030",
+        "S02031",
+        "S02032",
+        "S02033",
+        "S02034",
+        "S02035",
+        "S02036",
+        "S02037",
+        "S02038",
+        "S02039",
+        "S02040",
+        "S02041",
+        "S02042",
+        "S02043"
+      ]
+    },
+    "src/main/java/gregtech/client/renderer/CubeRendererState.java": {
+      "sha256": "dc4667d08f5583bc3e9b447de1b352f32b29c2cc91eb3ab0da0bac093b06538a",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00897",
+        "S00898",
+        "S00899",
+        "S00900",
+        "S00901",
+        "S00902",
+        "S00903",
+        "S00904",
+        "S00905",
+        "S00906",
+        "S00907",
+        "S00908",
+        "S00909",
+        "S00910",
+        "S00911",
+        "S00912",
+        "S00913",
+        "S00914"
+      ]
+    },
+    "src/main/java/gregtech/api/util/GTUtility.java": {
+      "sha256": "74829250b9217ed62813905217c4fa4401792149d63616583b5e2c99e124186f",
+      "matchesInventory": true,
+      "sourceObligationIds": []
+    },
+    "src/main/java/gregtech/client/renderer/cclop/LightMapOperation.java": {
+      "sha256": "2d6a06d820ec196b68c79a9e12f884b90133036469ae3d1a9f3c3a8164046f2f",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00868",
+        "S00869",
+        "S00870",
+        "S00871",
+        "S00872",
+        "S00873",
+        "S00874",
+        "S00875",
+        "S00876",
+        "S00877",
+        "S00878",
+        "S00879",
+        "S00880"
+      ]
+    },
+    "src/main/java/gregtech/client/renderer/cclop/ColourOperation.java": {
+      "sha256": "987cafd58223f8da7526701becdc3f5874916c964d9db36576047f9e990740a0",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00855",
+        "S00856",
+        "S00857",
+        "S00858",
+        "S00859",
+        "S00860",
+        "S00861",
+        "S00862",
+        "S00863",
+        "S00864",
+        "S00865",
+        "S00866",
+        "S00867"
+      ]
+    },
+    "src/main/java/gregtech/client/renderer/texture/cube/OrientedOverlayRenderer.java": {
+      "sha256": "e8e5b888b399ad536a43a0d239af8714dce220a45a067aa8e84109f9b310d6e1",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S01691",
+        "S01692",
+        "S01693",
+        "S01694",
+        "S01695",
+        "S01696",
+        "S01697",
+        "S01698",
+        "S01699",
+        "S01700",
+        "S01701",
+        "S01702",
+        "S01703",
+        "S01704",
+        "S01705",
+        "S01706",
+        "S01707",
+        "S01708",
+        "S01709",
+        "S01710",
+        "S01711",
+        "S01712",
+        "S01713",
+        "S01714",
+        "S01715",
+        "S01716",
+        "S01717",
+        "S01718",
+        "S01719",
+        "S01720",
+        "S01721",
+        "S01722",
+        "S01723",
+        "S01724",
+        "S01725",
+        "S01726",
+        "S01727",
+        "S01728",
+        "S01729",
+        "S01730",
+        "S01731",
+        "S01732",
+        "S01733",
+        "S01734"
+      ]
+    },
+    "src/main/java/gregtech/api/cover/CoverHolder.java": {
+      "sha256": "10a27df56304678b04ed09a22b0f9021b0d9b6727a163b8304b60a5f5a05e185",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00115",
+        "S00116",
+        "S00117",
+        "S00118",
+        "S00119",
+        "S00120",
+        "S00121",
+        "S00122",
+        "S00123",
+        "S00124",
+        "S00125",
+        "S00126",
+        "S00127",
+        "S00128",
+        "S00129",
+        "S00130",
+        "S00131",
+        "S00132",
+        "S00133",
+        "S00134",
+        "S00135",
+        "S00136",
+        "S00137",
+        "S00138",
+        "S00139",
+        "S00140",
+        "S00141",
+        "S00142",
+        "S00143",
+        "S00144",
+        "S00145",
+        "S00146",
+        "S00147",
+        "S00148",
+        "S00149",
+        "S00150",
+        "S00151",
+        "S00152",
+        "S00153",
+        "S00154",
+        "S00155",
+        "S00156",
+        "S00157",
+        "S00158",
+        "S00159",
+        "S00160",
+        "S00161",
+        "S00162",
+        "S00163",
+        "S00164",
+        "S00165",
+        "S00166",
+        "S00167",
+        "S00168",
+        "S00169",
+        "S00170",
+        "S00171"
+      ]
+    },
+    "src/main/java/gregtech/common/covers/CoverFacade.java": {
+      "sha256": "a94a37ab01a0ab0a2799aec9ac306aed6ce89b27be0799f872da4e84475023e3",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S02320",
+        "S02321",
+        "S02322",
+        "S02323",
+        "S02324",
+        "S02325",
+        "S02326",
+        "S02327",
+        "S02328",
+        "S02329",
+        "S02330",
+        "S02331",
+        "S02332",
+        "S02333",
+        "S02334",
+        "S02335",
+        "S02336",
+        "S02337",
+        "S02338",
+        "S02339",
+        "S02340",
+        "S02341",
+        "S02342",
+        "S02343",
+        "S02344",
+        "S02345",
+        "S02346",
+        "S02347"
+      ]
+    },
+    "src/main/java/gregtech/client/renderer/handler/FacadeRenderer.java": {
+      "sha256": "b529d7baa99024a5d0078d5c89608beec729ca6511f7d51b880dd227e6d54245",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00962",
+        "S00963",
+        "S00964",
+        "S00965",
+        "S00966",
+        "S00967",
+        "S00968",
+        "S00969",
+        "S00970",
+        "S00971",
+        "S00972",
+        "S00973",
+        "S00974",
+        "S00975",
+        "S00976",
+        "S00977",
+        "S00978",
+        "S00979",
+        "S00980",
+        "S00981",
+        "S00982",
+        "S00983",
+        "S00984",
+        "S00985",
+        "S00986",
+        "S00987",
+        "S00988",
+        "S00989",
+        "S00990",
+        "S00991",
+        "S00992",
+        "S00993",
+        "S00994",
+        "S00995",
+        "S00996",
+        "S00997",
+        "S00998",
+        "S00999",
+        "S01000",
+        "S01001",
+        "S01002",
+        "S01003",
+        "S01004",
+        "S01005",
+        "S01006",
+        "S01007",
+        "S01008",
+        "S01009",
+        "S01010",
+        "S01011",
+        "S01012",
+        "S01013",
+        "S01014",
+        "S01015",
+        "S01016",
+        "S01017",
+        "S01018",
+        "S01019",
+        "S01020",
+        "S01021",
+        "S01022",
+        "S01023",
+        "S01024",
+        "S01025",
+        "S01026",
+        "S01027",
+        "S01028",
+        "S01029",
+        "S01030",
+        "S01031",
+        "S01032",
+        "S01033",
+        "S01034",
+        "S01035",
+        "S01036",
+        "S01037",
+        "S01038",
+        "S01039",
+        "S01040",
+        "S01041",
+        "S01042",
+        "S01043",
+        "S01044",
+        "S01045",
+        "S01046",
+        "S01047",
+        "S01048",
+        "S01049",
+        "S01050",
+        "S01051",
+        "S01052",
+        "S01053",
+        "S01054",
+        "S01055",
+        "S01056",
+        "S01057",
+        "S01058",
+        "S01059",
+        "S01060",
+        "S01061",
+        "S01062",
+        "S01063",
+        "S01064",
+        "S01065",
+        "S01066",
+        "S01067",
+        "S01068",
+        "S01069",
+        "S01070",
+        "S01071",
+        "S01072",
+        "S01073",
+        "S01074",
+        "S01075",
+        "S01076",
+        "S01077",
+        "S01078",
+        "S01079",
+        "S01080",
+        "S01081",
+        "S01082",
+        "S01083",
+        "S01084",
+        "S01085",
+        "S01086",
+        "S01087",
+        "S01088",
+        "S01089",
+        "S01090",
+        "S01091",
+        "S01092",
+        "S01093",
+        "S01094",
+        "S01095",
+        "S01096",
+        "S01097",
+        "S01098",
+        "S01099",
+        "S01100",
+        "S01101",
+        "S01102",
+        "S01103",
+        "S01104",
+        "S01105",
+        "S01106",
+        "S01107",
+        "S01108",
+        "S01109",
+        "S01110",
+        "S01111",
+        "S01112",
+        "S01113",
+        "S01114",
+        "S01115",
+        "S01116"
+      ]
+    },
+    "src/main/java/gregtech/client/utils/FacadeBlockAccess.java": {
+      "sha256": "633c38a558dafd99d323ebd6b78182c8a6417fb41292b7a39da561767e1c1353",
+      "matchesInventory": true,
+      "sourceObligationIds": []
+    },
+    "src/main/java/gregtech/client/utils/AdvCCRSConsumer.java": {
+      "sha256": "92b94b19870c1df3ea2e58e45ad43285c21b528818fd9ff930cd80fee71cb2e4",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S02132",
+        "S02133",
+        "S02134",
+        "S02135",
+        "S02136",
+        "S02137",
+        "S02138",
+        "S02139",
+        "S02140",
+        "S02141",
+        "S02142",
+        "S02143",
+        "S02144",
+        "S02145",
+        "S02146",
+        "S02147",
+        "S02148",
+        "S02149",
+        "S02150",
+        "S02151",
+        "S02152",
+        "S02153",
+        "S02154",
+        "S02155",
+        "S02156",
+        "S02157",
+        "S02158",
+        "S02159",
+        "S02160",
+        "S02161",
+        "S02162",
+        "S02163",
+        "S02164",
+        "S02165",
+        "S02166",
+        "S02167",
+        "S02168"
+      ]
+    },
+    "src/main/java/gregtech/api/gui/resources/ShaderTexture.java": {
+      "sha256": "cd0c4720e4f69e0d9b2c32b28580105893a9ec525343170f92f61378f12df389",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00206",
+        "S00207",
+        "S00208",
+        "S00209",
+        "S00210",
+        "S00211",
+        "S00212",
+        "S00213",
+        "S00214",
+        "S00215",
+        "S00216",
+        "S00217",
+        "S00218",
+        "S00219",
+        "S00220",
+        "S00221",
+        "S00222",
+        "S00223",
+        "S00224",
+        "S00225",
+        "S00226",
+        "S00227",
+        "S00228",
+        "S00229",
+        "S00230",
+        "S00231",
+        "S00232",
+        "S00233",
+        "S00234",
+        "S00235",
+        "S00236",
+        "S00237",
+        "S00238",
+        "S00239",
+        "S00240",
+        "S00241",
+        "S00242",
+        "S00243",
+        "S00244",
+        "S00245",
+        "S00246",
+        "S00247",
+        "S00248",
+        "S00249",
+        "S00250",
+        "S00251",
+        "S00252",
+        "S00253",
+        "S00254",
+        "S00255",
+        "S00256",
+        "S00257"
+      ]
+    },
+    "src/main/java/gregtech/client/shader/Shaders.java": {
+      "sha256": "2479d2b59dbffc78d2b8fed8ccd1eac9da235d369d6e99386afadc17574b87a8",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S02044",
+        "S02045",
+        "S02046",
+        "S02047",
+        "S02048",
+        "S02049",
+        "S02050",
+        "S02051",
+        "S02052",
+        "S02053",
+        "S02054",
+        "S02055",
+        "S02056",
+        "S02057",
+        "S02058",
+        "S02059",
+        "S02060",
+        "S02061",
+        "S02062",
+        "S02063",
+        "S02064",
+        "S02065",
+        "S02066",
+        "S02067",
+        "S02068",
+        "S02069",
+        "S02070",
+        "S02071",
+        "S02072",
+        "S02073",
+        "S02074",
+        "S02075",
+        "S02076",
+        "S02077",
+        "S02078",
+        "S02079",
+        "S02080",
+        "S02081",
+        "S02082",
+        "S02083",
+        "S02084",
+        "S02085",
+        "S02086",
+        "S02087",
+        "S02088",
+        "S02089",
+        "S02090",
+        "S02091",
+        "S02092",
+        "S02093",
+        "S02094",
+        "S02095",
+        "S02096",
+        "S02097",
+        "S02098",
+        "S02099",
+        "S02100",
+        "S02101",
+        "S02102",
+        "S02103",
+        "S02104",
+        "S02105",
+        "S02106",
+        "S02107",
+        "S02108",
+        "S02109",
+        "S02110",
+        "S02111",
+        "S02112",
+        "S02113",
+        "S02114",
+        "S02115",
+        "S02116",
+        "S02117",
+        "S02118",
+        "S02119",
+        "S02120",
+        "S02121",
+        "S02122",
+        "S02123",
+        "S02124",
+        "S02125",
+        "S02126",
+        "S02127",
+        "S02128",
+        "S02129",
+        "S02130",
+        "S02131"
+      ]
+    },
+    "src/main/java/gregtech/api/cover/CoverRayTracer.java": {
+      "sha256": "cfe1bb66a948aa968baf53069e6f3a43b183ff3cad0a39241238dc7e3dd90618",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00172",
+        "S00173",
+        "S00174",
+        "S00175",
+        "S00176",
+        "S00177",
+        "S00178",
+        "S00179",
+        "S00180",
+        "S00181",
+        "S00182",
+        "S00183",
+        "S00184",
+        "S00185",
+        "S00186"
+      ]
+    },
+    "src/main/java/gregtech/api/util/ParticleHandlerUtil.java": {
+      "sha256": "02a61291a9d09ff4062c85d8a15f3fa8daf8097969191423f47e7728b9122fc3",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00616",
+        "S00617",
+        "S00618",
+        "S00619",
+        "S00620",
+        "S00621",
+        "S00622",
+        "S00623",
+        "S00624",
+        "S00625",
+        "S00626",
+        "S00627",
+        "S00628",
+        "S00629",
+        "S00630",
+        "S00631",
+        "S00632",
+        "S00633",
+        "S00634",
+        "S00635",
+        "S00636",
+        "S00637",
+        "S00638",
+        "S00639",
+        "S00640",
+        "S00641",
+        "S00642",
+        "S00643",
+        "S00644",
+        "S00645",
+        "S00646",
+        "S00647",
+        "S00648",
+        "S00649",
+        "S00650",
+        "S00651",
+        "S00652",
+        "S00653",
+        "S00654",
+        "S00655",
+        "S00656",
+        "S00657",
+        "S00658",
+        "S00659",
+        "S00660",
+        "S00661",
+        "S00662",
+        "S00663",
+        "S00664",
+        "S00665",
+        "S00666",
+        "S00667",
+        "S00668",
+        "S00669",
+        "S00670",
+        "S00671",
+        "S00672",
+        "S00673",
+        "S00674",
+        "S00675",
+        "S00676",
+        "S00677",
+        "S00678",
+        "S00679",
+        "S00680",
+        "S00681",
+        "S00682",
+        "S00683",
+        "S00684",
+        "S00685",
+        "S00686",
+        "S00687",
+        "S00688",
+        "S00689",
+        "S00690",
+        "S00691",
+        "S00692",
+        "S00693",
+        "S00694",
+        "S00695",
+        "S00696",
+        "S00697",
+        "S00698",
+        "S00699",
+        "S00700",
+        "S00701",
+        "S00702",
+        "S00703",
+        "S00704",
+        "S00705",
+        "S00706",
+        "S00707",
+        "S00708",
+        "S00709",
+        "S00710",
+        "S00711",
+        "S00712",
+        "S00713",
+        "S00714",
+        "S00715",
+        "S00716",
+        "S00717",
+        "S00718",
+        "S00719",
+        "S00720",
+        "S00721",
+        "S00722",
+        "S00723",
+        "S00724",
+        "S00725",
+        "S00726",
+        "S00727",
+        "S00728",
+        "S00729",
+        "S00730",
+        "S00731",
+        "S00732",
+        "S00733",
+        "S00734",
+        "S00735",
+        "S00736",
+        "S00737",
+        "S00738",
+        "S00739",
+        "S00740",
+        "S00741",
+        "S00742",
+        "S00743",
+        "S00744",
+        "S00745",
+        "S00746",
+        "S00747",
+        "S00748",
+        "S00749",
+        "S00750",
+        "S00751",
+        "S00752",
+        "S00753",
+        "S00754",
+        "S00755",
+        "S00756",
+        "S00757",
+        "S00758",
+        "S00759",
+        "S00760",
+        "S00761",
+        "S00762",
+        "S00763",
+        "S00764",
+        "S00765",
+        "S00766",
+        "S00767",
+        "S00768",
+        "S00769",
+        "S00770",
+        "S00771",
+        "S00772",
+        "S00773",
+        "S00774",
+        "S00775",
+        "S00776",
+        "S00777",
+        "S00778",
+        "S00779",
+        "S00780",
+        "S00781",
+        "S00782",
+        "S00783",
+        "S00784",
+        "S00785"
+      ]
+    },
+    "src/main/java/gregtech/api/block/BlockCustomParticle.java": {
+      "sha256": "7eb83a866a81ca51dc5fc04183b6d137e365a159424e68be545e0ab1e2933ede",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S00001",
+        "S00002",
+        "S00003",
+        "S00004",
+        "S00005"
+      ]
+    },
+    "src/main/java/gregtech/core/network/packets/PacketBlockParticle.java": {
+      "sha256": "35aaff6c1f2161f6a600ee3d44e086e0fbc9ace4af6a3093285318d4ca604e17",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S04620",
+        "S04621",
+        "S04622",
+        "S04623",
+        "S04624",
+        "S04625",
+        "S04626",
+        "S04627",
+        "S04628",
+        "S04629"
+      ]
+    },
+    "src/main/java/gregtech/mixins/ccl/CCLDescriptionMixin.java": {
+      "sha256": "1fe7870eb88419f1a61d49c72ca4edbd96c6a41ffd65083ef190d35bd094fe5e",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S04665",
+        "S04666",
+        "S04667"
+      ]
+    },
+    "src/main/java/gregtech/mixins/GregTechMixinConnector.java": {
+      "sha256": "8e38a745328e184ce472c3e0a6f0e7cecc1679d8aa4740fe29a2e28e9f0903eb",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S04668"
+      ]
+    },
+    "src/main/java/gregtech/client/shader/postprocessing/BloomEffect.java": {
+      "sha256": "40652534f3118eb72187e30a2ffbda4a8b589ccce4fe4b7a674d972f3fcdf724",
+      "matchesInventory": true,
+      "sourceObligationIds": []
+    },
+    "src/main/java/gregtech/client/shader/postprocessing/BlurEffect.java": {
+      "sha256": "01e70040c6ae8806169da86c48e6aaee762163f5a1004da05763206303bf6f63",
+      "matchesInventory": true,
+      "sourceObligationIds": []
+    },
+    "src/main/java/gregtech/core/network/packets/PacketReloadShaders.java": {
+      "sha256": "1c280e19a5305fa455668bcd50ac9973c5fbae0c9a15ce959c763ecbae69f64a",
+      "matchesInventory": true,
+      "sourceObligationIds": []
+    },
+    "src/main/java/gregtech/client/utils/RenderUtil.java": {
+      "sha256": "1ff81b836e8d3994f092dd007e8b650d900de515ce3add9ea182335e5f8472e7",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S02192",
+        "S02193",
+        "S02194",
+        "S02195",
+        "S02196",
+        "S02197",
+        "S02198",
+        "S02199",
+        "S02200",
+        "S02201",
+        "S02202",
+        "S02203",
+        "S02204",
+        "S02205",
+        "S02206",
+        "S02207",
+        "S02208",
+        "S02209",
+        "S02210",
+        "S02211",
+        "S02212"
+      ]
+    },
+    "src/main/java/gregtech/common/metatileentities/multi/MetaTileEntityPrimitiveBlastFurnace.java": {
+      "sha256": "4b1f5e5a7d7cf9462c8ab16782a7b7c048bc761c4c3cf7635aac76950c38c159",
+      "matchesInventory": true,
+      "sourceObligationIds": [
+        "S03342",
+        "S03343",
+        "S03344",
+        "S03345",
+        "S03346",
+        "S03347",
+        "S03348",
+        "S03349",
+        "S03350",
+        "S03351",
+        "S03352",
+        "S03353",
+        "S03354",
+        "S03355",
+        "S03356",
+        "S03357",
+        "S03358",
+        "S03359",
+        "S03360",
+        "S03361",
+        "S03362",
+        "S03363",
+        "S03364",
+        "S03365",
+        "S03366"
+      ]
+    }
+  },
+  "sourceAnchors": {
+    "mte_dispatch": {
+      "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+      "line": 60,
+      "memberOrExpression": "public static void preInit("
+    },
+    "mte_world": {
+      "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+      "line": 94,
+      "memberOrExpression": "public boolean renderBlock("
+    },
+    "mte_item": {
+      "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+      "line": 73,
+      "memberOrExpression": "public void renderItem("
+    },
+    "mte_damage": {
+      "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+      "line": 135,
+      "memberOrExpression": "public void handleRenderBlockDamage("
+    },
+    "machine_face": {
+      "file": "src/main/java/gregtech/api/metatileentity/MetaTileEntity.java",
+      "line": 312,
+      "memberOrExpression": "public void renderMetaTileEntity("
+    },
+    "fast_item": {
+      "file": "src/main/java/gregtech/api/metatileentity/IFastRenderMetaTileEntity.java",
+      "line": 16,
+      "memberOrExpression": "default void renderMetaTileEntityFast("
+    },
+    "pipe_world": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+      "line": 176,
+      "memberOrExpression": "public boolean renderBlock("
+    },
+    "pipe_item": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+      "line": 151,
+      "memberOrExpression": "public void renderItem("
+    },
+    "pipe_connections": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+      "line": 257,
+      "memberOrExpression": "public void renderPipeBlock("
+    },
+    "pipe_caps": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+      "line": 285,
+      "memberOrExpression": "protected void renderPipeCube("
+    },
+    "pipe_frame": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+      "line": 225,
+      "memberOrExpression": "private static void renderFrame("
+    },
+    "pipe_restrictor": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+      "line": 318,
+      "memberOrExpression": "protected void renderPipeSide("
+    },
+    "pipe_damage": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+      "line": 373,
+      "memberOrExpression": "public void handleRenderBlockDamage("
+    },
+    "cable_layers": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/CableRenderer.java",
+      "line": 43,
+      "memberOrExpression": "public void buildRenderer("
+    },
+    "fluid_materials": {
+      "file": "src/main/java/gregtech/client/renderer/pipe/FluidPipeRenderer.java",
+      "line": 46,
+      "memberOrExpression": "public void buildRenderer("
+    },
+    "face_uv": {
+      "file": "src/main/java/gregtech/client/renderer/texture/Textures.java",
+      "line": 717,
+      "memberOrExpression": "public static void renderFace("
+    },
+    "side_admission": {
+      "file": "src/main/java/gregtech/client/renderer/CubeRendererState.java",
+      "line": 31,
+      "memberOrExpression": "public boolean shouldSideBeRendered("
+    },
+    "rgba_boundary": {
+      "file": "src/main/java/gregtech/api/util/GTUtility.java",
+      "line": 97,
+      "memberOrExpression": "public static int convertRGBtoRGBA_CL("
+    },
+    "light_override": {
+      "file": "src/main/java/gregtech/client/renderer/cclop/LightMapOperation.java",
+      "line": 34,
+      "memberOrExpression": "public void operate("
+    },
+    "color_override": {
+      "file": "src/main/java/gregtech/client/renderer/cclop/ColourOperation.java",
+      "line": 25,
+      "memberOrExpression": "public void operate("
+    },
+    "oriented_overlay": {
+      "file": "src/main/java/gregtech/client/renderer/texture/cube/OrientedOverlayRenderer.java",
+      "line": 185,
+      "memberOrExpression": "public void renderOrientedState("
+    },
+    "cover_placement": {
+      "file": "src/main/java/gregtech/api/cover/CoverHolder.java",
+      "line": 118,
+      "memberOrExpression": "default void renderCovers("
+    },
+    "cover_collision": {
+      "file": "src/main/java/gregtech/api/cover/CoverHolder.java",
+      "line": 158,
+      "memberOrExpression": "default void addCoverCollisionBoundingBox("
+    },
+    "cover_facade": {
+      "file": "src/main/java/gregtech/common/covers/CoverFacade.java",
+      "line": 65,
+      "memberOrExpression": "public void renderCover("
+    },
+    "facade_world": {
+      "file": "src/main/java/gregtech/client/renderer/handler/FacadeRenderer.java",
+      "line": 115,
+      "memberOrExpression": "public static boolean renderBlockCover("
+    },
+    "facade_item": {
+      "file": "src/main/java/gregtech/client/renderer/handler/FacadeRenderer.java",
+      "line": 150,
+      "memberOrExpression": "public static void renderItemCover("
+    },
+    "facade_slice": {
+      "file": "src/main/java/gregtech/client/renderer/handler/FacadeRenderer.java",
+      "line": 231,
+      "memberOrExpression": "public static List<CCQuad> sliceQuads("
+    },
+    "facade_light": {
+      "file": "src/main/java/gregtech/client/renderer/handler/FacadeRenderer.java",
+      "line": 350,
+      "memberOrExpression": "private static class FixedCCQuad"
+    },
+    "facade_view": {
+      "file": "src/main/java/gregtech/client/utils/FacadeBlockAccess.java",
+      "line": 48,
+      "memberOrExpression": "public Result getAction("
+    },
+    "native_vertex_bridge": {
+      "file": "src/main/java/gregtech/client/utils/AdvCCRSConsumer.java",
+      "line": 38,
+      "memberOrExpression": "public void put("
+    },
+    "gui_program": {
+      "file": "src/main/java/gregtech/api/gui/resources/ShaderTexture.java",
+      "line": 55,
+      "memberOrExpression": "public static ShaderTexture createShader("
+    },
+    "gui_uniforms": {
+      "file": "src/main/java/gregtech/api/gui/resources/ShaderTexture.java",
+      "line": 94,
+      "memberOrExpression": "public void draw("
+    },
+    "full_image": {
+      "file": "src/main/java/gregtech/client/shader/Shaders.java",
+      "line": 106,
+      "memberOrExpression": "public static Framebuffer renderFullImageInFBO("
+    },
+    "cover_pick": {
+      "file": "src/main/java/gregtech/api/cover/CoverRayTracer.java",
+      "line": 19,
+      "memberOrExpression": "public static @Nullable EnumFacing rayTraceCoverableSide("
+    },
+    "particles": {
+      "file": "src/main/java/gregtech/api/util/ParticleHandlerUtil.java",
+      "line": 24,
+      "memberOrExpression": "public class ParticleHandlerUtil"
+    },
+    "particle_hooks": {
+      "file": "src/main/java/gregtech/api/block/BlockCustomParticle.java",
+      "line": 27,
+      "memberOrExpression": "public abstract class BlockCustomParticle"
+    },
+    "particle_packet": {
+      "file": "src/main/java/gregtech/core/network/packets/PacketBlockParticle.java",
+      "line": 19,
+      "memberOrExpression": "public class PacketBlockParticle"
+    },
+    "ccl_description": {
+      "file": "src/main/java/gregtech/mixins/ccl/CCLDescriptionMixin.java",
+      "line": 11,
+      "memberOrExpression": "public class CCLDescriptionMixin"
+    },
+    "mixin_connector": {
+      "file": "src/main/java/gregtech/mixins/GregTechMixinConnector.java",
+      "line": 7,
+      "memberOrExpression": "public final class GregTechMixinConnector"
+    },
+    "bloom": {
+      "file": "src/main/java/gregtech/client/shader/postprocessing/BloomEffect.java",
+      "line": 17,
+      "memberOrExpression": "public class BloomEffect"
+    },
+    "blur": {
+      "file": "src/main/java/gregtech/client/shader/postprocessing/BlurEffect.java",
+      "line": 14,
+      "memberOrExpression": "public class BlurEffect"
+    },
+    "shader_reload": {
+      "file": "src/main/java/gregtech/core/network/packets/PacketReloadShaders.java",
+      "line": 11,
+      "memberOrExpression": "public class PacketReloadShaders"
+    },
+    "atlas": {
+      "file": "src/main/java/gregtech/client/utils/RenderUtil.java",
+      "line": 701,
+      "memberOrExpression": "public static @NotNull TextureAtlasSprite getMissingSprite("
+    },
+    "atlas_registration": {
+      "file": "src/main/java/gregtech/client/renderer/texture/Textures.java",
+      "line": 649,
+      "memberOrExpression": "public static void register(TextureMap textureMap)"
+    },
+    "atlas_ccl_lookup": {
+      "file": "src/main/java/gregtech/common/metatileentities/multi/MetaTileEntityPrimitiveBlastFurnace.java",
+      "line": 155,
+      "memberOrExpression": "TextureUtils.getBlockTexture(\"lava_still\")"
+    }
+  },
+  "workflowMappings": [
+    {
+      "id": "MTE-DISPATCH",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+        "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+        "line": 60,
+        "member": "preInit/onModelsBake"
+      },
+      "groups": [
+        "R3-04",
+        "R3-06"
+      ],
+      "originalDisposition": "unresolved",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "MTE-WORLD",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+        "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+        "line": 94,
+        "member": "renderBlock"
+      },
+      "groups": [
+        "R3-01",
+        "R3-02",
+        "R3-03",
+        "R3-05",
+        "R3-09",
+        "R3-13"
+      ],
+      "originalDisposition": "OrthLib capability",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "MTE-ITEM",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+        "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+        "line": 73,
+        "member": "renderItem"
+      },
+      "groups": [
+        "R3-06"
+      ],
+      "originalDisposition": "OrthLib capability",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "MTE-DAMAGE",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+        "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+        "line": 135,
+        "member": "handleRenderBlockDamage"
+      },
+      "groups": [
+        "R3-11"
+      ],
+      "originalDisposition": "OrthLib capability",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "PIPE-WORLD",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 176,
+        "member": "renderBlock"
+      },
+      "groups": [
+        "R3-03",
+        "R3-04",
+        "R3-07",
+        "R3-08",
+        "R3-09",
+        "R3-12",
+        "R3-13"
+      ],
+      "originalDisposition": "OrthLib capability",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "PIPE-ITEM",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 151,
+        "member": "renderItem"
+      },
+      "groups": [
+        "R3-06",
+        "R3-07"
+      ],
+      "originalDisposition": "consumer helper",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "PIPE-CONNECTIONS",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 257,
+        "member": "renderPipeBlock/renderPipeCube"
+      },
+      "groups": [
+        "R3-07"
+      ],
+      "originalDisposition": "consumer helper",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "PIPE-FRAME",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 225,
+        "member": "renderFrame"
+      },
+      "groups": [
+        "R3-08"
+      ],
+      "originalDisposition": "consumer helper",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "PIPE-RESTRICTOR",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 318,
+        "member": "renderPipeSide"
+      },
+      "groups": [
+        "R3-08"
+      ],
+      "originalDisposition": "consumer helper",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "GUI-PROGRAM",
+      "source": {
+        "file": "src/main/java/gregtech/api/gui/resources/ShaderTexture.java",
+        "sha256": "cd0c4720e4f69e0d9b2c32b28580105893a9ec525343170f92f61378f12df389",
+        "line": 42,
+        "member": "createShader/createRawShader/updateRawShader/dispose"
+      },
+      "groups": [
+        "R3-14"
+      ],
+      "originalDisposition": "OrthLib capability",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "GUI-UNIFORMS",
+      "source": {
+        "file": "src/main/java/gregtech/api/gui/resources/ShaderTexture.java",
+        "sha256": "cd0c4720e4f69e0d9b2c32b28580105893a9ec525343170f92f61378f12df389",
+        "line": 98,
+        "member": "draw"
+      },
+      "groups": [
+        "R3-14"
+      ],
+      "originalDisposition": "OrthLib capability",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "FULL-IMAGE",
+      "source": {
+        "file": "src/main/java/gregtech/client/shader/Shaders.java",
+        "sha256": "2479d2b59dbffc78d2b8fed8ccd1eac9da235d369d6e99386afadc17574b87a8",
+        "line": 106,
+        "member": "renderFullImageInFBO"
+      },
+      "groups": [
+        "R3-14"
+      ],
+      "originalDisposition": "OrthLib capability",
+      "consumerMigrationStatus": "not-performed"
+    },
+    {
+      "id": "COVER-HIT-POLICY",
+      "source": {
+        "file": "src/main/java/gregtech/api/cover/CoverRayTracer.java",
+        "sha256": "cfe1bb66a948aa968baf53069e6f3a43b183ff3cad0a39241238dc7e3dd90618",
+        "line": 33,
+        "member": "rayTraceCoverableSide/traceCoverSide"
+      },
+      "groups": [
+        "R3-16"
+      ],
+      "originalDisposition": "consumer helper",
+      "consumerMigrationStatus": "not-performed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "R3-01",
+      "title": "Geometry, winding, normals and UV orientation",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "face_uv",
+        "machine_face",
+        "pipe_connections",
+        "native_vertex_bridge"
+      ],
+      "dependencies": [
+        "R0-live-chunk",
+        "R2"
+      ],
+      "dispositions": [
+        "OrthLib capability",
+        "native API"
+      ],
+      "ownerBoundary": "Consumer chooses geometry/facing. Host owns native format and sink lifetime. BLOCK has no normal element; ITEM normals are tested separately.",
+      "requiredFixture": {
+        "id": "r3_geometry",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "All six faces; nonunit cuboids; DOWN V mirror",
+          "Negative section seams and large integer origins before local float conversion",
+          "Rotation, reflection, nonuniform scale; singular/nonfinite rejection",
+          "Asymmetric atlas checker with edge markers; BLOCK and ITEM formats"
+        ],
+        "oracles": [
+          "Independent vertex-count/order/winding/cull/normal oracle",
+          "Finite local positions; exact representable packed fields and predeclared numeric tolerances",
+          "UV corner/orientation and framebuffer interior regions",
+          "Rejected input leaves sink sentinel unchanged"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "R3-02",
+      "title": "Color packing, tint, alpha and rounding",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "rgba_boundary",
+        "color_override",
+        "facade_light",
+        "native_vertex_bridge",
+        "cable_layers"
+      ],
+      "dependencies": [
+        "R2"
+      ],
+      "dispositions": [
+        "OrthLib capability",
+        "native API",
+        "consumer helper"
+      ],
+      "ownerBoundary": "Consumer owns paint/material/tint index and native color callbacks; library encodes admitted values. Donor logical RRGGBBAA and native logical tint/input AARRGGBB are distinct from actual vertex-memory format.",
+      "requiredFixture": {
+        "id": "r3_color",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Channels 0,1,127,128,254,255 and asymmetric RGBA values",
+          "Multiply versus replace; zero/full/fractional alpha; tinted and untinted quads",
+          "Native block/item tint and successive draws with differing values",
+          "Native color element channel order, byte order and packed-word interpretation verified separately from logical ARGB/RGBA inputs"
+        ],
+        "oracles": [
+          "Independent integer channel/rounding oracle; exact native output bytes/words under the recorded vertex format and byte order",
+          "No prior-draw leakage or mutation of borrowed quads",
+          "Blend-interior pixel oracle against explicit destination color"
+        ]
+      },
+      "notes": [
+        "FixedCCQuad divides color channels by 255 and fixes lightmap conversion; independently express those obligations.",
+        "For little-endian RGBA vertex bytes, an int view reads ABGR; do not reuse the logical tint ARGB oracle as a native packed-word oracle."
+      ]
+    },
+    {
+      "id": "R3-03",
+      "title": "Native lighting, AO and emissive values",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "mte_world",
+        "pipe_world",
+        "light_override",
+        "oriented_overlay",
+        "facade_light"
+      ],
+      "dependencies": [
+        "R0-live-chunk",
+        "R2"
+      ],
+      "dispositions": [
+        "native API",
+        "OrthLib capability",
+        "consumer helper"
+      ],
+      "ownerBoundary": "Native renderer owns neighborhood lighting/AO. Consumer selects AO, emissive policy, layer and full-bright override; no parallel light engine.",
+      "requiredFixture": {
+        "id": "r3_lighting",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Flat/AO paths in an asymmetric real lit neighborhood",
+          "Self-lit versus zero-light state; opaque/translucent neighbors",
+          "Independent sky/block-light axes and (240,240) full-bright",
+          "Emissive enabled/disabled overlay fallback and front-facing rotations"
+        ],
+        "oracles": [
+          "Actual callback footprint/thread counters",
+          "Packed light components and AO corner colors",
+          "Emissive interior remains bright with dark neighbors; ordinary layer still responds to light",
+          "No missing base/overlay and fresh sprite after reload"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "R3-04",
+      "title": "Dynamic machine and pipe dispatch",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "mte_dispatch",
+        "mte_world",
+        "pipe_world"
+      ],
+      "dependencies": [
+        "R0-live-chunk",
+        "R2"
+      ],
+      "dispositions": [
+        "native API",
+        "consumer helper",
+        "unresolved"
+      ],
+      "ownerBoundary": "Library fixture proves sufficient public model/state/item seams; actual Reloaded registration, tile lookup and addon hooks remain owner migration. No enum injection or Mixin without a concrete gap.",
+      "requiredFixture": {
+        "id": "r3_dispatch",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Fixture-owned native MODEL block with two dynamic immutable inputs",
+          "Model-bake replacement; actual/extended-state admission",
+          "Absent/invalid input emits nothing; valid replacement changes geometry",
+          "World rebuild and built-in item model route"
+        ],
+        "oracles": [
+          "Native dispatch reaches supplied model/borrowed sink on admitted thread",
+          "No duplicate/global renderer replacement",
+          "Attributes and lifetime identity survive dispatch",
+          "Concrete missing behavior recorded if native seam is insufficient"
+        ]
+      },
+      "notes": [
+        "Native stone/grass/glass rendering does not prove custom machine/pipe dispatch."
+      ]
+    },
+    {
+      "id": "R3-05",
+      "title": "Machine body, layer and side admission",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "mte_world",
+        "machine_face",
+        "face_uv",
+        "side_admission"
+      ],
+      "dependencies": [
+        "R2",
+        "R3-04"
+      ],
+      "dispositions": [
+        "OrthLib capability",
+        "consumer helper"
+      ],
+      "ownerBoundary": "Consumer owns validity, side flags, layer and machine/cover composition; library emits admitted descriptions only.",
+      "requiredFixture": {
+        "id": "r3_machine",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Machine-like base/overlay and independent plate consumer",
+          "All 64 side masks; full versus inset partial cuboids",
+          "Allowed/rejected layers; independent cover layer",
+          "Paint, front-facing and material changes"
+        ],
+        "oracles": [
+          "No writes for rejected faces/layers",
+          "Inset faces remain when boundary faces are culled",
+          "Geometry/material counts and pixel regions",
+          "Throwing callback leaves no transient state installed"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "R3-06",
+      "title": "Item contexts and transient state",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "mte_item",
+        "pipe_item",
+        "fast_item",
+        "facade_item"
+      ],
+      "dependencies": [
+        "R2",
+        "R3-01",
+        "R3-02",
+        "R3-04"
+      ],
+      "dispositions": [
+        "native API",
+        "OrthLib capability",
+        "consumer helper"
+      ],
+      "ownerBoundary": "Native item renderer owns transforms/lighting/draw context; consumer owns represented stack and optional fast geometry. Host clears temporary stack context in finally.",
+      "requiredFixture": {
+        "id": "r3_items",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Machine-like, pipe-like and facade-like supplied meshes",
+          "Actual GUI, first-person, third-person and dropped-item host paths",
+          "All nine native TransformType values as transform-level cases including mirrored hands",
+          "Normal/throwing exits; invalid represented stack and optional fast geometry"
+        ],
+        "oracles": [
+          "ITEM positions/normals/UV/color and transform oracle",
+          "Actual GUI/held/dropped framebuffer proof, not only relabelled GUI drawing",
+          "Documented GL/cache state restored; next unrelated item unaffected",
+          "Transient context cleared; borrowed atlas/buffer remains valid"
+        ]
+      },
+      "notes": [
+        "Actual ItemRenderCompat, fast-renderer and addon-signature migration is a separate owner gate."
+      ]
+    },
+    {
+      "id": "R3-07",
+      "title": "Pipe bodies, connections and end caps",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "pipe_connections",
+        "pipe_caps",
+        "cable_layers",
+        "fluid_materials"
+      ],
+      "dependencies": [
+        "R2",
+        "R3-01",
+        "R3-02"
+      ],
+      "dispositions": [
+        "consumer helper",
+        "OrthLib capability"
+      ],
+      "ownerBoundary": "Connectivity, neighbor-size/cover bits and type/thickness are consumer inputs; OrthLib need not own a pipe network.",
+      "requiredFixture": {
+        "id": "r3_pipe_connections",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "All 64 six-direction masks for every distinct admitted fixture thickness",
+          "No connection; single/opposite opening; adjacent, tee, cross and all connected",
+          "Each direction with smaller-neighbor cap and covered-end offset separately/together",
+          "Bare/insulated cable, disconnected-insulation-only and fluid/wood layer cases"
+        ],
+        "oracles": [
+          "Independent expected face/cuboid counts and bounds",
+          "Covered-end offset 0.001 and smaller-neighbor-cap precedence",
+          "Open/side/base overlay order and tint preserved",
+          "Full numeric matrix plus native views from all six directions"
+        ]
+      },
+      "notes": [
+        "Freeze thickness/material inputs from pinned owner definitions before execution; arbitrary samples do not prove all owner types."
+      ]
+    },
+    {
+      "id": "R3-08",
+      "title": "Frames and restriction borders",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "pipe_frame",
+        "pipe_restrictor"
+      ],
+      "dependencies": [
+        "R3-07"
+      ],
+      "dispositions": [
+        "consumer helper",
+        "OrthLib capability"
+      ],
+      "ownerBoundary": "Consumer selects frame material, cover mask, face-relative blocked-and-connected borders and overlay textures.",
+      "requiredFixture": {
+        "id": "r3_pipe_frame_restrictor",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Frame bounds 0.001..0.999 and all 64 cover masks",
+          "Six faces times all 16 four-border masks",
+          "Blocked/disconnected directions and overlapping side/cap cases"
+        ],
+        "oracles": [
+          "Covered face omitted; other frame faces retain inset bounds",
+          "Independent table verifies 96 orientation/border cases",
+          "Zero mask has no restrictor; 15 nonzero masks preserve base ordering",
+          "Depth and reload check stale sprites and coplanar artifacts"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "R3-09",
+      "title": "Cover plates, fronts and backs",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "cover_placement",
+        "cover_collision",
+        "cover_facade"
+      ],
+      "dependencies": [
+        "R2",
+        "R3-01",
+        "R3-03"
+      ],
+      "dispositions": [
+        "consumer helper",
+        "OrthLib capability"
+      ],
+      "ownerBoundary": "Cover presence, thickness, side, backside and layer policy remain consumer-owned; library handles supplied transforms/materials.",
+      "requiredFixture": {
+        "id": "r3_covers",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Six sides and positive/zero plate thickness",
+          "Front-only/backside eligibility; vertical/horizontal reversal",
+          "Painted plate/unpainted cover and differing layers",
+          "Removal/replacement between capture and admission"
+        ],
+        "oracles": [
+          "Plate/front/back geometry and orientation match explicit policy data",
+          "Zero thickness emits no plate/collision face; eligible backside orientation correct",
+          "Layer/view restored on callback exception",
+          "Stale cover input rejected before writes"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "R3-10",
+      "title": "Facade projection and native model tint",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "facade_world",
+        "facade_item",
+        "facade_slice",
+        "facade_view",
+        "facade_light"
+      ],
+      "dependencies": [
+        "R2",
+        "R3-01",
+        "R3-02",
+        "R3-03",
+        "R3-09"
+      ],
+      "dispositions": [
+        "native API",
+        "consumer helper",
+        "unresolved"
+      ],
+      "ownerBoundary": "Native lookup/state callbacks/atlas/colors stay native; facade view, projection and cache policy stay consumer-owned. Promote only a concrete missing reusable quad operation.",
+      "requiredFixture": {
+        "id": "r3_facades",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Six sides; full, inset, partial, sloped and tinted native quads",
+          "Plate-axis projection, edge offsets, UV remapping and tint-index treatment",
+          "General/per-face quads and flat/AO lighting",
+          "Same block/meta with different model override/tint inputs; atlas reload",
+          "Out-of-footprint or reentrant callback under explicit bounded-view contract"
+        ],
+        "oracles": [
+          "Independent projected position/UV/normal/tint/light oracle",
+          "Borrowed/native input quads unchanged",
+          "Cache key covers all admitted visual inputs or caching omitted",
+          "Bounded callback footprint and precise failure; no implicit W1 guarantee"
+        ]
+      },
+      "notes": [
+        "FacadeRenderer/FacadeBlockAccess credit ThermalDynamics-derived code: behavior reference only, not independent code to transplant.",
+        "BlockPos object-identity checks require an explicit revised owner oracle if corrected.",
+        "The existing block/meta one-hour cache is not an OrthLib requirement."
+      ]
+    },
+    {
+      "id": "R3-11",
+      "title": "Damage geometry and destroy-stage projection",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "mte_damage",
+        "pipe_damage",
+        "cover_collision"
+      ],
+      "dependencies": [
+        "R2",
+        "R3-01",
+        "R3-09"
+      ],
+      "dispositions": [
+        "native API",
+        "OrthLib capability",
+        "consumer helper"
+      ],
+      "ownerBoundary": "Consumer supplies damage/collision geometry and native destroy sprite; damage can intentionally differ from visual mesh.",
+      "requiredFixture": {
+        "id": "r3_damage",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Non-cubic machine plus positive-thickness cover collision shapes",
+          "Pipe base plus actual connection bits, distinct from visual/neighbor/cover bits",
+          "All destroy stages and six views at negative world position",
+          "Empty/invalid input and exception exit"
+        ],
+        "oracles": [
+          "Exact selected damage bounds/counts and sprite UVs",
+          "Visual-only geometry does not enter damage pass",
+          "Depth/blend/state restored with ordinary rendering intact",
+          "Borrowed sprite/atlas not deleted or retained across generation"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "R3-12",
+      "title": "Transparent layer ordering and overlap",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "pipe_world",
+        "cover_facade",
+        "oriented_overlay"
+      ],
+      "dependencies": [
+        "R2",
+        "R3-03",
+        "R3-09"
+      ],
+      "dispositions": [
+        "native API",
+        "consumer helper"
+      ],
+      "ownerBoundary": "Native chunk owner sorts/uploads translucent geometry. Native baked items retain ordered model quads/lighting segments; consumer chooses layer/offset and item-order policy. No global OrthLib sorter.",
+      "requiredFixture": {
+        "id": "r3_transparency",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Overlapping translucent plate/cube surfaces with opposite camera orders",
+          "Opaque/cutout/translucent composition",
+          "Native camera-sorted chunk path and fixed-order baked-item paths with explicit consumer ordering",
+          "Fractional alpha, reload and supersession"
+        ],
+        "oracles": [
+          "Independent blend/depth interior oracle",
+          "Native chunk camera ordering is preserved; native baked items preserve model traversal/segment order and are checked against the explicit consumer item-order policy",
+          "No occluder/adjacent-layer state corruption",
+          "Output and lifetime proof together; R0 procedural plane is insufficient"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "R3-13",
+      "title": "Mesh request, atlas and world lifetime",
+      "scope": "required-library-behavior",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "mte_world",
+        "pipe_world",
+        "cover_placement",
+        "facade_item"
+      ],
+      "dependencies": [
+        "R0-live-chunk",
+        "R2"
+      ],
+      "dispositions": [
+        "OrthLib capability",
+        "native API",
+        "consumer helper"
+      ],
+      "ownerBoundary": "Host captures native request/world/resource identity and owns cancellation, dispatch, finalization/upload; library releases owned staging only.",
+      "requiredFixture": {
+        "id": "r3_mesh_lifetime",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Reload, retirement and supersession between each phase",
+          "Success/rejection/cancellation/failed dispatch/throwing callback",
+          "Concurrent bounded worker scratch and shared immutable plans",
+          "Admission failure before allocation or sink writes"
+        ],
+        "oracles": [
+          "Observe actual request publication and buffer writes, not an unrelated token",
+          "No stale writes/publication, double finalization or borrowed deletion",
+          "Owned staging returns to zero or a specified bounded retained owner count",
+          "Wrong thread/context rejects before ownership change; no worker GL"
+        ]
+      },
+      "notes": [
+        "Vanilla does not automatically enforce OrthLib atlas/world tokens; explicit host cancellation/admission remains required."
+      ]
+    },
+    {
+      "id": "R3-14",
+      "title": "Programs and declared shader effects",
+      "scope": "qualified-prerequisite-plus-conditional-consumer-effects",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "gui_program",
+        "gui_uniforms",
+        "full_image",
+        "bloom",
+        "blur",
+        "shader_reload"
+      ],
+      "dependencies": [
+        "R1"
+      ],
+      "dispositions": [
+        "OrthLib capability",
+        "consumer helper"
+      ],
+      "ownerBoundary": "R1 owns linked programs; consumer owns sources/cache, uniforms, geometry, FBOs, resize and ping-pong order. Ordinary mesh rows do not depend on R1.",
+      "requiredFixture": {
+        "id": "r3_effect_composition",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Link accepted R1 GUI/full-image workflows",
+          "For each declared effect: deterministic input and complete stage/uniform/dimension list",
+          "Resize/reload/failure during composition with borrowed attachments"
+        ],
+        "oracles": [
+          "Exact artifact/profile links for inherited R1 proof",
+          "Separate stage-order/output proof for each effect",
+          "Host restores FBO/viewport and frees only owned targets"
+        ]
+      },
+      "notes": [
+        "R1 is qualified in docs/capabilities-validation.md. No automatic bloom/blur migration or generic bloom engine is commissioned."
+      ]
+    },
+    {
+      "id": "R3-15",
+      "title": "Sprite and particle sufficiency",
+      "scope": "native-sufficiency-review-with-conditional-adapter",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "atlas",
+        "particles",
+        "particle_hooks",
+        "particle_packet",
+        "atlas_registration",
+        "atlas_ccl_lookup"
+      ],
+      "dependencies": [
+        "P0",
+        "R2"
+      ],
+      "dispositions": [
+        "native API",
+        "consumer helper",
+        "unresolved"
+      ],
+      "ownerBoundary": "Native atlas owns sprites and ParticleManager owns ticking/removal/submission. Consumer chooses count, RNG, velocity, bounds, sprite/color; only a demonstrated missing construction seam justifies an adapter.",
+      "requiredFixture": {
+        "id": "r3_native_sprites_particles",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Missing sprite, animation frame/UV and atlas reload",
+          "If adapter promoted: deterministic seed, six hit faces, thin/full bounds, absent sprite/tint",
+          "Actual atlas-particle output and retirement"
+        ],
+        "oracles": [
+          "No parallel sprite registry or atlas deletion",
+          "Specified native particles from supplied sprite/color/bounds",
+          "Bounded count and owner retirement; no stale-generation sprites",
+          "Landing ray trace is not strict nonloading evidence"
+        ]
+      },
+      "notes": [
+        "ParticleHandlerUtil records copied CustomParticleHandler provenance: behavior reference only. Packet/vector migration remains owner work."
+      ]
+    },
+    {
+      "id": "R3-16",
+      "title": "Cover picking handoff",
+      "scope": "qualified-prerequisite-plus-owner-adapter",
+      "status": "registered-incomplete",
+      "sourceAnchors": [
+        "cover_pick"
+      ],
+      "dependencies": [
+        "G1"
+      ],
+      "dispositions": [
+        "OrthLib capability",
+        "consumer helper"
+      ],
+      "ownerBoundary": "G1 owns typed local hits; consumer owns shape order, cover/grid meaning and native world tracing.",
+      "requiredFixture": {
+        "id": "r3_cover_pick_adapter",
+        "status": "not-implemented-by-this-mapping",
+        "minimumCases": [
+          "Link accepted pure G1 profile",
+          "If native adapter promoted: identical client/server supplied geometry and inside/tie cases",
+          "Cover/pipe/primary/unknown payload and grid fallback"
+        ],
+        "oracles": [
+          "No world availability/native parity claim from pure G1",
+          "Owner native side-parity receipt for any adapter claim"
+        ]
+      },
+      "notes": []
+    }
+  ],
+  "ownerMigrationGates": [
+    {
+      "id": "OWNER-DISPATCH",
+      "status": "open-outside-this-task",
+      "requires": "Actual Reloaded machine/pipe/model/item/cover adapters and addon signatures migrated on exact owner inventory; no CCL binary bridge."
+    },
+    {
+      "id": "OWNER-POLICY",
+      "status": "open-outside-this-task",
+      "requires": "Actual pipe/material/cover/catalog inputs and owner fixtures; library inputs do not own policy."
+    },
+    {
+      "id": "OWNER-EXCEPTION-FIXES",
+      "status": "open-outside-this-task",
+      "requires": "Explicit revised oracles for finally-based stack/layer/thread-local cleanup, value-based facade positions and visual cache keys where adopted."
+    },
+    {
+      "id": "OWNER-CCL-DESCRIPTION",
+      "status": "conditional-deletion",
+      "sourceAnchors": [
+        "ccl_description",
+        "mixin_connector"
+      ],
+      "requires": "Once owner CCL removal is qualified, remove its description-only patch/config registration. No replacement OrthLib description service."
+    },
+    {
+      "id": "OWNER-UNUSED-DONOR-FACILITIES",
+      "status": "no-demonstrated-library-requirement",
+      "requires": "No current inventory dependency in CCL config/packet/network/model/asm groups was found. Preserve final reflection/loader checks; do not infer arbitrary deletion."
+    },
+    {
+      "id": "OWNER-CCL-ABSENCE",
+      "status": "open-outside-this-task",
+      "requires": "Fresh source/binary/signature/reflection/metadata/dependency scans, installed inventory and actual CCL-absent run including Fugue conditional path; third-party addons separate."
+    },
+    {
+      "id": "OWNER-FULL-PACK",
+      "status": "open-outside-this-task",
+      "requires": "Actual consumer/pack saves, multiplayer/input and human acceptance only for those integration claims."
+    }
+  ],
+  "closureRules": [
+    "Each group closes only with exact source/platform/artifact-bound receipts for every required fixture and oracle. Missing evidence remains incomplete.",
+    "R0 finite/live proof is prerequisite, not machine/pipe/facade/item parity.",
+    "R2 API freeze waits for R0 live proof and layout/retention measurements; this matrix freezes no production API.",
+    "Every reviewed workflow links groups and final native/library/consumer disposition. Consumer-helper status still requires expressive fixture coverage where it uses new primitives.",
+    "New mandatory behavior extends the matrix before completion; unreviewed occurrence rows are never silently marked removed.",
+    "Historical binary and exported-signature accounting remains separate. Library qualification is not CCL absence.",
+    "Foreign callbacks need explicit thread/footprint/ownership admission and do not inherit W1 strict nonloading.",
+    "No implementation was copied; preserve adaptation provenance if future implementation uses donor material."
+  ],
+  "qualification": {
+    "r0FiniteView": "qualified separately; see docs/capabilities-validation.md",
+    "r0LiveChunk": "pending",
+    "r2": "pending",
+    "r3": "incomplete",
+    "r1": "qualified within separate profile; effect migration separate",
+    "g1": "pure profile qualified; native adapter parity separate",
+    "consumerMigration": false,
+    "fullPackQualified": false,
+    "humanVisualAcceptance": false
+  }
+}

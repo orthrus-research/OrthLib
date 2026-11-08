@@ -1,0 +1,766 @@
+Compiled from "LightUtil.java"
+public class net.minecraftforge.client.model.pipeline.LightUtil {
+  private static final java.util.concurrent.ConcurrentMap<org.apache.commons.lang3.tuple.Pair<net.minecraft.client.renderer.vertex.VertexFormat, net.minecraft.client.renderer.vertex.VertexFormat>, int[]> formatMaps;
+
+  private static final net.minecraft.client.renderer.vertex.VertexFormat DEFAULT_FROM;
+
+  private static final net.minecraft.client.renderer.vertex.VertexFormat DEFAULT_TO;
+
+  private static final int[] DEFAULT_MAPPING;
+
+  private static net.minecraftforge.client.model.pipeline.IVertexConsumer tessellator;
+
+  private static net.minecraftforge.client.model.pipeline.LightUtil$ItemConsumer itemConsumer;
+
+  private static final java.lang.ThreadLocal<net.minecraftforge.client.model.pipeline.LightUtil$ItemPipeline> itemPipeline;
+
+  public net.minecraftforge.client.model.pipeline.LightUtil();
+    Code:
+         0: aload_0
+         1: invokespecial #45                 // Method java/lang/Object."<init>":()V
+         4: return
+
+  public static float diffuseLight(float, float, float);
+    Code:
+         0: fload_0
+         1: fload_0
+         2: fmul
+         3: ldc           #50                 // float 0.6f
+         5: fmul
+         6: fload_1
+         7: fload_1
+         8: fmul
+         9: ldc           #51                 // float 3.0f
+        11: fload_1
+        12: fadd
+        13: ldc           #52                 // float 4.0f
+        15: fdiv
+        16: fmul
+        17: fadd
+        18: fload_2
+        19: fload_2
+        20: fmul
+        21: ldc           #53                 // float 0.8f
+        23: fmul
+        24: fadd
+        25: fconst_1
+        26: invokestatic  #59                 // Method java/lang/Math.min:(FF)F
+        29: freturn
+
+  public static float diffuseLight(net.minecraft.util.EnumFacing);
+    Code:
+         0: getstatic     #67                 // Field net/minecraftforge/client/model/pipeline/LightUtil$1.$SwitchMap$net$minecraft$util$EnumFacing:[I
+         3: aload_0
+         4: invokevirtual #73                 // Method net/minecraft/util/EnumFacing.ordinal:()I
+         7: iaload
+         8: tableswitch   { // 1 to 4
+
+                       1: 40
+
+                       2: 43
+
+                       3: 45
+
+                       4: 45
+                 default: 48
+            }
+        40: ldc           #74                 // float 0.5f
+        42: freturn
+        43: fconst_1
+        44: freturn
+        45: ldc           #53                 // float 0.8f
+        47: freturn
+        48: ldc           #50                 // float 0.6f
+        50: freturn
+
+  public static net.minecraft.util.EnumFacing toSide(float, float, float);
+    Code:
+         0: fload_0
+         1: invokestatic  #82                 // Method java/lang/Math.abs:(F)F
+         4: fload_1
+         5: invokestatic  #82                 // Method java/lang/Math.abs:(F)F
+         8: fcmpl
+         9: ifle          52
+        12: fload_0
+        13: invokestatic  #82                 // Method java/lang/Math.abs:(F)F
+        16: fload_2
+        17: invokestatic  #82                 // Method java/lang/Math.abs:(F)F
+        20: fcmpl
+        21: ifle          38
+        24: fload_0
+        25: fconst_0
+        26: fcmpg
+        27: ifge          34
+        30: getstatic     #85                 // Field net/minecraft/util/EnumFacing.WEST:Lnet/minecraft/util/EnumFacing;
+        33: areturn
+        34: getstatic     #88                 // Field net/minecraft/util/EnumFacing.EAST:Lnet/minecraft/util/EnumFacing;
+        37: areturn
+        38: fload_2
+        39: fconst_0
+        40: fcmpg
+        41: ifge          48
+        44: getstatic     #91                 // Field net/minecraft/util/EnumFacing.NORTH:Lnet/minecraft/util/EnumFacing;
+        47: areturn
+        48: getstatic     #94                 // Field net/minecraft/util/EnumFacing.SOUTH:Lnet/minecraft/util/EnumFacing;
+        51: areturn
+        52: fload_1
+        53: invokestatic  #82                 // Method java/lang/Math.abs:(F)F
+        56: fload_2
+        57: invokestatic  #82                 // Method java/lang/Math.abs:(F)F
+        60: fcmpl
+        61: ifle          78
+        64: fload_1
+        65: fconst_0
+        66: fcmpg
+        67: ifge          74
+        70: getstatic     #97                 // Field net/minecraft/util/EnumFacing.DOWN:Lnet/minecraft/util/EnumFacing;
+        73: areturn
+        74: getstatic     #100                // Field net/minecraft/util/EnumFacing.UP:Lnet/minecraft/util/EnumFacing;
+        77: areturn
+        78: fload_2
+        79: fconst_0
+        80: fcmpg
+        81: ifge          88
+        84: getstatic     #91                 // Field net/minecraft/util/EnumFacing.NORTH:Lnet/minecraft/util/EnumFacing;
+        87: areturn
+        88: getstatic     #94                 // Field net/minecraft/util/EnumFacing.SOUTH:Lnet/minecraft/util/EnumFacing;
+        91: areturn
+
+  public static void putBakedQuad(net.minecraftforge.client.model.pipeline.IVertexConsumer, net.minecraft.client.renderer.block.model.BakedQuad);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: invokevirtual #108                // Method net/minecraft/client/renderer/block/model/BakedQuad.getSprite:()Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+         5: invokeinterface #114,  2          // InterfaceMethod net/minecraftforge/client/model/pipeline/IVertexConsumer.setTexture:(Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;)V
+        10: aload_0
+        11: aload_1
+        12: invokevirtual #118                // Method net/minecraft/client/renderer/block/model/BakedQuad.getFace:()Lnet/minecraft/util/EnumFacing;
+        15: invokeinterface #122,  2          // InterfaceMethod net/minecraftforge/client/model/pipeline/IVertexConsumer.setQuadOrientation:(Lnet/minecraft/util/EnumFacing;)V
+        20: aload_1
+        21: invokevirtual #126                // Method net/minecraft/client/renderer/block/model/BakedQuad.hasTintIndex:()Z
+        24: ifeq          37
+        27: aload_0
+        28: aload_1
+        29: invokevirtual #129                // Method net/minecraft/client/renderer/block/model/BakedQuad.getTintIndex:()I
+        32: invokeinterface #133,  2          // InterfaceMethod net/minecraftforge/client/model/pipeline/IVertexConsumer.setQuadTint:(I)V
+        37: aload_0
+        38: aload_1
+        39: invokevirtual #136                // Method net/minecraft/client/renderer/block/model/BakedQuad.shouldApplyDiffuseLighting:()Z
+        42: invokeinterface #140,  2          // InterfaceMethod net/minecraftforge/client/model/pipeline/IVertexConsumer.setApplyDiffuseLighting:(Z)V
+        47: iconst_4
+        48: newarray       float
+        50: astore_2
+        51: aload_0
+        52: invokeinterface #144,  1          // InterfaceMethod net/minecraftforge/client/model/pipeline/IVertexConsumer.getVertexFormat:()Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        57: astore_3
+        58: aload_1
+        59: invokevirtual #147                // Method net/minecraft/client/renderer/block/model/BakedQuad.getFormat:()Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        62: astore        4
+        64: aload_3
+        65: invokevirtual #152                // Method net/minecraft/client/renderer/vertex/VertexFormat.getElementCount:()I
+        68: istore        5
+        70: aload         4
+        72: invokevirtual #152                // Method net/minecraft/client/renderer/vertex/VertexFormat.getElementCount:()I
+        75: istore        6
+        77: aload_3
+        78: aload         4
+        80: invokestatic  #156                // Method mapFormats:(Lnet/minecraft/client/renderer/vertex/VertexFormat;Lnet/minecraft/client/renderer/vertex/VertexFormat;)[I
+        83: astore        7
+        85: iconst_0
+        86: istore        8
+        88: iload         8
+        90: iconst_4
+        91: if_icmpge     166
+        94: iconst_0
+        95: istore        9
+        97: iload         9
+        99: iload         5
+       101: if_icmpge     160
+       104: aload         7
+       106: iload         9
+       108: iaload
+       109: iload         6
+       111: if_icmpeq     143
+       114: aload_1
+       115: invokevirtual #163                // Method net/minecraft/client/renderer/block/model/BakedQuad.getVertexData:()[I
+       118: aload_2
+       119: aload         4
+       121: iload         8
+       123: aload         7
+       125: iload         9
+       127: iaload
+       128: invokestatic  #167                // Method unpack:([I[FLnet/minecraft/client/renderer/vertex/VertexFormat;II)V
+       131: aload_0
+       132: iload         9
+       134: aload_2
+       135: invokeinterface #171,  3          // InterfaceMethod net/minecraftforge/client/model/pipeline/IVertexConsumer.put:(I[F)V
+       140: goto          154
+       143: aload_0
+       144: iload         9
+       146: iconst_0
+       147: newarray       float
+       149: invokeinterface #171,  3          // InterfaceMethod net/minecraftforge/client/model/pipeline/IVertexConsumer.put:(I[F)V
+       154: iinc          9, 1
+       157: goto          97
+       160: iinc          8, 1
+       163: goto          88
+       166: return
+
+  public static int[] mapFormats(net.minecraft.client.renderer.vertex.VertexFormat, net.minecraft.client.renderer.vertex.VertexFormat);
+    Code:
+         0: aload_0
+         1: getstatic     #185                // Field DEFAULT_FROM:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+         4: invokevirtual #189                // Method net/minecraft/client/renderer/vertex/VertexFormat.equals:(Ljava/lang/Object;)Z
+         7: ifeq          24
+        10: aload_1
+        11: getstatic     #191                // Field DEFAULT_TO:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        14: invokevirtual #189                // Method net/minecraft/client/renderer/vertex/VertexFormat.equals:(Ljava/lang/Object;)Z
+        17: ifeq          24
+        20: getstatic     #193                // Field DEFAULT_MAPPING:[I
+        23: areturn
+        24: getstatic     #195                // Field formatMaps:Ljava/util/concurrent/ConcurrentMap;
+        27: aload_0
+        28: aload_1
+        29: invokestatic  #201                // Method org/apache/commons/lang3/tuple/Pair.of:(Ljava/lang/Object;Ljava/lang/Object;)Lorg/apache/commons/lang3/tuple/Pair;
+        32: invokedynamic #220,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+        37: invokeinterface #226,  3          // InterfaceMethod java/util/concurrent/ConcurrentMap.computeIfAbsent:(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+        42: checkcast     #159                // class "[I"
+        45: areturn
+
+  private static int[] generateMapping(net.minecraft.client.renderer.vertex.VertexFormat, net.minecraft.client.renderer.vertex.VertexFormat);
+    Code:
+         0: aload_0
+         1: invokevirtual #152                // Method net/minecraft/client/renderer/vertex/VertexFormat.getElementCount:()I
+         4: istore_2
+         5: aload_1
+         6: invokevirtual #152                // Method net/minecraft/client/renderer/vertex/VertexFormat.getElementCount:()I
+         9: istore_3
+        10: iload_2
+        11: newarray       int
+        13: astore        4
+        15: iconst_0
+        16: istore        5
+        18: iload         5
+        20: iload_2
+        21: if_icmpge     97
+        24: aload_0
+        25: iload         5
+        27: invokevirtual #233                // Method net/minecraft/client/renderer/vertex/VertexFormat.getElement:(I)Lnet/minecraft/client/renderer/vertex/VertexFormatElement;
+        30: astore        6
+        32: iconst_0
+        33: istore        7
+        35: iload         7
+        37: iload_3
+        38: if_icmpge     84
+        41: aload_1
+        42: iload         7
+        44: invokevirtual #233                // Method net/minecraft/client/renderer/vertex/VertexFormat.getElement:(I)Lnet/minecraft/client/renderer/vertex/VertexFormatElement;
+        47: astore        8
+        49: aload         6
+        51: invokevirtual #237                // Method net/minecraft/client/renderer/vertex/VertexFormatElement.getUsage:()Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumUsage;
+        54: aload         8
+        56: invokevirtual #237                // Method net/minecraft/client/renderer/vertex/VertexFormatElement.getUsage:()Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumUsage;
+        59: if_acmpne     78
+        62: aload         6
+        64: invokevirtual #240                // Method net/minecraft/client/renderer/vertex/VertexFormatElement.getIndex:()I
+        67: aload         8
+        69: invokevirtual #240                // Method net/minecraft/client/renderer/vertex/VertexFormatElement.getIndex:()I
+        72: if_icmpne     78
+        75: goto          84
+        78: iinc          7, 1
+        81: goto          35
+        84: aload         4
+        86: iload         5
+        88: iload         7
+        90: iastore
+        91: iinc          5, 1
+        94: goto          18
+        97: aload         4
+        99: areturn
+
+  public static void unpack(int[], float[], net.minecraft.client.renderer.vertex.VertexFormat, int, int);
+    Code:
+         0: iconst_4
+         1: aload_1
+         2: arraylength
+         3: if_icmpge     10
+         6: iconst_4
+         7: goto          12
+        10: aload_1
+        11: arraylength
+        12: istore        5
+        14: aload_2
+        15: iload         4
+        17: invokevirtual #233                // Method net/minecraft/client/renderer/vertex/VertexFormat.getElement:(I)Lnet/minecraft/client/renderer/vertex/VertexFormatElement;
+        20: astore        6
+        22: iload_3
+        23: aload_2
+        24: invokevirtual #249                // Method net/minecraft/client/renderer/vertex/VertexFormat.getSize:()I
+        27: imul
+        28: aload_2
+        29: iload         4
+        31: invokevirtual #253                // Method net/minecraft/client/renderer/vertex/VertexFormat.getOffset:(I)I
+        34: iadd
+        35: istore        7
+        37: aload         6
+        39: invokevirtual #254                // Method net/minecraft/client/renderer/vertex/VertexFormatElement.getElementCount:()I
+        42: istore        8
+        44: aload         6
+        46: invokevirtual #258                // Method net/minecraft/client/renderer/vertex/VertexFormatElement.getType:()Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+        49: astore        9
+        51: aload         9
+        53: invokevirtual #259                // Method net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.getSize:()I
+        56: istore        10
+        58: sipush        256
+        61: bipush        8
+        63: iload         10
+        65: iconst_1
+        66: isub
+        67: imul
+        68: ishl
+        69: iconst_1
+        70: isub
+        71: istore        11
+        73: iconst_0
+        74: istore        12
+        76: iload         12
+        78: iload         5
+        80: if_icmpge     335
+        83: iload         12
+        85: iload         8
+        87: if_icmpge     324
+        90: iload         7
+        92: iload         10
+        94: iload         12
+        96: imul
+        97: iadd
+        98: istore        13
+       100: iload         13
+       102: iconst_2
+       103: ishr
+       104: istore        14
+       106: iload         13
+       108: iconst_3
+       109: iand
+       110: istore        15
+       112: aload_0
+       113: iload         14
+       115: iaload
+       116: istore        16
+       118: iload         16
+       120: iload         15
+       122: bipush        8
+       124: imul
+       125: iushr
+       126: istore        16
+       128: iload         13
+       130: iload         10
+       132: iadd
+       133: iconst_1
+       134: isub
+       135: iconst_4
+       136: idiv
+       137: iload         14
+       139: if_icmpeq     161
+       142: iload         16
+       144: aload_0
+       145: iload         14
+       147: iconst_1
+       148: iadd
+       149: iaload
+       150: iconst_4
+       151: iload         15
+       153: isub
+       154: bipush        8
+       156: imul
+       157: ishl
+       158: ior
+       159: istore        16
+       161: iload         16
+       163: iload         11
+       165: iand
+       166: istore        16
+       168: aload         9
+       170: getstatic     #263                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.FLOAT:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       173: if_acmpne     188
+       176: aload_1
+       177: iload         12
+       179: iload         16
+       181: invokestatic  #269                // Method java/lang/Float.intBitsToFloat:(I)F
+       184: fastore
+       185: goto          321
+       188: aload         9
+       190: getstatic     #272                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.UBYTE:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       193: if_acmpeq     204
+       196: aload         9
+       198: getstatic     #275                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.USHORT:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       201: if_acmpne     218
+       204: aload_1
+       205: iload         12
+       207: iload         16
+       209: i2f
+       210: iload         11
+       212: i2f
+       213: fdiv
+       214: fastore
+       215: goto          321
+       218: aload         9
+       220: getstatic     #278                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.UINT:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       223: if_acmpne     246
+       226: aload_1
+       227: iload         12
+       229: iload         16
+       231: i2l
+       232: ldc2_w        #279                // long 4294967295l
+       235: land
+       236: l2d
+       237: ldc2_w        #281                // double 4.294967295E9d
+       240: ddiv
+       241: d2f
+       242: fastore
+       243: goto          321
+       246: aload         9
+       248: getstatic     #285                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.BYTE:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       251: if_acmpne     271
+       254: aload_1
+       255: iload         12
+       257: iload         16
+       259: i2b
+       260: i2f
+       261: iload         11
+       263: iconst_1
+       264: ishr
+       265: i2f
+       266: fdiv
+       267: fastore
+       268: goto          321
+       271: aload         9
+       273: getstatic     #288                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.SHORT:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       276: if_acmpne     296
+       279: aload_1
+       280: iload         12
+       282: iload         16
+       284: i2s
+       285: i2f
+       286: iload         11
+       288: iconst_1
+       289: ishr
+       290: i2f
+       291: fdiv
+       292: fastore
+       293: goto          321
+       296: aload         9
+       298: getstatic     #291                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.INT:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       301: if_acmpne     321
+       304: aload_1
+       305: iload         12
+       307: iload         16
+       309: i2l
+       310: ldc2_w        #279                // long 4294967295l
+       313: land
+       314: l2d
+       315: ldc2_w        #292                // double 2.147483647E9d
+       318: ddiv
+       319: d2f
+       320: fastore
+       321: goto          329
+       324: aload_1
+       325: iload         12
+       327: fconst_0
+       328: fastore
+       329: iinc          12, 1
+       332: goto          76
+       335: return
+
+  public static void pack(float[], int[], net.minecraft.client.renderer.vertex.VertexFormat, int, int);
+    Code:
+         0: aload_2
+         1: iload         4
+         3: invokevirtual #233                // Method net/minecraft/client/renderer/vertex/VertexFormat.getElement:(I)Lnet/minecraft/client/renderer/vertex/VertexFormatElement;
+         6: astore        5
+         8: iload_3
+         9: aload_2
+        10: invokevirtual #249                // Method net/minecraft/client/renderer/vertex/VertexFormat.getSize:()I
+        13: imul
+        14: aload_2
+        15: iload         4
+        17: invokevirtual #253                // Method net/minecraft/client/renderer/vertex/VertexFormat.getOffset:(I)I
+        20: iadd
+        21: istore        6
+        23: aload         5
+        25: invokevirtual #254                // Method net/minecraft/client/renderer/vertex/VertexFormatElement.getElementCount:()I
+        28: istore        7
+        30: aload         5
+        32: invokevirtual #258                // Method net/minecraft/client/renderer/vertex/VertexFormatElement.getType:()Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+        35: astore        8
+        37: aload         8
+        39: invokevirtual #259                // Method net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.getSize:()I
+        42: istore        9
+        44: sipush        256
+        47: bipush        8
+        49: iload         9
+        51: iconst_1
+        52: isub
+        53: imul
+        54: ishl
+        55: iconst_1
+        56: isub
+        57: istore        10
+        59: iconst_0
+        60: istore        11
+        62: iload         11
+        64: iconst_4
+        65: if_icmpge     227
+        68: iload         11
+        70: iload         7
+        72: if_icmpge     221
+        75: iload         6
+        77: iload         9
+        79: iload         11
+        81: imul
+        82: iadd
+        83: istore        12
+        85: iload         12
+        87: iconst_2
+        88: ishr
+        89: istore        13
+        91: iload         12
+        93: iconst_3
+        94: iand
+        95: istore        14
+        97: iconst_0
+        98: istore        15
+       100: iload         11
+       102: aload_0
+       103: arraylength
+       104: if_icmpge     114
+       107: aload_0
+       108: iload         11
+       110: faload
+       111: goto          115
+       114: fconst_0
+       115: fstore        16
+       117: aload         8
+       119: getstatic     #263                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.FLOAT:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       122: if_acmpne     135
+       125: fload         16
+       127: invokestatic  #311                // Method java/lang/Float.floatToRawIntBits:(F)I
+       130: istore        15
+       132: goto          186
+       135: aload         8
+       137: getstatic     #272                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.UBYTE:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       140: if_acmpeq     159
+       143: aload         8
+       145: getstatic     #275                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.USHORT:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       148: if_acmpeq     159
+       151: aload         8
+       153: getstatic     #278                // Field net/minecraft/client/renderer/vertex/VertexFormatElement$EnumType.UINT:Lnet/minecraft/client/renderer/vertex/VertexFormatElement$EnumType;
+       156: if_acmpne     173
+       159: fload         16
+       161: iload         10
+       163: i2f
+       164: fmul
+       165: invokestatic  #314                // Method java/lang/Math.round:(F)I
+       168: istore        15
+       170: goto          186
+       173: fload         16
+       175: iload         10
+       177: iconst_1
+       178: ishr
+       179: i2f
+       180: fmul
+       181: invokestatic  #314                // Method java/lang/Math.round:(F)I
+       184: istore        15
+       186: aload_1
+       187: iload         13
+       189: dup2
+       190: iaload
+       191: iload         10
+       193: iload         14
+       195: bipush        8
+       197: imul
+       198: ishl
+       199: iconst_m1
+       200: ixor
+       201: iand
+       202: iastore
+       203: aload_1
+       204: iload         13
+       206: dup2
+       207: iaload
+       208: iload         15
+       210: iload         10
+       212: iand
+       213: iload         14
+       215: bipush        8
+       217: imul
+       218: ishl
+       219: ior
+       220: iastore
+       221: iinc          11, 1
+       224: goto          62
+       227: return
+
+  public static net.minecraftforge.client.model.pipeline.IVertexConsumer getTessellator();
+    Code:
+         0: getstatic     #320                // Field tessellator:Lnet/minecraftforge/client/model/pipeline/IVertexConsumer;
+         3: ifnonnull     26
+         6: invokestatic  #326                // Method net/minecraft/client/renderer/Tessellator.getInstance:()Lnet/minecraft/client/renderer/Tessellator;
+         9: astore_0
+        10: aload_0
+        11: invokevirtual #330                // Method net/minecraft/client/renderer/Tessellator.getBuffer:()Lnet/minecraft/client/renderer/BufferBuilder;
+        14: astore_1
+        15: new           #332                // class net/minecraftforge/client/model/pipeline/VertexBufferConsumer
+        18: dup
+        19: aload_1
+        20: invokespecial #335                // Method net/minecraftforge/client/model/pipeline/VertexBufferConsumer."<init>":(Lnet/minecraft/client/renderer/BufferBuilder;)V
+        23: putstatic     #320                // Field tessellator:Lnet/minecraftforge/client/model/pipeline/IVertexConsumer;
+        26: getstatic     #320                // Field tessellator:Lnet/minecraftforge/client/model/pipeline/IVertexConsumer;
+        29: areturn
+
+  public static net.minecraftforge.client.model.pipeline.LightUtil$ItemConsumer getItemConsumer();
+    Code:
+         0: getstatic     #343                // Field itemConsumer:Lnet/minecraftforge/client/model/pipeline/LightUtil$ItemConsumer;
+         3: ifnonnull     19
+         6: new           #9                  // class net/minecraftforge/client/model/pipeline/LightUtil$ItemConsumer
+         9: dup
+        10: invokestatic  #345                // Method getTessellator:()Lnet/minecraftforge/client/model/pipeline/IVertexConsumer;
+        13: invokespecial #348                // Method net/minecraftforge/client/model/pipeline/LightUtil$ItemConsumer."<init>":(Lnet/minecraftforge/client/model/pipeline/IVertexConsumer;)V
+        16: putstatic     #343                // Field itemConsumer:Lnet/minecraftforge/client/model/pipeline/LightUtil$ItemConsumer;
+        19: getstatic     #343                // Field itemConsumer:Lnet/minecraftforge/client/model/pipeline/LightUtil$ItemConsumer;
+        22: areturn
+
+  public static void renderQuadColorSlow(net.minecraft.client.renderer.BufferBuilder, net.minecraft.client.renderer.block.model.BakedQuad, int);
+    Code:
+         0: getstatic     #352                // Field itemPipeline:Ljava/lang/ThreadLocal;
+         3: invokevirtual #358                // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+         6: checkcast     #11                 // class net/minecraftforge/client/model/pipeline/LightUtil$ItemPipeline
+         9: astore_3
+        10: aload_3
+        11: getfield      #362                // Field net/minecraftforge/client/model/pipeline/LightUtil$ItemPipeline.bufferConsumer:Lnet/minecraftforge/client/model/pipeline/VertexBufferConsumer;
+        14: aload_0
+        15: invokevirtual #365                // Method net/minecraftforge/client/model/pipeline/VertexBufferConsumer.setBuffer:(Lnet/minecraft/client/renderer/BufferBuilder;)V
+        18: aload_3
+        19: getfield      #366                // Field net/minecraftforge/client/model/pipeline/LightUtil$ItemPipeline.itemConsumer:Lnet/minecraftforge/client/model/pipeline/LightUtil$ItemConsumer;
+        22: astore        4
+        24: iload_2
+        25: sipush        255
+        28: iand
+        29: i2f
+        30: ldc_w         #367                // float 255.0f
+        33: fdiv
+        34: fstore        5
+        36: iload_2
+        37: bipush        8
+        39: iushr
+        40: sipush        255
+        43: iand
+        44: i2f
+        45: ldc_w         #367                // float 255.0f
+        48: fdiv
+        49: fstore        6
+        51: iload_2
+        52: bipush        16
+        54: iushr
+        55: sipush        255
+        58: iand
+        59: i2f
+        60: ldc_w         #367                // float 255.0f
+        63: fdiv
+        64: fstore        7
+        66: iload_2
+        67: bipush        24
+        69: iushr
+        70: sipush        255
+        73: iand
+        74: i2f
+        75: ldc_w         #367                // float 255.0f
+        78: fdiv
+        79: fstore        8
+        81: aload         4
+        83: iconst_4
+        84: newarray       float
+        86: dup
+        87: iconst_0
+        88: fload         7
+        90: fastore
+        91: dup
+        92: iconst_1
+        93: fload         6
+        95: fastore
+        96: dup
+        97: iconst_2
+        98: fload         5
+       100: fastore
+       101: dup
+       102: iconst_3
+       103: fload         8
+       105: fastore
+       106: invokevirtual #371                // Method net/minecraftforge/client/model/pipeline/LightUtil$ItemConsumer.setAuxColor:([F)V
+       109: aload_1
+       110: aload         4
+       112: invokevirtual #374                // Method net/minecraft/client/renderer/block/model/BakedQuad.pipe:(Lnet/minecraftforge/client/model/pipeline/IVertexConsumer;)V
+       115: return
+
+  public static void renderQuadColor(net.minecraft.client.renderer.BufferBuilder, net.minecraft.client.renderer.block.model.BakedQuad, int);
+    Code:
+         0: aload_1
+         1: invokevirtual #147                // Method net/minecraft/client/renderer/block/model/BakedQuad.getFormat:()Lnet/minecraft/client/renderer/vertex/VertexFormat;
+         4: aload_0
+         5: invokevirtual #387                // Method net/minecraft/client/renderer/BufferBuilder.getVertexFormat:()Lnet/minecraft/client/renderer/vertex/VertexFormat;
+         8: invokevirtual #189                // Method net/minecraft/client/renderer/vertex/VertexFormat.equals:(Ljava/lang/Object;)Z
+        11: ifeq          41
+        14: aload_0
+        15: aload_1
+        16: invokevirtual #163                // Method net/minecraft/client/renderer/block/model/BakedQuad.getVertexData:()[I
+        19: invokevirtual #391                // Method net/minecraft/client/renderer/BufferBuilder.addVertexData:([I)V
+        22: aload_0
+        23: invokevirtual #387                // Method net/minecraft/client/renderer/BufferBuilder.getVertexFormat:()Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        26: invokevirtual #394                // Method net/minecraft/client/renderer/vertex/VertexFormat.hasColor:()Z
+        29: ifeq          47
+        32: aload_0
+        33: aload_1
+        34: iload_2
+        35: invokestatic  #399                // Method net/minecraftforge/client/ForgeHooksClient.putQuadColor:(Lnet/minecraft/client/renderer/BufferBuilder;Lnet/minecraft/client/renderer/block/model/BakedQuad;I)V
+        38: goto          47
+        41: aload_0
+        42: aload_1
+        43: iload_2
+        44: invokestatic  #401                // Method renderQuadColorSlow:(Lnet/minecraft/client/renderer/BufferBuilder;Lnet/minecraft/client/renderer/block/model/BakedQuad;I)V
+        47: return
+
+  private static int[] lambda$mapFormats$0(org.apache.commons.lang3.tuple.Pair);
+    Code:
+         0: aload_0
+         1: invokevirtual #404                // Method org/apache/commons/lang3/tuple/Pair.getLeft:()Ljava/lang/Object;
+         4: checkcast     #149                // class net/minecraft/client/renderer/vertex/VertexFormat
+         7: aload_0
+         8: invokevirtual #407                // Method org/apache/commons/lang3/tuple/Pair.getRight:()Ljava/lang/Object;
+        11: checkcast     #149                // class net/minecraft/client/renderer/vertex/VertexFormat
+        14: invokestatic  #409                // Method generateMapping:(Lnet/minecraft/client/renderer/vertex/VertexFormat;Lnet/minecraft/client/renderer/vertex/VertexFormat;)[I
+        17: areturn
+
+  static {};
+    Code:
+         0: new           #414                // class java/util/concurrent/ConcurrentHashMap
+         3: dup
+         4: invokespecial #415                // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+         7: putstatic     #195                // Field formatMaps:Ljava/util/concurrent/ConcurrentMap;
+        10: getstatic     #420                // Field net/minecraft/client/renderer/vertex/DefaultVertexFormats.BLOCK:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        13: invokestatic  #426                // Method net/minecraftforge/client/model/pipeline/VertexLighterFlat.withNormal:(Lnet/minecraft/client/renderer/vertex/VertexFormat;)Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        16: putstatic     #185                // Field DEFAULT_FROM:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        19: getstatic     #429                // Field net/minecraft/client/renderer/vertex/DefaultVertexFormats.ITEM:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        22: putstatic     #191                // Field DEFAULT_TO:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        25: getstatic     #185                // Field DEFAULT_FROM:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        28: getstatic     #191                // Field DEFAULT_TO:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+        31: invokestatic  #409                // Method generateMapping:(Lnet/minecraft/client/renderer/vertex/VertexFormat;Lnet/minecraft/client/renderer/vertex/VertexFormat;)[I
+        34: putstatic     #193                // Field DEFAULT_MAPPING:[I
+        37: aconst_null
+        38: putstatic     #320                // Field tessellator:Lnet/minecraftforge/client/model/pipeline/IVertexConsumer;
+        41: aconst_null
+        42: putstatic     #343                // Field itemConsumer:Lnet/minecraftforge/client/model/pipeline/LightUtil$ItemConsumer;
+        45: invokedynamic #437,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+        50: invokestatic  #441                // Method java/lang/ThreadLocal.withInitial:(Ljava/util/function/Supplier;)Ljava/lang/ThreadLocal;
+        53: putstatic     #352                // Field itemPipeline:Ljava/lang/ThreadLocal;
+        56: return
+}

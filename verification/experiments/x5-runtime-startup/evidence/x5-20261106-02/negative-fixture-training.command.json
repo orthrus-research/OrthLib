@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "<jdk>\\bin\\java.exe",
+    "-Xms256m",
+    "-Xmx256m",
+    "-XX:ActiveProcessorCount=2",
+    "-XX:+UseG1GC",
+    "-XX:+UseCompressedOops",
+    "-XX:-UseCompactObjectHeaders",
+    "-Dfile.encoding=UTF-8",
+    "-Duser.language=en",
+    "-Duser.country=US",
+    "-Duser.timezone=UTC",
+    "-XX:AOTMode=record",
+    "-XX:AOTConfiguration=<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\negative-fixture\\negative-fixture.aotconf",
+    "-cp",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\negative-fixture\\x5-consumers.jar;<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\build\\negative-fixture\\orthlib-core.jar",
+    "RuntimeStartupProbe"
+  ],
+  "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02",
+  "startedAtUtc": "2026-11-07T02:09:57.029506+00:00",
+  "finishedAtUtc": "2026-11-07T02:09:57.389512+00:00",
+  "exitCode": 0,
+  "timedOut": false,
+  "elapsedMs": 350.0032,
+  "resourceError": null,
+  "stdout": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\negative-fixture-training.stdout",
+    "bytes": 2263,
+    "modifiedAtNs": 1794017397388598400,
+    "sha256": "0ba31a5c459ab4e0bd589a95206d0f771f6a539d477248fb229db3485eed45a8"
+  },
+  "stderr": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\negative-fixture-training.stderr",
+    "bytes": 0,
+    "modifiedAtNs": 1794017397389107300,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

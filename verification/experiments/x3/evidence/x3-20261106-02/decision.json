@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "decision": "reject production LazyConstant adoption for this reloadable metadata workload",
+  "ordinarySelection": {
+    "knownUsedGeneration": "eager",
+    "measuredSparseUse": "ordinary cached"
+  },
+  "reasons": [
+    "No qualifying 10 percent benefit over best ordinary reference",
+    "Small-table lazy total-first-use mean exceeds cached regression threshold; cached timing also exceeds noise band",
+    "Large sparse-use cached and lazy intervals overlap",
+    "Deferred captured inputs can exceed eager derived-table retention"
+  ],
+  "registeredGateResults": [
+    {
+      "entries": 16,
+      "totalFirstUseWithinTwentyPercentOfCached": false,
+      "totalFirstUseLazyOverCached": 2.2106709954724533,
+      "warmWithinRegisteredRegressionLimit": true,
+      "warmLazyMinusBestOrdinaryNs": 0.37999071678345786,
+      "warmLazyOverBestOrdinary": 1.5083227248935969,
+      "gateMeasurementNoiseWithinTwentyPercent": false,
+      "eligibleGenerationWorkloadBenefits": [],
+      "cpuCandidateMeetsAllRegisteredGates": false
+    },
+    {
+      "entries": 4096,
+      "totalFirstUseWithinTwentyPercentOfCached": true,
+      "totalFirstUseLazyOverCached": 0.9049965863747058,
+      "warmWithinRegisteredRegressionLimit": true,
+      "warmLazyMinusBestOrdinaryNs": 0.304918099583407,
+      "warmLazyOverBestOrdinary": 1.3996512739041809,
+      "gateMeasurementNoiseWithinTwentyPercent": true,
+      "eligibleGenerationWorkloadBenefits": [],
+      "cpuCandidateMeetsAllRegisteredGates": false
+    }
+  ],
+  "functionalJvms": 3,
+  "checksPerJvm": 61936,
+  "jmhRows": 30,
+  "forksPerRow": 3,
+  "productionChanged": false,
+  "nativeQualified": false,
+  "evidence": {
+    "prepare.json": "5b0edd3f990342e6951983698a1486f2deaf73a48940cc6e693baa8f14c77f20",
+    "measurement.json": "0155d213712b5d9d0de5cb3183b1f4ffa460d1def32dcc2dbe981436dd6bb127",
+    "identity-before.json": "ba07d592881ce55005c62c25dbce63b5b4affa633ea514cee81ca5e79f7126b4",
+    "identity-after.json": "59ef4f4d5eab4f92a72bb02278e09f595ae22e5d50001008c42cfaaca22e0abd",
+    "jmh.json": "a50b153cc48a07fd640c6c1e71aaf9918a2bdf29c245e6d139bba8019340fb76",
+    "analysis.json": "d3b70f14a426154fe5170c97d435423d005ca84896c7d7f7de156eaf03490a99",
+    "oracles-0.json": "006e59bfe6771748acc0577c831ee08034fcde9810f774a52c538beccf766e35",
+    "oracles-1.json": "c818d8af6bf5fdd313c02fda1dd42a5aff1da6deb9b4004aea6a1cec036b710f",
+    "oracles-2.json": "8f9336b62ddf99b2c9cc28eec02d798cdc3f6831c69afa816221507e96411720"
+  },
+  "documentation": {
+    "path": "docs/experiments/x3-lazy-data.md",
+    "sha256": "42d802296c9672bcbb55fc6610c7d1c64111d2901307c82dd5d1b9444aacf0d6"
+  }
+}

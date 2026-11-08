@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "<jdk>\\bin\\java.exe",
+    "-Xms256m",
+    "-Xmx256m",
+    "-XX:ActiveProcessorCount=2",
+    "-XX:+UseG1GC",
+    "-XX:+UseCompressedOops",
+    "-XX:+UseCompressedClassPointers",
+    "-XX:-UseCompactObjectHeaders",
+    "-Dfile.encoding=UTF-8",
+    "-Duser.language=en",
+    "-Duser.country=US",
+    "-Duser.timezone=UTC",
+    "-cp",
+    "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\x5-consumers.jar;<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\build\\orthlib-core.jar",
+    "RuntimeStartupProbe"
+  ],
+  "cwd": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01",
+  "startedAtUtc": "2026-11-07T02:04:57.030301+00:00",
+  "finishedAtUtc": "2026-11-07T02:04:57.135451+00:00",
+  "exitCode": 1,
+  "timedOut": false,
+  "elapsedMs": 104.3367,
+  "resourceError": null,
+  "stdout": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\baseline-oracle.stdout",
+    "bytes": 1200,
+    "modifiedAtNs": 1794017097133831900,
+    "sha256": "46011df34c36047d4a694ff09a68e9f8365d2d970c9f6f2e1e45f7b322070db0"
+  },
+  "stderr": {
+    "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-01\\baseline-oracle.stderr",
+    "bytes": 341,
+    "modifiedAtNs": 1794017097135344600,
+    "sha256": "c5f459503833d2f89d88a5139f22c446554e7e0da90b2d08746efa8738396ddb"
+  }
+}

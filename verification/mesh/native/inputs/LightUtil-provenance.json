@@ -1,0 +1,14 @@
+{
+  "source": "<gradle-home>/caches/9.8.1/transforms/fc335181dc4b005ad9d86c2c92fcc26d/transformed/cleanroom-userdev.jar",
+  "sha256": "9f49f3805d79a1b3dd4b30c0dd2adebc6804285b2040fb91e1922aecbbdbc020",
+  "tool": "<jdk>/bin/javap.exe",
+  "arguments": [
+    "-c",
+    "-p",
+    "-classpath",
+    "<gradle-home>/caches/9.8.1/transforms/fc335181dc4b005ad9d86c2c92fcc26d/transformed/cleanroom-userdev.jar",
+    "net.minecraftforge.client.model.pipeline.LightUtil"
+  ],
+  "output": "LightUtil-javap.txt",
+  "purpose": "Verify exact pinned native FLOAT raw-bit and signed BYTE Math.round packing semantics; not donor implementation copying."
+}

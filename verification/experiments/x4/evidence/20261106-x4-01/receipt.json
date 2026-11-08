@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "experiment": "X4",
+  "runId": "20261106-x4-01",
+  "capturedAtUtc": "2026-11-06T22:10:54.262669+00:00",
+  "status": "passed",
+  "commands": [
+    {
+      "label": "compile-reference",
+      "argv": [
+        "<jdk>\\bin\\javac.exe",
+        "--release",
+        "26",
+        "-Xlint:all",
+        "-Werror",
+        "-d",
+        "<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\reference",
+        "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\geometry\\Point3.java",
+        "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\geometry\\Segment3.java",
+        "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\geometry\\ShapeHit.java",
+        "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\geometry\\BoxFace.java",
+        "<root>\\verification\\experiments\\x4\\G1Reference.java",
+        "<root>\\verification\\experiments\\x4\\OrdinaryAdmissions.java"
+      ],
+      "exitCode": 0,
+      "stdout": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/compile-reference.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/compile-reference.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "compile-without-preview",
+      "argv": [
+        "<jdk>\\bin\\javac.exe",
+        "--release",
+        "26",
+        "-cp",
+        "<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\reference",
+        "-d",
+        "<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\no-preview",
+        "<root>\\verification\\experiments\\x4\\PatternAdmissions.java",
+        "<root>\\verification\\experiments\\x4\\X4Experiment.java"
+      ],
+      "exitCode": 1,
+      "stdout": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/compile-without-preview.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/compile-without-preview.stderr",
+        "bytes": 265,
+        "sha256": "80578a6f8f2362f4fecdb8074d4b3382e1560d92c8d0fc7fc01a3d2a989fb7d1"
+      }
+    },
+    {
+      "label": "compile-preview",
+      "argv": [
+        "<jdk>\\bin\\javac.exe",
+        "--release",
+        "26",
+        "--enable-preview",
+        "-Xlint:all,-preview",
+        "-Werror",
+        "-cp",
+        "<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\reference",
+        "-d",
+        "<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\candidate",
+        "<root>\\verification\\experiments\\x4\\PatternAdmissions.java",
+        "<root>\\verification\\experiments\\x4\\X4Experiment.java"
+      ],
+      "exitCode": 0,
+      "stdout": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/compile-preview.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/compile-preview.stderr",
+        "bytes": 156,
+        "sha256": "c4069c78932a022e2cd7b814d3d3a3c8029a76009cbac0609f843ed5ad349ea3"
+      }
+    },
+    {
+      "label": "run-without-preview",
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-Xmx256m",
+        "--illegal-final-field-mutation=deny",
+        "-cp",
+        "<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\reference;<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\candidate",
+        "dev.orthlib.experiments.x4.X4Experiment"
+      ],
+      "exitCode": 1,
+      "stdout": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/run-without-preview.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/run-without-preview.stderr",
+        "bytes": 978,
+        "sha256": "bb431c9c1f4c2adf79ef5147879264768383d6b6340c3cdb20475307fba487c0"
+      }
+    },
+    {
+      "label": "run-mixed",
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-Xmx256m",
+        "--illegal-final-field-mutation=deny",
+        "--enable-preview",
+        "-cp",
+        "<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\reference;<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\candidate",
+        "dev.orthlib.experiments.x4.X4Experiment"
+      ],
+      "exitCode": 0,
+      "stdout": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/run-mixed.stdout",
+        "bytes": 5011,
+        "sha256": "9a6b50f2230e772cf3b510a3088a8a3d3b601c3327c271dcfdc8added589333e"
+      },
+      "stderr": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/run-mixed.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "run-interpreted",
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-Xmx256m",
+        "--illegal-final-field-mutation=deny",
+        "--enable-preview",
+        "-Xint",
+        "-cp",
+        "<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\reference;<root>\\build\\verification\\experiments\\x4\\20261106-x4-01\\candidate",
+        "dev.orthlib.experiments.x4.X4Experiment"
+      ],
+      "exitCode": 0,
+      "stdout": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/run-interpreted.stdout",
+        "bytes": 5011,
+        "sha256": "9a6b50f2230e772cf3b510a3088a8a3d3b601c3327c271dcfdc8added589333e"
+      },
+      "stderr": {
+        "path": "verification/experiments/x4/evidence/20261106-x4-01/run-interpreted.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "errors": [],
+  "productionAdoption": false,
+  "decision": "Retain ordinary G1 admission; no clarity/correctness benefit at its existing callsites",
+  "evidenceLevel": "standalone exact-target experiment",
+  "productionQualification": false,
+  "performanceClaim": false,
+  "nativeQualification": false,
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "jdk": {
+    "home": "<jdk>",
+    "properties": {
+      "java.runtime.version": "26.0.2.1+1",
+      "java.vendor": "Eclipse Adoptium",
+      "java.version": "26.0.2.1"
+    },
+    "compiler": "javac 26.0.2.1",
+    "javaExecutableSha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+    "javacExecutableSha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7"
+  },
+  "source": {
+    "files": {
+      "core/src/main/java/dev/orthlib/api/geometry/BoxFace.java": "093268f336e84f55eb3d0f201b18625905cba2143bb13b8660288d7e3063da81",
+      "core/src/main/java/dev/orthlib/api/geometry/Point3.java": "196e94da26625f3df954f8ecc7c6bd2a744a79b4623af468924855df1ffe9de3",
+      "core/src/main/java/dev/orthlib/api/geometry/Segment3.java": "ab71344160c2d4fa614758101cec51dab1c4a0b3bd6a3c74ce1bdc59d28537e3",
+      "core/src/main/java/dev/orthlib/api/geometry/ShapeHit.java": "c0908c826189b44cadcbf9b31a480c9f49c6837eb6b7174c462103e4e33d88b8",
+      "core/src/main/java/dev/orthlib/api/geometry/ShapeSet.java": "521cd949384e07c757ac35f9d2a453e13949485a28d6b2517fb2baab0c2c3322",
+      "docs/acceptance/g1-picking.md": "fb6a70593f3660e4d0ee51ee96a99344e7caa819d00fea6b0e3f3cca551b95fd",
+      "docs/master-plan-2.md": "3a5f89662b0d59dc3fcf726c8df9d856b70e678cb9c1a3e5b5e4e6a6a81e36a6",
+      "verification/experiments/x4/acceptance.json": "74d889b940e67afcbe8e0edba0e79593c2208215e813f9b141d83992cfd15ec5",
+      "verification/experiments/x4/G1Reference.java": "0b559da8e6969a7df069a5b380fe90a1bd73a92473ae86f599a1f077bd7b9bfc",
+      "verification/experiments/x4/OrdinaryAdmissions.java": "35b08161a21d6716acedc684e5319d2f56082e13f425b789ed261562f22a35c8",
+      "verification/experiments/x4/PatternAdmissions.java": "63c2307d1d2e5d4cb1456f216953478ce95b01880fb281bfa005a721c234adb5",
+      "verification/experiments/x4/run.py": "18d2792d75f414e50f78bfc51d56db652d33b46727cc84597b689e52d53149fe",
+      "verification/experiments/x4/X4Experiment.java": "e84bce80d961dd7086ef6c79fa29e0176fcfb1bfc6d87c1b9ac4296ce1b05a06",
+      "verification/platform.json": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+      "verification/platform_target.py": "0d1bb1fe5681d9d5db744b2a19210bcb36360aa18166eb46d6945150e7a48f37"
+    },
+    "sha256": "a5d426a4db098d2418d22ba0d9fe8718f8a94b2968df6efe7632212a43b537fe"
+  },
+  "referenceClasses": [
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/reference/dev/orthlib/api/geometry/BoxFace.class",
+      "bytes": 1827,
+      "sha256": "c2c5a9a8008e7d76d33e1a7e1dc3daad24c7174a9024a5441a04924c189d09a2",
+      "major": 70,
+      "minor": 0
+    },
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/reference/dev/orthlib/api/geometry/G1Reference.class",
+      "bytes": 1560,
+      "sha256": "078201e2139c152f3a1aca75594a8cdd4983a46651af173c07a6a33daabb74b8",
+      "major": 70,
+      "minor": 0
+    },
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/reference/dev/orthlib/api/geometry/Point3.class",
+      "bytes": 1793,
+      "sha256": "7682f0af4047f7be01c6d1342b00756027371294368acb09f0ca81398ac44298",
+      "major": 70,
+      "minor": 0
+    },
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/reference/dev/orthlib/api/geometry/Segment3.class",
+      "bytes": 2996,
+      "sha256": "200559e5825d4ebd8b9da4771d71c786445ef661d4254c424a11554b2e32ea47",
+      "major": 70,
+      "minor": 0
+    },
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/reference/dev/orthlib/api/geometry/ShapeHit.class",
+      "bytes": 2970,
+      "sha256": "ec59a66602fcdceba61108b770d55baa8869785f7b162986033eb3d8fb069d46",
+      "major": 70,
+      "minor": 0
+    },
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/reference/dev/orthlib/experiments/x4/OrdinaryAdmissions.class",
+      "bytes": 1574,
+      "sha256": "c37835938ce9071cc35de3726e81653630a1e99813e8021aebf34dca11698d3b",
+      "major": 70,
+      "minor": 0
+    }
+  ],
+  "candidateClasses": [
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/candidate/dev/orthlib/experiments/x4/PatternAdmissions.class",
+      "bytes": 3339,
+      "sha256": "c1d8c7ed9f7e6baa43af9246f6c52dc0d3bc0ab739f907e1607c42dc54019e7a",
+      "major": 70,
+      "minor": 65535
+    },
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/candidate/dev/orthlib/experiments/x4/X4Experiment$Group.class",
+      "bytes": 724,
+      "sha256": "11b46820934c3d826e5e48564af2cbd6bcb5b4491f2d0eb77bc5b303f72a020b",
+      "major": 70,
+      "minor": 0
+    },
+    {
+      "path": "build/verification/experiments/x4/20261106-x4-01/candidate/dev/orthlib/experiments/x4/X4Experiment.class",
+      "bytes": 16470,
+      "sha256": "ff0219d32ddc27c4d10197b579d90dbd424e102da49e8b26e6d600645e89c970",
+      "major": 70,
+      "minor": 0
+    }
+  ],
+  "results": {
+    "path": "verification/experiments/x4/evidence/20261106-x4-01/results.json",
+    "bytes": 4703,
+    "sha256": "03362f29ce27675f33a13a74b151aaf74fe5c8dea18e6ecef274b41811250d84"
+  },
+  "checksPerMode": 99256,
+  "modes": [
+    "default mixed",
+    "-Xint"
+  ],
+  "sourceUnchanged": true
+}
