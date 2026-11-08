@@ -1,0 +1,629 @@
+{
+  "schema": 1,
+  "runId": "coverage-support-04",
+  "profile": "coverage-support",
+  "group": "support",
+  "scenario": "client",
+  "status": "passed",
+  "collectedAtUtc": "2026-11-07T00:29:38.747192+00:00",
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "01ebb8ab1e8d851380877a9fe7e5593a30d5d8463b4d8085eade9f3740df909c",
+  "scope": "Independent blur/bloom stage outputs, native sprite/particle lifetime and supplied-shape picking on actual client/integrated-server owners. No donor-effect algorithm parity, landing world trace, dedicated server or owner adapter migration; full R3 closure remains separate.",
+  "exercisedMatrixGroups": [
+    "R3-14",
+    "R3-15",
+    "R3-16"
+  ],
+  "semantic": {
+    "cases": [
+      "effects/initial/blur_h",
+      "effects/initial/blur_v",
+      "effects/initial/bloom_threshold",
+      "effects/initial/bloom_h",
+      "effects/initial/bloom_v",
+      "effects/initial/bloom_combine",
+      "effects/resized/blur_h",
+      "effects/resized/blur_v",
+      "effects/resized/bloom_threshold",
+      "effects/resized/bloom_h",
+      "effects/resized/bloom_v",
+      "effects/resized/bloom_combine",
+      "effects/resized/reload_blur_h",
+      "effects/resized/reload_blur_v",
+      "particles/full_hit/down",
+      "particles/full_hit/up",
+      "particles/full_hit/north",
+      "particles/full_hit/south",
+      "particles/full_hit/west",
+      "particles/full_hit/east",
+      "particles/thin_hit/down",
+      "particles/thin_hit/up",
+      "particles/thin_hit/north",
+      "particles/thin_hit/south",
+      "particles/thin_hit/west",
+      "particles/thin_hit/east",
+      "particles/full_destroy/0_0_0",
+      "particles/full_destroy/0_0_1",
+      "particles/full_destroy/0_0_2",
+      "particles/full_destroy/0_0_3",
+      "particles/full_destroy/0_1_0",
+      "particles/full_destroy/0_1_1",
+      "particles/full_destroy/0_1_2",
+      "particles/full_destroy/0_1_3",
+      "particles/full_destroy/0_2_0",
+      "particles/full_destroy/0_2_1",
+      "particles/full_destroy/0_2_2",
+      "particles/full_destroy/0_2_3",
+      "particles/full_destroy/0_3_0",
+      "particles/full_destroy/0_3_1",
+      "particles/full_destroy/0_3_2",
+      "particles/full_destroy/0_3_3",
+      "particles/full_destroy/1_0_0",
+      "particles/full_destroy/1_0_1",
+      "particles/full_destroy/1_0_2",
+      "particles/full_destroy/1_0_3",
+      "particles/full_destroy/1_1_0",
+      "particles/full_destroy/1_1_1",
+      "particles/full_destroy/1_1_2",
+      "particles/full_destroy/1_1_3",
+      "particles/full_destroy/1_2_0",
+      "particles/full_destroy/1_2_1",
+      "particles/full_destroy/1_2_2",
+      "particles/full_destroy/1_2_3",
+      "particles/full_destroy/1_3_0",
+      "particles/full_destroy/1_3_1",
+      "particles/full_destroy/1_3_2",
+      "particles/full_destroy/1_3_3",
+      "particles/full_destroy/2_0_0",
+      "particles/full_destroy/2_0_1",
+      "particles/full_destroy/2_0_2",
+      "particles/full_destroy/2_0_3",
+      "particles/full_destroy/2_1_0",
+      "particles/full_destroy/2_1_1",
+      "particles/full_destroy/2_1_2",
+      "particles/full_destroy/2_1_3",
+      "particles/full_destroy/2_2_0",
+      "particles/full_destroy/2_2_1",
+      "particles/full_destroy/2_2_2",
+      "particles/full_destroy/2_2_3",
+      "particles/full_destroy/2_3_0",
+      "particles/full_destroy/2_3_1",
+      "particles/full_destroy/2_3_2",
+      "particles/full_destroy/2_3_3",
+      "particles/full_destroy/3_0_0",
+      "particles/full_destroy/3_0_1",
+      "particles/full_destroy/3_0_2",
+      "particles/full_destroy/3_0_3",
+      "particles/full_destroy/3_1_0",
+      "particles/full_destroy/3_1_1",
+      "particles/full_destroy/3_1_2",
+      "particles/full_destroy/3_1_3",
+      "particles/full_destroy/3_2_0",
+      "particles/full_destroy/3_2_1",
+      "particles/full_destroy/3_2_2",
+      "particles/full_destroy/3_2_3",
+      "particles/full_destroy/3_3_0",
+      "particles/full_destroy/3_3_1",
+      "particles/full_destroy/3_3_2",
+      "particles/full_destroy/3_3_3",
+      "particles/thin_destroy/0_0",
+      "particles/thin_destroy/0_1",
+      "particles/thin_destroy/0_2",
+      "particles/thin_destroy/0_3",
+      "particles/thin_destroy/1_0",
+      "particles/thin_destroy/1_1",
+      "particles/thin_destroy/1_2",
+      "particles/thin_destroy/1_3",
+      "particles/thin_destroy/2_0",
+      "particles/thin_destroy/2_1",
+      "particles/thin_destroy/2_2",
+      "particles/thin_destroy/2_3",
+      "particles/thin_destroy/3_0",
+      "particles/thin_destroy/3_1",
+      "particles/thin_destroy/3_2",
+      "particles/thin_destroy/3_3",
+      "particles/reload_hit/down",
+      "particles/reload_hit/up",
+      "particles/reload_hit/north",
+      "particles/reload_hit/south",
+      "particles/reload_hit/west",
+      "particles/reload_hit/east",
+      "sprites/before",
+      "sprites/animated",
+      "sprites/reloaded"
+    ],
+    "effects": {
+      "cases": [
+        "effects/initial/blur_h",
+        "effects/initial/blur_v",
+        "effects/initial/bloom_threshold",
+        "effects/initial/bloom_h",
+        "effects/initial/bloom_v",
+        "effects/initial/bloom_combine",
+        "effects/resized/blur_h",
+        "effects/resized/blur_v",
+        "effects/resized/bloom_threshold",
+        "effects/resized/bloom_h",
+        "effects/resized/bloom_v",
+        "effects/resized/bloom_combine",
+        "effects/resized/reload_blur_h",
+        "effects/resized/reload_blur_v"
+      ],
+      "stageCount": 14,
+      "channelSamples": 67584,
+      "maximumChannelError": 1,
+      "graphs": "independent consumer blur/bloom graphs; no donor algorithm parity",
+      "liveOwnedNativeObjects": 0,
+      "retirement": {
+        "pendingBeforeDrain": 4,
+        "attempted": 4,
+        "deleted": 4,
+        "pendingAfterDrain": 0,
+        "liveNativeObjects": 0,
+        "liveTextures": 0,
+        "liveFramebuffers": 0,
+        "deletionFailures": 0
+      }
+    },
+    "particles": {
+      "cases": [
+        "particles/full_hit/down",
+        "particles/full_hit/up",
+        "particles/full_hit/north",
+        "particles/full_hit/south",
+        "particles/full_hit/west",
+        "particles/full_hit/east",
+        "particles/thin_hit/down",
+        "particles/thin_hit/up",
+        "particles/thin_hit/north",
+        "particles/thin_hit/south",
+        "particles/thin_hit/west",
+        "particles/thin_hit/east",
+        "particles/full_destroy/0_0_0",
+        "particles/full_destroy/0_0_1",
+        "particles/full_destroy/0_0_2",
+        "particles/full_destroy/0_0_3",
+        "particles/full_destroy/0_1_0",
+        "particles/full_destroy/0_1_1",
+        "particles/full_destroy/0_1_2",
+        "particles/full_destroy/0_1_3",
+        "particles/full_destroy/0_2_0",
+        "particles/full_destroy/0_2_1",
+        "particles/full_destroy/0_2_2",
+        "particles/full_destroy/0_2_3",
+        "particles/full_destroy/0_3_0",
+        "particles/full_destroy/0_3_1",
+        "particles/full_destroy/0_3_2",
+        "particles/full_destroy/0_3_3",
+        "particles/full_destroy/1_0_0",
+        "particles/full_destroy/1_0_1",
+        "particles/full_destroy/1_0_2",
+        "particles/full_destroy/1_0_3",
+        "particles/full_destroy/1_1_0",
+        "particles/full_destroy/1_1_1",
+        "particles/full_destroy/1_1_2",
+        "particles/full_destroy/1_1_3",
+        "particles/full_destroy/1_2_0",
+        "particles/full_destroy/1_2_1",
+        "particles/full_destroy/1_2_2",
+        "particles/full_destroy/1_2_3",
+        "particles/full_destroy/1_3_0",
+        "particles/full_destroy/1_3_1",
+        "particles/full_destroy/1_3_2",
+        "particles/full_destroy/1_3_3",
+        "particles/full_destroy/2_0_0",
+        "particles/full_destroy/2_0_1",
+        "particles/full_destroy/2_0_2",
+        "particles/full_destroy/2_0_3",
+        "particles/full_destroy/2_1_0",
+        "particles/full_destroy/2_1_1",
+        "particles/full_destroy/2_1_2",
+        "particles/full_destroy/2_1_3",
+        "particles/full_destroy/2_2_0",
+        "particles/full_destroy/2_2_1",
+        "particles/full_destroy/2_2_2",
+        "particles/full_destroy/2_2_3",
+        "particles/full_destroy/2_3_0",
+        "particles/full_destroy/2_3_1",
+        "particles/full_destroy/2_3_2",
+        "particles/full_destroy/2_3_3",
+        "particles/full_destroy/3_0_0",
+        "particles/full_destroy/3_0_1",
+        "particles/full_destroy/3_0_2",
+        "particles/full_destroy/3_0_3",
+        "particles/full_destroy/3_1_0",
+        "particles/full_destroy/3_1_1",
+        "particles/full_destroy/3_1_2",
+        "particles/full_destroy/3_1_3",
+        "particles/full_destroy/3_2_0",
+        "particles/full_destroy/3_2_1",
+        "particles/full_destroy/3_2_2",
+        "particles/full_destroy/3_2_3",
+        "particles/full_destroy/3_3_0",
+        "particles/full_destroy/3_3_1",
+        "particles/full_destroy/3_3_2",
+        "particles/full_destroy/3_3_3",
+        "particles/thin_destroy/0_0",
+        "particles/thin_destroy/0_1",
+        "particles/thin_destroy/0_2",
+        "particles/thin_destroy/0_3",
+        "particles/thin_destroy/1_0",
+        "particles/thin_destroy/1_1",
+        "particles/thin_destroy/1_2",
+        "particles/thin_destroy/1_3",
+        "particles/thin_destroy/2_0",
+        "particles/thin_destroy/2_1",
+        "particles/thin_destroy/2_2",
+        "particles/thin_destroy/2_3",
+        "particles/thin_destroy/3_0",
+        "particles/thin_destroy/3_1",
+        "particles/thin_destroy/3_2",
+        "particles/thin_destroy/3_3",
+        "particles/reload_hit/down",
+        "particles/reload_hit/up",
+        "particles/reload_hit/north",
+        "particles/reload_hit/south",
+        "particles/reload_hit/west",
+        "particles/reload_hit/east",
+        "sprites/before",
+        "sprites/animated",
+        "sprites/reloaded"
+      ],
+      "particles": 98,
+      "nativeRenderCalls": 1874,
+      "staleRenderCalls": 0,
+      "expiredInitialRenderCount": 1748,
+      "animatedSpriteStages": 3,
+      "magentaPixels": {
+        "baselineMagentaPixels": 0,
+        "initialMagentaPixels": 944,
+        "reloadMagentaPixels": 77,
+        "finalMagentaPixels": 0
+      },
+      "phaseEvidence": {
+        "phaseSnapshots": 6,
+        "cameraSnapshots": 7,
+        "reloadFrameWitnesses": 3,
+        "blockingReloadNanos": 2089892900,
+        "reloadAdmissionTick": 67,
+        "reloadAdmissionFrame": 43,
+        "stableFramesAtAdmission": 2,
+        "initialCaptureTickDelta": 5,
+        "reloadCaptureTickDelta": 3
+      },
+      "scope": "Native manager, supplied sprites and bounded shapes; no landing ray or replacement particle engine"
+    },
+    "picking": {
+      "numericCasesPerSide": 957,
+      "totalNumericEvaluations": 1914,
+      "groups": {
+        "primary-grid": 162,
+        "unknown-fallback": 162,
+        "plain-fallback": 162,
+        "primary-direct": 162,
+        "quarter-boundary": 216,
+        "cover-payload": 18,
+        "pipe-payload": 18,
+        "inside-first-exit": 18,
+        "boundary-start": 18,
+        "contained-miss": 3,
+        "outside-miss": 3,
+        "ordered-tie": 6,
+        "corner-tie": 9
+      },
+      "clientThreadId": 3,
+      "serverThreadId": 50,
+      "actualRowsDigest": "1e0987f4f2636b507259c6a0486cbfb36342329ffa1cee7c196484cf060f9926",
+      "dedicatedServerQualified": false,
+      "consumerAdapterQualified": false,
+      "scope": "Supplied immutable geometry adapted on actual client/integrated-server owners; no world trace"
+    },
+    "clientThreadId": 3,
+    "libraryMatrixComplete": false,
+    "ownerMigrationQualified": false,
+    "fullPackQualified": false,
+    "scope": "Independently specified effects, native sprite/particle ownership and supplied-shape side parity"
+  },
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\launch.json",
+    "bytes": 795108,
+    "sha256": "c0a681cd6c3b4db51b247e516e053d483e72500f753e776e9cb151807ebac27f"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\receipt.json",
+    "bytes": 198960,
+    "sha256": "abf2056b500749235e9f2a76485a10c9395783765a60b8043057d52ce9e15714"
+  },
+  "buildReceipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\build-receipt.json",
+    "bytes": 137962,
+    "sha256": "0237350c78276e5dd7514c4f3bdfa003dfc96f840e0a610220a781f3ea9f81d1"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\process.log",
+    "bytes": 16366,
+    "sha256": "bb2b276846bc1903cafa2f56aeafcb6b551de658b2ee28ecdd3ef099ec53f337",
+    "fatalFailureMarkers": 0
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\source-snapshot.zip",
+    "bytes": 1253432,
+    "sha256": "37d8b810539bd4d4c9e3d6ad410c77b20311d67f6519cc0ebba927fe984deb59"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 576840,
+      "sha256": "4ddc213d5adae52fe3086193e56df2ae8ddafdedfb43d5db12042058c82fae0e",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 576840,
+      "sha256": "4ddc213d5adae52fe3086193e56df2ae8ddafdedfb43d5db12042058c82fae0e"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "runtimeInputCount": 1438,
+  "observedRuntimeSources": {
+    "cleanroom": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    "lwjgl": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    "minecraftClient": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    },
+    "minecraftServer": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    }
+  },
+  "classLoads": {
+    "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\client\\class-load.log",
+    "bytes": 2879644,
+    "sha256": "114e758c61d9dc50ebfda6d906c51ec4685ed90d342145505a5937a75f89097d",
+    "loadedClassCount": 13884,
+    "requiredClasses": [
+      "dev.orthlib.OrthLib",
+      "dev.orthlib.verification.coverage.CoverageContext",
+      "dev.orthlib.verification.coverage.CoverageProbeMod",
+      "dev.orthlib.verification.coverage.support.CoverPickingChecks",
+      "dev.orthlib.verification.coverage.support.EffectCompositionChecks",
+      "dev.orthlib.verification.coverage.support.PixelStoreState",
+      "dev.orthlib.verification.coverage.support.SupportScenario"
+    ],
+    "optionalOwnerIntegrationsAbsent": true
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\client\\native-libraries.log",
+      "bytes": 148769,
+      "sha256": "7c45edee5166e528fcca5d087723d17612210eff7573925a93d1dbfec8296b58"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\awt.dll",
+        "bytes": 1428096,
+        "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+      },
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\tmp\\jna-110625440\\jna3821416085111472431.dll",
+        "bytes": 273408,
+        "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+        "bytes": 531456,
+        "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+        "bytes": 364032,
+        "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+      }
+    ],
+    "unresolvedNames": [
+      "Advapi32",
+      "Kernel32",
+      "Ole32.dll",
+      "OleAut32.dll",
+      "PowrProf"
+    ],
+    "lwjglNativeCount": 2,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "assertions": 41,
+  "nativeCases": 115,
+  "screenshots": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\support-blur_initial.png",
+      "bytes": 1391,
+      "sha256": "77eab888b34f31a4acc43625c119b8b96ad5dbcf42eae6a8500fb37440365624",
+      "relative": "screenshots/support-blur_initial.png",
+      "width": 32,
+      "height": 24
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\support-bloom_initial.png",
+      "bytes": 1885,
+      "sha256": "59ee48768f4eabca8f32a0f3887c9a2014f210f71dbab709bec56aae1fb187d1",
+      "relative": "screenshots/support-bloom_initial.png",
+      "width": 32,
+      "height": 24
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\support-blur_resized.png",
+      "bytes": 2650,
+      "sha256": "6ab0eceb1eb3f47dcb4362f501c1a36dc16ce55c4631aae0a1e8306799154eee",
+      "relative": "screenshots/support-blur_resized.png",
+      "width": 48,
+      "height": 32
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\support-bloom_resized.png",
+      "bytes": 3405,
+      "sha256": "ef03294977e85a386e54a94c27271ddeb1d1ac14024973b29189ad7dc581e8d3",
+      "relative": "screenshots/support-bloom_resized.png",
+      "width": 48,
+      "height": 32
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\support-particles_baseline.png",
+      "bytes": 94044,
+      "sha256": "5ee23ce39d5722123828a00c507079668f5f79fb6391bce424565a2a764b526f",
+      "relative": "screenshots/support-particles_baseline.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\support-particles.png",
+      "bytes": 280348,
+      "sha256": "1cf609ca32fdc92dd1e317b3bac8764976b199e05613199873fed63168e8a624",
+      "relative": "screenshots/support-particles.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\support-particles_reloaded.png",
+      "bytes": 276095,
+      "sha256": "f94522310d9e88db48706340bbd94bbe1aa0c9e2facc60351b895b3a3b363d6a",
+      "relative": "screenshots/support-particles_reloaded.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\support-particles_retired.png",
+      "bytes": 254450,
+      "sha256": "62bbd91de672ae3306158ef2f4540db6d0ea4a7047312743f5edf2e2d3abb9b2",
+      "relative": "screenshots/support-particles_retired.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\screenshots\\main-menu.png",
+      "bytes": 364372,
+      "sha256": "d0402725d85dd02b3a7b8607600335cd7c8fc6d291310989d2ab2e37b29b2e66",
+      "relative": "screenshots/main-menu.png",
+      "width": 960,
+      "height": 540
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\data\\support-effect_stages.json",
+      "bytes": 840668,
+      "sha256": "7c12043760ead83f693cc1da919f922b6470fe4cf528d286db50139ed4260e99",
+      "relative": "data/support-effect_stages.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\data\\support-cover_picking.json",
+      "bytes": 1280432,
+      "sha256": "0ee065ca867ea286a8e2feef8e7ef70604fa49e1a130229d825716e873da6b72",
+      "relative": "data/support-cover_picking.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\data\\support-particles.json",
+      "bytes": 111106,
+      "sha256": "d914f528369afe0ec88bcfe00e410830c5041403445d40adbded3d8671251944",
+      "relative": "data/support-particles.json"
+    }
+  ],
+  "savedWorld": {
+    "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\client\\saves\\orthlib-coverage-coverage-support-04\\level.dat",
+    "bytes": 13205,
+    "sha256": "5a47c7a820afcc79c25c993ed2e9cf458724bb94c52427ad981116440ad71adb"
+  },
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "installableArtifactRuntimeQualified": true,
+  "completeR3MatrixQualified": false,
+  "ownerMigrationQualified": false,
+  "cclRemovalQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

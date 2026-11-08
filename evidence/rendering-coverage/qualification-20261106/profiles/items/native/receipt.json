@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "runId": "coverage-items-01",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "8e053aad407e1fdbb0edad67c70efb7c07558c23b47b5c64a09085c5cbd47ee0",
+  "status": "passed",
+  "finishedAtUtc": "2026-11-06T23:49:52.297019700Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "mapping": "SRG",
+    "bootstrap": "official-cleanroom-foundation-client"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client",
+    "pid": 71224,
+    "profile": "coverage-native",
+    "group": "items",
+    "scenario": {
+      "itemCases": 11,
+      "itemTransformRows": 54,
+      "itemPlansClosed": 8,
+      "itemModelGenerations": 2
+    },
+    "deobfuscatedEnvironment": false,
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "codeSources": {
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-coverage-01/run/coverage-native/coverage-items-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-coverage-01/run/coverage-native/coverage-items-01/client/mods/orthlib-0.5.0-dev-coverage-probe.jar!/dev/orthlib/verification/coverage/CoverageProbeMod.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class"
+    },
+    "modSources": {
+      "orthlib": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "probe": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "clientThreadId": 3,
+    "worldDirectory": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client\\saves\\orthlib-coverage-coverage-items-01",
+    "worldLoaded": true,
+    "worldRetired": true,
+    "returnedToMainMenu": true,
+    "framebuffer": {
+      "width": 960,
+      "height": 540
+    },
+    "lastPhase": "RETURNED",
+    "renderedFrames": 803,
+    "clientTicks": 335
+  },
+  "checks": {
+    "coverage_root_loaded": {
+      "detail": "Root mod loaded in isolated native client",
+      "passed": true
+    },
+    "coverage_exact_java": {
+      "detail": "Exact pinned JDK runtime",
+      "passed": true
+    },
+    "coverage_exact_cleanroom": {
+      "detail": "Exact selected loader",
+      "passed": true
+    },
+    "coverage_mapping_srg": {
+      "detail": "Installed SRG scenario",
+      "passed": true
+    },
+    "coverage_optional_absent": {
+      "detail": "Optional MUI adapter absent",
+      "passed": true
+    },
+    "coverage_context": {
+      "detail": "Borrowed current native context on owner thread",
+      "passed": true
+    },
+    "coverage_lwjgl": {
+      "detail": "Pinned supplied LWJGL label",
+      "passed": true
+    },
+    "coverage_integrated_world": {
+      "detail": "Actual fresh integrated server",
+      "passed": true
+    },
+    "coverage_real_client_world": {
+      "detail": "Actual connected client world",
+      "passed": true
+    },
+    "coverage_scene_completed": {
+      "detail": "Selected scene completed its registered state machine",
+      "passed": true
+    },
+    "coverage_items_baked_attributes": {
+      "detail": "Three six-face native ITEM models plus per-item built-in dispatch model; raw attributes retained",
+      "passed": true
+    },
+    "coverage_items_transform_matrix": {
+      "detail": "All nine native perspective transforms, both handedness values, three models",
+      "passed": true
+    },
+    "coverage_items_tint_provider": {
+      "detail": "Actual native RenderItem tint provider, two sequential logical ARGB colors, 24 ITEM vertices each",
+      "passed": true
+    },
+    "coverage_items_tint_immutable": {
+      "detail": "Borrowed source vertex arrays equal before and after native tint emission",
+      "passed": true
+    },
+    "coverage_items_builtin_dispatch": {
+      "detail": "Actual per-item TileEntityItemStackRenderer selected by native built-in model route",
+      "passed": true
+    },
+    "coverage_items_builtin_fast": {
+      "detail": "Optional consumer-owned fast mesh adds visible output",
+      "passed": true
+    },
+    "coverage_items_builtin_invalid": {
+      "detail": "Invalid represented stack admitted to native renderer, rejected before item context or mesh work",
+      "passed": true
+    },
+    "coverage_items_builtin_exception": {
+      "detail": "Injected post-draw failure clears consumer item context through finally",
+      "passed": true
+    },
+    "coverage_items_borrowed_cleanup": {
+      "detail": "Declared GL state, client arrays, lighting, atlas filters and native GUI zLevel restored",
+      "passed": true
+    },
+    "coverage_items_next_unrelated": {
+      "detail": "Each of eleven actual contexts and six supplementary cases followed by identical native vanilla stone pixels",
+      "passed": true
+    },
+    "coverage_items_actual_gui": {
+      "detail": "Actual native GuiScreen drew all fixture models before and after resource reload",
+      "passed": true
+    },
+    "coverage_items_actual_first_person": {
+      "detail": "Actual player first-person ItemRenderer; both held hands witnessed for each model",
+      "passed": true
+    },
+    "coverage_items_actual_third_person": {
+      "detail": "Actual player third-person LayerHeldItem; both held hands witnessed for each model",
+      "passed": true
+    },
+    "coverage_items_actual_dropped": {
+      "detail": "Actual server-spawned EntityItem consumed by native RenderEntityItem",
+      "passed": true
+    },
+    "coverage_items_actual_inventory": {
+      "detail": "Exact eleven distinct native case IDs; direct transform calls cannot satisfy host witnesses",
+      "passed": true
+    },
+    "coverage_items_resource_reload": {
+      "detail": "Actual Minecraft resource refresh rebaked the registered item models",
+      "passed": true
+    },
+    "coverage_items_plan_retirement": {
+      "detail": "All four plans per generation retired after native world teardown",
+      "passed": true
+    },
+    "coverage_items_borrowed_atlas": {
+      "detail": "Host atlas still exists after owned model retirement",
+      "passed": true
+    },
+    "coverage_items_context_empty": {
+      "detail": "No represented item survives normal, invalid or exceptional dispatch",
+      "passed": true
+    },
+    "coverage_items_gl_error": {
+      "detail": "No pending GL error after declared item state restoration and teardown",
+      "passed": true
+    },
+    "coverage_world_retired": {
+      "detail": "Native world teardown completed before final capture",
+      "passed": true
+    },
+    "coverage_main_menu_return": {
+      "detail": "Disconnected main menu after native server/world shutdown",
+      "passed": true
+    },
+    "coverage_native_capture": {
+      "detail": "Selected native scene output and returned main-menu pixels retained",
+      "passed": true
+    },
+    "coverage_no_gl_error": {
+      "detail": "No GL error after native scene output and cleanup",
+      "passed": true
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "screenshots/items-next_baseline.png",
+    "screenshots/items-tint_a.png",
+    "screenshots/items-next_tint_a.png",
+    "screenshots/items-tint_b.png",
+    "screenshots/items-next_tint_b.png",
+    "screenshots/items-fbo_builtin.png",
+    "screenshots/items-next_builtin.png",
+    "screenshots/items-fbo_fast.png",
+    "screenshots/items-next_fast.png",
+    "screenshots/items-fbo_invalid.png",
+    "screenshots/items-next_invalid.png",
+    "screenshots/items-fbo_exception.png",
+    "screenshots/items-next_exception.png",
+    "screenshots/items-gui.png",
+    "screenshots/items-next_gui.png",
+    "screenshots/items-machine_first_person.png",
+    "screenshots/items-next_machine_first_person.png",
+    "screenshots/items-machine_third_person.png",
+    "screenshots/items-next_machine_third_person.png",
+    "screenshots/items-machine_dropped.png",
+    "screenshots/items-next_machine_dropped.png",
+    "screenshots/items-pipe_first_person.png",
+    "screenshots/items-next_pipe_first_person.png",
+    "screenshots/items-pipe_third_person.png",
+    "screenshots/items-next_pipe_third_person.png",
+    "screenshots/items-pipe_dropped.png",
+    "screenshots/items-next_pipe_dropped.png",
+    "screenshots/items-facade_first_person.png",
+    "screenshots/items-next_facade_first_person.png",
+    "screenshots/items-facade_third_person.png",
+    "screenshots/items-next_facade_third_person.png",
+    "screenshots/items-facade_dropped.png",
+    "screenshots/items-next_facade_dropped.png",
+    "screenshots/items-gui_reload.png",
+    "screenshots/items-next_gui_reload.png",
+    "screenshots/main-menu.png"
+  ],
+  "artifacts": [
+    "data/items-contexts.json"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

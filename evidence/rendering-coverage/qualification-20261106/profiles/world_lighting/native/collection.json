@@ -1,0 +1,593 @@
+{
+  "schema": 1,
+  "runId": "coverage-world-lighting-02",
+  "profile": "coverage-world_lighting",
+  "group": "world_lighting",
+  "scenario": "client",
+  "status": "passed",
+  "collectedAtUtc": "2026-11-07T01:48:27.051426+00:00",
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "9a4c3c005e52d71c2c9e3b0c1a19c678f85f19f16518742f8334b64471f2384a",
+  "scope": "Actual WorldClient blocks/light storage; direct public native renderer calls on client owner, not chunk-worker publication. Query trace covers forwarding seam, not internal World reads. White base texture isolates native corner color and lightmap output.",
+  "exercisedMatrixGroups": [
+    "R3-03",
+    "R3-10"
+  ],
+  "semantic": {
+    "cases": [
+      "g0_s0_dark_flat_e0",
+      "g0_s0_dark_flat_e1",
+      "g0_s0_dark_smooth_e0",
+      "g0_s0_dark_smooth_e1",
+      "g0_s0_dark_auto_e0",
+      "g0_s0_dark_auto_e1",
+      "g0_s0_lit_flat_e0",
+      "g0_s0_lit_flat_e1",
+      "g0_s0_lit_smooth_e0",
+      "g0_s0_lit_smooth_e1",
+      "g0_s0_lit_auto_e0",
+      "g0_s0_lit_auto_e1",
+      "g0_s1_dark_flat_e0",
+      "g0_s1_dark_flat_e1",
+      "g0_s1_dark_smooth_e0",
+      "g0_s1_dark_smooth_e1",
+      "g0_s1_dark_auto_e0",
+      "g0_s1_dark_auto_e1",
+      "g0_s1_lit_flat_e0",
+      "g0_s1_lit_flat_e1",
+      "g0_s1_lit_smooth_e0",
+      "g0_s1_lit_smooth_e1",
+      "g0_s1_lit_auto_e0",
+      "g0_s1_lit_auto_e1",
+      "g0_s2_dark_flat_e0",
+      "g0_s2_dark_flat_e1",
+      "g0_s2_dark_smooth_e0",
+      "g0_s2_dark_smooth_e1",
+      "g0_s2_dark_auto_e0",
+      "g0_s2_dark_auto_e1",
+      "g0_s2_lit_flat_e0",
+      "g0_s2_lit_flat_e1",
+      "g0_s2_lit_smooth_e0",
+      "g0_s2_lit_smooth_e1",
+      "g0_s2_lit_auto_e0",
+      "g0_s2_lit_auto_e1",
+      "g0_s3_dark_flat_e0",
+      "g0_s3_dark_flat_e1",
+      "g0_s3_dark_smooth_e0",
+      "g0_s3_dark_smooth_e1",
+      "g0_s3_dark_auto_e0",
+      "g0_s3_dark_auto_e1",
+      "g0_s3_lit_flat_e0",
+      "g0_s3_lit_flat_e1",
+      "g0_s3_lit_smooth_e0",
+      "g0_s3_lit_smooth_e1",
+      "g0_s3_lit_auto_e0",
+      "g0_s3_lit_auto_e1",
+      "g1_s0_dark_flat_e0",
+      "g1_s0_dark_flat_e1",
+      "g1_s0_dark_smooth_e0",
+      "g1_s0_dark_smooth_e1",
+      "g1_s0_dark_auto_e0",
+      "g1_s0_dark_auto_e1",
+      "g1_s0_lit_flat_e0",
+      "g1_s0_lit_flat_e1",
+      "g1_s0_lit_smooth_e0",
+      "g1_s0_lit_smooth_e1",
+      "g1_s0_lit_auto_e0",
+      "g1_s0_lit_auto_e1",
+      "g1_s1_dark_flat_e0",
+      "g1_s1_dark_flat_e1",
+      "g1_s1_dark_smooth_e0",
+      "g1_s1_dark_smooth_e1",
+      "g1_s1_dark_auto_e0",
+      "g1_s1_dark_auto_e1",
+      "g1_s1_lit_flat_e0",
+      "g1_s1_lit_flat_e1",
+      "g1_s1_lit_smooth_e0",
+      "g1_s1_lit_smooth_e1",
+      "g1_s1_lit_auto_e0",
+      "g1_s1_lit_auto_e1",
+      "g1_s2_dark_flat_e0",
+      "g1_s2_dark_flat_e1",
+      "g1_s2_dark_smooth_e0",
+      "g1_s2_dark_smooth_e1",
+      "g1_s2_dark_auto_e0",
+      "g1_s2_dark_auto_e1",
+      "g1_s2_lit_flat_e0",
+      "g1_s2_lit_flat_e1",
+      "g1_s2_lit_smooth_e0",
+      "g1_s2_lit_smooth_e1",
+      "g1_s2_lit_auto_e0",
+      "g1_s2_lit_auto_e1",
+      "g1_s3_dark_flat_e0",
+      "g1_s3_dark_flat_e1",
+      "g1_s3_dark_smooth_e0",
+      "g1_s3_dark_smooth_e1",
+      "g1_s3_dark_auto_e0",
+      "g1_s3_dark_auto_e1",
+      "g1_s3_lit_flat_e0",
+      "g1_s3_lit_flat_e1",
+      "g1_s3_lit_smooth_e0",
+      "g1_s3_lit_smooth_e1",
+      "g1_s3_lit_auto_e0",
+      "g1_s3_lit_auto_e1"
+    ],
+    "clientThreadId": 3,
+    "serverThreadId": 50,
+    "worldIdentity": 2135786636,
+    "nativeDraws": 288,
+    "nativeVertices": 1152,
+    "worldInputCellsPerCase": 125,
+    "rendererKernelCells": 27,
+    "checkedPixels": 2654208,
+    "maximumPixelChannelError": 1,
+    "minimumDarkEmissiveContrast": 307.3955078125,
+    "cornerRgbTolerance": 1,
+    "cornerLightTolerance": 1,
+    "flatCornerTolerance": 0,
+    "resourceReloads": 1,
+    "inheritedNativeLightingQualified": true,
+    "facadeFinalLightingQualified": true,
+    "scope": "Actual WorldClient blocks/light storage; direct public native renderer calls on client owner, not chunk-worker publication. Query trace covers forwarding seam, not internal World reads. White base texture isolates native corner color and lightmap output.",
+    "textureArtworkParityQualified": false,
+    "naturalLightPropagationQualified": false,
+    "chunkWorkerPublicationQualified": false,
+    "donorSpecialLighterParityQualified": false,
+    "anaglyphParityQualified": false,
+    "shaderModParityQualified": false,
+    "completeR3MatrixQualified": false
+  },
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\launch.json",
+    "bytes": 803410,
+    "sha256": "be72160ee10a0a7ea45c027619331ef8afe3db93ac7ea1234d0f66b255c38dbd"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\receipt.json",
+    "bytes": 11831,
+    "sha256": "d9f106babea05e309fbea9bc63e82aa6aa169c2a59319877e260159ff83aebb6"
+  },
+  "buildReceipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\build-receipt.json",
+    "bytes": 154392,
+    "sha256": "a8f0d3a378fcc0aaf177db405534fb6ea9f762c98b33810fe72b92b54ebfd3d8"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\process.log",
+    "bytes": 16857,
+    "sha256": "b9cdecf6f78139f435e5860c8b3dd4f84fbfba2a19c79637e4f6b84f8d609f6d",
+    "fatalFailureMarkers": 0
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\source-snapshot.zip",
+    "bytes": 1471296,
+    "sha256": "ee1a8fd1095b80f3b6dc39741e3d8ba89dbece660db4aa2fed8de19a6885a789"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 846745,
+      "sha256": "d77478123e868e79cc76e70522e94d0567a0aadcb9e0faef2bc4193aec5469e3",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 846745,
+      "sha256": "d77478123e868e79cc76e70522e94d0567a0aadcb9e0faef2bc4193aec5469e3"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "runtimeInputCount": 1438,
+  "observedRuntimeSources": {
+    "cleanroom": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    "lwjgl": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    "minecraftClient": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    },
+    "minecraftServer": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    }
+  },
+  "classLoads": {
+    "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\client\\class-load.log",
+    "bytes": 2858459,
+    "sha256": "fa8bc329bd334739b8b986028b458d54608be786e3913ece674fb2881171cb3f",
+    "loadedClassCount": 13779,
+    "requiredClasses": [
+      "dev.orthlib.OrthLib",
+      "dev.orthlib.verification.coverage.CoverageContext",
+      "dev.orthlib.verification.coverage.CoverageProbeMod",
+      "dev.orthlib.verification.coverage.surfaces.facade.NativeFacadeModel",
+      "dev.orthlib.verification.coverage.surfaces.facade.NativeFacadeProjection",
+      "dev.orthlib.verification.coverage.worldlighting.WorldLightingAccess",
+      "dev.orthlib.verification.coverage.worldlighting.WorldLightingModels",
+      "dev.orthlib.verification.coverage.worldlighting.WorldLightingNative",
+      "dev.orthlib.verification.coverage.worldlighting.WorldLightingPixels",
+      "dev.orthlib.verification.coverage.worldlighting.WorldLightingScenario"
+    ],
+    "optionalOwnerIntegrationsAbsent": true
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\client\\native-libraries.log",
+      "bytes": 166883,
+      "sha256": "4333a6d940973839da7398bc97e6539eaf278aafd2a852c4b7e69c2c31495d05"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\awt.dll",
+        "bytes": 1428096,
+        "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+      },
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\tmp\\jna-110625440\\jna9068945519138400156.dll",
+        "bytes": 273408,
+        "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+        "bytes": 531456,
+        "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+        "bytes": 364032,
+        "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+      }
+    ],
+    "unresolvedNames": [
+      "Advapi32",
+      "Kernel32",
+      "Ole32.dll",
+      "OleAut32.dll",
+      "PowrProf"
+    ],
+    "lwjglNativeCount": 2,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "assertions": 36,
+  "nativeCases": 96,
+  "screenshots": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_00.png",
+      "bytes": 22111,
+      "sha256": "2cfaf8a385efc971167390deb49f36c597db26dad041d3874aeee488ef971602",
+      "relative": "screenshots/world_lighting-part_00.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_01.png",
+      "bytes": 53743,
+      "sha256": "b56f96895c93da3b7bbbcb5ca9b4a76a44ffbe0514bc3917e3c278c237573937",
+      "relative": "screenshots/world_lighting-part_01.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_02.png",
+      "bytes": 21075,
+      "sha256": "95db07339eca02ea38f1b161c704f9470fde27851727d8a6c9da09b299842634",
+      "relative": "screenshots/world_lighting-part_02.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_03.png",
+      "bytes": 63449,
+      "sha256": "ee1217d110c2287f00ce586e0a82e309f25b7162b285e2736ae1cb676dc8b9df",
+      "relative": "screenshots/world_lighting-part_03.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_04.png",
+      "bytes": 44341,
+      "sha256": "886287bc1da89417c5ffa6f41802f07aa769176024e687badc8b07ca9de7d892",
+      "relative": "screenshots/world_lighting-part_04.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_05.png",
+      "bytes": 53739,
+      "sha256": "09f5bd2f221f2fa2f9efb7528e57cb7bdf84f7482808a0d5458ce229d3cf98b7",
+      "relative": "screenshots/world_lighting-part_05.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_06.png",
+      "bytes": 43665,
+      "sha256": "0d0ec6a30f7169546224dbad64e60db0a4f078afddc48abf9cc2b8238110e324",
+      "relative": "screenshots/world_lighting-part_06.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_07.png",
+      "bytes": 58452,
+      "sha256": "56dff904e4a10f2d85a6cbdd6128541bd5e5d8000e66130c4ebed20e0799ac1b",
+      "relative": "screenshots/world_lighting-part_07.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_08.png",
+      "bytes": 22889,
+      "sha256": "a6b14761af2f10881582a20dbf20636d5e47934ef5cba3c420d296698f9cc5fc",
+      "relative": "screenshots/world_lighting-part_08.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_09.png",
+      "bytes": 54287,
+      "sha256": "0740528d5c27ef59c1fdaf062287d80aff1a2d31130b8ecd23dc1173a79a9b1c",
+      "relative": "screenshots/world_lighting-part_09.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_10.png",
+      "bytes": 21069,
+      "sha256": "37503263497488498311287d5f61d4d13b823ca2846b4f66c80cc6413301446c",
+      "relative": "screenshots/world_lighting-part_10.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_11.png",
+      "bytes": 63521,
+      "sha256": "2ba557c981757dcabb1eb87baf1aae83be88e7d3b9e6d0950c4d75bbb5f6c5d7",
+      "relative": "screenshots/world_lighting-part_11.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_12.png",
+      "bytes": 44385,
+      "sha256": "700a043a3c8f615aa13a2fcb3681e49189a8be94ab7da4fa6f5e1f233dc0a1da",
+      "relative": "screenshots/world_lighting-part_12.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_13.png",
+      "bytes": 54203,
+      "sha256": "6cde8a829e3a3dbcb6fdc11f0dc3e39b43276057d3b10ac29ca8a026957e37e5",
+      "relative": "screenshots/world_lighting-part_13.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_14.png",
+      "bytes": 43776,
+      "sha256": "b9c3c5534199d8760c903193d939caaac2927285617e982c02c5a9dcf52c0076",
+      "relative": "screenshots/world_lighting-part_14.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\world_lighting-part_15.png",
+      "bytes": 58408,
+      "sha256": "b881b96535e0cc028eb7e45363eae5b1fd53c5c41dffccc21afc4c021f940901",
+      "relative": "screenshots/world_lighting-part_15.png",
+      "width": 576,
+      "height": 288
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\screenshots\\main-menu.png",
+      "bytes": 364837,
+      "sha256": "37fb0ece58300e30255f5653670153ab4b3790f6566bda4b0a71d4c0bfb07643",
+      "relative": "screenshots/main-menu.png",
+      "width": 960,
+      "height": 540
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_00.json",
+      "bytes": 1159931,
+      "sha256": "ebaed9b4df6f1a4250c6ac780fec2a66b9e0398c0e1576e6708c3559c4c0d348",
+      "relative": "data/world_lighting-part_00.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_01.json",
+      "bytes": 1165686,
+      "sha256": "236a9c75b2e98ea5ee3c7d15b0d01bda0e5f8306a314cf66ba643867fc681a95",
+      "relative": "data/world_lighting-part_01.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_02.json",
+      "bytes": 1157448,
+      "sha256": "d07dfbb6d20d30f555446360eec8cef88f92da5a489d7bd4fc4998d100491359",
+      "relative": "data/world_lighting-part_02.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_03.json",
+      "bytes": 1163200,
+      "sha256": "ce3a68e9bffc759683d952c29e644ab330a04dbaca0fde16e5870c83889964c2",
+      "relative": "data/world_lighting-part_03.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_04.json",
+      "bytes": 1093187,
+      "sha256": "7b2cfd579f9d97d41da365fb56b0372cc3885d8f6feef93fe6f29707bf50c3f5",
+      "relative": "data/world_lighting-part_04.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_05.json",
+      "bytes": 1097864,
+      "sha256": "1f9e3759cc488b0b617838997d8febd8c4ff82cae825211ad0970b983fe7f6f9",
+      "relative": "data/world_lighting-part_05.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_06.json",
+      "bytes": 1091387,
+      "sha256": "f5260fd69f8eb48f325b1609d0aee64da008c107b3b8ca649b38006362f47f51",
+      "relative": "data/world_lighting-part_06.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_07.json",
+      "bytes": 1096095,
+      "sha256": "5c54f6b6bcdc4e78452d0cb216f9e08f3dbfffd8c9eab4a6c97ebae3cd38e597",
+      "relative": "data/world_lighting-part_07.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_08.json",
+      "bytes": 1159987,
+      "sha256": "fe12876bb669adfec69b2ff3047e18a9994fb0dfb5bfa3b07eb1158c9c699efb",
+      "relative": "data/world_lighting-part_08.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_09.json",
+      "bytes": 1165691,
+      "sha256": "5f7591f6b509cd056165ad76bbe9618ec7ea8dcec1103860a981a39a34026998",
+      "relative": "data/world_lighting-part_09.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_10.json",
+      "bytes": 1157447,
+      "sha256": "a3ea9ce59f78f4262bb7fe948748db1992c340abcd0d6e3c51eecbadd42c1447",
+      "relative": "data/world_lighting-part_10.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_11.json",
+      "bytes": 1163200,
+      "sha256": "177152683ec709326660eedb5af4e49075d14f0cb88f0d78484d20126f9838c0",
+      "relative": "data/world_lighting-part_11.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_12.json",
+      "bytes": 1093191,
+      "sha256": "e8c3648ab9ff94f78e0f2819fc2a2eef2242e5c855aa859c394c029ac1146abf",
+      "relative": "data/world_lighting-part_12.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_13.json",
+      "bytes": 1097867,
+      "sha256": "09430a3ed9d5625c7d0c2762a5c7a7ec78f3862e3d740f8a17b868d8ef52854c",
+      "relative": "data/world_lighting-part_13.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_14.json",
+      "bytes": 1091385,
+      "sha256": "e4dec6639e5b3b3f0c6212737d0e8daf475fd7bfc328dfcb3864611459216058",
+      "relative": "data/world_lighting-part_14.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-part_15.json",
+      "bytes": 1096100,
+      "sha256": "da8c267ef6ddbed0c0dc34b05f7af7e41ffc66d949055d732b8b0aa393b3d833",
+      "relative": "data/world_lighting-part_15.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\data\\world_lighting-summary.json",
+      "bytes": 5530,
+      "sha256": "7a44cfb2230ea69c879ece913895bad063c2d09dbaf732c4928a74c83b172da6",
+      "relative": "data/world_lighting-summary.json"
+    }
+  ],
+  "savedWorld": {
+    "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\client\\saves\\orthlib-coverage-coverage-world-lighting-02\\level.dat",
+    "bytes": 13210,
+    "sha256": "b7ebd078df8e4b065d3909b54fdfe759620638ae5b6742ebf501f1dced4b76dc"
+  },
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "installableArtifactRuntimeQualified": true,
+  "completeR3MatrixQualified": false,
+  "ownerMigrationQualified": false,
+  "cclRemovalQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

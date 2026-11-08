@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "runId": "mesh-base-01",
+  "scenario": "base",
+  "finishedAtUtc": "2026-11-06T23:02:16.099787600Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "platform": {
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+  },
+  "inputFingerprint": "e63bb80b00dc6cc0477ba2b91b7ea11284059c785b721a0166654350993d00b7",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "observed": {
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "pid": 35740,
+    "workingDirectory": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client",
+    "deobfuscatedEnvironment": false,
+    "codeSources": {
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-mesh-01/run/installed-mui/mesh-base-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-mesh-01/run/installed-mui/mesh-base-01/client/mods/orthlib-0.5.0-dev-native-probe-srg.jar!/dev/orthlib/verification/NativeProbeMod.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class"
+    },
+    "modSources": {
+      "orthlib": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "orthlib_native_probe": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar"
+    }
+  },
+  "modularuiLoaded": false,
+  "checks": {
+    "orthlib_loaded": {
+      "passed": true,
+      "detail": "The packaged OrthLib mod completed native startup"
+    },
+    "mui_absent": {
+      "passed": true,
+      "detail": "Optional ModularUI is absent in the base profile"
+    },
+    "adapter_absent": {
+      "passed": true,
+      "detail": "No optional adapter classes are available in the base profile"
+    },
+    "core_contract_usable": {
+      "passed": true,
+      "detail": "Core contracts work without optional MUI classes"
+    },
+    "no_world_or_connection": {
+      "passed": true,
+      "detail": "No world, player or connection at any observed client tick"
+    }
+  },
+  "screenshots": [
+    "screenshots/01-base-menu.png"
+  ],
+  "errors": [],
+  "humanVisualAcceptance": false,
+  "physicalInput": false,
+  "fullPackQualified": false,
+  "status": "passed"
+}

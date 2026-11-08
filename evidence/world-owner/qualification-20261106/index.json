@@ -1,0 +1,439 @@
+{
+  "schema": 1,
+  "reviewedDate": "2026-11-06",
+  "status": "qualified-native-provider-scope",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "target": {
+    "schema": 1,
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "java": {
+      "major": 26,
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "runtimeVersion": "26.0.2.1+1",
+      "vendor": "Eclipse Adoptium",
+      "defaultHome": "<jdk>"
+    },
+    "cleanroom": {
+      "version": "0.7.14-alpha",
+      "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+    },
+    "cleanroomGradle": {
+      "version": "0.23.0",
+      "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+    },
+    "lwjgl": {
+      "version": "3.4.3"
+    },
+    "preview": false
+  },
+  "sourceDigest": "be7661813d2f1792f2062b53f9d8f6557e3b0fc76d87d6c0f1027f88ef421d14",
+  "identicalSourceEntriesAcrossBuildAndRuns": 227,
+  "artifactSha256": {
+    "orthlib": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838",
+    "probe": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826",
+    "worldProbe": "3a859077941244fe5e3c435d1708de1320ec2e47b56573cfb1da3a58649dc4cb",
+    "adapter": "8be029a42063b118bfe16fda4cb61b6a63c061597775eab72c78a68832deb8cb",
+    "cubature": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826"
+  },
+  "builds": [
+    {
+      "receipt": "world-build-02.json",
+      "profile": "world",
+      "tests": 318,
+      "finalNativeGeneration": true
+    },
+    {
+      "receipt": "world-aggregate-01.json",
+      "profile": "all",
+      "tests": 316,
+      "finalNativeGeneration": false,
+      "changedAfterBuild": [
+        "src/worldProbe/java/dev/orthlib/verification/world/WorldProbeMod.java",
+        "verification/installed_world/test_installed_world.py"
+      ],
+      "sameProductionRootAndCoreArtifacts": true
+    }
+  ],
+  "runs": [
+    {
+      "runId": "w0-server-002",
+      "side": "server",
+      "assertions": 38,
+      "pid": 71216,
+      "inputFingerprint": "aa72ce430beff1d5ffed06ce02e06ddbf736ed0a9a78c8067041a07e575da0f3",
+      "collection": "w0-server-002-collection.json",
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\evidence\\source-snapshot.zip",
+        "bytes": 434560,
+        "sha256": "294856e10e7c6342e9618fd4aa3115a882d9e4c347e34e4730a772f37f9591ae"
+      },
+      "launch": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\launch.json",
+        "bytes": 178762,
+        "sha256": "21d94c96ca005c6cac11df3507b70a4fc1e35c6250f8f73ba06b4b2487cfed86"
+      },
+      "providerClass": "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer",
+      "windows": [
+        {
+          "name": "knownAir",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "y4096",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "missing",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "complete52",
+          "logicalReads": 52,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "middleGap",
+          "logicalReads": 5,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "lowerGap",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "queryUpGap",
+          "logicalReads": 5,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "queryDownGap",
+          "logicalReads": 33,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "minHeight",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "maxHeight",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "outside",
+          "logicalReads": 0,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "budget",
+          "logicalReads": 0,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "sameWorldEdit",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "retiredWorld",
+          "logicalReads": 0,
+          "allMeasuredDeltasZero": true
+        }
+      ],
+      "facade": {
+        "loadedLookups": 104,
+        "forbiddenProviderCalls": 0,
+        "boundary": "Separate ICubicWorld facade; actual owner remains unmodified",
+        "cells": 52
+      },
+      "domain": [
+        -1073741824,
+        1073741824
+      ],
+      "classLog": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\class-load.log",
+        "bytes": 2099999,
+        "sha256": "730f7299456095ef79e23372dd7ac2e3d46bfd986793be201718dc13a3f60c7d"
+      },
+      "nativeLog": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\native-libraries.log",
+        "bytes": 81374,
+        "sha256": "6b266e5e92fe8d0f16e6077afcc13a89836024f3e35f1efa08b6431912bf2e9b"
+      }
+    },
+    {
+      "runId": "w0-client-001",
+      "side": "client",
+      "assertions": 43,
+      "pid": 10680,
+      "inputFingerprint": "533e7aefaa4ea9e31c2426480072bf5d836c5de3310644d2092399a6e3bb86fa",
+      "collection": "w0-client-001-collection.json",
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-client-001\\evidence\\source-snapshot.zip",
+        "bytes": 434560,
+        "sha256": "398eb3f7914fc8fd64199c61516fe683a4e9d7490aeb31374cbf4e41100eef84"
+      },
+      "launch": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-client-001\\launch.json",
+        "bytes": 762114,
+        "sha256": "ac1635834d280d4f1158cbc2947e8dae7bfb6fdaa4680706fda17eef67dccb2b"
+      },
+      "providerClass": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "windows": [
+        {
+          "name": "knownAir",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "y4096",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "missing",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "complete52",
+          "logicalReads": 52,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "middleGap",
+          "logicalReads": 5,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "lowerGap",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "queryUpGap",
+          "logicalReads": 5,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "queryDownGap",
+          "logicalReads": 33,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "minHeight",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "maxHeight",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "outside",
+          "logicalReads": 0,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "budget",
+          "logicalReads": 0,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "sameWorldEdit",
+          "logicalReads": 1,
+          "allMeasuredDeltasZero": true
+        },
+        {
+          "name": "retiredWorld",
+          "logicalReads": 0,
+          "allMeasuredDeltasZero": true
+        }
+      ],
+      "facade": {
+        "loadedLookups": 104,
+        "forbiddenProviderCalls": 0,
+        "boundary": "Separate ICubicWorld facade; actual owner remains unmodified",
+        "cells": 52
+      },
+      "domain": [
+        -1073741824,
+        1073741824
+      ],
+      "classLog": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-client-001\\client\\class-load.log",
+        "bytes": 2704030,
+        "sha256": "61ce215989e143ed4f1e20eaf66b56f33b79104b4d0826a918c52f5deb0d34f5"
+      },
+      "nativeLog": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-client-001\\client\\native-libraries.log",
+        "bytes": 139942,
+        "sha256": "81cd456ea727e971d6404ee5503c6a1bc56dd609078a1795f76e35f6403c1094"
+      }
+    }
+  ],
+  "copiedRecords": [
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\evidence\\p0\\world-build-02\\build.json",
+        "bytes": 81648,
+        "sha256": "989b69218ce9570c188fb56016d4d2b789a351b6cb6058b60bb5209d75c6321b"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\world-build-02.json",
+        "bytes": 81648,
+        "sha256": "989b69218ce9570c188fb56016d4d2b789a351b6cb6058b60bb5209d75c6321b"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\evidence\\p0\\world-aggregate-01\\build.json",
+        "bytes": 83007,
+        "sha256": "a1b6c26f532e921500dad4b625c465884ff5dd6a3c7728273c91a72174548893"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\world-aggregate-01.json",
+        "bytes": 83007,
+        "sha256": "a1b6c26f532e921500dad4b625c465884ff5dd6a3c7728273c91a72174548893"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\evidence\\collection.json",
+        "bytes": 10617,
+        "sha256": "2307e1f51be0e5bdeaed9bddc1dfcff5a3b924d64d77822767ca8330ff0f0a38"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\w0-server-002-collection.json",
+        "bytes": 10617,
+        "sha256": "2307e1f51be0e5bdeaed9bddc1dfcff5a3b924d64d77822767ca8330ff0f0a38"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\evidence\\receipt.json",
+        "bytes": 4093,
+        "sha256": "bc9d427608773f09717b1c4c6e3f38b7a8341cf59a527821bb1607403238f1da"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\w0-server-002-receipt.json",
+        "bytes": 4093,
+        "sha256": "bc9d427608773f09717b1c4c6e3f38b7a8341cf59a527821bb1607403238f1da"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\process.log",
+        "bytes": 24052,
+        "sha256": "e0b41a1c3590b206ddf98b0aa3c415c314805df0a2d4ff301d77cea0f8f42150"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\w0-server-002-process.log",
+        "bytes": 24052,
+        "sha256": "e0b41a1c3590b206ddf98b0aa3c415c314805df0a2d4ff301d77cea0f8f42150"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\evidence\\world-receipt.json",
+        "bytes": 15750,
+        "sha256": "57fef493219c853383ac85c1460606f3726dcaf48180caed1362ef4963b6b8ab"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\w0-server-002-world-receipt.json",
+        "bytes": 15750,
+        "sha256": "57fef493219c853383ac85c1460606f3726dcaf48180caed1362ef4963b6b8ab"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-client-001\\evidence\\collection.json",
+        "bytes": 12852,
+        "sha256": "514204fc0edbe5d62f845977158ac0e8bec22e7b1523db90da53d5b3d68d0682"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\w0-client-001-collection.json",
+        "bytes": 12852,
+        "sha256": "514204fc0edbe5d62f845977158ac0e8bec22e7b1523db90da53d5b3d68d0682"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-client-001\\evidence\\receipt.json",
+        "bytes": 23164,
+        "sha256": "4288882fe4b744899a63461535db2b9a3f0042edee56545849685a73ac6b76a3"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\w0-client-001-receipt.json",
+        "bytes": 23164,
+        "sha256": "4288882fe4b744899a63461535db2b9a3f0042edee56545849685a73ac6b76a3"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-client-001\\process.log",
+        "bytes": 24268,
+        "sha256": "4be417ed2be6d4601fbad5a21707a5d73ea222a7e7e826f20b0f59728e895f13"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\w0-client-001-process.log",
+        "bytes": 24268,
+        "sha256": "4be417ed2be6d4601fbad5a21707a5d73ea222a7e7e826f20b0f59728e895f13"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-001\\process.log",
+        "bytes": 28412,
+        "sha256": "4a950897da3c7cfc9f03e9cba4a90b235a42ecb4e81c24ceec7a7857ca9cd36c"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\world-owner\\qualification-20261106\\w0-server-001-failed-process.log",
+        "bytes": 28412,
+        "sha256": "4a950897da3c7cfc9f03e9cba4a90b235a42ecb4e81c24ceec7a7857ca9cd36c"
+      }
+    }
+  ],
+  "preservedFailure": {
+    "runId": "w0-server-001",
+    "launch": {
+      "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-001\\launch.json",
+      "bytes": 178762,
+      "sha256": "a0cd24dd05d603f1d820d64b916990b1bcfe349fd3dcca27c369c2cbad30dc90"
+    },
+    "processExitCode": 0,
+    "qualified": false,
+    "cause": "Fixture treated Foundation jar:file code source as a filesystem path; FileSystemNotFoundException before receipts",
+    "receiptAndCollectionAbsent": true,
+    "fixedFiles": [
+      "src/worldProbe/java/dev/orthlib/verification/world/WorldProbeMod.java",
+      "verification/installed_world/test_installed_world.py"
+    ]
+  },
+  "knownOwnerError": {
+    "name": "MixinItemMap",
+    "observedSeverity": "ERROR",
+    "nativeRunsContinued": true,
+    "heldMapQualified": false,
+    "details": "CleanMix InvalidMixinException with ClassNotFoundException remains in both successful logs."
+  },
+  "boundaries": [
+    "Exact pinned external owner and OrthLib artifacts only",
+    "Configured native Y range [-1073741824,1073741824)",
+    "Zero loading/generation applies to measured observation windows, not startup, preparation or edits",
+    "Client provider is native but its WorldClient is detached and unconnected",
+    "Client loaded-map count is unavailable and recorded as -1",
+    "Public facade method counts and inactive/placeholder presentations are separate from direct world observations",
+    "No Riven adoption, connected-client delivery, held-map, rendering, full-pack or human acceptance claim"
+  ]
+}

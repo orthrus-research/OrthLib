@@ -1,0 +1,170 @@
+{
+  "status": "failed-unqualified",
+  "runReceipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-05\\run\\coverage-native\\coverage-nested-items-01\\evidence\\receipt.json",
+    "bytes": 7699,
+    "sha256": "25d4ba724d9e27a00463f0d6ad3a95a01bb8750ee8140a1cb2b0a352cfb4a4bb"
+  },
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-coverage-05\\run\\coverage-native\\coverage-nested-items-01\\launch.json",
+    "bytes": 795578,
+    "sha256": "b6113d54efcc2a5ad9e1ad8d5ed20ea6016895f76aa895a8724f9b06402693fb"
+  },
+  "data": {
+    "path": "<root>\\.worktrees\\qualification-coverage-05\\run\\coverage-native\\coverage-nested-items-01\\evidence\\data\\nested_items-contexts.json",
+    "bytes": 968345,
+    "sha256": "932b92d3e8c8004a5df724ae6ff9547d48685b8d5d5f3273fdbcddca8a900193"
+  },
+  "evidence": [
+    {
+      "case": "gui_empty",
+      "clip": [
+        5.21540641784668e-08,
+        1.7695128917694092e-08,
+        -1.199999962002039,
+        1.0
+      ],
+      "window": [
+        480.0000250339508,
+        270.0000047776848,
+        -0.09999998100101948
+      ],
+      "inside": false,
+      "modelView": [
+        128.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -128.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0,
+        128.0,
+        0.0,
+        176.0,
+        199.0,
+        -864.0,
+        1.0
+      ]
+    },
+    {
+      "case": "gui_selected_a",
+      "clip": [
+        5.21540641784668e-08,
+        1.7695128917694092e-08,
+        -1.199999962002039,
+        1.0
+      ],
+      "window": [
+        480.0000250339508,
+        270.0000047776848,
+        -0.09999998100101948
+      ],
+      "inside": false,
+      "modelView": [
+        128.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -128.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0,
+        128.0,
+        0.0,
+        176.0,
+        199.0,
+        -864.0,
+        1.0
+      ]
+    },
+    {
+      "case": "gui_selected_b",
+      "clip": [
+        5.21540641784668e-08,
+        1.7695128917694092e-08,
+        -1.199999962002039,
+        1.0
+      ],
+      "window": [
+        480.0000250339508,
+        270.0000047776848,
+        -0.09999998100101948
+      ],
+      "inside": false,
+      "modelView": [
+        128.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -128.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0,
+        128.0,
+        0.0,
+        176.0,
+        199.0,
+        -864.0,
+        1.0
+      ]
+    },
+    {
+      "case": "gui_reload",
+      "clip": [
+        5.21540641784668e-08,
+        1.7695128917694092e-08,
+        -1.199999962002039,
+        1.0
+      ],
+      "window": [
+        480.0000250339508,
+        270.0000047776848,
+        -0.09999998100101948
+      ],
+      "inside": false,
+      "modelView": [
+        128.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -128.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0,
+        128.0,
+        0.0,
+        176.0,
+        199.0,
+        -864.0,
+        1.0
+      ]
+    }
+  ],
+  "cause": "Actual GUI scaled Z eightfold along with X/Y. Recorded center clip Z=-1.2 lies outside [-1,1]; no model pixels survive the native GUI near plane.",
+  "repair": "Only actual GUI scale changes to (8,8,1). Independent color and coplanarity tolerances remain unchanged. A new source/build/run is required.",
+  "readOnlyReplay": {
+    "qualified": false,
+    "resourceEntries": 3,
+    "transformRows": 18,
+    "maximumMatrixError": 1.1920928955078125e-07,
+    "models": 6,
+    "packedQuads": 24,
+    "transactions": 11,
+    "transactionProtocolPassed": true,
+    "guiFrames": 232
+  },
+  "frozenSource": {
+    "path": "<root>\\.local\\master-plan-2-implementation-20261106\\qualification-coverage-05-snapshot.json",
+    "bytes": 67254,
+    "sha256": "01a398bb9318826fdf98a0bc80727a50175ac5aa11c4523fc149ed941cb475ff"
+  }
+}

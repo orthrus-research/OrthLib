@@ -1,0 +1,45 @@
+{
+  "status": "not-qualified",
+  "nativeRun": "coverage-effect-failures-02",
+  "sourceWorkspace": "<root>\\.worktrees\\qualification-coverage-10",
+  "cause": "Independent collector rejected native FATAL queued chunk-packet callbacks after NetHandlerPlayClient.cleanup had cleared its world. Process exit zero and producer receipt passed are insufficient.",
+  "plannedRepair": "Stop integrated server while client world remains valid, close channel, drain pending native client tasks before world teardown.",
+  "files": [
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-10\\run\\coverage-native\\coverage-effect-failures-02\\process.log",
+        "bytes": 161835,
+        "sha256": "7c1a19d7026e8d1c846e81d9cc6f5bc8cfaad81451d9f0342ddc5ae46deb404a"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\effect-failures-02\\process.log",
+        "bytes": 161835,
+        "sha256": "7c1a19d7026e8d1c846e81d9cc6f5bc8cfaad81451d9f0342ddc5ae46deb404a"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-10\\run\\coverage-native\\coverage-effect-failures-02\\evidence\\receipt.json",
+        "bytes": 579964,
+        "sha256": "872acce8f653e51231002bbf8c64f18b5610fc756957bcc2e52bac814f60c276"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\effect-failures-02\\receipt.json",
+        "bytes": 579964,
+        "sha256": "872acce8f653e51231002bbf8c64f18b5610fc756957bcc2e52bac814f60c276"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\master-plan-2-implementation-20261106\\server-shutdown-javap.txt",
+        "bytes": 155451,
+        "sha256": "b4b0351a5706fc7c2797a0998b55a54c4941e3b558c263cd7176904366f41c9e"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\effect-failures-02\\server-shutdown-javap.txt",
+        "bytes": 155451,
+        "sha256": "b4b0351a5706fc7c2797a0998b55a54c4941e3b558c263cd7176904366f41c9e"
+      }
+    }
+  ]
+}

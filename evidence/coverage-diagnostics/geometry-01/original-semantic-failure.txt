@@ -1,0 +1,19 @@
+Read-only reproduction using the original frozen collector and retained native outputs.
+This is not a new native launch or a successful qualification.
+
+Traceback (most recent call last):
+  File "<root>\evidence\coverage-diagnostics\geometry-01\replay.py", line 61, in <module>
+    old.validate(profile, scenario, artifacts, images)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<root>\.worktrees\qualification-coverage-01\verification\coverage_native\geometry.py", line 1459, in validate
+    return _validate_registered_geometry(profile, scenario, artifacts, images)
+  File "<root>\.worktrees\qualification-coverage-01\verification\coverage_native\geometry.py", line 1494, in _validate_registered_geometry
+    pixels = _validate_pixels(artifacts["data/geometry-pixels.json"], images, scenario)
+  File "<root>\.worktrees\qualification-coverage-01\verification\coverage_native\geometry.py", line 476, in _validate_pixels
+    _require(all(abs(actual - expected) <= 1e-7 for actual, expected in zip(sprite, (.000625, .999375, .000625, .999375))),
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+             "finite checker sprite atlas bounds differ")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<root>\.worktrees\qualification-coverage-01\verification\coverage_native\geometry.py", line 31, in _require
+    raise ValueError("Geometry evidence: " + message)
+ValueError: Geometry evidence: finite checker sprite atlas bounds differ

@@ -1,0 +1,830 @@
+{
+  "schema": 1,
+  "kind": "orthlib-master-plan-2-completion-audit",
+  "status": "passed-required-library-scope",
+  "capturedAtUtc": "2026-11-07T12:26:47.269414+00:00",
+  "build": {
+    "path": "<root>\\evidence\\p0\\master-plan-2-closeout\\build.json",
+    "bytes": 353784,
+    "sha256": "8195fd63d7cc815c647db73d46b112baea5934788b45e826fbe728e234d9616c"
+  },
+  "sourceDigest": "7f1fa4bf15efc097dcf603b25d14c3f803d6ebf781cb6354543f9f13fa2cf923",
+  "sourceEntries": 1065,
+  "target": {
+    "schema": 1,
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "java": {
+      "major": 26,
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "runtimeVersion": "26.0.2.1+1",
+      "vendor": "Eclipse Adoptium",
+      "defaultHome": "<jdk>"
+    },
+    "cleanroom": {
+      "version": "0.7.14-alpha",
+      "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+    },
+    "cleanroomGradle": {
+      "version": "0.23.0",
+      "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+    },
+    "lwjgl": {
+      "version": "3.4.3"
+    },
+    "preview": false
+  },
+  "aggregateJavaTests": 351,
+  "testsByModule": {
+    "core": 257,
+    "common_client": 74,
+    "testkit": 11,
+    "mui": 9
+  },
+  "productionAndProbeArtifacts": {
+    "runtime": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354657,
+      "sha256": "6dbce5aa32159bf576330065e35a71d59580075c477ddb6e0c965d068d050d10"
+    },
+    "development": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350348,
+      "sha256": "dae812b7e034b01fecc7b0c4fafc39a648fbf65f547457d03431a36e8977ef7e"
+    },
+    "sources": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-sources.jar",
+      "bytes": 111340,
+      "sha256": "ef6b49bafce61ae251b3cf06a34ece6daf2140ff83615efb8e22c943e430d3ac"
+    },
+    "core": {
+      "path": "<root>\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 235472,
+      "sha256": "92b54acea3c044cd675dd342c135badbb8861a7681354cdf4cf516c1a57598cc"
+    },
+    "core_sources": {
+      "path": "<root>\\core\\build\\libs\\orthlib-core-0.5.0-dev-sources.jar",
+      "bytes": 76173,
+      "sha256": "f70549f11a8e5c919dd16c048f4338d7c9607e668b98735ab6fcc5be9ccc9560"
+    },
+    "testkit": {
+      "path": "<root>\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42"
+    },
+    "testkit_sources": {
+      "path": "<root>\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db"
+    },
+    "mui": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    "mui_development": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f"
+    },
+    "mui_sources": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be"
+    },
+    "coverage_probe": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 847125,
+      "sha256": "0b06c40abe3ea8f5a5bac0b6b2fa6caf1bac4f280af48f2586df5fe4b51b358d"
+    },
+    "coverage_probe_development": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-coverage-probe-mcp.jar",
+      "bytes": 843427,
+      "sha256": "b8ea66f8f0eb466c9adbc359c2a937c424c34636b2b4dbe5e5957c0b1cea363c"
+    }
+  },
+  "allArtifactsEqualQualifiedCandidate": true,
+  "qualifiedCandidateBuild": {
+    "path": "<root>\\.worktrees\\qualification-closeout-01\\evidence\\p0\\closeout-build-01\\build.json",
+    "bytes": 155396,
+    "sha256": "f57bb0340cb469c046dafea22f11030414b5128bafc8d42e02c46b04090eec50"
+  },
+  "deltaVerification": {
+    "path": "<root>\\evidence\\closeout-20261107\\ray-delta.json",
+    "bytes": 754117,
+    "sha256": "35b02351dc94a09c9dcae0287605340f7f42ec5eff1fa0582238bb03b16eeb7c"
+  },
+  "deltaBoundFiles": 2728,
+  "standalone": {
+    "lanes": [
+      "core",
+      "runtime"
+    ],
+    "geometryChecksPerLane": 8,
+    "rayChecksPerLane": 73,
+    "permutationsPerLane": 24,
+    "nativeExecuted": false
+  },
+  "nativeRegressions": {
+    "support": {
+      "runId": "closeout-support-01",
+      "assertions": 41,
+      "collection": {
+        "path": "<root>\\.worktrees\\qualification-closeout-01\\run\\coverage-native\\closeout-support-01\\evidence\\collection.json",
+        "bytes": 26399,
+        "sha256": "dfc638ce1b06ff7f9bfb6f86358a5624d0fe7fffc300de863b5b4e955296b631"
+      },
+      "newRootExecuted": true,
+      "samePriorCheckInventory": true
+    },
+    "server": {
+      "runId": "closeout-server-01",
+      "assertions": 15,
+      "collection": {
+        "path": "<root>\\.worktrees\\qualification-closeout-01\\run\\installed\\closeout-server-01\\evidence\\collection.json",
+        "bytes": 6979,
+        "sha256": "6aeb2d2827f48775bffc015c9da11850b5e9ff80b6ce2b5b38befc7ba307428f"
+      },
+      "newRootExecuted": true,
+      "samePriorCheckInventory": true
+    },
+    "programs": {
+      "runId": "closeout-program-01",
+      "assertions": 50,
+      "collection": {
+        "path": "<root>\\.worktrees\\qualification-closeout-01\\run\\installed\\closeout-program-01\\evidence\\collection.json",
+        "bytes": 9921,
+        "sha256": "5bfe674feb3f5bab03e630202c0a473ddff96252b4401268caf49b32b60d70fa"
+      },
+      "newRootExecuted": true,
+      "samePriorCheckInventory": true
+    },
+    "mui": {
+      "runId": "closeout-mui-01",
+      "assertions": 48,
+      "collection": {
+        "path": "<root>\\.worktrees\\qualification-closeout-01\\run\\installed-mui\\closeout-mui-01\\evidence\\collection.json",
+        "bytes": 13757,
+        "sha256": "146556ff74f3678ce2b6e274b67c77b8a27c8bbf441c195a19d54a65436b7eb3"
+      },
+      "newRootExecuted": true,
+      "samePriorCheckInventory": true
+    },
+    "base": {
+      "runId": "closeout-base-01",
+      "assertions": 5,
+      "collection": {
+        "path": "<root>\\.worktrees\\qualification-closeout-01\\run\\installed-mui\\closeout-base-01\\evidence\\collection.json",
+        "bytes": 9722,
+        "sha256": "aa6c994525fcff0675576793c14d811e1af75eb017e25c1fa383e4be467ba961"
+      },
+      "newRootExecuted": true,
+      "samePriorCheckInventory": true
+    }
+  },
+  "semanticValidationRecord": {
+    "path": "<root>\\evidence\\closeout-20261107\\semantic-validation.json",
+    "bytes": 334,
+    "sha256": "ab544862be00106f76bde0d28586c294a841344fd97405218627dcc594760fc6"
+  },
+  "semanticValidation": {
+    "status": "passed",
+    "mode": "read-only-bindings",
+    "semanticSufficiencyAutomaticallyProved": false,
+    "members": 611,
+    "sourceOccurrences": 4668,
+    "coverageGroups": 16,
+    "gapFamilies": 15,
+    "boundFiles": 654,
+    "pendingClaims": [],
+    "pendingFinalReview": [],
+    "libraryScopeComplete": true,
+    "errors": []
+  },
+  "historicalSourceArchive": {
+    "path": "<root>\\evidence\\closeout-20261107\\source-before-closeout.json",
+    "bytes": 227229,
+    "sha256": "5e51496826f301a63c68c7f1cfbfefff558eb0ab71c88f924da2113383aeff6c"
+  },
+  "historicalSourceArchiveFiles": 1139,
+  "historicalCompletion": {
+    "path": "<root>\\evidence\\master-plan-2-final-20261106.json",
+    "bytes": 8107,
+    "sha256": "c65f7c883b14ead10f8c196345d82a7617c4663e1d8c1f19e1998305b08e8941"
+  },
+  "historicalRecordResolutions": [
+    {
+      "original": {
+        "path": "<root>\\docs\\master-plan-2.md",
+        "bytes": 38740,
+        "sha256": "f5dbc6a280e03aaf57a01771e09b1e6845541ddb18812f800b9c80512841a629"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\docs\\master-plan-2-completion.md",
+        "bytes": 6218,
+        "sha256": "ab27b89aa80b6ca28225a14bb708027fed3f254d856421ef2e2fc53f1016736b"
+      },
+      "resolution": "verified-pre-closeout-archive",
+      "archiveEntry": "docs/master-plan-2-completion.md"
+    },
+    {
+      "original": {
+        "path": "<root>\\docs\\implementation-status.md",
+        "bytes": 7745,
+        "sha256": "a7efc95cf6b849d636529ccfcdc0107d7eccdf5241d5c4c70f548c7784f470f6"
+      },
+      "resolution": "verified-pre-closeout-archive",
+      "archiveEntry": "docs/implementation-status.md"
+    },
+    {
+      "original": {
+        "path": "<root>\\docs\\provenance\\capabilities-0.5.md",
+        "bytes": 5922,
+        "sha256": "e4f635990bb05ad969e47b820ed51780a1aafd808662f75444f1a6d7d1235815"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\platform.json",
+        "bytes": 576,
+        "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\rendering\\r3-dispositions.json",
+        "bytes": 2308876,
+        "sha256": "14d548ff3555067bb4b5d1c6e8bd19e4c1ba29b1a0c1de4e1b60bf1986bddf5b"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\rendering\\r3-closure.json",
+        "bytes": 157094,
+        "sha256": "d59bb168a0f5f44f5660eafa23732d91d33f5cb0f3696a80a4a72a6488776a81"
+      },
+      "resolution": "verified-pre-closeout-archive",
+      "archiveEntry": "verification/rendering/r3-closure.json"
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\rendering\\r3-final-reconciliation.json",
+        "bytes": 4116934,
+        "sha256": "f5a0022f6ec43603b4ceb367cd7ad6890b7102877c2d5d4dc95970e7d8e8099e"
+      },
+      "resolution": "verified-pre-closeout-archive",
+      "archiveEntry": "verification/rendering/r3-final-reconciliation.json"
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\rendering\\verify_final_reconciliation.py",
+        "bytes": 16359,
+        "sha256": "166ec03c905d19bce9282364c8c80aace0320e342301a05eff09ee4047fe5f70"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\docs\\acceptance\\r3-final-reconciliation.md",
+        "bytes": 17524,
+        "sha256": "5bee2389d55b06eec83a687da532c176ba7be8461869f2ea4a9c379683005040"
+      },
+      "resolution": "verified-pre-closeout-archive",
+      "archiveEntry": "docs/acceptance/r3-final-reconciliation.md"
+    },
+    {
+      "original": {
+        "path": "<root>\\evidence\\platform-checkpoints\\final-20261106.json",
+        "bytes": 4887,
+        "sha256": "9ce9f46a44ab6c45990f3d746bf9873fbe9e0cccd4e60cf107b972f2ab8c3486"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\evidence\\world-owner\\final-inheritance-20261106.json",
+        "bytes": 121428,
+        "sha256": "405153bc54dd9493e1442ae02ae2ecaec58b25010df5b26357de8383ba4ea73e"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\final-supplements-tooling-01.json",
+        "bytes": 8694,
+        "sha256": "ea5779f690afdc61bea0c3b1dc51d70239f885aa68c90daf8af39d24a4c3b2ae"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\experiments\\x5-runtime-startup\\results.md",
+        "bytes": 7666,
+        "sha256": "d67aac662391b85c06aae7c522b74b9510e9a82bef94ae653eca1b0c093fe6c1"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\result-index.json",
+        "bytes": 214208,
+        "sha256": "ef07c51ebfb93b26b4009b5278acba121ea8669cc6a0ef303209dfe2a2aaff51"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\measurement\\result.json",
+        "bytes": 179980,
+        "sha256": "e824fbe0229d346593a2b2870470688160edf9557a1d7ead7cbe8304b5c10ae0"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\evidence\\rendering-coverage\\qualification-20261106\\index.json",
+        "bytes": 720289,
+        "sha256": "86cb586110a14e94d9171e4a05d1ce7c24b5c0ceb7a3e42504a0b02da6ecb0a4"
+      },
+      "resolution": "unchanged-file"
+    },
+    {
+      "original": {
+        "path": "<root>\\evidence\\rendering-coverage\\qualification-20261106\\summary.json",
+        "bytes": 234286,
+        "sha256": "24d5344d544734cc37b1a4886679955fead2a918fcb504f6287865eb06b298c3"
+      },
+      "resolution": "unchanged-file"
+    }
+  ],
+  "historicalEvidence": {
+    "collectorTests": 370,
+    "collectorTestsReexecuted": false,
+    "nativeCoverageProfiles": 12,
+    "supplementalCases": 14,
+    "wholeNativeMatrixReexecuted": false,
+    "x5TimingRequalified": false,
+    "boundary": "Original receipts retain original input and artifact identities. Original root paths may now contain the repaired build; historical source/documents resolve through the verified archive, and baseline artifacts remain in the frozen qualification candidate. Only unchanged implementation inherits historical qualification; the changed ray class has fresh exported and installed checks."
+  },
+  "records": [
+    {
+      "path": "<root>\\README.md",
+      "bytes": 13614,
+      "sha256": "42c5a06bcd196f040e50365c49ba4cc65d76f479a415d5eb9b34c43b085a0504"
+    },
+    {
+      "path": "<root>\\verification\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    {
+      "path": "<root>\\verification\\closeout\\run_ray_probes.py",
+      "bytes": 15732,
+      "sha256": "ba254490f51c01f8bde9b395f03113bf7feb32c82acd11ec34bc41bc62146209"
+    },
+    {
+      "path": "<root>\\verification\\closeout\\verify_ray_delta.py",
+      "bytes": 26965,
+      "sha256": "034cdcc79e66c8883beea08d8d02917ae8016f2bf45d3de186338eaa3359ee39"
+    },
+    {
+      "path": "<root>\\verification\\RayAdmissionProbe.java",
+      "bytes": 4484,
+      "sha256": "f171a7e81ec6bf0b39fde4da4dc4ea54996860643e5d9f1d72e79277f8736870"
+    },
+    {
+      "path": "<root>\\verification\\rendering\\r3-final-reconciliation.json",
+      "bytes": 4116934,
+      "sha256": "036e25f02e6530eece65758dfa540d83c430d29de0a303fd491cbc29f08191ea"
+    },
+    {
+      "path": "<root>\\verification\\rendering\\r3-closure.json",
+      "bytes": 157094,
+      "sha256": "e6a4060edd453b5c979708066e5cf4f1863d4d17fcecb44dc9ae6a05c51cb433"
+    },
+    {
+      "path": "<root>\\verification\\rendering\\verify_final_reconciliation.py",
+      "bytes": 16359,
+      "sha256": "166ec03c905d19bce9282364c8c80aace0320e342301a05eff09ee4047fe5f70"
+    },
+    {
+      "path": "<root>\\evidence\\platform-checkpoints\\closeout-20261107.json",
+      "bytes": 4907,
+      "sha256": "f88550e67d3a22166939ecb160337e5d438772a8770435cea1e63e78ef5c2979"
+    },
+    {
+      "path": "<root>\\evidence\\closeout-20261107\\candidate-snapshot.json",
+      "bytes": 77754,
+      "sha256": "10e36085206ad29e0cab59e53bb5ec4ac9d619c26c61be55c192c3a630dbe7f5"
+    },
+    {
+      "path": "<root>\\evidence\\closeout-20261107\\ray-before.json",
+      "bytes": 1529,
+      "sha256": "3b9b7c5a5a98667023d0a79c1e31d0fc06d608ed348ccc85dac5899016604ad2"
+    },
+    {
+      "path": "<root>\\evidence\\closeout-20261107\\ray-before.log",
+      "bytes": 102,
+      "sha256": "101b758ee4b219f8fad9756a04aae0689a2223466d4989f31d9b7afec9b97577"
+    },
+    {
+      "path": "<root>\\evidence\\closeout-20261107\\RayUnderflowBefore.java",
+      "bytes": 1029,
+      "sha256": "28b8d36f2dc2e9a5b5edc858dc57759bd1425ff2c3caeab834c3eee19efb126e"
+    },
+    {
+      "path": "<root>\\.local\\closeout-20261107\\write_completion.py",
+      "bytes": 9780,
+      "sha256": "c042214969a141e460977fd7a41d90a22601a784f2960ade3fd9ea695616a85f"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\a1-mui.md",
+      "bytes": 6046,
+      "sha256": "b5592c6c5d680f5305b2cf631313f890b56f737f41028475ef03054cc7202047"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\chunk-rendering.md",
+      "bytes": 3772,
+      "sha256": "062ae75ec11b052f804eb3b68c9d8a7d678b459b959145b7a8ec4f67f3985812"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\g1-picking.md",
+      "bytes": 5264,
+      "sha256": "fb6a70593f3660e4d0ee51ee96a99344e7caa819d00fea6b0e3f3cca551b95fd"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r0-rendering.md",
+      "bytes": 3924,
+      "sha256": "a9b6c6c7266cd8f441a6fc1699efff8af4ed4a5aaa4658991a2de34afa7756fa"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r1-programs.md",
+      "bytes": 6305,
+      "sha256": "eb0963d7af52ff579f62fc685c2f15176fbda524c8f60bdcfaf96fd383c051a8"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r2-exported.md",
+      "bytes": 3831,
+      "sha256": "25115270f8b47b1701b7b4a0265e7c17c302d1e900a7ce707234d2e9a018ec54"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r2-mesh.md",
+      "bytes": 16133,
+      "sha256": "c8bf24e1eea85506f446a4c77c5342edf3eeb2cc7ed2c4cc4cef504345dd5e02"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r2-native-costs.md",
+      "bytes": 5274,
+      "sha256": "4396bf14c9cdbe8a99aeda9943a56ec49189a98d1fdc301a369310d35d64336d"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r2-native.md",
+      "bytes": 7178,
+      "sha256": "2c52082a07d9dec9558926728d519fc6a747e16c96c91b1f413275c4b5dd78fe"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-closure.md",
+      "bytes": 23791,
+      "sha256": "2651670772927aa440e9fd527beda3d7b2ff71e1afb7db4860e127cddb1738d7"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-composition.md",
+      "bytes": 3690,
+      "sha256": "ac6d9fd718ef74176d3a924f89707261962f0ad9502d819b0fb3a58190bc67b7"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-coverage.md",
+      "bytes": 13967,
+      "sha256": "fceb7b4b885f54920b630babe1b13f5fa15354aca1cd218bbc37fea990ed7917"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-dispositions.md",
+      "bytes": 8469,
+      "sha256": "b7a333303412c467f811d452321a15e94b47021650261484d2456cc721b15eae"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-effect-failures.md",
+      "bytes": 2869,
+      "sha256": "92d5411b8d5f6171ec662ce63e6b507c4d1d7eedbc729b9bd83c48aef19c671e"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-execution.md",
+      "bytes": 10099,
+      "sha256": "94fa386953d48f2b4b70e379fc3107200990d1d8f3c55762f0d47ac9b9074272"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-final-reconciliation.md",
+      "bytes": 17968,
+      "sha256": "4f30090d46d698c44930e72cbb0ebcf01e0965f51f2c155b6490fcb7ed94b281"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-item-transparency.md",
+      "bytes": 2920,
+      "sha256": "47446acdb9ab2b792fe86a29c62d0b45903a0ee84c41bcc594ad734f3b878ec6"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-native.md",
+      "bytes": 13762,
+      "sha256": "600f6c10f653f8ed811140a2334d3bdf0543f9da137e9b65f86251506a6653ff"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-nested-items.md",
+      "bytes": 4009,
+      "sha256": "dad7d1118b590c1d5975fa5130c8a863a56a70da33a2de5ead414b2afc1bb2ad"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-obligation-audit.md",
+      "bytes": 7896,
+      "sha256": "2180d26c4cedb397f2d8f65c822058ed13c7a1888375def33e39d7c693acf7f3"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-surface-lifecycle.md",
+      "bytes": 2954,
+      "sha256": "759f708ea47fd1191411d08690e7eb828f178ddbf2ec27e4ed6ec157379c7c8e"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-tile-failures.md",
+      "bytes": 2395,
+      "sha256": "0149d3f5cff19c36f1b04c43fd14a91a194d516b15ca2ca87ace055f28b12aa5"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-world-lighting.md",
+      "bytes": 2617,
+      "sha256": "2493b9450e02e4d1584e571bac079b43f27d93ec3fd2cdc0d9f4e5f3fe4b9bca"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\w0-native-owner.md",
+      "bytes": 9155,
+      "sha256": "305ad941aebc71e528617999e11f9ed7bf665c618ded94d409acac70bf0bf7f6"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\w0-world.md",
+      "bytes": 4968,
+      "sha256": "414cd5706845f699e90ee13fef3e90d1fa10d194b7d0ac4e452247b19ac12512"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\w2-support-query.md",
+      "bytes": 5021,
+      "sha256": "7c743132e8db88ed1908ef3754e1dff13345b27a621f1a5b4bc3a0eb766ca725"
+    },
+    {
+      "path": "<root>\\docs\\animation-sampling.md",
+      "bytes": 1045,
+      "sha256": "5e8df559c418093959de3db14167b1e89a1aef972ec9319bcf5d292514781c3a"
+    },
+    {
+      "path": "<root>\\docs\\capabilities-validation.md",
+      "bytes": 8961,
+      "sha256": "66b95bad6046582926f1f71f2c8324ff08d9127b86ad6ea50a4e08edce4d4b22"
+    },
+    {
+      "path": "<root>\\docs\\changes-and-quantities.md",
+      "bytes": 2360,
+      "sha256": "b3bb8d8d1fbb347f5d9e16da92e25f53b5abc6863934366137a0272773576c48"
+    },
+    {
+      "path": "<root>\\docs\\chunk-native-validation.md",
+      "bytes": 6776,
+      "sha256": "bdf2e7390f3bc6486cef1c3e9ed60f0f9c435927189090830bca786ef41eba86"
+    },
+    {
+      "path": "<root>\\docs\\classfile-audit.md",
+      "bytes": 5956,
+      "sha256": "0473727d22e047e546c2dd466aac8caa338a43c8897b09eed4e7c79709d340a3"
+    },
+    {
+      "path": "<root>\\docs\\cleanroom-api-seams.md",
+      "bytes": 14032,
+      "sha256": "21a1f1a0e07afd509299c92a2da9436bbde112af93bd18846ea1069eca5bf84c"
+    },
+    {
+      "path": "<root>\\docs\\client-seam.md",
+      "bytes": 10097,
+      "sha256": "047720beaffd740c38c6dd23766f27b5340071c3bda4b5ca39ad2c2fcab52aab"
+    },
+    {
+      "path": "<root>\\docs\\consumer-infrastructure-validation.md",
+      "bytes": 7155,
+      "sha256": "5367a9893824e2e5d7f4790721f0dae61156d49d09aa439da113c9bf0b478df9"
+    },
+    {
+      "path": "<root>\\docs\\core-execution-contracts.md",
+      "bytes": 6413,
+      "sha256": "848e2b8b723faa75b4d6bea3fc2ddeca11e11f9f17b5a789fe2a42fce127076e"
+    },
+    {
+      "path": "<root>\\docs\\core-state-contracts.md",
+      "bytes": 9742,
+      "sha256": "81d5e9471b27c60accbcba11ef3b88192243c4f4e377880df284d787b6044233"
+    },
+    {
+      "path": "<root>\\docs\\cubature-integration.md",
+      "bytes": 5468,
+      "sha256": "6ad554574cbc3163cad6dc4a917300245e03a69fbacbdbe280d988d0277a110f"
+    },
+    {
+      "path": "<root>\\docs\\development-sequence.md",
+      "bytes": 1923,
+      "sha256": "4a35d1915e3a69826a0fe7cee7e512235de6a6d6ac6e7a25eadf7fbefcc77e76"
+    },
+    {
+      "path": "<root>\\docs\\documents-and-persistence.md",
+      "bytes": 8813,
+      "sha256": "369a3f7ca24ce8febb5038e10339fd21448b578fb6b0bdba275d73840622d872"
+    },
+    {
+      "path": "<root>\\docs\\experiments\\x1-structured-preparation.md",
+      "bytes": 7845,
+      "sha256": "a94762d60e483c51adb9ef2ee2a26aa40c58ad62c35788ebf399be10de25f047"
+    },
+    {
+      "path": "<root>\\docs\\experiments\\x2-vector-kernels.md",
+      "bytes": 12424,
+      "sha256": "3764b14421204fed6e7536e36fb664ca9b8512f6776f1fa83493f83715a08f80"
+    },
+    {
+      "path": "<root>\\docs\\experiments\\x3-lazy-data.md",
+      "bytes": 10381,
+      "sha256": "42d802296c9672bcbb55fc6610c7d1c64111d2901307c82dd5d1b9444aacf0d6"
+    },
+    {
+      "path": "<root>\\docs\\experiments\\x4-primitive-patterns.md",
+      "bytes": 6948,
+      "sha256": "984c9c6bfb9f98573ca1fbfe3189e12404336b32d9d3cd3cb1970d0f779befd5"
+    },
+    {
+      "path": "<root>\\docs\\experiments\\x5-runtime-startup.md",
+      "bytes": 11544,
+      "sha256": "c29d61182e3a7b948d4077ddfc31ce347a42a36be63c49c1c2a97fe39fb8233a"
+    },
+    {
+      "path": "<root>\\docs\\implementation-status.md",
+      "bytes": 8059,
+      "sha256": "dec74b3aee7254aef545200bdf13fb3718dd666724dba0f9e8c47ef91be57b70"
+    },
+    {
+      "path": "<root>\\docs\\local-picking.md",
+      "bytes": 6261,
+      "sha256": "41305d2368a0a106e0ec9af8570c1dc01d42630ad7febcc1e59f82c55e407cd2"
+    },
+    {
+      "path": "<root>\\docs\\master-plan-2-closeout.md",
+      "bytes": 5635,
+      "sha256": "debed0284c0f4a1aa07a5904c6a528582ea05367f3eafca8ef93519208bfe5a1"
+    },
+    {
+      "path": "<root>\\docs\\master-plan-2-completion.md",
+      "bytes": 6436,
+      "sha256": "a5159e738ab63adafe28eb52c6d8bcd22e3b4e7eb4ad3455f63653f0f7828301"
+    },
+    {
+      "path": "<root>\\docs\\master-plan-2.md",
+      "bytes": 38740,
+      "sha256": "f5dbc6a280e03aaf57a01771e09b1e6845541ddb18812f800b9c80512841a629"
+    },
+    {
+      "path": "<root>\\docs\\master-plan-critique.md",
+      "bytes": 7411,
+      "sha256": "88518b90a4a4e2c478d35770d2f17c655d7fd0971f6730092a52eb39a93492d5"
+    },
+    {
+      "path": "<root>\\docs\\master-plan.md",
+      "bytes": 34484,
+      "sha256": "00763e7020df813c6c107cb5fb10a6b63e17f7167a17d165643f4ec9271a27d7"
+    },
+    {
+      "path": "<root>\\docs\\mesh-execution.md",
+      "bytes": 10326,
+      "sha256": "28fff48ee1cffa9744034d4f3364326a6ca488324eb4f6fa162fd86bfa6752f1"
+    },
+    {
+      "path": "<root>\\docs\\mesh-validation.md",
+      "bytes": 17267,
+      "sha256": "2f195c7cd8f8be743c7bc5cb981a1623249f36be08c512ddcb7f2faf8e7d4113"
+    },
+    {
+      "path": "<root>\\docs\\mui-baseline.md",
+      "bytes": 9596,
+      "sha256": "5dfb7ea7e899e9a7ca7653a3964181752a2941ce28339e71725ebcd18fc9edfb"
+    },
+    {
+      "path": "<root>\\docs\\mui-integration.md",
+      "bytes": 11179,
+      "sha256": "14e07f89456a5c0290bc060d60cbe0e838884c0f2157c1f96c99fc5a069e4646"
+    },
+    {
+      "path": "<root>\\docs\\p0-api-seams.md",
+      "bytes": 10526,
+      "sha256": "4ee63d8611332f69b31639f48c89f03881e1a2588167a0a4f3bf916d73d91502"
+    },
+    {
+      "path": "<root>\\docs\\p0-validation.md",
+      "bytes": 8563,
+      "sha256": "3d264ebc52cc87eae93a791ba861441ce047c9a44a58e21b256f6d82d306ede1"
+    },
+    {
+      "path": "<root>\\docs\\program-resources.md",
+      "bytes": 11661,
+      "sha256": "428bb9450fd969ca30829687cb8c5caacb2585f2e12771e526dc1c7e18ea366d"
+    },
+    {
+      "path": "<root>\\docs\\provenance\\capabilities-0.5.md",
+      "bytes": 5922,
+      "sha256": "e4f635990bb05ad969e47b820ed51780a1aafd808662f75444f1a6d7d1235815"
+    },
+    {
+      "path": "<root>\\docs\\provenance\\consumer-infrastructure.md",
+      "bytes": 2351,
+      "sha256": "165a025f314d25771651f2912edaf98a6ef1ce6c4763f5ef3bc97138d70d5bd3"
+    },
+    {
+      "path": "<root>\\docs\\provenance\\validation.md",
+      "bytes": 1853,
+      "sha256": "19f9dac05d96f59ab747a4ff186972ae1e0c865652a772f931ef3407446b64bd"
+    },
+    {
+      "path": "<root>\\docs\\rendering-coverage-validation.md",
+      "bytes": 33016,
+      "sha256": "9dd20a180e2a4ac991e52af6a9f0749621b0e3da43de0551294b7cbb7cea2dd5"
+    },
+    {
+      "path": "<root>\\docs\\rendering-seams.md",
+      "bytes": 10383,
+      "sha256": "95fc03be0a335cd34d4baf8ced2a3207a1375158b8ba95788e4ccf47cd4591d2"
+    },
+    {
+      "path": "<root>\\docs\\resource-task-lifetimes.md",
+      "bytes": 9756,
+      "sha256": "0d594b66f62cecca9499f875172a7f58593bd79647c96382f436a0df97f11c56"
+    },
+    {
+      "path": "<root>\\docs\\reusable-contracts-plan.md",
+      "bytes": 3004,
+      "sha256": "3d8683385973be0e7e2de74dcd7d06ade4f62233cf6f50d106cdedb02dba84e6"
+    },
+    {
+      "path": "<root>\\docs\\reusable-contracts-validation.md",
+      "bytes": 2530,
+      "sha256": "bc376ec665d4aec79ad065e1d9b6c0f1b2b8de859a9e937fc8844e86a2395e7f"
+    },
+    {
+      "path": "<root>\\docs\\signal-core-extraction.md",
+      "bytes": 5996,
+      "sha256": "3b659aaeb7dc1ab50d20b4faf5a623ded4fbcf1c2a49827fde52ca173c463db2"
+    },
+    {
+      "path": "<root>\\docs\\testkit.md",
+      "bytes": 2392,
+      "sha256": "98776463b4e127c5ee70965d0a3a09406b9df98fddd01e5f49fd078d76c64b19"
+    },
+    {
+      "path": "<root>\\docs\\validation-and-nbt.md",
+      "bytes": 6472,
+      "sha256": "80040e5e204f0fb20170beda51f37a61745e1e7d5d4492393bbbc1df99127b68"
+    },
+    {
+      "path": "<root>\\docs\\workspace.md",
+      "bytes": 6158,
+      "sha256": "8bbafcbf19793dd63e259e2ea227f32e15f9568f1f9b0e5bbdbc28ddff23918a"
+    },
+    {
+      "path": "<root>\\docs\\world-compatibility-candidates.md",
+      "bytes": 42698,
+      "sha256": "8c6a32f41360c6a8776bb6e775537fb229dfdb1a9c932ac0d2004097ca4d550d"
+    },
+    {
+      "path": "<root>\\docs\\world-native-validation.md",
+      "bytes": 9861,
+      "sha256": "99cec22685da819a0c715394c0ad5ca57c7ac6f80d6f6e4a5cd2d6ff6d0d5f4b"
+    },
+    {
+      "path": "<root>\\docs\\world-observation.md",
+      "bytes": 8638,
+      "sha256": "bf1791ee72b2fc51d1e175721dde09446802085c27f8b0223147cea1f059092c"
+    },
+    {
+      "path": "<root>\\docs\\world-seams.md",
+      "bytes": 11434,
+      "sha256": "d3c890804ebd291f8ee582f7aa21d16b6fbebd08fc3c2daec22f3d90248bd882"
+    }
+  ],
+  "requiredLibraryWorkComplete": true,
+  "remainingRequiredLibraryWorkItems": [],
+  "conditionalDecisionsComplete": true,
+  "w3ArrivalImplemented": false,
+  "u1TextServiceImplemented": false,
+  "ownerMigrationQualified": false,
+  "cclRemovalQualified": false,
+  "addonAbiQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false,
+  "published": false,
+  "nativeEvidenceBoundary": "The five fresh installed checks executed the frozen candidate. Every final resident artifact equals that candidate byte for byte. Other native evidence retains its recorded scope and original artifact identity."
+}

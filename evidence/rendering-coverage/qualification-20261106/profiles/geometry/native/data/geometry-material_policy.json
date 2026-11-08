@@ -1,0 +1,584 @@
+{
+  "schema": 1,
+  "cases": 20744,
+  "familyCounts": {
+    "cable": 5122,
+    "fluid": 5378,
+    "item": 3074,
+    "optical": 769,
+    "laser": 6401
+  },
+  "parts": [
+    "data/geometry-material_part0.json",
+    "data/geometry-material_part1.json",
+    "data/geometry-material_part2.json",
+    "data/geometry-material_part3.json",
+    "data/geometry-material_part4.json",
+    "data/geometry-material_part5.json",
+    "data/geometry-material_part6.json",
+    "data/geometry-material_part7.json",
+    "data/geometry-material_part8.json",
+    "data/geometry-material_part9.json",
+    "data/geometry-material_part10.json",
+    "data/geometry-material_part11.json",
+    "data/geometry-material_part12.json",
+    "data/geometry-material_part13.json",
+    "data/geometry-material_part14.json",
+    "data/geometry-material_part15.json",
+    "data/geometry-material_part16.json",
+    "data/geometry-material_part17.json",
+    "data/geometry-material_part18.json",
+    "data/geometry-material_part19.json",
+    "data/geometry-material_part20.json",
+    "data/geometry-material_part21.json",
+    "data/geometry-material_part22.json",
+    "data/geometry-material_part23.json",
+    "data/geometry-material_part24.json",
+    "data/geometry-material_part25.json",
+    "data/geometry-material_part26.json",
+    "data/geometry-material_part27.json",
+    "data/geometry-material_part28.json",
+    "data/geometry-material_part29.json",
+    "data/geometry-material_part30.json",
+    "data/geometry-material_part31.json",
+    "data/geometry-material_part32.json",
+    "data/geometry-material_part33.json",
+    "data/geometry-material_part34.json",
+    "data/geometry-material_part35.json",
+    "data/geometry-material_part36.json",
+    "data/geometry-material_part37.json",
+    "data/geometry-material_part38.json",
+    "data/geometry-material_part39.json",
+    "data/geometry-material_part40.json",
+    "data/geometry-material_part41.json",
+    "data/geometry-material_part42.json",
+    "data/geometry-material_part43.json"
+  ],
+  "spriteCatalog": {
+    "orthlib:verification/policy/pipe_tiny": {
+      "minU": 0.8125,
+      "maxU": 0.84375,
+      "minV": 0.40625,
+      "nativeName": "minecraft:blocks/stone",
+      "maxV": 0.4375,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/insulation_0": {
+      "minU": 0.0625,
+      "maxU": 0.09375,
+      "minV": 0.1875,
+      "nativeName": "minecraft:blocks/coal_block",
+      "maxV": 0.21875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/insulation_1": {
+      "minU": 0.625,
+      "maxU": 0.65625,
+      "minV": 0.1875,
+      "nativeName": "minecraft:blocks/obsidian",
+      "maxV": 0.21875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/insulation_2": {
+      "minU": 0.53125,
+      "maxU": 0.5625,
+      "minV": 0.1875,
+      "nativeName": "minecraft:blocks/lapis_block",
+      "maxV": 0.21875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/insulation_3": {
+      "minU": 0.71875,
+      "maxU": 0.75,
+      "minV": 0.3125,
+      "nativeName": "minecraft:blocks/redstone_block",
+      "maxV": 0.34375,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/insulation_4": {
+      "minU": 0.4375,
+      "maxU": 0.46875,
+      "minV": 0.03125,
+      "nativeName": "minecraft:blocks/diamond_block",
+      "maxV": 0.0625,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/insulation_5": {
+      "minU": 0.5,
+      "maxU": 0.53125,
+      "minV": 0.46875,
+      "nativeName": "minecraft:blocks/iron_block",
+      "maxV": 0.5,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/optical_normal": {
+      "minU": 0.4375,
+      "maxU": 0.46875,
+      "minV": 0.03125,
+      "nativeName": "minecraft:blocks/diamond_block",
+      "maxV": 0.0625,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/laser_side": {
+      "minU": 0.625,
+      "maxU": 0.65625,
+      "minV": 0.1875,
+      "nativeName": "minecraft:blocks/obsidian",
+      "maxV": 0.21875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/laser_emissive": {
+      "minU": 0.78125,
+      "maxU": 0.8125,
+      "minV": 0.21875,
+      "nativeName": "minecraft:blocks/sea_lantern",
+      "maxV": 0.25,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/pipe_quadruple": {
+      "minU": 0.6875,
+      "maxU": 0.71875,
+      "minV": 0.25,
+      "nativeName": "minecraft:blocks/quartz_block_side",
+      "maxV": 0.28125,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/wood_normal": {
+      "minU": 0.65625,
+      "maxU": 0.6875,
+      "minV": 0.03125,
+      "nativeName": "minecraft:blocks/planks_spruce",
+      "maxV": 0.0625,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/restrictive": {
+      "minU": 0.40625,
+      "maxU": 0.4375,
+      "minV": 0.4375,
+      "nativeName": "minecraft:blocks/gold_block",
+      "maxV": 0.46875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/optical_in": {
+      "minU": 0.21875,
+      "maxU": 0.25,
+      "minV": 0.28125,
+      "nativeName": "minecraft:blocks/emerald_block",
+      "maxV": 0.3125,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/pipe_normal": {
+      "minU": 0.84375,
+      "maxU": 0.875,
+      "minV": 0.1875,
+      "nativeName": "minecraft:blocks/stonebrick",
+      "maxV": 0.21875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/laser_in": {
+      "minU": 0.53125,
+      "maxU": 0.5625,
+      "minV": 0.1875,
+      "nativeName": "minecraft:blocks/lapis_block",
+      "maxV": 0.21875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/pipe_large": {
+      "minU": 0.1875,
+      "maxU": 0.21875,
+      "minV": 0.0625,
+      "nativeName": "minecraft:blocks/brick",
+      "maxV": 0.09375,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/pipe_small": {
+      "minU": 0.15625,
+      "maxU": 0.1875,
+      "minV": 0.1875,
+      "nativeName": "minecraft:blocks/cobblestone",
+      "maxV": 0.21875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/pipe_nonuple": {
+      "minU": 0.4375,
+      "maxU": 0.46875,
+      "minV": 0.28125,
+      "nativeName": "minecraft:blocks/end_stone",
+      "maxV": 0.3125,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/wood_large": {
+      "minU": 0.625,
+      "maxU": 0.65625,
+      "minV": 0.4375,
+      "nativeName": "minecraft:blocks/planks_birch",
+      "maxV": 0.46875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/wire": {
+      "minU": 0.40625,
+      "maxU": 0.4375,
+      "minV": 0.4375,
+      "nativeName": "minecraft:blocks/gold_block",
+      "maxV": 0.46875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/wood_small": {
+      "minU": 0.65625,
+      "maxU": 0.6875,
+      "minV": 0.0,
+      "nativeName": "minecraft:blocks/planks_oak",
+      "maxV": 0.03125,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/optical_active": {
+      "minU": 0.375,
+      "maxU": 0.40625,
+      "minV": 0.4375,
+      "nativeName": "minecraft:blocks/glowstone",
+      "maxV": 0.46875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/laser_overlay": {
+      "minU": 0.71875,
+      "maxU": 0.75,
+      "minV": 0.3125,
+      "nativeName": "minecraft:blocks/redstone_block",
+      "maxV": 0.34375,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/pipe_huge": {
+      "minU": 0.75,
+      "maxU": 0.78125,
+      "minV": 0.4375,
+      "nativeName": "minecraft:blocks/sandstone_normal",
+      "maxV": 0.46875,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/side_wood": {
+      "minU": 0.5625,
+      "maxU": 0.59375,
+      "minV": 0.25,
+      "nativeName": "minecraft:blocks/log_oak",
+      "maxV": 0.28125,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/optical_side": {
+      "minU": 0.6875,
+      "maxU": 0.71875,
+      "minV": 0.25,
+      "nativeName": "minecraft:blocks/quartz_block_side",
+      "maxV": 0.28125,
+      "width": 16,
+      "height": 16
+    },
+    "orthlib:verification/policy/side": {
+      "minU": 0.03125,
+      "maxU": 0.0625,
+      "minV": 0.1875,
+      "nativeName": "minecraft:blocks/clay",
+      "maxV": 0.21875,
+      "width": 16,
+      "height": 16
+    }
+  },
+  "plansCreated": 15742,
+  "plansRetired": 15742,
+  "emptySelections": 5002,
+  "quads": 326472,
+  "emissionQuads": 1896,
+  "packing": "quad-major 28 signed int32 words, little-endian, Base64; native ITEM format",
+  "partition": {
+    "perQuadBytes": 256,
+    "emptyTails": true,
+    "slots": 44,
+    "maxPartRowBytes": 3500000,
+    "fixedCaseBytes": 2500
+  },
+  "scope": "complete bounded native bake matrix; separate six representative world plans; supplied consumer policies, not owner adapter migration",
+  "invalidLaserTypeScope": "Fresh rejected fixture admission only; does not reproduce or repair donor singleton active-state leakage",
+  "ownerRouteScope": "Input dispatch compatibility only; material/type registration reachability is not qualified",
+  "worldRepresentatives": [
+    {
+      "id": "world_material_0",
+      "family": "cable",
+      "type": "CABLE_SINGLE",
+      "thickness": 0.25,
+      "connected": 12,
+      "inputs": {
+        "wood": false,
+        "active": false,
+        "painted": true,
+        "restrictive": false,
+        "preventAnimated": false,
+        "validMaterial": true,
+        "paintRgb": 4096455,
+        "insulationLevel": 0,
+        "effectiveBloom": "BLOOM",
+        "materialRgb": 2185097,
+        "context": "custom",
+        "currentLayer": "CUTOUT",
+        "validType": true,
+        "ownerRouteCompatible": true
+      },
+      "layers": [
+        {
+          "role": "OPEN",
+          "spriteId": "orthlib:verification/policy/wire",
+          "argb": -12680761,
+          "defaultTint": false,
+          "emission": false
+        },
+        {
+          "role": "OPEN",
+          "spriteId": "orthlib:verification/policy/insulation_0",
+          "argb": -12680761,
+          "defaultTint": false,
+          "emission": false
+        },
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/insulation_5",
+          "argb": -12680761,
+          "defaultTint": false,
+          "emission": false
+        }
+      ]
+    },
+    {
+      "id": "world_material_1",
+      "family": "fluid",
+      "type": "SMALL",
+      "thickness": 0.375,
+      "connected": 12,
+      "inputs": {
+        "wood": true,
+        "active": false,
+        "painted": true,
+        "restrictive": false,
+        "preventAnimated": false,
+        "validMaterial": true,
+        "paintRgb": 4096455,
+        "insulationLevel": -1,
+        "effectiveBloom": "BLOOM",
+        "materialRgb": 2185097,
+        "context": "custom",
+        "currentLayer": "CUTOUT",
+        "validType": true,
+        "ownerRouteCompatible": true
+      },
+      "layers": [
+        {
+          "role": "OPEN",
+          "spriteId": "orthlib:verification/policy/wood_small",
+          "argb": -12680761,
+          "defaultTint": true,
+          "emission": false
+        },
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/side_wood",
+          "argb": -12680761,
+          "defaultTint": true,
+          "emission": false
+        }
+      ]
+    },
+    {
+      "id": "world_material_2",
+      "family": "item",
+      "type": "RESTRICTIVE_NORMAL",
+      "thickness": 0.5,
+      "connected": 12,
+      "inputs": {
+        "wood": false,
+        "active": false,
+        "painted": true,
+        "restrictive": true,
+        "preventAnimated": false,
+        "validMaterial": true,
+        "paintRgb": 4096455,
+        "insulationLevel": -1,
+        "effectiveBloom": "BLOOM",
+        "materialRgb": 2185097,
+        "context": "custom",
+        "currentLayer": "CUTOUT",
+        "validType": true,
+        "ownerRouteCompatible": true
+      },
+      "layers": [
+        {
+          "role": "OPEN",
+          "spriteId": "orthlib:verification/policy/pipe_normal",
+          "argb": -12680761,
+          "defaultTint": true,
+          "emission": false
+        },
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/side",
+          "argb": -12680761,
+          "defaultTint": true,
+          "emission": false
+        },
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/restrictive",
+          "argb": -1,
+          "defaultTint": false,
+          "emission": false
+        }
+      ]
+    },
+    {
+      "id": "world_material_3",
+      "family": "optical",
+      "type": "NORMAL",
+      "thickness": 0.375,
+      "connected": 12,
+      "inputs": {
+        "wood": false,
+        "active": true,
+        "painted": true,
+        "restrictive": false,
+        "preventAnimated": false,
+        "validMaterial": true,
+        "paintRgb": 4096455,
+        "insulationLevel": -1,
+        "effectiveBloom": "BLOOM",
+        "materialRgb": 16777215,
+        "context": "active",
+        "currentLayer": "CUTOUT",
+        "validType": true,
+        "ownerRouteCompatible": true
+      },
+      "layers": [
+        {
+          "role": "OPEN",
+          "spriteId": "orthlib:verification/policy/optical_in",
+          "argb": -12680761,
+          "defaultTint": true,
+          "emission": false
+        },
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/optical_side",
+          "argb": -1,
+          "defaultTint": false,
+          "emission": false
+        },
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/optical_active",
+          "argb": -12680761,
+          "defaultTint": true,
+          "emission": false
+        }
+      ]
+    },
+    {
+      "id": "world_material_4",
+      "family": "laser",
+      "type": "NORMAL",
+      "thickness": 0.375,
+      "connected": 12,
+      "inputs": {
+        "wood": false,
+        "active": true,
+        "painted": true,
+        "restrictive": false,
+        "preventAnimated": false,
+        "validMaterial": true,
+        "paintRgb": 4096455,
+        "insulationLevel": -1,
+        "effectiveBloom": "BLOOM",
+        "materialRgb": 16777215,
+        "context": "active_painted",
+        "currentLayer": "CUTOUT",
+        "validType": true,
+        "ownerRouteCompatible": true
+      },
+      "layers": [
+        {
+          "role": "OPEN",
+          "spriteId": "orthlib:verification/policy/laser_in",
+          "argb": -12680761,
+          "defaultTint": true,
+          "emission": false
+        },
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/laser_side",
+          "argb": -1,
+          "defaultTint": false,
+          "emission": false
+        },
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/laser_overlay",
+          "argb": -12680761,
+          "defaultTint": true,
+          "emission": false
+        }
+      ]
+    },
+    {
+      "id": "world_material_5",
+      "family": "laser",
+      "type": "NORMAL",
+      "thickness": 0.375,
+      "connected": 12,
+      "inputs": {
+        "wood": false,
+        "active": true,
+        "painted": true,
+        "restrictive": false,
+        "preventAnimated": false,
+        "validMaterial": true,
+        "paintRgb": 4096455,
+        "insulationLevel": -1,
+        "effectiveBloom": "BLOOM",
+        "materialRgb": 16777215,
+        "context": "active_painted",
+        "currentLayer": "BLOOM",
+        "validType": true,
+        "ownerRouteCompatible": true
+      },
+      "layers": [
+        {
+          "role": "SIDE",
+          "spriteId": "orthlib:verification/policy/laser_emissive",
+          "argb": -1,
+          "defaultTint": false,
+          "emission": true
+        }
+      ]
+    }
+  ]
+}

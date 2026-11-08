@@ -1,0 +1,19 @@
+{
+  "checkedAtUtc": "2026-11-06T18:58:20.989046+00:00",
+  "releases": [
+    {
+      "repository": "Cleanroom",
+      "tag": "0.7.14-alpha",
+      "publishedAt": "2026-10-28T21:40:59Z",
+      "url": "https://api.github.com/repos/CleanroomMC/Cleanroom/releases/latest",
+      "responseSha256": "86c1bcfa31bb55683ab093150143983c229706a24e1c84ad0ab8cf2e7928d27d"
+    },
+    {
+      "repository": "CleanroomGradle",
+      "tag": "0.23.0",
+      "publishedAt": "2026-10-28T19:58:00Z",
+      "url": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/releases/latest",
+      "responseSha256": "eba7367b73e003270639b616ec7b01ad8fb61c6e8363a81ae91b6052badda091"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-11-06T18:17:28.094272+00:00",
+  "scope": "Master plan 2 critique and synthesis; no build/toolchain configuration or production-source changes",
+  "policy": {
+    "java_major": 26,
+    "compile_release": 26,
+    "other_java_majors_supported": false,
+    "loader": "latest released CleanroomMC only",
+    "graphics": "loader-supplied LWJGL3.x"
+  },
+  "installed_jdk_candidate": {
+    "path": "<jdk>",
+    "version_output": "openjdk version \"26.0.2.1\" 2026-08-18\nOpenJDK Runtime Environment Temurin-26.0.2.1+1 (build 26.0.2.1+1)\nOpenJDK 64-Bit Server VM Temurin-26.0.2.1+1 (build 26.0.2.1+1, mixed mode, sharing)\n",
+    "release_sha256": "9558642a08830ee00c0d8f1f1dfcaf5e9331e4cbb89ce1d34a29728194e0a6cf",
+    "java_exe_sha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+    "javac_exe_sha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7",
+    "qualification": "identity only; build and native runtime pending P0"
+  },
+  "input_snapshot": [
+    {
+      "path": "docs/master-plan.md",
+      "sha256": "dd5828a91f18267a25259d5ed1500384f90db3087a2ee4d54f5d416b08b8c182",
+      "bytes": 34240,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/docs/master-plan.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "5276313f375376fa332f86f38e9c61f6874e2946f332de4e7aa4b544c69ffb4e",
+      "bytes": 3559,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/AGENTS.md"
+    },
+    {
+      "path": "README.md",
+      "sha256": "fe591824c12013320e5f3a97d73c9b270274eb42a8c0815f54b6d06b318fe0dc",
+      "bytes": 10334,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/README.md"
+    },
+    {
+      "path": "docs/development-sequence.md",
+      "sha256": "8f7fc90391ef14e63da3c31a6ea9643777289e74629e98b47b2d66a53fd01613",
+      "bytes": 1930,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/docs/development-sequence.md"
+    },
+    {
+      "path": "docs/cleanroom-api-seams.md",
+      "sha256": "821c2a8c44bb3a3cfcb8fbe587de057ef00579946e20f730aaf0675c30d28762",
+      "bytes": 14123,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/docs/cleanroom-api-seams.md"
+    },
+    {
+      "path": "docs/world-compatibility-candidates.md",
+      "sha256": "cf3af8fdd3d2f50c394be76210417487047e7cc7bf68528f636b0c4d0c951692",
+      "bytes": 42395,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/docs/world-compatibility-candidates.md"
+    },
+    {
+      "path": "docs/workspace.md",
+      "sha256": "75b4db0fbce481d9809cba2fc4647b394c62a982dd28d465ee8427b390c7a370",
+      "bytes": 1309,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/docs/workspace.md"
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "b2097b7050b107a7f982f53f7beb5f1de79e4121d8d06bc859c238ee5e59b58e",
+      "bytes": 7009,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/build.gradle"
+    },
+    {
+      "path": "core/build.gradle",
+      "sha256": "cf5b04ab68e53e842cfdacbb21125fd5ec25f5526f792b2da5965ddb2f65c077",
+      "bytes": 1201,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/core/build.gradle"
+    },
+    {
+      "path": "testkit/build.gradle",
+      "sha256": "23ccabcfea925652f2463356b077e06dae8a9665c231cac4270e8cb82eec8f0a",
+      "bytes": 869,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/testkit/build.gradle"
+    },
+    {
+      "path": "settings.gradle",
+      "sha256": "a2b54a1ae05da43ef16a90e2ad8d50352bed42cdffd458e1ac98018ca1944f04",
+      "bytes": 274,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/settings.gradle"
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "4afad7a28719b4dcbd9fb11e8a4e7b4d70e46da98e360090a4915d9270b40f09",
+      "bytes": 150,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/gradle.properties"
+    },
+    {
+      "path": "verification/inspect_infrastructure.py",
+      "sha256": "684be379806fb865274b1f5d424960a76ec04a5f953c99820b60122146ae3a57",
+      "bytes": 6786,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/verification/inspect_infrastructure.py"
+    },
+    {
+      "path": "verification/native/launch.py",
+      "sha256": "a275dceb65e475060a7aaf79f5c77f33f8ffab8750fab59c2ec0880c3363de8f",
+      "bytes": 7396,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/verification/native/launch.py"
+    },
+    {
+      "path": "verification/native/collect.py",
+      "sha256": "922d49c453095c9cdc1c5facabe7288c6c347ac79a953c56bfd55e451078cad3",
+      "bytes": 9776,
+      "snapshot": ".local/planning/master-plan-2-20261106/inputs/verification/native/collect.py"
+    }
+  ],
+  "upstream_sources": {
+    "jdk26": {
+      "url": "https://openjdk.org/projects/jdk/26/",
+      "resolved_url": "https://openjdk.org/projects/jdk/26/",
+      "sha256": "7267b32625a08829a841256eadfa5db6dd9b58362bbda0fcbb17c36b711b02a7",
+      "bytes": 11665,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jdk26.html",
+      "title": "JDK 26"
+    },
+    "jep500": {
+      "url": "https://openjdk.org/jeps/500",
+      "resolved_url": "https://openjdk.org/jeps/500",
+      "sha256": "10eaca693a95882b2d3ed2e0679650179475cf28fcd4ef5264ad4d7987ff576e",
+      "bytes": 41871,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jep500.html",
+      "title": "JEP 500: Prepare to Make Final Mean Final"
+    },
+    "jep504": {
+      "url": "https://openjdk.org/jeps/504",
+      "resolved_url": "https://openjdk.org/jeps/504",
+      "sha256": "9065d0111041c60d4707a100694afb360fa8b4a8e16656474eaf307a326cb359",
+      "bytes": 14828,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jep504.html",
+      "title": "JEP 504: Remove the Applet API"
+    },
+    "jep516": {
+      "url": "https://openjdk.org/jeps/516",
+      "resolved_url": "https://openjdk.org/jeps/516",
+      "sha256": "f89b54ecb992a056f7448db0098424f705ee33eb62b5869e5dc5f80cd720de57",
+      "bytes": 23220,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jep516.html",
+      "title": "JEP 516: Ahead-of-Time Object Caching with Any GC"
+    },
+    "jep522": {
+      "url": "https://openjdk.org/jeps/522",
+      "resolved_url": "https://openjdk.org/jeps/522",
+      "sha256": "838065d475ada70fb277433982b1a77adb05c2c45680c435afe30238c54d02ae",
+      "bytes": 18636,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jep522.html",
+      "title": "JEP 522: G1 GC: Improve Throughput by Reducing Synchronization"
+    },
+    "jep525": {
+      "url": "https://openjdk.org/jeps/525",
+      "resolved_url": "https://openjdk.org/jeps/525",
+      "sha256": "16172c8e820cc94419151014c1d0c614b1c186806c73504c6392dfa2519750ea",
+      "bytes": 54893,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jep525.html",
+      "title": "JEP 525: Structured Concurrency (Sixth Preview)"
+    },
+    "jep526": {
+      "url": "https://openjdk.org/jeps/526",
+      "resolved_url": "https://openjdk.org/jeps/526",
+      "sha256": "808e00178701b93100f2fdb0d11f5eeea1ab8194ad0dde5623e97f38ec659f6f",
+      "bytes": 38440,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jep526.html",
+      "title": "JEP 526: Lazy Constants (Second Preview)"
+    },
+    "jep529": {
+      "url": "https://openjdk.org/jeps/529",
+      "resolved_url": "https://openjdk.org/jeps/529",
+      "sha256": "570bd50fa453916c2af580ce0010773632cf1928a98c0d8940a1e6499a68eeb5",
+      "bytes": 42704,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jep529.html",
+      "title": "JEP 529: Vector API (Eleventh Incubator)"
+    },
+    "jep530": {
+      "url": "https://openjdk.org/jeps/530",
+      "resolved_url": "https://openjdk.org/jeps/530",
+      "sha256": "36dca642439d00ae5f34c36a22d1364ce48b76e812d43a2132b9d1d3fd68d6b6",
+      "bytes": 51189,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jep530.html",
+      "title": "JEP 530: Primitive Types in Patterns, instanceof, and switch (Fourth Preview)"
+    },
+    "classfile_api": {
+      "url": "https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/lang/classfile/package-summary.html",
+      "resolved_url": "https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/lang/classfile/package-summary.html",
+      "sha256": "f004daf9a8268003a2a9b82d804b9083c01fbc7fcb7bdaa295ba85db8fd472d5",
+      "bytes": 109270,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/classfile_api.html",
+      "title": "java.lang.classfile (Java SE 26 &amp; JDK 26)"
+    },
+    "structured_scope": {
+      "url": "https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/util/concurrent/StructuredTaskScope.html",
+      "resolved_url": "https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/util/concurrent/StructuredTaskScope.html",
+      "sha256": "97971185eec43d56ba3b108416a1531f9ee0de084e22e3151747419310a49409",
+      "bytes": 78535,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/structured_scope.html",
+      "title": "StructuredTaskScope (Java SE 26 &amp; JDK 26)"
+    },
+    "cleanroom_latest": {
+      "url": "https://api.github.com/repos/CleanroomMC/Cleanroom/releases/latest",
+      "resolved_url": "https://api.github.com/repos/CleanroomMC/Cleanroom/releases/latest",
+      "sha256": "1bfb1b346444a44cea45f5ebb6d5fd084edebfe99fe7cf52c8af822e2e126660",
+      "bytes": 7804,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/cleanroom_latest.json",
+      "observed": {
+        "tag_name": "0.7.14-alpha",
+        "published_at": "2026-10-28T21:40:59Z",
+        "html_url": "https://github.com/CleanroomMC/Cleanroom/releases/tag/0.7.14-alpha"
+      }
+    },
+    "cg_latest": {
+      "url": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/releases/latest",
+      "resolved_url": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/releases/latest",
+      "sha256": "eba7367b73e003270639b616ec7b01ad8fb61c6e8363a81ae91b6052badda091",
+      "bytes": 7224,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/cg_latest.json",
+      "observed": {
+        "tag_name": "0.23.0",
+        "published_at": "2026-10-28T19:58:00Z",
+        "html_url": "https://github.com/CleanroomMC/CleanroomGradle/releases/tag/0.23.0"
+      }
+    },
+    "gradle_compat": {
+      "url": "https://docs.gradle.org/9.8.1/userguide/compatibility.html",
+      "resolved_url": "https://docs.gradle.org/9.8.1/userguide/compatibility.html",
+      "sha256": "902a231db2525293de34eb7f41bacb99e240303b99a6fc76f51ba10ec72e9eed",
+      "bytes": 178884,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/gradle_compat.html",
+      "title": "Compatibility Matrix"
+    },
+    "jvms": {
+      "url": "https://docs.oracle.com/javase/specs/jvms/se26/html/jvms-4.html#jvms-4.1",
+      "sha256": "8455dcbb92ba8f210e3c20372accb082a5505bdff83946fe242220580dcad18d",
+      "bytes": 1229092,
+      "snapshot": ".local/planning/master-plan-2-20261106/sources/jvms.html",
+      "title": "Java Virtual Machine Specification 26 Chapter 4"
+    }
+  },
+  "selected_target": {
+    "cleanroom": "0.7.14-alpha",
+    "cleanroomgradle": "0.23.0",
+    "jdk": "Temurin 26.0.2.1+1",
+    "java_classfile_major": 70,
+    "qualification": "pending P0"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "kind": "orthlib-master-plan-2-final-handoff",
+  "status": "passed-required-library-scope",
+  "capturedAtUtc": "2026-11-07T02:21:28.053552+00:00",
+  "build": {
+    "path": "<root>\\evidence\\p0\\master-plan-2-final\\build.json",
+    "bytes": 353074,
+    "sha256": "5a064a75a2fd1a3017f87155e7145f5b3353d3360f3ae3b468d7a8c0d4ce038f"
+  },
+  "sourceDigest": "74e70055492115534afab1a076c360aa7a6aa39b957810eb1312e614c601bb96",
+  "sourceEntries": 1062,
+  "target": {
+    "schema": 1,
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "java": {
+      "major": 26,
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "runtimeVersion": "26.0.2.1+1",
+      "vendor": "Eclipse Adoptium",
+      "defaultHome": "<jdk>"
+    },
+    "cleanroom": {
+      "version": "0.7.14-alpha",
+      "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+    },
+    "cleanroomGradle": {
+      "version": "0.23.0",
+      "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+    },
+    "lwjgl": {
+      "version": "3.4.3"
+    },
+    "preview": false
+  },
+  "aggregateJavaTests": 349,
+  "collectorTests": 370,
+  "nativeCoverageProfiles": 12,
+  "supplementalCases": 14,
+  "semanticValidation": {
+    "status": "passed",
+    "mode": "read-only-bindings",
+    "semanticSufficiencyAutomaticallyProved": false,
+    "members": 611,
+    "sourceOccurrences": 4668,
+    "coverageGroups": 16,
+    "gapFamilies": 15,
+    "boundFiles": 654,
+    "pendingClaims": [],
+    "pendingFinalReview": [],
+    "libraryScopeComplete": true,
+    "errors": []
+  },
+  "coverageFileChecks": 2572,
+  "productionArtifacts": {
+    "runtime": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    "development": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350258,
+      "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b"
+    },
+    "sources": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-sources.jar",
+      "bytes": 111204,
+      "sha256": "fe0ef8d68ac882640d2b82a28dc38f0ce058af2d2d1a5ca8fc66ca4e099b1ab7"
+    },
+    "core": {
+      "path": "<root>\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 235382,
+      "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+    },
+    "core_sources": {
+      "path": "<root>\\core\\build\\libs\\orthlib-core-0.5.0-dev-sources.jar",
+      "bytes": 76037,
+      "sha256": "1e859c8ff8f29602fb7f90e9063cea26acf09dd16b996ea3ce22cd1209cdf99f"
+    },
+    "testkit": {
+      "path": "<root>\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42"
+    },
+    "testkit_sources": {
+      "path": "<root>\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db"
+    },
+    "mui": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    "mui_development": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f"
+    },
+    "mui_sources": {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be"
+    }
+  },
+  "productionArtifactsEqualQualifiedCandidate14": true,
+  "records": [
+    {
+      "path": "<root>\\docs\\master-plan-2.md",
+      "bytes": 38740,
+      "sha256": "f5dbc6a280e03aaf57a01771e09b1e6845541ddb18812f800b9c80512841a629"
+    },
+    {
+      "path": "<root>\\docs\\master-plan-2-completion.md",
+      "bytes": 6218,
+      "sha256": "ab27b89aa80b6ca28225a14bb708027fed3f254d856421ef2e2fc53f1016736b"
+    },
+    {
+      "path": "<root>\\docs\\implementation-status.md",
+      "bytes": 7745,
+      "sha256": "a7efc95cf6b849d636529ccfcdc0107d7eccdf5241d5c4c70f548c7784f470f6"
+    },
+    {
+      "path": "<root>\\docs\\provenance\\capabilities-0.5.md",
+      "bytes": 5922,
+      "sha256": "e4f635990bb05ad969e47b820ed51780a1aafd808662f75444f1a6d7d1235815"
+    },
+    {
+      "path": "<root>\\verification\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    {
+      "path": "<root>\\verification\\rendering\\r3-dispositions.json",
+      "bytes": 2308876,
+      "sha256": "14d548ff3555067bb4b5d1c6e8bd19e4c1ba29b1a0c1de4e1b60bf1986bddf5b"
+    },
+    {
+      "path": "<root>\\verification\\rendering\\r3-closure.json",
+      "bytes": 157094,
+      "sha256": "d59bb168a0f5f44f5660eafa23732d91d33f5cb0f3696a80a4a72a6488776a81"
+    },
+    {
+      "path": "<root>\\verification\\rendering\\r3-final-reconciliation.json",
+      "bytes": 4116934,
+      "sha256": "f5a0022f6ec43603b4ceb367cd7ad6890b7102877c2d5d4dc95970e7d8e8099e"
+    },
+    {
+      "path": "<root>\\verification\\rendering\\verify_final_reconciliation.py",
+      "bytes": 16359,
+      "sha256": "166ec03c905d19bce9282364c8c80aace0320e342301a05eff09ee4047fe5f70"
+    },
+    {
+      "path": "<root>\\docs\\acceptance\\r3-final-reconciliation.md",
+      "bytes": 17524,
+      "sha256": "5bee2389d55b06eec83a687da532c176ba7be8461869f2ea4a9c379683005040"
+    },
+    {
+      "path": "<root>\\evidence\\platform-checkpoints\\final-20261106.json",
+      "bytes": 4887,
+      "sha256": "9ce9f46a44ab6c45990f3d746bf9873fbe9e0cccd4e60cf107b972f2ab8c3486"
+    },
+    {
+      "path": "<root>\\evidence\\world-owner\\final-inheritance-20261106.json",
+      "bytes": 121428,
+      "sha256": "405153bc54dd9493e1442ae02ae2ecaec58b25010df5b26357de8383ba4ea73e"
+    },
+    {
+      "path": "<root>\\evidence\\coverage-diagnostics\\final-supplements-tooling-01.json",
+      "bytes": 8694,
+      "sha256": "ea5779f690afdc61bea0c3b1dc51d70239f885aa68c90daf8af39d24a4c3b2ae"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x5-runtime-startup\\results.md",
+      "bytes": 7666,
+      "sha256": "d67aac662391b85c06aae7c522b74b9510e9a82bef94ae653eca1b0c093fe6c1"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\result-index.json",
+      "bytes": 214208,
+      "sha256": "ef07c51ebfb93b26b4009b5278acba121ea8669cc6a0ef303209dfe2a2aaff51"
+    },
+    {
+      "path": "<root>\\verification\\experiments\\x5-runtime-startup\\evidence\\x5-20261106-02\\measurement\\result.json",
+      "bytes": 179980,
+      "sha256": "e824fbe0229d346593a2b2870470688160edf9557a1d7ead7cbe8304b5c10ae0"
+    },
+    {
+      "path": "<root>\\evidence\\rendering-coverage\\qualification-20261106\\index.json",
+      "bytes": 720289,
+      "sha256": "86cb586110a14e94d9171e4a05d1ce7c24b5c0ceb7a3e42504a0b02da6ecb0a4"
+    },
+    {
+      "path": "<root>\\evidence\\rendering-coverage\\qualification-20261106\\summary.json",
+      "bytes": 234286,
+      "sha256": "24d5344d544734cc37b1a4886679955fead2a918fcb504f6287865eb06b298c3"
+    }
+  ],
+  "requiredLibraryWorkComplete": true,
+  "conditionalDecisionsComplete": true,
+  "w3ArrivalImplemented": false,
+  "u1TextServiceImplemented": false,
+  "ownerMigrationQualified": false,
+  "cclRemovalQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false,
+  "published": false,
+  "nativeEvidenceBoundary": "Existing exact-artifact runs and explicit bounded inheritance; the final resident build is not a new native launch."
+}

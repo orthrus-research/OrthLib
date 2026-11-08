@@ -1,0 +1,57 @@
+{
+  "status": "not-qualified",
+  "nativeRun": "coverage-effect-failures-01",
+  "sourceWorkspace": "<root>\\.worktrees\\qualification-coverage-09",
+  "cause": "Client waiting in native IntegratedServer.initiateShutdown after explicit quit packet stopped server before scheduled cleanup task could execute; server thread absent in dump.",
+  "repair": "Fixture calls native Minecraft.loadWorld(null) without first closing its local channel; production artifacts unchanged.",
+  "files": [
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-09\\run\\coverage-native\\coverage-effect-failures-01\\process.log",
+        "bytes": 14124,
+        "sha256": "23587687e5b1803da365bce961a694584fd9c616b538b9c806c32f61c782da04"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\effect-failures-01\\process.log",
+        "bytes": 14124,
+        "sha256": "23587687e5b1803da365bce961a694584fd9c616b538b9c806c32f61c782da04"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-09\\evidence\\coverage-effect-failures-01-threads.txt",
+        "bytes": 29481,
+        "sha256": "ea8cfbb77f0f5978a9006340609f1f588d8647aed4041e03072fc942d1c3ca54"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\effect-failures-01\\coverage-effect-failures-01-threads.txt",
+        "bytes": 29481,
+        "sha256": "ea8cfbb77f0f5978a9006340609f1f588d8647aed4041e03072fc942d1c3ca54"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\master-plan-2-implementation-20261106\\integrated-server-shutdown-javap.txt",
+        "bytes": 43340,
+        "sha256": "8a301880ea3ee3e90a9b906e7138913f40445c3822e30a6e45db1ae2b309ca57"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\effect-failures-01\\integrated-server-shutdown-javap.txt",
+        "bytes": 43340,
+        "sha256": "8a301880ea3ee3e90a9b906e7138913f40445c3822e30a6e45db1ae2b309ca57"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\master-plan-2-implementation-20261106\\minecraft-shutdown-javap.txt",
+        "bytes": 489111,
+        "sha256": "1cd76039d2245892bec3f98a3ebb6da35648d873fcf7988fe9445a12b063aa13"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\effect-failures-01\\minecraft-shutdown-javap.txt",
+        "bytes": 489111,
+        "sha256": "1cd76039d2245892bec3f98a3ebb6da35648d873fcf7988fe9445a12b063aa13"
+      }
+    }
+  ]
+}

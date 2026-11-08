@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "milestone": "P0",
+  "status": "passed",
+  "version": "0.4.0-dev",
+  "capturedAtUtc": "2026-11-06T18:58:20.399999+00:00",
+  "sourceDigest": "765c78b552c387dfab17299e0dd770585280828b9e550176ba3ea66f8e473073",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "target": {
+    "schema": 1,
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "java": {
+      "major": 26,
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "runtimeVersion": "26.0.2.1+1",
+      "vendor": "Eclipse Adoptium",
+      "defaultHome": "<jdk>"
+    },
+    "cleanroom": {
+      "version": "0.7.14-alpha",
+      "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+    },
+    "cleanroomGradle": {
+      "version": "0.23.0",
+      "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+    },
+    "lwjgl": {
+      "version": "3.4.3"
+    },
+    "preview": false
+  },
+  "jdk": {
+    "home": "<jdk>",
+    "properties": {
+      "java.runtime.version": "26.0.2.1+1",
+      "java.vendor": "Eclipse Adoptium",
+      "java.version": "26.0.2.1"
+    },
+    "compiler": "javac 26.0.2.1",
+    "javaExecutableSha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+    "javacExecutableSha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7"
+  },
+  "builds": [
+    {
+      "path": "evidence/p0/p0-build-root-03/build.json",
+      "bytes": 59370,
+      "sha256": "932a38092b220d62074706df7690655553a033b0c40bddcfbd2859fd60a18e38"
+    },
+    {
+      "path": "evidence/p0/p0-build-all-03/build.json",
+      "bytes": 61924,
+      "sha256": "b191ba73ebb5da12a1cb7af9efbaa5c8eb6d4effeb1a527499dfd5dcb90a5f13"
+    }
+  ],
+  "consumer": {
+    "path": "evidence/p0/p0-consumer-all-03/infrastructure.json",
+    "bytes": 35414,
+    "sha256": "9a402f4f7cb23086d5f85349d2c01d0d177b42e93b478800eef941d16947eb9f"
+  },
+  "tests": {
+    "core": 193,
+    "common_client": 38,
+    "testkit": 11,
+    "mui": 9
+  },
+  "artifacts": {
+    "runtime": {
+      "path": "build/libs/orthlib-0.4.0-dev.jar",
+      "bytes": 211034,
+      "sha256": "74b7fb7a20b5018631b20b514752e8ecd952100245cc1bcb6d8931a4b688f90f",
+      "modifiedAtNs": 1793991431849915000,
+      "task": ":reobfJar",
+      "fresh": true,
+      "executed": true
+    },
+    "development": {
+      "path": "build/libs/orthlib-0.4.0-dev-mcp.jar",
+      "bytes": 208010,
+      "sha256": "75b2a8337b43957ad8c50ab3161c3bf1ece964a2b8296b39cf2ba5d806141548",
+      "modifiedAtNs": 1793991431056915200,
+      "task": ":jar",
+      "fresh": true,
+      "executed": true
+    },
+    "sources": {
+      "path": "build/libs/orthlib-0.4.0-dev-sources.jar",
+      "bytes": 70857,
+      "sha256": "2f48eafdf731d4b972a921e224f515446ee0f11cd4bc5002b3c781e8f3ea005f",
+      "modifiedAtNs": 1793991428356888500,
+      "task": ":sourcesJar",
+      "fresh": true,
+      "executed": true
+    },
+    "core": {
+      "path": "core/build/libs/orthlib-core-0.4.0-dev.jar",
+      "bytes": 166867,
+      "sha256": "08981eac5f72b7e76b0f9e7e79841c215c4596162e3f8a9607100904b0b700bf",
+      "modifiedAtNs": 1793991429425389500,
+      "task": ":core:jar",
+      "fresh": true,
+      "executed": true
+    },
+    "core_sources": {
+      "path": "core/build/libs/orthlib-core-0.4.0-dev-sources.jar",
+      "bytes": 54257,
+      "sha256": "d4e4b516944df609d3d363dad07296d45e3f910dc48987ca82a713da99fac9f8",
+      "modifiedAtNs": 1793991429468604000,
+      "task": ":core:sourcesJar",
+      "fresh": true,
+      "executed": true
+    },
+    "testkit": {
+      "path": "testkit/build/libs/orthlib-testkit-0.4.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42",
+      "modifiedAtNs": 1793991429560318200,
+      "task": ":testkit:jar",
+      "fresh": true,
+      "executed": true
+    },
+    "testkit_sources": {
+      "path": "testkit/build/libs/orthlib-testkit-0.4.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db",
+      "modifiedAtNs": 1793991427794581700,
+      "task": ":testkit:sourcesJar",
+      "fresh": true,
+      "executed": true
+    },
+    "mui": {
+      "path": "build/libs/orthlib-0.4.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "c5dcce375802765da1ef8f0b7ba03a2d9edc382b6a7bd357a78c2d2e6629f3f8",
+      "modifiedAtNs": 1793991433065874400,
+      "task": ":reobfMuiJar",
+      "fresh": true,
+      "executed": true
+    },
+    "mui_development": {
+      "path": "build/libs/orthlib-0.4.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "7f023d0631172d0e4ba497a93d83b45913e38807d07fc2d6bfcbac004ffbb6ed",
+      "modifiedAtNs": 1793991432489930300,
+      "task": ":muiJar",
+      "fresh": true,
+      "executed": true
+    },
+    "mui_sources": {
+      "path": "build/libs/orthlib-0.4.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be",
+      "modifiedAtNs": 1793991428208580200,
+      "task": ":muiSourcesJar",
+      "fresh": true,
+      "executed": true
+    },
+    "platform_probe": {
+      "path": "build/libs/orthlib-0.4.0-dev-platform-probe.jar",
+      "bytes": 18302,
+      "sha256": "da1485aec6f5cc05cc23f6cb932fb320a5afc3e79f754dc35753ef49363cd678",
+      "modifiedAtNs": 1793991434236955900,
+      "task": ":reobfPlatformProbeJar",
+      "fresh": true,
+      "executed": true
+    },
+    "platform_probe_development": {
+      "path": "build/libs/orthlib-0.4.0-dev-platform-probe-mcp.jar",
+      "bytes": 18043,
+      "sha256": "4cd19e5cd210b1f2776477cbfa7a56d23ae38792819322ad25d20badea459f66",
+      "modifiedAtNs": 1793991433585496100,
+      "task": ":platformProbeJar",
+      "fresh": true,
+      "executed": true
+    },
+    "native_probe": {
+      "path": "build/libs/orthlib-0.4.0-dev-native-probe.jar",
+      "bytes": 24914,
+      "sha256": "3a9351d0423552eaf511c6ec7d7581a2f61b846b89043672fea61acf73543128",
+      "modifiedAtNs": 1793991434674123000,
+      "task": ":nativeProbeJar",
+      "fresh": true,
+      "executed": true
+    }
+  },
+  "native": {
+    "client": {
+      "run": "run\\installed\\p0-client-003",
+      "archive": {
+        "path": "evidence/p0/completion-20261106/native-client.zip",
+        "bytes": 903276,
+        "sha256": "ca49bb7c5731e4509c2d2b72d38324a6a0979808718394e6e427f8e691e462bc"
+      },
+      "assertions": 18,
+      "receipt": {
+        "path": "evidence/p0/completion-20261106/client-receipt.json",
+        "bytes": 5282,
+        "sha256": "660dea352460783d09a2f0b64b8cc3f25e87b7907287819941d38a64b1d08480"
+      },
+      "collection": {
+        "path": "evidence/p0/completion-20261106/client-collection.json",
+        "bytes": 8463,
+        "sha256": "a0181e82bc25e2ec746fc792b1605654269258fbf4f3298613317a4a3745a9f3"
+      },
+      "graphics": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+        "version": "4.6.0 NVIDIA 610.88",
+        "OpenGL20": true,
+        "OpenGL30": true,
+        "OpenGL32": true,
+        "OpenGL40": true,
+        "OpenGL43": true,
+        "OpenGL45": true,
+        "profileMask": 2,
+        "contextFlags": 0
+      },
+      "lwjglRuntimeVersion": "3.4.3-snapshot",
+      "finalFieldMutationDiagnosticObserved": false,
+      "appletFailureObserved": false
+    },
+    "server": {
+      "run": "run\\installed\\p0-server-002",
+      "archive": {
+        "path": "evidence/p0/completion-20261106/native-server.zip",
+        "bytes": 422581,
+        "sha256": "2a2ec640000563741c7b089cc97f4b82b0dc0e8c79d9ed6b388fcce39a6e86ef"
+      },
+      "assertions": 15,
+      "receipt": {
+        "path": "evidence/p0/completion-20261106/server-receipt.json",
+        "bytes": 3887,
+        "sha256": "a3320fa27d140ea7424aef7f271ce90dca843cc1454334859b2c19a4f074370b"
+      },
+      "collection": {
+        "path": "evidence/p0/completion-20261106/server-collection.json",
+        "bytes": 6521,
+        "sha256": "ad2ee148ab423acf224c3e16998e8270b8d728ddf729fe8076e74469eadf3edf"
+      },
+      "finalFieldMutationDiagnosticObserved": false,
+      "appletFailureObserved": false
+    }
+  },
+  "distribution": {
+    "file": "OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi",
+    "bytes": 118657024,
+    "sha256": "7983e6655af9fd546d1f5d9f9aa9ef83d2b5b32b32c51c77c2d44266826f3f95"
+  },
+  "preservedBaseline": {
+    "path": ".local/p0-20261106/baseline/pre-p0-worktree.zip",
+    "bytes": 5094073,
+    "sha256": "21cdeae96f7eb3b317c148e4b93cb44016cd7c5475db57046489a6b71b5937d3"
+  },
+  "historicalFailedAttempts": [
+    "run/installed/p0-client-001",
+    "run/installed/p0-client-002",
+    "run/installed/p0-server-001"
+  ],
+  "muiQualification": "Compilation and 9 JVM tests only; A1 native requalification remains pending",
+  "fullPackQualified": false,
+  "physicalInput": false,
+  "humanVisualAcceptance": false,
+  "operatingSystem": "Windows 11 x64",
+  "graphicsFloor": "R0/R1 operation gates still determine the library feature floor"
+}

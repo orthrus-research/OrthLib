@@ -1,0 +1,2258 @@
+{
+  "schema": 1,
+  "kind": "orthlib-r3-closure-reconciliation",
+  "status": "library-scope-reconciled-owner-migration-separate",
+  "recordedAtUtc": "2026-11-07T00:18:57.187399+00:00",
+  "methodology": [
+    "Retain every original source ID/member assignment; do not edit root ledger acceptance.",
+    "Separate dependency/addon ABI, reusable operation and owner policy. Attach exact case receipts or proven sufficient native seams to promised shared behavior; retain owner/deletion gates.",
+    "Consumer labels cannot waive declared nesting, lighting, output, exception or buffer-lifetime proof.",
+    "Accepted baseline/inherited proofs are scoped to actual cases/artifacts; stronger declared oracles remain explicit.",
+    "No name-based bulk acceptance; mixed members may have qualified library prerequisites and unimplemented owner migration.",
+    "Library closure requires all mandatory shared cases and explicit dispositions; final owner CCL absence/binary ABI/full pack remain separate."
+  ],
+  "sourceAccounting": {
+    "ledger": {
+      "path": "verification/rendering/r3-dispositions.json",
+      "sha256": "14d548ff3555067bb4b5d1c6e8bd19e4c1ba29b1a0c1de4e1b60bf1986bddf5b"
+    },
+    "sourceOccurrenceIds": 4668,
+    "sourceFiles": 188,
+    "memberGroups": 611,
+    "matrixGroups": 16,
+    "gapFamilies": 15,
+    "historicalBinaryRows": 2866,
+    "metadataFiles": 4,
+    "rootLedgerChanged": false
+  },
+  "authoritativeInputs": [
+    {
+      "path": "docs/master-plan-2.md",
+      "sha256": "f5dbc6a280e03aaf57a01771e09b1e6845541ddb18812f800b9c80512841a629"
+    },
+    {
+      "path": "docs/acceptance/r3-native.md",
+      "sha256": "2e5e83f80d0ad3392be9a24a48bd6e191fcb030f0e891c48b471381e6650f02e"
+    },
+    {
+      "path": "verification/rendering/r3-coverage.json",
+      "sha256": "dc3120560b1334531bb685d24b04620702fa06f1d1579e4cdb2108dbd2d173cc"
+    },
+    {
+      "path": "verification/rendering/r3-dispositions.json",
+      "sha256": "14d548ff3555067bb4b5d1c6e8bd19e4c1ba29b1a0c1de4e1b60bf1986bddf5b"
+    },
+    {
+      "path": "docs/world-seams.md",
+      "sha256": "d3c890804ebd291f8ee582f7aa21d16b6fbebd08fc3c2daec22f3d90248bd882"
+    },
+    {
+      "path": "docs/world-native-validation.md",
+      "sha256": "99cec22685da819a0c715394c0ad5ca57c7ac6f80d6f6e4a5cd2d6ff6d0d5f4b"
+    },
+    {
+      "path": "docs/world-compatibility-candidates.md",
+      "sha256": "9632c1df1dfbb8fc34ba10b4498c904e8f68f9e61e37c40282696414a0250c1a"
+    },
+    {
+      "path": "evidence/world-seams/source-20261106.json",
+      "sha256": "61e34227b484f07bda723940eff22f99c0fe02ce155e710caac93722b21d0522"
+    },
+    {
+      "path": "evidence/world-seams/text-source-20261106.json",
+      "sha256": "1095df47f2e1a90fc0631a477cdeedb4587444d989b409c854fdc4c588eea97b"
+    },
+    {
+      "path": "docs/experiments/x3-lazy-data.md",
+      "sha256": "42d802296c9672bcbb55fc6610c7d1c64111d2901307c82dd5d1b9444aacf0d6"
+    },
+    {
+      "path": "verification/experiments/x3/profile.json",
+      "sha256": "632a5e1c5a367b29efc62219337271793aa623a0b85b99f597aff9c6bcc9696b"
+    },
+    {
+      "path": "verification/coverage_native/profiles/geometry.json",
+      "sha256": "7d72432cd5382da475bd0d52fa3ff752bb5c6de0e752f770501b82a21bd34181"
+    },
+    {
+      "path": "verification/coverage_native/geometry.py",
+      "sha256": "c5aca23eb93e2adcdff96fb621eb3c17b3fe6c83aef1fa6117f3408dd086f6d9"
+    },
+    {
+      "path": "verification/coverage_native/profiles/items.json",
+      "sha256": "3cf2c0a1018ae2ba1da43cd4fed1927866e4de325e7d49a3ef952f6a7cbfcf35"
+    },
+    {
+      "path": "verification/coverage_native/items.py",
+      "sha256": "314cd97e211c25fd08042430bf1e39bfddd88f003f6fa5aa16ec9536a6c2cae6"
+    },
+    {
+      "path": "verification/coverage_native/profiles/lifetime.json",
+      "sha256": "a23882abbc3e35a28a7bc748072c08691edd2b0aa5ab1ba3a5699294c4272de0"
+    },
+    {
+      "path": "verification/coverage_native/lifetime.py",
+      "sha256": "e2b911cf3c025571d63d27ce3b3b6a6b7a0be5a16347fedcd5dab9a3a26abc5e"
+    },
+    {
+      "path": "verification/coverage_native/profiles/surfaces.json",
+      "sha256": "c18ae1430edc5fe9592e7d8d2188c61487a9d2c2e09e537912d6dc836542e14b"
+    },
+    {
+      "path": "verification/coverage_native/surfaces.py",
+      "sha256": "c95e6d817cc4eca9d4137e1cc5b75881875ddd12a53f55cc17642a9aafc47045"
+    },
+    {
+      "path": "verification/coverage_native/profiles/support.json",
+      "sha256": "b18cf44bb2befd65086fa5922408deb69b931e6aa774444032965e58170a72ab"
+    },
+    {
+      "path": "verification/coverage_native/support.py",
+      "sha256": "17427bad970116847f60cc68c4762f1cbd1b1dd1328983ffa286baf1e137b643"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/geometry/NativePixelCases.java",
+      "sha256": "1df903303d5facbc316019a5dbfcd6b5527955dee5d464d0325196511c096697"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/geometry/NativeLightingCases.java",
+      "sha256": "8459519bcbdedd7208e3ccd0786de17c3e4f9ab26fa77f99d4ed0f028c5f286e"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/geometry/NativeOrientedPolicies.java",
+      "sha256": "eb4c635730f6a10c7a8702afa26ccec95e875c956ba52403649447a77126143e"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/geometry/NativeBoundaryPolicies.java",
+      "sha256": "61421886b0aaabc74189faffa243e22fa3a7dc641c6aec1a07ce128ec8eaeb7c"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/geometry/GeometryScenario.java",
+      "sha256": "814c9e049f6eccb8d78015a8698eae1387180e8d244029e93bf82b77cdd1d237"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/items/ItemModels.java",
+      "sha256": "ab69b93a11e4dc0fa833650291d9a7f7f006367772b5a5843a8bb2b7fe981461"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/items/ItemsScenario.java",
+      "sha256": "983f33d57a72a4219dcdd039f09596cc606e80629b4bbc1305126114f490739d"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/items/ItemPixelChecks.java",
+      "sha256": "d77445b817ecdd190ad623a4da8bdfd22f2953d5b2152789dacc4a972892855b"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/surfaces/CoverNativeChecks.java",
+      "sha256": "bc7c3088297c27bcbbf4570022076ea1df56a1008f6e4d3d6a01ffe1cad52763"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/surfaces/facade/FacadeChecks.java",
+      "sha256": "050cf51ebf99df3105032c724980e4147e66804450c01e133f38d53793326c35"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/surfaces/dispatch/TileDispatchScene.java",
+      "sha256": "b48979b3188896f28056358fec6f10f4db2d6c6bc051b2b03adfc9bcedb0b172"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/surfaces/transparency/TransparentScene.java",
+      "sha256": "defa16baf42f622d251330f102956545317e31ced7f6394b2fb1e76f8ec7558d"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/surfaces/damage/DamageScene.java",
+      "sha256": "ce36736e7c2e76af90f7a21d81012e96791014582cef719619e61a1263d4c33e"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/surfaces/damage/DamageModels.java",
+      "sha256": "8abb65a2dcfecc9589e68d28857611478af8661d17291444888d183d4bff8977"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/surfaces/coverextra/CoverCompositionChecks.java",
+      "sha256": "22cdd365b680a2ad0f33fe48ea59e3682a067b2393adf88be47b481ebc90fcf7"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/support/SupportScenario.java",
+      "sha256": "a715e01b8cc935ea8bc4a5f83d05bc14a4925d35b2309f15b9f4f02521fd713d"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/support/EffectCompositionChecks.java",
+      "sha256": "73173fec682e9f2ed557ffe1452a3e6f34e9f0830eea174ba1626f640159ae16"
+    },
+    {
+      "path": "src/coverageProbe/java/dev/orthlib/verification/coverage/support/CoverPickingChecks.java",
+      "sha256": "ee26111c0a8f3a26a155306b21b87ab54d1ee720a631b009298d3316cb7462de"
+    },
+    {
+      "path": "evidence/platform-checkpoints/final-20261106.json",
+      "sha256": "9ce9f46a44ab6c45990f3d746bf9873fbe9e0cccd4e60cf107b972f2ab8c3486"
+    },
+    {
+      "path": "evidence/world-owner/final-inheritance-20261106.json",
+      "sha256": "405153bc54dd9493e1442ae02ae2ecaec58b25010df5b26357de8383ba4ea73e"
+    },
+    {
+      "path": "verification/experiments/x5-runtime-startup/evidence/x5-20261106-02/measurement/result.json",
+      "sha256": "e824fbe0229d346593a2b2870470688160edf9557a1d7ead7cbe8304b5c10ae0"
+    }
+  ],
+  "orderingCorrectionChain": [
+    {
+      "path": "evidence/rendering-obligations/r3-sorting-correction-20261106/correction.json",
+      "sha256": "b7d84b153982f5c9adedcec465eec88813bef1f99962d07be25f8c46f09a7d5a"
+    },
+    {
+      "path": "evidence/rendering-obligations/r3-sorting-correction-20261106/oracle-clarification/correction.json",
+      "sha256": "9cfc7615206ef94a2bb521cc074fc5b4deeeed2fd3bde91473cb3123d467a8ce"
+    }
+  ],
+  "orderingHistoricalMapResolution": {
+    "ledgerReferencedMapSha256": "bfbdfe1cb07d2205a358ac363c29ae82f3f46aab42ed7bde000ca98d674d47cb",
+    "archivedAt": "evidence/rendering-obligations/r3-sorting-correction-20261106/oracle-clarification/r3-coverage.before-oracle.json",
+    "currentMap": {
+      "path": "verification/rendering/r3-coverage.json",
+      "sha256": "dc3120560b1334531bb685d24b04620702fa06f1d1579e4cdb2108dbd2d173cc"
+    }
+  },
+  "boundedAcceptedEvidence": {
+    "items": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/items/native/collection.json",
+      "sha256": "ce902d355c103127e0c9ab95d2b3a99db34e585bf7639151528c85d7486c0964",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-items-01",
+      "inputFingerprint": "8e053aad407e1fdbb0edad67c70efb7c07558c23b47b5c64a09085c5cbd47ee0",
+      "checks": 34,
+      "screenshots": 36,
+      "dataArtifacts": 1,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-01\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 569488,
+          "sha256": "02fe3e7c6edadd2aa1a54f62534c14596a72d1cb8895d743026fabb5f3e2adcc",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\receipt.json",
+        "bytes": 10400,
+        "sha256": "e86f2b3eb190dc00d8c1d1acfac701ab426be8a84f5e41ea4b2570a53cc14c56"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\source-snapshot.zip",
+        "bytes": 1239683,
+        "sha256": "8c7881aecf82f6f8519940eafa7d7f14179c5748090213c4aa53bed74de6135d"
+      },
+      "scope": "Machine/pipe/facade inputs through actual GUI, first/third-person held and dropped native routes, 54 separate transforms, immutable native tint and configured-FBO next-item comparisons. Raw arrays/filter/GUI-depth restoration is reconciled; other GL/lighting and owner-thread checks remain native assertions. No arbitrary inherited-state restoration, silhouette localization, full R3 closure or owner migration.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "lifetime": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/lifetime/native/collection.json",
+      "sha256": "b30c55463393153d5d8d20ed92122a078f5eb1b017b7bbd9cd70754284a1e6b8",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-lifetime-01",
+      "inputFingerprint": "c1ff39173ba95d47759cc17381e41fa90e28efec586840b34265f22b0d09bc6c",
+      "checks": 26,
+      "screenshots": 2,
+      "dataArtifacts": 1,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-lifetime-02\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-lifetime-02\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 554197,
+          "sha256": "30a300c08cd6b636b019cef9da06f02f9eb08787f31a44b96544400362303ec6",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-lifetime-02\\run\\coverage-native\\coverage-lifetime-01\\evidence\\receipt.json",
+        "bytes": 14356,
+        "sha256": "64caa27b9254813dcf8c39b8c81b0c4b297dd34ad85519c9e6382af81b0b8f83"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-lifetime-02\\run\\coverage-native\\coverage-lifetime-01\\evidence\\source-snapshot.zip",
+        "bytes": 1033611,
+        "sha256": "ac7f6bd809e2a809b854a463a1fa3990ff99fca9a84f2566e7115abeb4504b4e"
+      },
+      "scope": "Current overlapping native two-worker/builder/buffer leases share one plan, with bounded preallocated host staging, queued cancellation and pre-enqueue capture failure. Task cleanup is observed through the native finish callback, not a private DONE field. This does not prove admission before every allocation. Earlier R2 receipts remain historical; this scene does not close the full R3 matrix or owner migration.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "geometry": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/geometry/native/collection.json",
+      "sha256": "65e334ee2e3e0ec1e8a6d62aeaea3c514a737fc3bf3b13dcdefca7c826f29953",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-geometry-02",
+      "inputFingerprint": "62bf16370f80ee073a7c459ae2c4948aa528e259669778af34946312150fff4a",
+      "checks": 72,
+      "screenshots": 19,
+      "dataArtifacts": 64,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-02\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-02\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 569793,
+          "sha256": "13053ca51525f63579298040bf1a1bfbb23945d1e98a3de337427938711e7eb3",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-02\\run\\coverage-native\\coverage-geometry-02\\evidence\\receipt.json",
+        "bytes": 24132,
+        "sha256": "b84d8b75a5316343718d9dcccde1898a8c93b6a7cb7a7702c9b06613bd14770b"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-02\\run\\coverage-native\\coverage-geometry-02\\evidence\\source-snapshot.zip",
+        "bytes": 1244417,
+        "sha256": "97cc4e8e362c1af3124c5a5fac62fb392bb447dfd868667192869269271f5cdf"
+      },
+      "scope": "Bounded installed machine, pipe, frame, material and oriented geometry corpus, with actual world publication, native lighting buffers, and alpha/checker framebuffer captures. Numeric packed matrices and 20,744 material policy inputs are counted separately from 53 native cases. Fixed 64-artifact inventory includes empty material tail slots. No owner adapter migration, CCL removal or full R3 closure.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "R2": {
+      "path": "evidence/mesh/qualification-20261106/native/collection.json",
+      "sha256": "eb033259087709b4d870402839ef018d7aa67d0a8528452776e71a6dec460d42",
+      "status": "passed-within-recorded-scope",
+      "runId": "mesh-native-01",
+      "inputFingerprint": "6b4fb72e22e01ee78a37d4ca41429d5b42532e7c0e439f07be1f4d2eda72600e",
+      "checks": 46,
+      "screenshots": 2,
+      "dataArtifacts": 0,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mesh-probe.jar",
+          "bytes": 59196,
+          "sha256": "ceb20fae3ffd02d8728b741d27608dc76d54346e15109059d30d72a4942059e0",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\receipt.json",
+        "bytes": 23133,
+        "sha256": "506b80964dea26e4de813e44ae21915f725d5adfaa2a7a36278356eba616125d"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\source-snapshot.zip",
+        "bytes": 554168,
+        "sha256": "6c3825cdc8ec3879320fc3cd07dbd27a0aaa1010e4cdd6655e0739e61e146c19"
+      },
+      "scope": "See exact collection and registered profile.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "R1": {
+      "path": "evidence/mesh/qualification-20261106/regression/mesh-programs-01/collection.json",
+      "sha256": "029def5a48b7fc514304e3738f1a4794086bf96a9e3ea78f2765738e4b786bc5",
+      "status": "passed-within-recorded-scope",
+      "runId": "mesh-programs-01",
+      "inputFingerprint": "4a7fa837a16ca777d421f12e776dd12439d6d9e4f4d5a2aa27a68790067ff827",
+      "checks": 50,
+      "screenshots": 4,
+      "dataArtifacts": 0,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-program-probe.jar",
+          "bytes": 44434,
+          "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\receipt.json",
+        "bytes": 13292,
+        "sha256": "303dd07177472cb4f1067039bdf8f7c08309b4d9e4dfe7ac3a929a2bdeff00d1"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\source-snapshot.zip",
+        "bytes": 554168,
+        "sha256": "537511b502439b3b6321a2675419d69f1c038905805690d12c22196ef2a88260"
+      },
+      "scope": "See exact collection and registered profile.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "numeric003": {
+      "path": "verification/r3/evidence/r3-numeric-003/receipt.json",
+      "sha256": "8bc2c7b219bb896cace45102455fcec236749ea8f96e876f89deb68babfab1b7",
+      "status": "passed-standalone",
+      "scope": "247851 pure checks per mixed/interpreter run plus12964 native ITEM bake checks; no GL/Minecraft. Exact exports bound in receipt.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "surfaces": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/surfaces/native/collection.json",
+      "sha256": "895c9e3bf5ca3dd399a96aa36317c49cadcc566197d11c8a4edf1d884cd1ae40",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-surfaces-03",
+      "inputFingerprint": "3008005d0f24068acbdc90ba5fed601b0ac27c4ded0d968b1858dafb89ec198a",
+      "checks": 91,
+      "screenshots": 36,
+      "dataArtifacts": 10,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-03\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-03\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 576778,
+          "sha256": "a3bd5e972181d1b1bde6e6bf8639d4c975ab00c0ab7e3367d5eee07f851a65a3",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-surfaces-03\\evidence\\receipt.json",
+        "bytes": 23339,
+        "sha256": "b33c2e63f71b6562ad5673c3f6b7cee3e76785b3bf6ab1d514c5c66b279990c7"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-surfaces-03\\evidence\\source-snapshot.zip",
+        "bytes": 1253301,
+        "sha256": "33b29d7ad938d17ad105c74cde646104bb8465673aec7aeac98e8e2d726d5f54"
+      },
+      "scope": "Finite installed native cover/facade, selected-collision damage, ordinary/FastTESR composition and sorted native chunk scenes. Selected inset face-on diagnostic tiles use registered magnification; native world views remain separate. Cleanup is reconciled from native scope checks, including explicit framebuffer/color/depth deletion queries. No full R3, owner migration, production facade API, donor appearance or final AO-color qualification.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "support": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/support/native/collection.json",
+      "sha256": "50c5be0dd151974455364dd3f91aac2b14ebe48d209ad28b61a9fac637f298f6",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-support-04",
+      "inputFingerprint": "01ebb8ab1e8d851380877a9fe7e5593a30d5d8463b4d8085eade9f3740df909c",
+      "checks": 41,
+      "screenshots": 9,
+      "dataArtifacts": 3,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-04\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-04\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 576840,
+          "sha256": "4ddc213d5adae52fe3086193e56df2ae8ddafdedfb43d5db12042058c82fae0e",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\receipt.json",
+        "bytes": 198960,
+        "sha256": "abf2056b500749235e9f2a76485a10c9395783765a60b8043057d52ce9e15714"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\source-snapshot.zip",
+        "bytes": 1253432,
+        "sha256": "37d8b810539bd4d4c9e3d6ad410c77b20311d67f6519cc0ebba927fe984deb59"
+      },
+      "scope": "Independent blur/bloom stage outputs, native sprite/particle lifetime and supplied-shape picking on actual client/integrated-server owners. No donor-effect algorithm parity, landing world trace, dedicated server or owner adapter migration; full R3 closure remains separate.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "nested_items": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/nested_items/native/collection.json",
+      "sha256": "c3191b28a87408e11ffbb08acede2fa2a49a7a5f62734ed8581505c68cc9130c",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-nested-items-02",
+      "inputFingerprint": "df7fb8d7b87d363b0e18bb2bc4e9f8aea7a204c28aba9ea7a05d260ffa83bf69",
+      "checks": 31,
+      "screenshots": 20,
+      "dataArtifacts": 1,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-06\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-06\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 696760,
+          "sha256": "b81542e3ac5e41ad1d903a37ce7a100266098e2b33233293d7a24dc09b85e417",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-06\\run\\coverage-native\\coverage-nested-items-02\\evidence\\receipt.json",
+        "bytes": 9845,
+        "sha256": "d727515b4341f547966fbfde7fc4c9434baed185021fd21f442821c91c9d98c5"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-06\\run\\coverage-native\\coverage-nested-items-02\\evidence\\source-snapshot.zip",
+        "bytes": 1342460,
+        "sha256": "bc05f7a6d5065023d890f4bcee80e9bdbb06638e5c6b5d44198eacc50b59679f"
+      },
+      "scope": "C08/AUD-05 supplied selected A/B/empty stacks, native null-world/entity override resolution, retained frame order, native tool transforms, actual GUI/both-hand first/third-person/dropped/reload routes and two injected faults with next-item pixels. Opaque untextured composition only; C13 transparency, consumer selection policy and literal CCL DEFAULT_TOOL compatibility are separate.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "item_transparency": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/item_transparency/native/collection.json",
+      "sha256": "d553ee7158dca018c77306c861a0f87402d42f3f5df749a8be05fdce5f6ddd5a",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-item-transparency-01",
+      "inputFingerprint": "b752fed71dfdf24346ac14608d2c8dc4f89bf2a5079760edd73e6b671302a1f5",
+      "checks": 22,
+      "screenshots": 66,
+      "dataArtifacts": 1,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-07\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-07\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 710987,
+          "sha256": "bd90099c1909583e1b07bef2963f722c87e9b510215fe8e8841e9da596f823de",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\receipt.json",
+        "bytes": 12075,
+        "sha256": "adbb07960ac5ea5c2c971ec29e9e5536555126d64bfc341090c0162b168cf147"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\source-snapshot.zip",
+        "bytes": 1357126,
+        "sha256": "9be5b4045bf311d735babfe8bbba51f98a9368c2f7316778bd24e161caed6558"
+      },
+      "scope": "direct native baked-item FBO draws; explicit traversal and lighting segments; no camera sorting or owner ordering policy",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "composition": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/composition/native/collection.json",
+      "sha256": "30168dd72b41c71def10aad1df7ad78bd83c795045631f2f4b52f344a48ed158",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-composition-01",
+      "inputFingerprint": "0c3c957f15e9b6260049432ebb0266458d5f4c9ed11c78472880dbec3e84da94",
+      "checks": 27,
+      "screenshots": 5,
+      "dataArtifacts": 10,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 713703,
+          "sha256": "96d3c260ae187f1ab7319f47cccffc0f7aeee544dde065a3a7a05595ee5a78f2",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
+        "bytes": 8322,
+        "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
+        "bytes": 1365783,
+        "sha256": "2976b1afddecb57d1f027278e5c364e86fa6d2a75e24593af4797821bf54654a"
+      },
+      "scope": "Supplied immutable aligned, extended, miner, color, turbine and tank inputs through native ITEM/BLOCK append; finite checker/color pixels. No real-world lighting, owner migration, artwork parity or full R3 closure.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "effect_failures": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/effect_failures/native/collection.json",
+      "sha256": "bdf85e213a47361f2b3d646735473ff9a0e9439af564d87d99e42185d7355362",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-effect-failures-03",
+      "inputFingerprint": "2c8f3f1f22a9729a8e2bb010c6fe9a8640bf2746bfa4968f73719056e890402c",
+      "checks": 35,
+      "screenshots": 3,
+      "dataArtifacts": 1,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-11\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-11\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 715698,
+          "sha256": "3187fa3f2ca4b7c2c3d7585dabd7a96387b8a5a6595d2ebb7120f2b3925167bc",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\receipt.json",
+        "bytes": 580201,
+        "sha256": "b321edb8ca039d22486ae983f24e4b83e3a2eff1aa334a57ce704b23c7f851ea"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\source-snapshot.zip",
+        "bytes": 1375604,
+        "sha256": "ca81a69eb4814045bf7fa7a68319d2279ab1d53439439f9915f3d5adb9a9fb45"
+      },
+      "scope": "Consumer-owned swizzle/invert graph exception cleanup and immediate recovery; no donor effect parity",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "world_lighting": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/world_lighting/native/collection.json",
+      "sha256": "748794bbca315a926b2377887c33a778699375e40bdc7f1013862262f1c55f1f",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-world-lighting-02",
+      "inputFingerprint": "9a4c3c005e52d71c2c9e3b0c1a19c678f85f19f16518742f8334b64471f2384a",
+      "checks": 36,
+      "screenshots": 17,
+      "dataArtifacts": 17,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-13\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-13\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 846745,
+          "sha256": "d77478123e868e79cc76e70522e94d0567a0aadcb9e0faef2bc4193aec5469e3",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\receipt.json",
+        "bytes": 11831,
+        "sha256": "d9f106babea05e309fbea9bc63e82aa6aa169c2a59319877e260159ff83aebb6"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\source-snapshot.zip",
+        "bytes": 1471296,
+        "sha256": "ee1a8fd1095b80f3b6dc39741e3d8ba89dbece660db4aa2fed8de19a6885a789"
+      },
+      "scope": "Actual WorldClient blocks/light storage; direct public native renderer calls on client owner, not chunk-worker publication. Query trace covers forwarding seam, not internal World reads. White base texture isolates native corner color and lightmap output.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "tile_failures": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/tile_failures/native/collection.json",
+      "sha256": "6467200cd3d5b52a14df623d2bfa34e231836860d60197b9750c2a91602a99eb",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-tile-failures-01",
+      "inputFingerprint": "1a373da185a91cbd92752bf0d8918af3b5ac6c37bb3c60a056b299a7b20bba3c",
+      "checks": 53,
+      "screenshots": 5,
+      "dataArtifacts": 1,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 847125,
+          "sha256": "0b06c40abe3ea8f5a5bac0b6b2fa6caf1bac4f280af48f2586df5fe4b51b358d",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-tile-failures-01\\evidence\\receipt.json",
+        "bytes": 606640,
+        "sha256": "afc930e668c5f81d878f8bdbcef2c06c79eaf278f3129cd2a2ccb2168d038116"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-tile-failures-01\\evidence\\source-snapshot.zip",
+        "bytes": 1490186,
+        "sha256": "08fcf8293cd233aec76ce05352a70d74c606d5db89fd4417bc9a10ffba59f68e"
+      },
+      "scope": "Four explicit public native dispatcher failure calls; four subsequent automatic world recovery frames. Consumer staging prevents partial append, native dispatcher owns batch lifecycle. No native transactional renderer or owner migration claim.",
+      "automaticallyAcceptsSourceRows": false
+    },
+    "surface_lifecycle": {
+      "path": "evidence/rendering-coverage/qualification-20261106/profiles/surface_lifecycle/native/collection.json",
+      "sha256": "33e89d843a3e26c76c1fdc544a71a5f430debbb29bfcf254f6e6bdbeb143f266",
+      "status": "passed-within-recorded-scope",
+      "runId": "coverage-surface-lifecycle-02",
+      "inputFingerprint": "53b654ae95f0dbcbf20b5863e4978ef110d38205de845fb0ec61e9257b9fc1a4",
+      "checks": 29,
+      "screenshots": 9,
+      "dataArtifacts": 1,
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev.jar",
+          "bytes": 354562,
+          "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        },
+        {
+          "role": "probe",
+          "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+          "bytes": 847125,
+          "sha256": "0b06c40abe3ea8f5a5bac0b6b2fa6caf1bac4f280af48f2586df5fe4b51b358d",
+          "classfileMajor": 70,
+          "classfileMinor": 0
+        }
+      ],
+      "receipt": {
+        "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\receipt.json",
+        "bytes": 9107,
+        "sha256": "33942223a77512b410571e66ea8abb7502526f74bef22420aeb56929e01201c4"
+      },
+      "sourceArchive": {
+        "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\source-snapshot.zip",
+        "bytes": 1490186,
+        "sha256": "b930e2e56782376fc7a3f98faefc112f82fa740f257bc47d05317e7cb9b83410"
+      },
+      "scope": "C09/C10/C12 finite consumer supplement: independently reconstructed opaque depth/color overlap before and after one native reload; concrete cover-state admission and destroy-stage-six native dispatch. Private client readers and all plans retire after world teardown. Native world captures are separate from owned diagnostic FBOs; arbitrary inherited state, final lighting-color parity, donor migration and full R3 completion remain unqualified.",
+      "automaticallyAcceptsSourceRows": false
+    }
+  },
+  "requiredSupplementalChecks": [
+    {
+      "id": "C01",
+      "title": "BLOCK UV output",
+      "minimumRequiredBehavior": "Draw the asymmetric six-face/nonunit checker and edge markers through native **BLOCK** output, including DOWN V orientation. Compare projected interior/edge pixels and packed UVs. Existing checker pixels use ITEM only.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/composition/native/collection.json",
+          "sha256": "30168dd72b41c71def10aad1df7ad78bd83c795045631f2f4b52f344a48ed158",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-composition-01",
+          "inputFingerprint": "0c3c957f15e9b6260049432ebb0266458d5f4c9ed11c78472880dbec3e84da94",
+          "checks": 27,
+          "screenshots": 5,
+          "dataArtifacts": 10,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 713703,
+              "sha256": "96d3c260ae187f1ab7319f47cccffc0f7aeee544dde065a3a7a05595ee5a78f2",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
+            "bytes": 1365783,
+            "sha256": "2976b1afddecb57d1f027278e5c364e86fa6d2a75e24593af4797821bf54654a"
+          },
+          "scope": "Supplied immutable aligned, extended, miner, color, turbine and tank inputs through native ITEM/BLOCK append; finite checker/color pixels. No real-world lighting, owner migration, artwork parity or full R3 closure.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "title": "Aligned overlay table",
+      "minimumRequiredBehavior": "Independently declare all six sides \u00d7 six front directions from the pinned aligned renderer's translation/quarter/half-turn policy. Verify UV corner positions and representative asymmetric native output. Simple-oriented sprite-role selection is a different table.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/composition/native/collection.json",
+          "sha256": "30168dd72b41c71def10aad1df7ad78bd83c795045631f2f4b52f344a48ed158",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-composition-01",
+          "inputFingerprint": "0c3c957f15e9b6260049432ebb0266458d5f4c9ed11c78472880dbec3e84da94",
+          "checks": 27,
+          "screenshots": 5,
+          "dataArtifacts": 10,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 713703,
+              "sha256": "96d3c260ae187f1ab7319f47cccffc0f7aeee544dde065a3a7a05595ee5a78f2",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
+            "bytes": 1365783,
+            "sha256": "2976b1afddecb57d1f027278e5c364e86fa6d2a75e24593af4797821bf54654a"
+          },
+          "scope": "Supplied immutable aligned, extended, miner, color, turbine and tank inputs through native ITEM/BLOCK append; finite checker/color pixels. No real-world lighting, owner migration, artwork parity or full R3 closure.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "title": "Color operations",
+      "minimumRequiredBehavior": "Use nonwhite asymmetric source colors and distinguish replacement from multiplication, with zero/fractional/full alpha and exact channel rounding. Verify immutable source arrays, actual native words and a subsequent differently colored draw. The scaled-composition fixture may supply these cases.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/composition/native/collection.json",
+          "sha256": "30168dd72b41c71def10aad1df7ad78bd83c795045631f2f4b52f344a48ed158",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-composition-01",
+          "inputFingerprint": "0c3c957f15e9b6260049432ebb0266458d5f4c9ed11c78472880dbec3e84da94",
+          "checks": 27,
+          "screenshots": 5,
+          "dataArtifacts": 10,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 713703,
+              "sha256": "96d3c260ae187f1ab7319f47cccffc0f7aeee544dde065a3a7a05595ee5a78f2",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
+            "bytes": 1365783,
+            "sha256": "2976b1afddecb57d1f027278e5c364e86fa6d2a75e24593af4797821bf54654a"
+          },
+          "scope": "Supplied immutable aligned, extended, miner, color, turbine and tank inputs through native ITEM/BLOCK append; finite checker/color pixels. No real-world lighting, owner migration, artwork parity or full R3 closure.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "title": "Real-world lighting",
+      "minimumRequiredBehavior": "Emit the same body/overlay through actual flat/AO dispatch in a controlled asymmetric real neighborhood, including opaque/translucent neighbors, zero/self-lit states, dark/lit changes and emissive enabled/fallback. Record query/thread footprint and independently expected or predeclared bounded corner RGB/light; compare ordinary/emissive interior pixels and fresh sprite use after reload. Current detailed asymmetry uses a finite view; the actual-world row only bounds the output.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/world_lighting/native/collection.json",
+          "sha256": "748794bbca315a926b2377887c33a778699375e40bdc7f1013862262f1c55f1f",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-world-lighting-02",
+          "inputFingerprint": "9a4c3c005e52d71c2c9e3b0c1a19c678f85f19f16518742f8334b64471f2384a",
+          "checks": 36,
+          "screenshots": 17,
+          "dataArtifacts": 17,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-13\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-13\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 846745,
+              "sha256": "d77478123e868e79cc76e70522e94d0567a0aadcb9e0faef2bc4193aec5469e3",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\receipt.json",
+            "bytes": 11831,
+            "sha256": "d9f106babea05e309fbea9bc63e82aa6aa169c2a59319877e260159ff83aebb6"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\source-snapshot.zip",
+            "bytes": 1471296,
+            "sha256": "ee1a8fd1095b80f3b6dc39741e3d8ba89dbece660db4aa2fed8de19a6885a789"
+          },
+          "scope": "Actual WorldClient blocks/light storage; direct public native renderer calls on client owner, not chunk-worker publication. Query trace covers forwarding seam, not internal World reads. White base texture isolates native corner color and lightmap output.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "title": "Scaled/fill composition",
+      "minimumRequiredBehavior": "Turbine: six axes, threefold scale/offset, base/rotor switches, white full-light background and independently tinted rotor. Quantum: six fronts, empty/partial/full gas and liquid fill, distinct fill planes/colors, shell/rim bounds and face-request counts before admission. Verify submitted and emitted attributes/order separately.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/composition/native/collection.json",
+          "sha256": "30168dd72b41c71def10aad1df7ad78bd83c795045631f2f4b52f344a48ed158",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-composition-01",
+          "inputFingerprint": "0c3c957f15e9b6260049432ebb0266458d5f4c9ed11c78472880dbec3e84da94",
+          "checks": 27,
+          "screenshots": 5,
+          "dataArtifacts": 10,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 713703,
+              "sha256": "96d3c260ae187f1ab7319f47cccffc0f7aeee544dde065a3a7a05595ee5a78f2",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
+            "bytes": 1365783,
+            "sha256": "2976b1afddecb57d1f027278e5c364e86fa6d2a75e24593af4797821bf54654a"
+          },
+          "scope": "Supplied immutable aligned, extended, miner, color, turbine and tank inputs through native ITEM/BLOCK append; finite checker/color pixels. No real-world lighting, owner migration, artwork parity or full R3 closure.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "title": "Transform composition",
+      "minimumRequiredBehavior": "Extended multiblock: base first, then front-axis quarter turns and the special DOWN/Z-up adjustment for later overlays. Miner: DOWN inlet followed by lengths 0/1/several with cumulative Y-minus-one translation and fixed .25\u2013.75 lateral bounds. Compare independent matrices, vertex/normal/UV output and absence/count boundaries. Actual state production and pipe-length policy remain owner work.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/composition/native/collection.json",
+          "sha256": "30168dd72b41c71def10aad1df7ad78bd83c795045631f2f4b52f344a48ed158",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-composition-01",
+          "inputFingerprint": "0c3c957f15e9b6260049432ebb0266458d5f4c9ed11c78472880dbec3e84da94",
+          "checks": 27,
+          "screenshots": 5,
+          "dataArtifacts": 10,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-08\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 713703,
+              "sha256": "96d3c260ae187f1ab7319f47cccffc0f7aeee544dde065a3a7a05595ee5a78f2",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
+            "bytes": 1365783,
+            "sha256": "2976b1afddecb57d1f027278e5c364e86fa6d2a75e24593af4797821bf54654a"
+          },
+          "scope": "Supplied immutable aligned, extended, miner, color, turbine and tank inputs through native ITEM/BLOCK append; finite checker/color pixels. No real-world lighting, owner migration, artwork parity or full R3 closure.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "title": "Tile callback failures",
+      "minimumRequiredBehavior": "Inject ordinary and FastTESR body/cover failures at declared points, including before borrowed-buffer append. Observe real dispatcher callbacks, preserve any preexisting prefix, restore the state the fixture touched, and render a subsequent valid ordinary/fast frame. Current tile cases execute successful frames and inspect cleanup code; that does not execute the exceptional path.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/tile_failures/native/collection.json",
+          "sha256": "6467200cd3d5b52a14df623d2bfa34e231836860d60197b9750c2a91602a99eb",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-tile-failures-01",
+          "inputFingerprint": "1a373da185a91cbd92752bf0d8918af3b5ac6c37bb3c60a056b299a7b20bba3c",
+          "checks": 53,
+          "screenshots": 5,
+          "dataArtifacts": 1,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 847125,
+              "sha256": "0b06c40abe3ea8f5a5bac0b6b2fa6caf1bac4f280af48f2586df5fe4b51b358d",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-tile-failures-01\\evidence\\receipt.json",
+            "bytes": 606640,
+            "sha256": "afc930e668c5f81d878f8bdbcef2c06c79eaf278f3129cd2a2ccb2168d038116"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-tile-failures-01\\evidence\\source-snapshot.zip",
+            "bytes": 1490186,
+            "sha256": "08fcf8293cd233aec76ce05352a70d74c606d5db89fd4417bc9a10ffba59f68e"
+          },
+          "scope": "Four explicit public native dispatcher failure calls; four subsequent automatic world recovery frames. Consumer staging prevents partial append, native dispatcher owns batch lifecycle. No native transactional renderer or owner migration claim.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "title": "Nested items",
+      "minimumRequiredBehavior": "Empty and distinct A/B selected stacks; native override resolution with null world/entity; selected model before a retained base/frame model; one outer transform and no inner reapplication. Exercise actual GUI, both-handed first/third-person, dropped and reload paths; add override and post-selected-draw failures with immediate cleanup/next-item output. Pin native tool-model transforms and 18 raw transform rows. Literal CCL `DEFAULT_TOOL` numeric compatibility is an owner choice, not an OrthLib API.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/nested_items/native/collection.json",
+          "sha256": "c3191b28a87408e11ffbb08acede2fa2a49a7a5f62734ed8581505c68cc9130c",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-nested-items-02",
+          "inputFingerprint": "df7fb8d7b87d363b0e18bb2bc4e9f8aea7a204c28aba9ea7a05d260ffa83bf69",
+          "checks": 31,
+          "screenshots": 20,
+          "dataArtifacts": 1,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-06\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-06\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 696760,
+              "sha256": "b81542e3ac5e41ad1d903a37ce7a100266098e2b33233293d7a24dc09b85e417",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-06\\run\\coverage-native\\coverage-nested-items-02\\evidence\\receipt.json",
+            "bytes": 9845,
+            "sha256": "d727515b4341f547966fbfde7fc4c9434baed185021fd21f442821c91c9d98c5"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-06\\run\\coverage-native\\coverage-nested-items-02\\evidence\\source-snapshot.zip",
+            "bytes": 1342460,
+            "sha256": "bc05f7a6d5065023d890f4bcee80e9bdbb06638e5c6b5d44198eacc50b59679f"
+          },
+          "scope": "C08/AUD-05 supplied selected A/B/empty stacks, native null-world/entity override resolution, retained frame order, native tool transforms, actual GUI/both-hand first/third-person/dropped/reload routes and two injected faults with next-item pixels. Opaque untextured composition only; C13 transparency, consumer selection policy and literal CCL DEFAULT_TOOL compatibility are separate.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "title": "Frame/border depth",
+      "minimumRequiredBehavior": "Explicit overlapping base/frame/border/cap scenes with depth enabled and independent visible/occluded pixel regions, before/after reload. Make stale sprite use observable through changed resource content/layout or verified fresh sprite identity. Nonblank/distinct six-view images do not prove depth or coplanar-artifact behavior.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/surface_lifecycle/native/collection.json",
+          "sha256": "33e89d843a3e26c76c1fdc544a71a5f430debbb29bfcf254f6e6bdbeb143f266",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-surface-lifecycle-02",
+          "inputFingerprint": "53b654ae95f0dbcbf20b5863e4978ef110d38205de845fb0ec61e9257b9fc1a4",
+          "checks": 29,
+          "screenshots": 9,
+          "dataArtifacts": 1,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 847125,
+              "sha256": "0b06c40abe3ea8f5a5bac0b6b2fa6caf1bac4f280af48f2586df5fe4b51b358d",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\receipt.json",
+            "bytes": 9107,
+            "sha256": "33942223a77512b410571e66ea8abb7502526f74bef22420aeb56929e01201c4"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\source-snapshot.zip",
+            "bytes": 1490186,
+            "sha256": "b930e2e56782376fc7a3f98faefc112f82fa740f257bc47d05317e7cb9b83410"
+          },
+          "scope": "C09/C10/C12 finite consumer supplement: independently reconstructed opaque depth/color overlap before and after one native reload; concrete cover-state admission and destroy-stage-six native dispatch. Private client readers and all plans retire after world teardown. Native world captures are separate from owned diagnostic FBOs; arbitrary inherited state, final lighting-color parity, donor migration and full R3 completion remain unqualified.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "Cover state replacement",
+      "minimumRequiredBehavior": "Capture a concrete present cover; change it to absent and to a distinct immutable cover input. Reject old captured input before writes, then admit absence/replacement with the expected output. Changing an otherwise unrelated request token alone does not establish the cover-state cases.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/surface_lifecycle/native/collection.json",
+          "sha256": "33e89d843a3e26c76c1fdc544a71a5f430debbb29bfcf254f6e6bdbeb143f266",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-surface-lifecycle-02",
+          "inputFingerprint": "53b654ae95f0dbcbf20b5863e4978ef110d38205de845fb0ec61e9257b9fc1a4",
+          "checks": 29,
+          "screenshots": 9,
+          "dataArtifacts": 1,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 847125,
+              "sha256": "0b06c40abe3ea8f5a5bac0b6b2fa6caf1bac4f280af48f2586df5fe4b51b358d",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\receipt.json",
+            "bytes": 9107,
+            "sha256": "33942223a77512b410571e66ea8abb7502526f74bef22420aeb56929e01201c4"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\source-snapshot.zip",
+            "bytes": 1490186,
+            "sha256": "b930e2e56782376fc7a3f98faefc112f82fa740f257bc47d05317e7cb9b83410"
+          },
+          "scope": "C09/C10/C12 finite consumer supplement: independently reconstructed opaque depth/color overlap before and after one native reload; concrete cover-state admission and destroy-stage-six native dispatch. Private client readers and all plans retire after world teardown. Native world captures are separate from owned diagnostic FBOs; arbitrary inherited state, final lighting-color parity, donor migration and full R3 completion remain unqualified.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "Facade lighting",
+      "minimumRequiredBehavior": "Preserve the native per-vertex input attributes, then independently verify final flat/AO per-corner RGB and sky/block light using asymmetric inputs/neighborhoods. Current visible facade draws whiten/fullbright their display inputs, and the collector explicitly leaves final AO color unqualified. State that inherited native lighting replaces the donor's special lighter; do not imply anaglyph/ShadersMod/custom-lighter parity.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/world_lighting/native/collection.json",
+          "sha256": "748794bbca315a926b2377887c33a778699375e40bdc7f1013862262f1c55f1f",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-world-lighting-02",
+          "inputFingerprint": "9a4c3c005e52d71c2c9e3b0c1a19c678f85f19f16518742f8334b64471f2384a",
+          "checks": 36,
+          "screenshots": 17,
+          "dataArtifacts": 17,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-13\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-13\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 846745,
+              "sha256": "d77478123e868e79cc76e70522e94d0567a0aadcb9e0faef2bc4193aec5469e3",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\receipt.json",
+            "bytes": 11831,
+            "sha256": "d9f106babea05e309fbea9bc63e82aa6aa169c2a59319877e260159ff83aebb6"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\source-snapshot.zip",
+            "bytes": 1471296,
+            "sha256": "ee1a8fd1095b80f3b6dc39741e3d8ba89dbece660db4aa2fed8de19a6885a789"
+          },
+          "scope": "Actual WorldClient blocks/light storage; direct public native renderer calls on client owner, not chunk-worker publication. Query trace covers forwarding seam, not internal World reads. White base texture isolates native corner color and lightmap output.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Damage after reload",
+      "minimumRequiredBehavior": "After actual atlas reload, perform a destroy-stage draw with fresh sprite/model admission; reject stale-generation emission. Record bounded retirement of old plans after native readers stop. Reconcile the original \u201cnot retained across generation\u201d wording with safe reader lifetime: no stale admitted use, rather than claiming old CPU references instantly disappear.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/surface_lifecycle/native/collection.json",
+          "sha256": "33e89d843a3e26c76c1fdc544a71a5f430debbb29bfcf254f6e6bdbeb143f266",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-surface-lifecycle-02",
+          "inputFingerprint": "53b654ae95f0dbcbf20b5863e4978ef110d38205de845fb0ec61e9257b9fc1a4",
+          "checks": 29,
+          "screenshots": 9,
+          "dataArtifacts": 1,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-14\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 847125,
+              "sha256": "0b06c40abe3ea8f5a5bac0b6b2fa6caf1bac4f280af48f2586df5fe4b51b358d",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\receipt.json",
+            "bytes": 9107,
+            "sha256": "33942223a77512b410571e66ea8abb7502526f74bef22420aeb56929e01201c4"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\source-snapshot.zip",
+            "bytes": 1490186,
+            "sha256": "b930e2e56782376fc7a3f98faefc112f82fa740f257bc47d05317e7cb9b83410"
+          },
+          "scope": "C09/C10/C12 finite consumer supplement: independently reconstructed opaque depth/color overlap before and after one native reload; concrete cover-state admission and destroy-stage-six native dispatch. Private client readers and all plans retire after world teardown. Native world captures are separate from owned diagnostic FBOs; arbitrary inherited state, final lighting-color parity, donor migration and full R3 completion remain unqualified.",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Item transparency",
+      "minimumRequiredBehavior": "Overlapping fractional-alpha baked-item quads with explicit consumer traversal/segment order, opposite views and independently calculated interior blend/depth pixels; verify the next ordinary item. Native chunks camera-sort; both native item branches preserve ordered model quads/lighting segments. An opaque item capture does not prove this case.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/item_transparency/native/collection.json",
+          "sha256": "d553ee7158dca018c77306c861a0f87402d42f3f5df749a8be05fdce5f6ddd5a",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-item-transparency-01",
+          "inputFingerprint": "b752fed71dfdf24346ac14608d2c8dc4f89bf2a5079760edd73e6b671302a1f5",
+          "checks": 22,
+          "screenshots": 66,
+          "dataArtifacts": 1,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-07\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-07\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 710987,
+              "sha256": "bd90099c1909583e1b07bef2963f722c87e9b510215fe8e8841e9da596f823de",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\receipt.json",
+            "bytes": 12075,
+            "sha256": "adbb07960ac5ea5c2c971ec29e9e5536555126d64bfc341090c0162b168cf147"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\source-snapshot.zip",
+            "bytes": 1357126,
+            "sha256": "9be5b4045bf311d735babfe8bbba51f98a9368c2f7316778bd24e161caed6558"
+          },
+          "scope": "direct native baked-item FBO draws; explicit traversal and lighting segments; no camera sorting or owner ordering policy",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "Effect-stage failure",
+      "minimumRequiredBehavior": "Throw after a graph target is bound or an intermediate stage has drawn; immediately verify the declared FBO/viewport/program/texture state, borrowed inputs and owned-target retirement, then run a successful graph. Existing failed shader replacement and an exception inside a program binding do not execute this graph cleanup path.",
+      "status": "passed-registered-native-scope",
+      "productionApiGapEstablished": false,
+      "acceptedEvidence": [
+        {
+          "path": "evidence/rendering-coverage/qualification-20261106/profiles/effect_failures/native/collection.json",
+          "sha256": "bdf85e213a47361f2b3d646735473ff9a0e9439af564d87d99e42185d7355362",
+          "status": "passed-within-recorded-scope",
+          "runId": "coverage-effect-failures-03",
+          "inputFingerprint": "2c8f3f1f22a9729a8e2bb010c6fe9a8640bf2746bfa4968f73719056e890402c",
+          "checks": 35,
+          "screenshots": 3,
+          "dataArtifacts": 1,
+          "candidateArtifacts": [
+            {
+              "role": "orthlib",
+              "path": "<root>\\.worktrees\\qualification-coverage-11\\build\\libs\\orthlib-0.5.0-dev.jar",
+              "bytes": 354562,
+              "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            },
+            {
+              "role": "probe",
+              "path": "<root>\\.worktrees\\qualification-coverage-11\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+              "bytes": 715698,
+              "sha256": "3187fa3f2ca4b7c2c3d7585dabd7a96387b8a5a6595d2ebb7120f2b3925167bc",
+              "classfileMajor": 70,
+              "classfileMinor": 0
+            }
+          ],
+          "receipt": {
+            "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\receipt.json",
+            "bytes": 580201,
+            "sha256": "b321edb8ca039d22486ae983f24e4b83e3a2eff1aa334a57ce704b23c7f851ea"
+          },
+          "sourceArchive": {
+            "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\source-snapshot.zip",
+            "bytes": 1375604,
+            "sha256": "ca81a69eb4814045bf7fa7a68319d2279ab1d53439439f9915f3d5adb9a9fb45"
+          },
+          "scope": "Consumer-owned swizzle/invert graph exception cleanup and immediate recovery; no donor effect parity",
+          "automaticallyAcceptsSourceRows": false
+        }
+      ]
+    }
+  ],
+  "matrixGroups": [
+    {
+      "id": "R3-01",
+      "title": "geometry",
+      "requiredClosure": "Numeric003 plus prepared native attributes/origins, C01/C02/C05/C06 and exact R2 rejection/sentinel evidence.",
+      "ownerBoundary": "Supplied shapes and transform choices; no broad vector-library compatibility.",
+      "additionalCheckIds": [
+        "C01",
+        "C02",
+        "C05",
+        "C06"
+      ],
+      "boundedAcceptedEvidence": [
+        "numeric003",
+        "geometry",
+        "R2"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/0"
+    },
+    {
+      "id": "R3-02",
+      "title": "color",
+      "requiredClosure": "Numeric bytes, prepared block/item tint and blend cases, accepted item subset, C03.",
+      "ownerBoundary": "Color-operation selection; native block/item rounding rules remain distinct.",
+      "additionalCheckIds": [
+        "C03"
+      ],
+      "boundedAcceptedEvidence": [
+        "numeric003",
+        "geometry",
+        "items"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/1"
+    },
+    {
+      "id": "R3-03",
+      "title": "lighting",
+      "requiredClosure": "Prepared light axes/full-bright/material policies plus C04; cross-link C11 for facade output.",
+      "ownerBoundary": "Layer/config/activity choices; no replacement light engine or bloom-layer ownership.",
+      "additionalCheckIds": [
+        "C04",
+        "C11"
+      ],
+      "boundedAcceptedEvidence": [
+        "geometry"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/2"
+    },
+    {
+      "id": "R3-04",
+      "title": "dispatch",
+      "requiredClosure": "Prepared MODEL/actual/extended-state/rebuild replacement cases, accepted built-in items and actual tile dispatch. No extra MODEL semantic gap found.",
+      "ownerBoundary": "Actual Reloaded registrations, lookup and addon contracts.",
+      "additionalCheckIds": [
+        "C07"
+      ],
+      "boundedAcceptedEvidence": [
+        "geometry",
+        "items"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/3"
+    },
+    {
+      "id": "R3-05",
+      "title": "machines",
+      "requiredClosure": "Prepared full/inset masks and independent composition plus C02/C05/C06/C07.",
+      "ownerBoundary": "Catalog, paint/front state and owner admission producers.",
+      "additionalCheckIds": [
+        "C02",
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "boundedAcceptedEvidence": [
+        "geometry"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/4"
+    },
+    {
+      "id": "R3-06",
+      "title": "items",
+      "requiredClosure": "Accepted bounded item profile plus C08; C13 for the transparent subset.",
+      "ownerBoundary": "Selected-stack/catalog choice and legacy transform preservation.",
+      "additionalCheckIds": [
+        "C08",
+        "C13"
+      ],
+      "boundedAcceptedEvidence": [
+        "items"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/5"
+    },
+    {
+      "id": "R3-07",
+      "title": "pipes",
+      "requiredClosure": "Numeric widths/all 64 masks, smaller/covered precedence, prepared specialization/material cases and six-view native representatives. Execute/collect AUD-03; no further geometry/material case gap found.",
+      "ownerBoundary": "Connectivity producers, actual bloom hook and zero/reversed collision carriers.",
+      "additionalCheckIds": [],
+      "boundedAcceptedEvidence": [
+        "numeric003",
+        "geometry"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/6"
+    },
+    {
+      "id": "R3-08",
+      "title": "frames/borders",
+      "requiredClosure": "Prepared64 frame masks,96 border cases and32,768 blocked admission rows with shared templates, plus C09.",
+      "ownerBoundary": "Reachable producer configurations; numeric enumeration is not that many native draws.",
+      "additionalCheckIds": [
+        "C09"
+      ],
+      "boundedAcceptedEvidence": [
+        "numeric003",
+        "geometry"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/7"
+    },
+    {
+      "id": "R3-09",
+      "title": "covers",
+      "requiredClosure": "Prepared2,304 inputs/576 native draws and callback cleanup, C10 and AUD-10 composition.",
+      "ownerBoundary": "Cover selection, state production and interactive display behavior.",
+      "additionalCheckIds": [
+        "C10"
+      ],
+      "boundedAcceptedEvidence": [
+        "numeric003"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/8"
+    },
+    {
+      "id": "R3-10",
+      "title": "facades",
+      "requiredClosure": "Prepared projection/UV/tint/input preservation/bounded callbacks/reload plus C11. The six inset-wall camera correction must retain geometry and visibility requirements in a fresh receipt.",
+      "ownerBoundary": "Represented-state lookup, native override policy and donor-specific lighter features.",
+      "additionalCheckIds": [
+        "C11"
+      ],
+      "boundedAcceptedEvidence": [],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/9"
+    },
+    {
+      "id": "R3-11",
+      "title": "damage",
+      "requiredClosure": "Prepared collision-only selections, all stages/views, invalid/empty/failure cases plus C12.",
+      "ownerBoundary": "Which owner collision shapes and actual connection bits are supplied.",
+      "additionalCheckIds": [
+        "C12"
+      ],
+      "boundedAcceptedEvidence": [],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/10"
+    },
+    {
+      "id": "R3-12",
+      "title": "transparency",
+      "requiredClosure": "Prepared chunk ordering/upload/blend/depth/reload/supersession plus C13. Apply the preserved corrected item-order oracle.",
+      "ownerBoundary": "Item order and layer/offset policy; no global OrthLib sorter.",
+      "additionalCheckIds": [
+        "C13"
+      ],
+      "boundedAcceptedEvidence": [],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/11"
+    },
+    {
+      "id": "R3-13",
+      "title": "lifetime",
+      "requiredClosure": "Bind unchanged R2 preflight/mid-call/post-CPU invalidation and accepted lifetime concurrency/queued-cancel/capture-failure. Complete C07/C08/C10/C12/C14 in their specific helper paths.",
+      "ownerBoundary": "Host synchronization, request cancellation, publication and native allocations outside OrthLib control.",
+      "additionalCheckIds": [
+        "C07",
+        "C08",
+        "C10",
+        "C12",
+        "C14"
+      ],
+      "boundedAcceptedEvidence": [
+        "R2",
+        "lifetime",
+        "items"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/12"
+    },
+    {
+      "id": "R3-14",
+      "title": "effects",
+      "requiredClosure": "Exact same-artifact R1 workflow receipt, prepared14 independent blur/bloom stage outputs at two sizes, and C14.",
+      "ownerBoundary": "Declared fixture algorithms only; donor beam/bloom algorithm migration remains conditional.",
+      "additionalCheckIds": [
+        "C14"
+      ],
+      "boundedAcceptedEvidence": [
+        "R1"
+      ],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/13"
+    },
+    {
+      "id": "R3-15",
+      "title": "sprites/particles",
+      "requiredClosure": "Prepared native missing/animated/reloaded sprite ownership,98 supplied particles, output and retirement; fresh support receipt. Resolve optional-tint scope as stated above.",
+      "ownerBoundary": "Spawn/temperature/beam policy; no parallel particle engine or strict world-query claim.",
+      "additionalCheckIds": [],
+      "boundedAcceptedEvidence": [],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/14"
+    },
+    {
+      "id": "R3-16",
+      "title": "picking",
+      "requiredClosure": "Link accepted pure G1 and prepared957 supplied-policy cases on actual client/integrated-server threads.",
+      "ownerBoundary": "No owner adapter, arbitrary world trace, dedicated-server side claim or DIS-03 degenerate-carrier parity.",
+      "additionalCheckIds": [],
+      "boundedAcceptedEvidence": [],
+      "status": "library-prerequisites-reconciled",
+      "ledgerAcceptanceChanged": false,
+      "initialReviewStatus": "composite-closure-not-promoted",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/coverageGroups/15"
+    }
+  ],
+  "gapFamilies": [
+    {
+      "id": "AUD-01",
+      "title": "World TESR and fast TESR",
+      "libraryClosureDecision": "Mandatory actual ordinary/FastTESR seam and C07.",
+      "ownerMigrationGate": "Actual holder/cover registration, global-renderer and brightness-selection policy.",
+      "additionalCheckIds": [
+        "C07"
+      ],
+      "sourceAnchors": "r3-dispositions.json#/gaps/0/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/0"
+    },
+    {
+      "id": "AUD-02",
+      "title": "Aligned side/front UV orientation",
+      "libraryClosureDecision": "Mandatory C02; sprite-role tables do not substitute.",
+      "ownerMigrationGate": "Catalog/front/side state.",
+      "additionalCheckIds": [
+        "C02"
+      ],
+      "sourceAnchors": "r3-dispositions.json#/gaps/1/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/1"
+    },
+    {
+      "id": "AUD-03",
+      "title": "Pipe specialization and arm overlays",
+      "libraryClosureDecision": "Mandatory prepared pipe material/blocked-arm cases; await exact result.",
+      "ownerMigrationGate": "Connectivity/activity/config production and installed bloom integration.",
+      "additionalCheckIds": [],
+      "sourceAnchors": "r3-dispositions.json#/gaps/2/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/2"
+    },
+    {
+      "id": "AUD-04",
+      "title": "Scaled composition and fluid fill geometry",
+      "libraryClosureDecision": "Mandatory C03/C05.",
+      "ownerMigrationGate": "Fluid lookup/capacity, tier/catalog and dynamic item/count display.",
+      "additionalCheckIds": [
+        "C03",
+        "C05"
+      ],
+      "sourceAnchors": "r3-dispositions.json#/gaps/3/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/3"
+    },
+    {
+      "id": "AUD-05",
+      "title": "Nested item model composition",
+      "libraryClosureDecision": "Mandatory C08 through sufficient public native item APIs.",
+      "ownerMigrationGate": "Toolbelt inventory selection and old transform-table compatibility.",
+      "additionalCheckIds": [
+        "C08"
+      ],
+      "sourceAnchors": "r3-dispositions.json#/gaps/4/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/4"
+    },
+    {
+      "id": "AUD-06",
+      "title": "GUI rectangle orientation and preview camera",
+      "libraryClosureDecision": "Explicit native/consumer math disposition; no missing shared service demonstrated.",
+      "ownerMigrationGate": "GUI rounding/quarter-turn policy and preview-camera inputs.",
+      "additionalCheckIds": [],
+      "sourceAnchors": "r3-dispositions.json#/gaps/5/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/5"
+    },
+    {
+      "id": "AUD-07",
+      "title": "Tool grid lines and rotation-marker draw",
+      "libraryClosureDecision": "Explicit native line/buffer disposition; no MeshQuad line contract is promised.",
+      "ownerMigrationGate": "Grid predicates, marker transforms, per-vertex line color and overlay cleanup.",
+      "additionalCheckIds": [],
+      "sourceAnchors": "r3-dispositions.json#/gaps/6/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/6"
+    },
+    {
+      "id": "AUD-08",
+      "title": "Beam and overheat effect geometry",
+      "libraryClosureDecision": "Conditional donor effect migration, outside the two independently declared R3-14 fixture algorithms.",
+      "ownerMigrationGate": "Beam endpoints/fade/scroll/heads, temperature/insulation/frustum policy and custom manager retirement.",
+      "additionalCheckIds": [],
+      "sourceAnchors": "r3-dispositions.json#/gaps/7/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/7"
+    },
+    {
+      "id": "AUD-09",
+      "title": "Interactive surface and display policies",
+      "libraryClosureDecision": "Native UI/display policy is owner work; shared dispatch and failure/lifetime proof remain mandatory in R3-04/13.",
+      "ownerMigrationGate": "Interactive text/catalog/input behavior, partial-tick displays, selected side and actions.",
+      "additionalCheckIds": [
+        "C07"
+      ],
+      "sourceAnchors": "r3-dispositions.json#/gaps/8/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/8"
+    },
+    {
+      "id": "AUD-10",
+      "title": "Cover-neighbor admission and digital display composition",
+      "libraryClosureDecision": "Mandatory prepared six attachments \u00d764 neighbor masks and six attachments \u00d7four spins \u00d7six modes; qualify separate FLUID base/glass. Cross-link optional emissive routing to R3-03 if claimed.",
+      "ownerMigrationGate": "Mode/slot updates, invalidation and dynamic display. FLUID glass is cutout, not a transparency result.",
+      "additionalCheckIds": [],
+      "sourceAnchors": "r3-dispositions.json#/gaps/9/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/9"
+    },
+    {
+      "id": "AUD-11",
+      "title": "Facade tint and special lighter semantics",
+      "libraryClosureDecision": "Document inherited native lighting as the supplied adapter route and pass C11.",
+      "ownerMigrationGate": "Retain/revise donor anaglyph, special lighter resets/max-light and shader-mod semantics explicitly during migration.",
+      "additionalCheckIds": [
+        "C11"
+      ],
+      "sourceAnchors": "r3-dispositions.json#/gaps/10/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/10"
+    },
+    {
+      "id": "DIS-01",
+      "title": "Extended multiblock orientation",
+      "libraryClosureDecision": "Mandatory C06 extended orientation.",
+      "ownerMigrationGate": "Multiblock state/front/up production.",
+      "additionalCheckIds": [
+        "C06"
+      ],
+      "sourceAnchors": "r3-dispositions.json#/gaps/11/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/11"
+    },
+    {
+      "id": "DIS-02",
+      "title": "Repeated downward pipe segments",
+      "libraryClosureDecision": "Mandatory C06 repeated segment composition.",
+      "ownerMigrationGate": "Length/world-state policy.",
+      "additionalCheckIds": [
+        "C06"
+      ],
+      "sourceAnchors": "r3-dispositions.json#/gaps/12/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/12"
+    },
+    {
+      "id": "DIS-03",
+      "title": "Degenerate and reversed full-width pipe carriers",
+      "libraryClosureDecision": "Positive `Bounds3` scope and explicit native-carrier alternative/owner decision; no new shared API justified by this source carrier alone.",
+      "ownerMigrationGate": "Choose normalization/omission or native zero/reversed bounds, then test six directions, indexed ties and payloads on both sides.",
+      "additionalCheckIds": [],
+      "sourceAnchors": "r3-dispositions.json#/gaps/13/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/13"
+    },
+    {
+      "id": "DIS-04",
+      "title": "Untextured preview overlays",
+      "libraryClosureDecision": "Explicit native `POSITION_COLOR` disposition; textured mesh support is unnecessary.",
+      "ownerMigrationGate": "Six preview faces, centered1.01 scale, additive state, monitor alpha100 versus JEI alpha255.",
+      "additionalCheckIds": [],
+      "sourceAnchors": "r3-dispositions.json#/gaps/14/memberAnchors",
+      "status": "mixed-disposition-reconciled-owner-gates-retained",
+      "acceptedEvidence": [],
+      "initialReviewStatus": "reviewed-disposition-execution-acceptance-not-changed",
+      "finalReconciliationPointer": "verification/rendering/r3-final-reconciliation.json#/gapFamilies/14"
+    }
+  ],
+  "lifetimeProofComposition": {
+    "acceptedRefs": [
+      "R2",
+      "lifetime",
+      "items"
+    ],
+    "phases": [
+      "pure preflight/thread rejection before OrthLib work",
+      "actual queued cancellation before native worker execution",
+      "typed rejection before sink access",
+      "mid-emission invalidation with discarded writes",
+      "actual host cancellation before publication after supersession/reload/retirement",
+      "bounded owned cleanup"
+    ],
+    "notClaimed": [
+      "exhaustive live event-by-phase Cartesian matrix",
+      "admission before every native allocation",
+      "native builder-pool return",
+      "VBO contents/pixel equality from lifetime-only counts"
+    ]
+  },
+  "particleAdapterCondition": {
+    "productionAdapterPromoted": false,
+    "currentParticles": "all use explicit tint",
+    "absentTintContractQualified": false,
+    "requiredIfPromoted": "neutral/absent tint and tinted-to-untinted native sequence",
+    "missingSpriteAndNativeOwnership": "Accepted support profile records missing/animated/reloaded sprites and native manager ownership; no production particle policy adapter promoted."
+  },
+  "conditionalPlan": {
+    "gates": [
+      {
+        "id": "W3",
+        "conditionEvaluation": "W1 is qualified. The refreshed owner still lacks a request-scoped application/completion/cancellation protocol, and no Riven arrival adopter is identified. Queue presence, timeout or position polling cannot establish authoritative effects.",
+        "workActuallyRequired": "Retain unpromoted status and exact owner/adopter evidence. If both missing conditions arrive, implement the defined at-most-once transition protocol and installed client/server failure-ordering cases. No speculative movement wrapper.",
+        "status": "evaluated-conditional-not-implemented",
+        "productionImplementationRequiredNow": false
+      },
+      {
+        "id": "U1",
+        "conditionEvaluation": "The selected shipped Kirino sources supply paired measurement/drawing and paragraph/styled APIs. No named consumer demonstrates an unmet requirement. Lack of shaping/bidi alone is not demand.",
+        "workActuallyRequired": "Retain unpromoted status. If a concrete gap appears, prove the exact native seam and paired metrics/draw/reload with host presence/absence. No parallel font engine now.",
+        "status": "evaluated-conditional-not-implemented",
+        "productionImplementationRequiredNow": false
+      },
+      {
+        "id": "GC/AOT",
+        "conditionEvaluation": "X5 completed 90 registered process measurements on the exact exported core with stable baseline, output parity, actual cache admission and six invalidation checks. Mapped/streamed versus baseline meet local-workload benefit gates; streamed versus mapped does not.",
+        "workActuallyRequired": "Completed experiment and nonpromotion decision. Retain default production GC and native launcher; no native AOT cache, JEP522 attribution, cross-collector or whole-game claim.",
+        "status": "evaluated-measured-local-benefit-no-native-promotion",
+        "productionImplementationRequiredNow": false,
+        "result": "verification/experiments/x5-runtime-startup/evidence/x5-20261106-02/measurement/result.json"
+      }
+    ],
+    "world25": [
+      {
+        "id": "W01",
+        "name": "bounds",
+        "retainedFamilyGroup": "W01/W15",
+        "conditionEvaluationAndScope": "Minimal domain/bounds/full-coordinate contracts are promoted within qualified W0/W1 scope.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W02",
+        "name": "nonloading reads",
+        "retainedFamilyGroup": "W02/W03/W04",
+        "conditionEvaluationAndScope": "Only the selected bounded provider observation is promoted. The diagnostic needs no retention/tickets; arbitrary collision callbacks are not admitted.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W03",
+        "name": "residency",
+        "retainedFamilyGroup": "W02/W03/W04",
+        "conditionEvaluationAndScope": "Only the selected bounded provider observation is promoted. The diagnostic needs no retention/tickets; arbitrary collision callbacks are not admitted.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W04",
+        "name": "collision admission",
+        "retainedFamilyGroup": "W02/W03/W04",
+        "conditionEvaluationAndScope": "Only the selected bounded provider observation is promoted. The diagnostic needs no retention/tickets; arbitrary collision callbacks are not admitted.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W05",
+        "name": "teleport stages",
+        "retainedFamilyGroup": "W05/W06/W07/W09/W10",
+        "conditionEvaluationAndScope": "Conditional W3 protocol/owner compositions; authoritative completion and adopter conditions remain unmet. Existing incarnation values alone do not promote arrival.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W06",
+        "name": "incarnation-bound requests",
+        "retainedFamilyGroup": "W05/W06/W07/W09/W10",
+        "conditionEvaluationAndScope": "Conditional W3 protocol/owner compositions; authoritative completion and adopter conditions remain unmet. Existing incarnation values alone do not promote arrival.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W07",
+        "name": "dimension preflight",
+        "retainedFamilyGroup": "W05/W06/W07/W09/W10",
+        "conditionEvaluationAndScope": "Conditional W3 protocol/owner compositions; authoritative completion and adopter conditions remain unmet. Existing incarnation values alone do not promote arrival.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W08",
+        "name": "landing search",
+        "retainedFamilyGroup": "W08/W14/W17/W19/W20",
+        "conditionEvaluationAndScope": "Only the named finite vertical support query is promoted. Landing, sparse traversal, region/world rays and native collision generalizations need their own refreshed caller/gap/budget. W19 fill/clone repair stays owner work.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W09",
+        "name": "respawn/bed",
+        "retainedFamilyGroup": "W05/W06/W07/W09/W10",
+        "conditionEvaluationAndScope": "Conditional W3 protocol/owner compositions; authoritative completion and adopter conditions remain unmet. Existing incarnation values alone do not promote arrival.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W10",
+        "name": "command results",
+        "retainedFamilyGroup": "W05/W06/W07/W09/W10",
+        "conditionEvaluationAndScope": "Conditional W3 protocol/owner compositions; authoritative completion and adopter conditions remain unmet. Existing incarnation values alone do not promote arrival.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W11",
+        "name": "spreadplayers",
+        "retainedFamilyGroup": "W11/W12/W16/W22",
+        "conditionEvaluationAndScope": "Targeted owner investigations/repairs, outside OrthLib's current implementation. Historical candidates are not proof of a current defect or authorization to patch the owner.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W12",
+        "name": "End Gateway",
+        "retainedFamilyGroup": "W11/W12/W16/W22",
+        "conditionEvaluationAndScope": "Targeted owner investigations/repairs, outside OrthLib's current implementation. Historical candidates are not proof of a current defect or authorization to patch the owner.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W13",
+        "name": "portals",
+        "retainedFamilyGroup": "W13/W18/W21/W23/W24/W25",
+        "conditionEvaluationAndScope": "Deferred until a named consumer demonstrates missing semantics. No promoted caller/owner-seam reproduction exists in the current handoff for these families. This is absence of promotion evidence, not a fresh proof that every historical owner issue disappeared.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W14",
+        "name": "surfaces",
+        "retainedFamilyGroup": "W08/W14/W17/W19/W20",
+        "conditionEvaluationAndScope": "Only the named finite vertical support query is promoted. Landing, sparse traversal, region/world rays and native collision generalizations need their own refreshed caller/gap/budget. W19 fill/clone repair stays owner work.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W15",
+        "name": "full-coordinate identity",
+        "retainedFamilyGroup": "W01/W15",
+        "conditionEvaluationAndScope": "Minimal domain/bounds/full-coordinate contracts are promoted within qualified W0/W1 scope.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W16",
+        "name": "navigation identity",
+        "retainedFamilyGroup": "W11/W12/W16/W22",
+        "conditionEvaluationAndScope": "Targeted owner investigations/repairs, outside OrthLib's current implementation. Historical candidates are not proof of a current defect or authorization to patch the owner.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W17",
+        "name": "sparse sections",
+        "retainedFamilyGroup": "W08/W14/W17/W19/W20",
+        "conditionEvaluationAndScope": "Only the named finite vertical support query is promoted. Landing, sparse traversal, region/world rays and native collision generalizations need their own refreshed caller/gap/budget. W19 fill/clone repair stays owner work.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W18",
+        "name": "entity snapshots",
+        "retainedFamilyGroup": "W13/W18/W21/W23/W24/W25",
+        "conditionEvaluationAndScope": "Deferred until a named consumer demonstrates missing semantics. No promoted caller/owner-seam reproduction exists in the current handoff for these families. This is absence of promotion evidence, not a fresh proof that every historical owner issue disappeared.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W19",
+        "name": "region traversal",
+        "retainedFamilyGroup": "W08/W14/W17/W19/W20",
+        "conditionEvaluationAndScope": "Only the named finite vertical support query is promoted. Landing, sparse traversal, region/world rays and native collision generalizations need their own refreshed caller/gap/budget. W19 fill/clone repair stays owner work.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W20",
+        "name": "world rays",
+        "retainedFamilyGroup": "W08/W14/W17/W19/W20",
+        "conditionEvaluationAndScope": "Only the named finite vertical support query is promoted. Landing, sparse traversal, region/world rays and native collision generalizations need their own refreshed caller/gap/budget. W19 fill/clone repair stays owner work.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W21",
+        "name": "navigation footprints",
+        "retainedFamilyGroup": "W13/W18/W21/W23/W24/W25",
+        "conditionEvaluationAndScope": "Deferred until a named consumer demonstrates missing semantics. No promoted caller/owner-seam reproduction exists in the current handoff for these families. This is absence of promotion evidence, not a fresh proof that every historical owner issue disappeared.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W22",
+        "name": "beacons",
+        "retainedFamilyGroup": "W11/W12/W16/W22",
+        "conditionEvaluationAndScope": "Targeted owner investigations/repairs, outside OrthLib's current implementation. Historical candidates are not proof of a current defect or authorization to patch the owner.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W23",
+        "name": "environment facts",
+        "retainedFamilyGroup": "W13/W18/W21/W23/W24/W25",
+        "conditionEvaluationAndScope": "Deferred until a named consumer demonstrates missing semantics. No promoted caller/owner-seam reproduction exists in the current handoff for these families. This is absence of promotion evidence, not a fresh proof that every historical owner issue disappeared.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W24",
+        "name": "domain sampling",
+        "retainedFamilyGroup": "W13/W18/W21/W23/W24/W25",
+        "conditionEvaluationAndScope": "Deferred until a named consumer demonstrates missing semantics. No promoted caller/owner-seam reproduction exists in the current handoff for these families. This is absence of promotion evidence, not a fresh proof that every historical owner issue disappeared.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      },
+      {
+        "id": "W25",
+        "name": "camera windows",
+        "retainedFamilyGroup": "W13/W18/W21/W23/W24/W25",
+        "conditionEvaluationAndScope": "Deferred until a named consumer demonstrates missing semantics. No promoted caller/owner-seam reproduction exists in the current handoff for these families. This is absence of promotion evidence, not a fresh proof that every historical owner issue disappeared.",
+        "allFamilyBehaviorImplemented": false,
+        "implementationRule": "Only already-promoted bounded domain/observation/vertical query scope is implemented; other semantics require the six promotion gates or separate owner work."
+      }
+    ],
+    "worldPromotionGates": [
+      "named real consumer/loading semantics",
+      "refreshed exact owner revision/gap",
+      "sufficient native/owner API check",
+      "isolated native reproduction",
+      "budget/thread/incarnation/cancellation/lease contract",
+      "exact optional integration/runtime qualification"
+    ],
+    "gcAotReevaluation": "Required at final workload freeze. X3 fixed G1 and disabled JFR/AOT training do not qualify GC/AOT or whole-game improvement."
+  },
+  "supplementalSourceReview": {
+    "artifact": {
+      "path": "<gtceur>\\.local\\scripting-feasibility-20261104\\runtime\\native\\runs\\reloaded-tool-area-229\\client\\mods\\codechickenlib-3.3.10-universal.jar",
+      "bytes": 665949,
+      "sha256": "bd27374119e728569d6b8e7f493db70869cf8f915f10089b421df76b6a349b34"
+    },
+    "method": "Java 26 javap -p -c; no game execution",
+    "classes": [
+      "codechicken.lib.render.pipeline.ColourMultiplier",
+      "codechicken.lib.render.pipeline.CCRenderPipeline",
+      "codechicken.lib.render.pipeline.CCRenderPipeline$PipelineNode",
+      "codechicken.lib.vec.Transformation"
+    ],
+    "stdoutSha256": "c2be869dc502c701f423aa7adb8338c87c936470c3121112b22c88f170ea49bd",
+    "stdout": "Compiled from \"ColourMultiplier.java\"\r\npublic class codechicken.lib.render.pipeline.ColourMultiplier implements codechicken.lib.render.pipeline.IVertexOperation {\r\n  private static java.lang.ThreadLocal<codechicken.lib.render.pipeline.ColourMultiplier> instances;\r\n\r\n  public static final int operationIndex;\r\n\r\n  public int colour;\r\n\r\n  public static codechicken.lib.render.pipeline.ColourMultiplier instance(int);\r\n    Code:\r\n         0: getstatic     #22                 // Field instances:Ljava/lang/ThreadLocal;\r\n         3: invokevirtual #28                 // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;\r\n         6: checkcast     #2                  // class codechicken/lib/render/pipeline/ColourMultiplier\r\n         9: astore_1\r\n        10: aload_1\r\n        11: iload_0\r\n        12: putfield      #30                 // Field colour:I\r\n        15: aload_1\r\n        16: areturn\r\n\r\n  public codechicken.lib.render.pipeline.ColourMultiplier(int);\r\n    Code:\r\n         0: aload_0\r\n         1: invokespecial #36                 // Method java/lang/Object.\"<init>\":()V\r\n         4: aload_0\r\n         5: iload_1\r\n         6: putfield      #30                 // Field colour:I\r\n         9: return\r\n\r\n  public boolean load(codechicken.lib.render.CCRenderState);\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #30                 // Field colour:I\r\n         4: iconst_m1\r\n         5: if_icmpne     10\r\n         8: iconst_0\r\n         9: ireturn\r\n        10: aload_1\r\n        11: getfield      #45                 // Field codechicken/lib/render/CCRenderState.pipeline:Lcodechicken/lib/render/pipeline/CCRenderPipeline;\r\n        14: aload_1\r\n        15: getfield      #49                 // Field codechicken/lib/render/CCRenderState.colourAttrib:Lcodechicken/lib/render/pipeline/VertexAttribute;\r\n        18: invokevirtual #55                 // Method codechicken/lib/render/pipeline/CCRenderPipeline.addDependency:(Lcodechicken/lib/render/pipeline/VertexAttribute;)V\r\n        21: iconst_1\r\n        22: ireturn\r\n\r\n  public void operate(codechicken.lib.render.CCRenderState);\r\n    Code:\r\n         0: aload_1\r\n         1: aload_1\r\n         2: getfield      #60                 // Field codechicken/lib/render/CCRenderState.colour:I\r\n         5: aload_0\r\n         6: getfield      #30                 // Field colour:I\r\n         9: invokestatic  #66                 // Method codechicken/lib/colour/ColourRGBA.multiply:(II)I\r\n        12: putfield      #60                 // Field codechicken/lib/render/CCRenderState.colour:I\r\n        15: return\r\n\r\n  public int operationID();\r\n    Code:\r\n         0: getstatic     #70                 // Field operationIndex:I\r\n         3: ireturn\r\n\r\n  private static codechicken.lib.render.pipeline.ColourMultiplier lambda$static$0();\r\n    Code:\r\n         0: new           #2                  // class codechicken/lib/render/pipeline/ColourMultiplier\r\n         3: dup\r\n         4: iconst_m1\r\n         5: invokespecial #74                 // Method \"<init>\":(I)V\r\n         8: areturn\r\n\r\n  static {};\r\n    Code:\r\n         0: invokedynamic #90,  0             // InvokeDynamic #0:get:()Ljava/util/function/Supplier;\r\n         5: invokestatic  #94                 // Method java/lang/ThreadLocal.withInitial:(Ljava/util/function/Supplier;)Ljava/lang/ThreadLocal;\r\n         8: putstatic     #22                 // Field instances:Ljava/lang/ThreadLocal;\r\n        11: invokestatic  #97                 // Method codechicken/lib/render/CCRenderState.registerOperation:()I\r\n        14: putstatic     #70                 // Field operationIndex:I\r\n        17: return\r\n}\r\nCompiled from \"CCRenderPipeline.java\"\r\npublic class codechicken.lib.render.pipeline.CCRenderPipeline {\r\n  private codechicken.lib.render.CCRenderState renderState;\r\n\r\n  public boolean forceFormatAttributes;\r\n\r\n  private java.util.ArrayList<codechicken.lib.render.pipeline.VertexAttribute> attribs;\r\n\r\n  private java.util.ArrayList<codechicken.lib.render.pipeline.IVertexOperation> ops;\r\n\r\n  private java.util.ArrayList<codechicken.lib.render.pipeline.CCRenderPipeline$PipelineNode> nodes;\r\n\r\n  private java.util.ArrayList<codechicken.lib.render.pipeline.IVertexOperation> sorted;\r\n\r\n  private codechicken.lib.render.pipeline.CCRenderPipeline$PipelineNode loading;\r\n\r\n  private codechicken.lib.render.pipeline.CCRenderPipeline$PipelineBuilder builder;\r\n\r\n  public codechicken.lib.render.pipeline.CCRenderPipeline(codechicken.lib.render.CCRenderState);\r\n    Code:\r\n         0: aload_0\r\n         1: invokespecial #32                 // Method java/lang/Object.\"<init>\":()V\r\n         4: aload_0\r\n         5: iconst_1\r\n         6: putfield      #34                 // Field forceFormatAttributes:Z\r\n         9: aload_0\r\n        10: new           #36                 // class java/util/ArrayList\r\n        13: dup\r\n        14: invokespecial #37                 // Method java/util/ArrayList.\"<init>\":()V\r\n        17: putfield      #39                 // Field attribs:Ljava/util/ArrayList;\r\n        20: aload_0\r\n        21: new           #36                 // class java/util/ArrayList\r\n        24: dup\r\n        25: invokespecial #37                 // Method java/util/ArrayList.\"<init>\":()V\r\n        28: putfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n        31: aload_0\r\n        32: new           #36                 // class java/util/ArrayList\r\n        35: dup\r\n        36: invokespecial #37                 // Method java/util/ArrayList.\"<init>\":()V\r\n        39: putfield      #43                 // Field nodes:Ljava/util/ArrayList;\r\n        42: aload_0\r\n        43: new           #36                 // class java/util/ArrayList\r\n        46: dup\r\n        47: invokespecial #37                 // Method java/util/ArrayList.\"<init>\":()V\r\n        50: putfield      #45                 // Field sorted:Ljava/util/ArrayList;\r\n        53: aload_0\r\n        54: aload_1\r\n        55: putfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        58: aload_0\r\n        59: new           #9                  // class codechicken/lib/render/pipeline/CCRenderPipeline$PipelineBuilder\r\n        62: dup\r\n        63: aload_0\r\n        64: aload_1\r\n        65: invokespecial #50                 // Method codechicken/lib/render/pipeline/CCRenderPipeline$PipelineBuilder.\"<init>\":(Lcodechicken/lib/render/pipeline/CCRenderPipeline;Lcodechicken/lib/render/CCRenderState;)V\r\n        68: putfield      #52                 // Field builder:Lcodechicken/lib/render/pipeline/CCRenderPipeline$PipelineBuilder;\r\n        71: return\r\n\r\n  public void setPipeline(codechicken.lib.render.pipeline.IVertexOperation...);\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n         4: invokevirtual #59                 // Method java/util/ArrayList.clear:()V\r\n         7: aload_0\r\n         8: getfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n        11: aload_1\r\n        12: invokestatic  #65                 // Method java/util/Collections.addAll:(Ljava/util/Collection;[Ljava/lang/Object;)Z\r\n        15: pop\r\n        16: aload_0\r\n        17: invokevirtual #68                 // Method rebuild:()V\r\n        20: return\r\n\r\n  public void reset();\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n         4: invokevirtual #59                 // Method java/util/ArrayList.clear:()V\r\n         7: aload_0\r\n         8: invokevirtual #73                 // Method unbuild:()V\r\n        11: return\r\n\r\n  private void unbuild();\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #39                 // Field attribs:Ljava/util/ArrayList;\r\n         4: invokevirtual #77                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;\r\n         7: astore_1\r\n         8: aload_1\r\n         9: invokeinterface #83,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z\r\n        14: ifeq          35\r\n        17: aload_1\r\n        18: invokeinterface #87,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;\r\n        23: checkcast     #89                 // class codechicken/lib/render/pipeline/VertexAttribute\r\n        26: astore_2\r\n        27: aload_2\r\n        28: iconst_0\r\n        29: putfield      #92                 // Field codechicken/lib/render/pipeline/VertexAttribute.active:Z\r\n        32: goto          8\r\n        35: aload_0\r\n        36: getfield      #39                 // Field attribs:Ljava/util/ArrayList;\r\n        39: invokevirtual #59                 // Method java/util/ArrayList.clear:()V\r\n        42: aload_0\r\n        43: getfield      #45                 // Field sorted:Ljava/util/ArrayList;\r\n        46: invokevirtual #59                 // Method java/util/ArrayList.clear:()V\r\n        49: return\r\n\r\n  public void rebuild();\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #34                 // Field forceFormatAttributes:Z\r\n         4: ifeq          76\r\n         7: aload_0\r\n         8: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        11: getfield      #100                // Field codechicken/lib/render/CCRenderState.fmt:Lnet/minecraft/client/renderer/vertex/VertexFormat;\r\n        14: invokevirtual #105                // Method net/minecraft/client/renderer/vertex/VertexFormat.func_177350_b:()Z\r\n        17: ifeq          31\r\n        20: aload_0\r\n        21: aload_0\r\n        22: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        25: getfield      #108                // Field codechicken/lib/render/CCRenderState.normalAttrib:Lcodechicken/lib/render/pipeline/VertexAttribute;\r\n        28: invokevirtual #112                // Method addAttribute:(Lcodechicken/lib/render/pipeline/VertexAttribute;)V\r\n        31: aload_0\r\n        32: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        35: getfield      #100                // Field codechicken/lib/render/CCRenderState.fmt:Lnet/minecraft/client/renderer/vertex/VertexFormat;\r\n        38: invokevirtual #115                // Method net/minecraft/client/renderer/vertex/VertexFormat.func_177346_d:()Z\r\n        41: ifeq          55\r\n        44: aload_0\r\n        45: aload_0\r\n        46: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        49: getfield      #118                // Field codechicken/lib/render/CCRenderState.colourAttrib:Lcodechicken/lib/render/pipeline/VertexAttribute;\r\n        52: invokevirtual #112                // Method addAttribute:(Lcodechicken/lib/render/pipeline/VertexAttribute;)V\r\n        55: aload_0\r\n        56: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        59: getfield      #121                // Field codechicken/lib/render/CCRenderState.computeLighting:Z\r\n        62: ifeq          76\r\n        65: aload_0\r\n        66: aload_0\r\n        67: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        70: getfield      #124                // Field codechicken/lib/render/CCRenderState.lightingAttrib:Lcodechicken/lib/render/pipeline/VertexAttribute;\r\n        73: invokevirtual #112                // Method addAttribute:(Lcodechicken/lib/render/pipeline/VertexAttribute;)V\r\n        76: aload_0\r\n        77: getfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n        80: invokevirtual #127                // Method java/util/ArrayList.isEmpty:()Z\r\n        83: ifne          96\r\n        86: aload_0\r\n        87: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        90: getfield      #131                // Field codechicken/lib/render/CCRenderState.model:Lcodechicken/lib/render/pipeline/IVertexSource;\r\n        93: ifnonnull     97\r\n        96: return\r\n        97: aload_0\r\n        98: getfield      #43                 // Field nodes:Ljava/util/ArrayList;\r\n       101: invokevirtual #135                // Method java/util/ArrayList.size:()I\r\n       104: invokestatic  #138                // Method codechicken/lib/render/CCRenderState.operationCount:()I\r\n       107: if_icmpge     129\r\n       110: aload_0\r\n       111: getfield      #43                 // Field nodes:Ljava/util/ArrayList;\r\n       114: new           #7                  // class codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode\r\n       117: dup\r\n       118: aload_0\r\n       119: invokespecial #141                // Method codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode.\"<init>\":(Lcodechicken/lib/render/pipeline/CCRenderPipeline;)V\r\n       122: invokevirtual #145                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z\r\n       125: pop\r\n       126: goto          97\r\n       129: aload_0\r\n       130: invokevirtual #73                 // Method unbuild:()V\r\n       133: iconst_0\r\n       134: istore_1\r\n       135: iload_1\r\n       136: aload_0\r\n       137: getfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n       140: invokevirtual #135                // Method java/util/ArrayList.size:()I\r\n       143: if_icmpge     241\r\n       146: aload_0\r\n       147: getfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n       150: iload_1\r\n       151: invokevirtual #149                // Method java/util/ArrayList.get:(I)Ljava/lang/Object;\r\n       154: checkcast     #151                // class codechicken/lib/render/pipeline/IVertexOperation\r\n       157: astore_2\r\n       158: aload_0\r\n       159: aload_0\r\n       160: getfield      #43                 // Field nodes:Ljava/util/ArrayList;\r\n       163: aload_2\r\n       164: invokeinterface #154,  1          // InterfaceMethod codechicken/lib/render/pipeline/IVertexOperation.operationID:()I\r\n       169: invokevirtual #149                // Method java/util/ArrayList.get:(I)Ljava/lang/Object;\r\n       172: checkcast     #7                  // class codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode\r\n       175: putfield      #156                // Field loading:Lcodechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode;\r\n       178: aload_2\r\n       179: aload_0\r\n       180: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n       183: invokeinterface #160,  2          // InterfaceMethod codechicken/lib/render/pipeline/IVertexOperation.load:(Lcodechicken/lib/render/CCRenderState;)Z\r\n       188: istore_3\r\n       189: iload_3\r\n       190: ifeq          201\r\n       193: aload_0\r\n       194: getfield      #156                // Field loading:Lcodechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode;\r\n       197: aload_2\r\n       198: putfield      #164                // Field codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode.op:Lcodechicken/lib/render/pipeline/IVertexOperation;\r\n       201: aload_2\r\n       202: instanceof    #89                 // class codechicken/lib/render/pipeline/VertexAttribute\r\n       205: ifeq          235\r\n       208: iload_3\r\n       209: ifeq          227\r\n       212: aload_0\r\n       213: getfield      #39                 // Field attribs:Ljava/util/ArrayList;\r\n       216: aload_2\r\n       217: checkcast     #89                 // class codechicken/lib/render/pipeline/VertexAttribute\r\n       220: invokevirtual #145                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z\r\n       223: pop\r\n       224: goto          235\r\n       227: aload_2\r\n       228: checkcast     #89                 // class codechicken/lib/render/pipeline/VertexAttribute\r\n       231: iconst_0\r\n       232: putfield      #92                 // Field codechicken/lib/render/pipeline/VertexAttribute.active:Z\r\n       235: iinc          1, 1\r\n       238: goto          135\r\n       241: aload_0\r\n       242: getfield      #43                 // Field nodes:Ljava/util/ArrayList;\r\n       245: invokevirtual #77                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;\r\n       248: astore_1\r\n       249: aload_1\r\n       250: invokeinterface #83,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z\r\n       255: ifeq          275\r\n       258: aload_1\r\n       259: invokeinterface #87,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;\r\n       264: checkcast     #7                  // class codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode\r\n       267: astore_2\r\n       268: aload_2\r\n       269: invokevirtual #166                // Method codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode.add:()V\r\n       272: goto          249\r\n       275: return\r\n\r\n  public void addRequirement(int);\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #156                // Field loading:Lcodechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode;\r\n         4: getfield      #175                // Field codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode.deps:Ljava/util/ArrayList;\r\n         7: aload_0\r\n         8: getfield      #43                 // Field nodes:Ljava/util/ArrayList;\r\n        11: iload_1\r\n        12: invokevirtual #149                // Method java/util/ArrayList.get:(I)Ljava/lang/Object;\r\n        15: checkcast     #7                  // class codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode\r\n        18: invokevirtual #145                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z\r\n        21: pop\r\n        22: return\r\n\r\n  public void addDependency(codechicken.lib.render.pipeline.VertexAttribute);\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #156                // Field loading:Lcodechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode;\r\n         4: getfield      #175                // Field codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode.deps:Ljava/util/ArrayList;\r\n         7: aload_0\r\n         8: getfield      #43                 // Field nodes:Ljava/util/ArrayList;\r\n        11: aload_1\r\n        12: invokevirtual #178                // Method codechicken/lib/render/pipeline/VertexAttribute.operationID:()I\r\n        15: invokevirtual #149                // Method java/util/ArrayList.get:(I)Ljava/lang/Object;\r\n        18: checkcast     #7                  // class codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode\r\n        21: invokevirtual #145                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z\r\n        24: pop\r\n        25: aload_0\r\n        26: aload_1\r\n        27: invokevirtual #112                // Method addAttribute:(Lcodechicken/lib/render/pipeline/VertexAttribute;)V\r\n        30: return\r\n\r\n  public void addAttribute(codechicken.lib.render.pipeline.VertexAttribute);\r\n    Code:\r\n         0: aload_1\r\n         1: getfield      #92                 // Field codechicken/lib/render/pipeline/VertexAttribute.active:Z\r\n         4: ifne          21\r\n         7: aload_0\r\n         8: getfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n        11: aload_1\r\n        12: invokevirtual #145                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z\r\n        15: pop\r\n        16: aload_1\r\n        17: iconst_1\r\n        18: putfield      #92                 // Field codechicken/lib/render/pipeline/VertexAttribute.active:Z\r\n        21: return\r\n\r\n  public void operate();\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #45                 // Field sorted:Ljava/util/ArrayList;\r\n         4: invokevirtual #77                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;\r\n         7: astore_1\r\n         8: aload_1\r\n         9: invokeinterface #83,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z\r\n        14: ifeq          40\r\n        17: aload_1\r\n        18: invokeinterface #87,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;\r\n        23: checkcast     #151                // class codechicken/lib/render/pipeline/IVertexOperation\r\n        26: astore_2\r\n        27: aload_2\r\n        28: aload_0\r\n        29: getfield      #47                 // Field renderState:Lcodechicken/lib/render/CCRenderState;\r\n        32: invokeinterface #181,  2          // InterfaceMethod codechicken/lib/render/pipeline/IVertexOperation.operate:(Lcodechicken/lib/render/CCRenderState;)V\r\n        37: goto          8\r\n        40: return\r\n\r\n  public codechicken.lib.render.pipeline.CCRenderPipeline$PipelineBuilder builder();\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #41                 // Field ops:Ljava/util/ArrayList;\r\n         4: invokevirtual #59                 // Method java/util/ArrayList.clear:()V\r\n         7: aload_0\r\n         8: getfield      #52                 // Field builder:Lcodechicken/lib/render/pipeline/CCRenderPipeline$PipelineBuilder;\r\n        11: areturn\r\n}\r\nCompiled from \"CCRenderPipeline.java\"\r\nclass codechicken.lib.render.pipeline.CCRenderPipeline$PipelineNode {\r\n  public java.util.ArrayList<codechicken.lib.render.pipeline.CCRenderPipeline$PipelineNode> deps;\r\n\r\n  public codechicken.lib.render.pipeline.IVertexOperation op;\r\n\r\n  final codechicken.lib.render.pipeline.CCRenderPipeline this$0;\r\n\r\n  private codechicken.lib.render.pipeline.CCRenderPipeline$PipelineNode(codechicken.lib.render.pipeline.CCRenderPipeline);\r\n    Code:\r\n         0: aload_0\r\n         1: aload_1\r\n         2: dup\r\n         3: invokestatic  #23                 // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;\r\n         6: pop\r\n         7: putfield      #25                 // Field this$0:Lcodechicken/lib/render/pipeline/CCRenderPipeline;\r\n        10: aload_0\r\n        11: invokespecial #28                 // Method java/lang/Object.\"<init>\":()V\r\n        14: aload_0\r\n        15: new           #30                 // class java/util/ArrayList\r\n        18: dup\r\n        19: invokespecial #31                 // Method java/util/ArrayList.\"<init>\":()V\r\n        22: putfield      #33                 // Field deps:Ljava/util/ArrayList;\r\n        25: return\r\n\r\n  public void add();\r\n    Code:\r\n         0: aload_0\r\n         1: getfield      #38                 // Field op:Lcodechicken/lib/render/pipeline/IVertexOperation;\r\n         4: ifnonnull     8\r\n         7: return\r\n         8: aload_0\r\n         9: getfield      #33                 // Field deps:Ljava/util/ArrayList;\r\n        12: invokevirtual #42                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;\r\n        15: astore_1\r\n        16: aload_1\r\n        17: invokeinterface #48,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z\r\n        22: ifeq          42\r\n        25: aload_1\r\n        26: invokeinterface #52,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;\r\n        31: checkcast     #2                  // class codechicken/lib/render/pipeline/CCRenderPipeline$PipelineNode\r\n        34: astore_2\r\n        35: aload_2\r\n        36: invokevirtual #54                 // Method add:()V\r\n        39: goto          16\r\n        42: aload_0\r\n        43: getfield      #33                 // Field deps:Ljava/util/ArrayList;\r\n        46: invokevirtual #57                 // Method java/util/ArrayList.clear:()V\r\n        49: aload_0\r\n        50: getfield      #25                 // Field this$0:Lcodechicken/lib/render/pipeline/CCRenderPipeline;\r\n        53: getfield      #60                 // Field codechicken/lib/render/pipeline/CCRenderPipeline.sorted:Ljava/util/ArrayList;\r\n        56: aload_0\r\n        57: getfield      #38                 // Field op:Lcodechicken/lib/render/pipeline/IVertexOperation;\r\n        60: invokevirtual #63                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z\r\n        63: pop\r\n        64: aload_0\r\n        65: aconst_null\r\n        66: putfield      #38                 // Field op:Lcodechicken/lib/render/pipeline/IVertexOperation;\r\n        69: return\r\n}\r\nCompiled from \"Transformation.java\"\r\npublic abstract class codechicken.lib.vec.Transformation extends codechicken.lib.vec.ITransformation<codechicken.lib.vec.Vector3, codechicken.lib.vec.Transformation> implements codechicken.lib.render.pipeline.IVertexOperation {\r\n  public static final int operationIndex;\r\n\r\n  public codechicken.lib.vec.Transformation();\r\n    Code:\r\n         0: aload_0\r\n         1: invokespecial #14                 // Method codechicken/lib/vec/ITransformation.\"<init>\":()V\r\n         4: return\r\n\r\n  public abstract void applyN(codechicken.lib.vec.Vector3);\r\n\r\n  public abstract void apply(codechicken.lib.vec.Matrix4);\r\n\r\n  public codechicken.lib.vec.Transformation at(codechicken.lib.vec.Vector3);\r\n    Code:\r\n         0: new           #24                 // class codechicken/lib/vec/TransformationList\r\n         3: dup\r\n         4: iconst_3\r\n         5: anewarray     #2                  // class codechicken/lib/vec/Transformation\r\n         8: dup\r\n         9: iconst_0\r\n        10: new           #26                 // class codechicken/lib/vec/Translation\r\n        13: dup\r\n        14: aload_1\r\n        15: getfield      #32                 // Field codechicken/lib/vec/Vector3.x:D\r\n        18: dneg\r\n        19: aload_1\r\n        20: getfield      #35                 // Field codechicken/lib/vec/Vector3.y:D\r\n        23: dneg\r\n        24: aload_1\r\n        25: getfield      #38                 // Field codechicken/lib/vec/Vector3.z:D\r\n        28: dneg\r\n        29: invokespecial #41                 // Method codechicken/lib/vec/Translation.\"<init>\":(DDD)V\r\n        32: aastore\r\n        33: dup\r\n        34: iconst_1\r\n        35: aload_0\r\n        36: aastore\r\n        37: dup\r\n        38: iconst_2\r\n        39: aload_1\r\n        40: invokevirtual #45                 // Method codechicken/lib/vec/Vector3.translation:()Lcodechicken/lib/vec/Translation;\r\n        43: aastore\r\n        44: invokespecial #48                 // Method codechicken/lib/vec/TransformationList.\"<init>\":([Lcodechicken/lib/vec/Transformation;)V\r\n        47: areturn\r\n\r\n  public codechicken.lib.vec.TransformationList with(codechicken.lib.vec.Transformation);\r\n    Code:\r\n         0: new           #24                 // class codechicken/lib/vec/TransformationList\r\n         3: dup\r\n         4: iconst_2\r\n         5: anewarray     #2                  // class codechicken/lib/vec/Transformation\r\n         8: dup\r\n         9: iconst_0\r\n        10: aload_0\r\n        11: aastore\r\n        12: dup\r\n        13: iconst_1\r\n        14: aload_1\r\n        15: aastore\r\n        16: invokespecial #48                 // Method codechicken/lib/vec/TransformationList.\"<init>\":([Lcodechicken/lib/vec/Transformation;)V\r\n        19: areturn\r\n\r\n  public abstract void glApply();\r\n\r\n  public boolean load(codechicken.lib.render.CCRenderState);\r\n    Code:\r\n         0: aload_1\r\n         1: getfield      #66                 // Field codechicken/lib/render/CCRenderState.pipeline:Lcodechicken/lib/render/pipeline/CCRenderPipeline;\r\n         4: aload_1\r\n         5: getfield      #70                 // Field codechicken/lib/render/CCRenderState.normalAttrib:Lcodechicken/lib/render/pipeline/VertexAttribute;\r\n         8: invokevirtual #76                 // Method codechicken/lib/render/pipeline/VertexAttribute.operationID:()I\r\n        11: invokevirtual #82                 // Method codechicken/lib/render/pipeline/CCRenderPipeline.addRequirement:(I)V\r\n        14: aload_0\r\n        15: invokevirtual #86                 // Method isRedundant:()Z\r\n        18: ifne          25\r\n        21: iconst_1\r\n        22: goto          26\r\n        25: iconst_0\r\n        26: ireturn\r\n\r\n  public void operate(codechicken.lib.render.CCRenderState);\r\n    Code:\r\n         0: aload_0\r\n         1: aload_1\r\n         2: getfield      #94                 // Field codechicken/lib/render/CCRenderState.vert:Lcodechicken/lib/vec/Vertex5;\r\n         5: getfield      #99                 // Field codechicken/lib/vec/Vertex5.vec:Lcodechicken/lib/vec/Vector3;\r\n         8: invokevirtual #102                // Method apply:(Ljava/lang/Object;)V\r\n        11: aload_1\r\n        12: getfield      #70                 // Field codechicken/lib/render/CCRenderState.normalAttrib:Lcodechicken/lib/render/pipeline/VertexAttribute;\r\n        15: getfield      #106                // Field codechicken/lib/render/pipeline/VertexAttribute.active:Z\r\n        18: ifeq          29\r\n        21: aload_0\r\n        22: aload_1\r\n        23: getfield      #109                // Field codechicken/lib/render/CCRenderState.normal:Lcodechicken/lib/vec/Vector3;\r\n        26: invokevirtual #111                // Method applyN:(Lcodechicken/lib/vec/Vector3;)V\r\n        29: return\r\n\r\n  public int operationID();\r\n    Code:\r\n         0: getstatic     #113                // Field operationIndex:I\r\n         3: ireturn\r\n\r\n  public codechicken.lib.vec.ITransformation with(codechicken.lib.vec.ITransformation);\r\n    Code:\r\n         0: aload_0\r\n         1: aload_1\r\n         2: checkcast     #2                  // class codechicken/lib/vec/Transformation\r\n         5: invokevirtual #116                // Method with:(Lcodechicken/lib/vec/Transformation;)Lcodechicken/lib/vec/TransformationList;\r\n         8: areturn\r\n\r\n  public codechicken.lib.vec.ITransformation at(java.lang.Object);\r\n    Code:\r\n         0: aload_0\r\n         1: aload_1\r\n         2: checkcast     #28                 // class codechicken/lib/vec/Vector3\r\n         5: invokevirtual #119                // Method at:(Lcodechicken/lib/vec/Vector3;)Lcodechicken/lib/vec/Transformation;\r\n         8: areturn\r\n\r\n  static {};\r\n    Code:\r\n         0: invokestatic  #123                // Method codechicken/lib/render/CCRenderState.registerOperation:()I\r\n         3: putstatic     #113                // Field operationIndex:I\r\n         6: return\r\n}\r\n",
+    "stderr": "",
+    "findings": [
+      "ColourMultiplier.operationID is the shared static operationIndex; load returns false for0xffffffff and otherwise adds the colour-attribute dependency.",
+      "CCRenderPipeline.rebuild offsets135-238 walks caller operations ascending; successful load stores into operationID-selected node.op at198. Later failed load does not clear prior success.",
+      "PipelineNode.add emits its selected operation once after dependencies, then clears node.op.",
+      "Transformation.operationID is shared by Rotation/TransformationList. Exact3.3.10 confirms the Digital single-effective-transform conclusion previously supported by an older development jar.",
+      "Colored rotor multiplier replaces earlier successful multiplier; white rotor can leave it. Explicit raw-vertex color multiplication is a separate independent policy test, not donor pipeline parity."
+    ],
+    "independentOwnerSources": [
+      {
+        "path": "<gtceur>\\src\\main\\java\\gregtech\\client\\renderer\\cclop\\ColourOperation.java",
+        "sha256": "987cafd58223f8da7526701becdc3f5874916c964d9db36576047f9e990740a0",
+        "finding": "Separate operation assigns absolute color; independent background replacement oracle is explicit."
+      }
+    ]
+  },
+  "reviewers": {
+    "primary": "r3_coverage_design: items/lifetime/effects/particles and final reconciliation",
+    "independentGeometry": "pipe_numeric: R3-01/02/03/04/05/07/08 and world25/GC-AOT",
+    "independentSurfaces": "cover_numeric: R3-09/10/11/12/16 and W3/U1"
+  },
+  "report": {
+    "path": "docs/acceptance/r3-closure.md",
+    "sha256": "2651670772927aa440e9fd527beda3d7b2ff71e1afb7db4860e127cddb1738d7"
+  },
+  "qualificationClaims": {
+    "allRequiredSharedCasesPassed": true,
+    "fullR3Closure": true,
+    "ownerMigration": false,
+    "cclRemoval": false,
+    "fullPack": false,
+    "humanVisualAcceptance": false,
+    "physicalInput": false,
+    "masterPlanAllImplementationsComplete": false,
+    "masterPlanRequiredLibraryWorkComplete": true
+  },
+  "updatedAtUtc": "2026-11-07T02:16:42.683829+00:00",
+  "qualificationScope": "Required shared operations and sufficient public native prerequisites only; no donor member execution, owner migration, addon ABI, final CCL removal or full-pack claim.",
+  "finalReconciliation": {
+    "path": "verification/rendering/r3-final-reconciliation.json",
+    "bindingDirection": "Final sidecar binds this checklist; the external handoff index binds both, avoiding circular hashes."
+  },
+  "allImplementationsNote": "Conditional W3/U1 and deferred owner families remain deliberately unimplemented; their evaluated nonpromotion decisions satisfy the current plan requirements."
+}

@@ -1,0 +1,65 @@
+{"time":"2026-11-06T22:07:30.451840100Z","tick":0,"type":"installed","java":"26.0.2.1","scenario":"mui","gameDirectory":"<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client"}
+{"time":"2026-11-06T22:07:31.634940400Z","tick":30,"type":"check","detail":"The packaged OrthLib mod completed native startup","passed":true,"name":"orthlib_loaded"}
+{"time":"2026-11-06T22:07:31.634940400Z","tick":30,"type":"check","detail":"The selected official MUI 3.1.6 baseline completed native startup","passed":true,"name":"exact_mui_version"}
+{"time":"2026-11-06T22:07:34.183648500Z","tick":45,"type":"panel","epoch":3,"closed":0,"opened":1,"cachedImages":1,"muiStack":1}
+{"time":"2026-11-06T22:07:34.184150700Z","tick":45,"type":"check","detail":"The native PNG passed validation and one validation result is cached","passed":true,"name":"initial_binding"}
+{"time":"2026-11-06T22:07:34.184150700Z","tick":45,"type":"check","detail":"The approved named image region resolves through the measured slot contract","passed":true,"name":"named_region"}
+{"time":"2026-11-06T22:07:34.184150700Z","tick":45,"type":"check","detail":"Native text uses the registered style value","passed":true,"name":"initial_style"}
+{"time":"2026-11-06T22:07:34.232545900Z","tick":45,"type":"screenshot","width":1280,"height":720,"path":"screenshots/01-initial.png"}
+{"time":"2026-11-06T22:07:34.233052100Z","tick":45,"type":"check","detail":"Framebuffer background\u003dffb43828, style\u003dff55c3f0","passed":true,"name":"pixels_01-initial"}
+{"time":"2026-11-06T22:07:34.233052100Z","tick":45,"type":"check","detail":"Framebuffer named region\u003dffe4bd40","passed":true,"name":"region_pixels_01-initial"}
+{"time":"2026-11-06T22:07:36.190009200Z","tick":45,"type":"check","detail":"A targeted manifest reload advances the epoch and invalidates image validation before drawing","passed":true,"name":"manifest_reload_invalidates_cache"}
+{"time":"2026-11-06T22:07:36.492741400Z","tick":60,"type":"panel","epoch":4,"closed":0,"opened":1,"cachedImages":1,"muiStack":1}
+{"time":"2026-11-06T22:07:36.492741400Z","tick":60,"type":"check","detail":"Reload updates the existing consumer panel","passed":true,"name":"open_panel_retained"}
+{"time":"2026-11-06T22:07:36.492741400Z","tick":60,"type":"check","detail":"The retained drawable resolves the new image","passed":true,"name":"reloaded_binding"}
+{"time":"2026-11-06T22:07:36.493745400Z","tick":60,"type":"check","detail":"The retained color supplier resolves the new style","passed":true,"name":"reloaded_style"}
+{"time":"2026-11-06T22:07:36.539778100Z","tick":60,"type":"screenshot","width":1280,"height":720,"path":"screenshots/02-manifest-reload.png"}
+{"time":"2026-11-06T22:07:36.541580800Z","tick":60,"type":"check","detail":"Framebuffer background\u003dff2476b4, style\u003dff80e0a0","passed":true,"name":"pixels_02-manifest-reload"}
+{"time":"2026-11-06T22:07:36.541580800Z","tick":60,"type":"check","detail":"Framebuffer named region\u003dffe4bd40","passed":true,"name":"region_pixels_02-manifest-reload"}
+{"time":"2026-11-06T22:07:38.576552800Z","tick":75,"type":"panel","epoch":5,"closed":0,"opened":1,"cachedImages":1,"muiStack":1}
+{"time":"2026-11-06T22:07:38.612802600Z","tick":75,"type":"screenshot","width":1280,"height":720,"path":"screenshots/03-texture-reload.png"}
+{"time":"2026-11-06T22:07:38.612802600Z","tick":75,"type":"check","detail":"Framebuffer background\u003dff406c38, style\u003dff80e0a0","passed":true,"name":"pixels_03-texture-reload"}
+{"time":"2026-11-06T22:07:38.613805500Z","tick":75,"type":"check","detail":"Framebuffer named region\u003dffe4bd40","passed":true,"name":"region_pixels_03-texture-reload"}
+{"time":"2026-11-06T22:07:38.613805500Z","tick":75,"type":"check","detail":"Actual native texture reload replaces changed PNG bytes while the panel stays open","passed":true,"name":"native_texture_reload"}
+{"time":"2026-11-06T22:07:40.941422Z","tick":90,"type":"check","detail":"A missing image selects the supplied native fallback with an absent-resource diagnostic","passed":true,"name":"missing_image_fallback"}
+{"time":"2026-11-06T22:07:40.986684800Z","tick":90,"type":"screenshot","width":1280,"height":720,"path":"screenshots/04-missing-fallback.png"}
+{"time":"2026-11-06T22:07:40.986684800Z","tick":90,"type":"check","detail":"Framebuffer background\u003dff432658, style\u003dff80e0a0","passed":true,"name":"pixels_04-missing-fallback"}
+{"time":"2026-11-06T22:07:43.333852900Z","tick":105,"type":"check","detail":"Malformed image bindings are rejected with a bounded invalid-format diagnostic","passed":true,"name":"malformed_manifest_fallback"}
+{"time":"2026-11-06T22:07:43.333852900Z","tick":105,"type":"check","detail":"A rejected image manifest preserves the independently valid style manifest","passed":true,"name":"independent_style_fallback"}
+{"time":"2026-11-06T22:07:43.379007200Z","tick":105,"type":"screenshot","width":1280,"height":720,"path":"screenshots/05-malformed-fallback.png"}
+{"time":"2026-11-06T22:07:43.379007200Z","tick":105,"type":"check","detail":"Framebuffer background\u003dff432658, style\u003dff80e0a0","passed":true,"name":"pixels_05-malformed-fallback"}
+{"time":"2026-11-06T22:07:45.592694800Z","tick":120,"type":"check","detail":"Corrupt PNG bytes never become an admitted native texture binding","passed":true,"name":"invalid_png_fallback"}
+{"time":"2026-11-06T22:07:48.047139600Z","tick":135,"type":"check","detail":"A decodable PNG with the wrong measured dimensions selects native fallback","passed":true,"name":"wrong_dimensions_fallback"}
+{"time":"2026-11-06T22:07:50.548263800Z","tick":150,"type":"check","detail":"Explicit null bindings select the consumer\u0027s native fallback","passed":true,"name":"explicit_null_native_fallback"}
+{"time":"2026-11-06T22:07:50.593263Z","tick":150,"type":"screenshot","width":1280,"height":720,"path":"screenshots/06-explicit-null.png"}
+{"time":"2026-11-06T22:07:50.593263Z","tick":150,"type":"check","detail":"Framebuffer background\u003dff432658, style\u003dff80e0a0","passed":true,"name":"pixels_06-explicit-null"}
+{"time":"2026-11-06T22:07:52.550365300Z","tick":165,"type":"check","detail":"An explicit null style restores the consumer\u0027s registered default","passed":true,"name":"style_null_restores_default"}
+{"time":"2026-11-06T22:07:53.283871500Z","tick":180,"type":"panel","epoch":11,"closed":0,"opened":1,"cachedImages":1,"muiStack":1}
+{"time":"2026-11-06T22:07:53.283871500Z","tick":180,"type":"check","detail":"The consumer panel remains within the resized native viewport","passed":true,"name":"native_resize"}
+{"time":"2026-11-06T22:07:53.322714300Z","tick":180,"type":"screenshot","width":1280,"height":720,"path":"screenshots/07-resized.png"}
+{"time":"2026-11-06T22:07:53.322714300Z","tick":180,"type":"check","detail":"Framebuffer background\u003dffb43828, style\u003dff55c3f0","passed":true,"name":"pixels_07-resized"}
+{"time":"2026-11-06T22:07:53.322714300Z","tick":180,"type":"check","detail":"Framebuffer named region\u003dffe4bd40","passed":true,"name":"region_pixels_07-resized"}
+{"time":"2026-11-06T22:07:53.322714300Z","tick":180,"type":"check","detail":"Unknown theme selection is rejected through the public MUI adapter","passed":true,"name":"unknown_theme_preserves_native"}
+{"time":"2026-11-06T22:07:53.322714300Z","tick":180,"type":"check","detail":"A registered native MUI theme can be assigned to the consumer\u0027s own panel","passed":true,"name":"existing_native_theme"}
+{"time":"2026-11-06T22:07:54.060782700Z","tick":195,"type":"closed_panel","bindingAdmitted":false,"closed":1,"opened":1,"panelOpen":false,"muiStack":0}
+{"time":"2026-11-06T22:07:54.060782700Z","tick":195,"type":"check","detail":"Native panel close releases the consumer binding exactly once","passed":true,"name":"native_close_1"}
+{"time":"2026-11-06T22:07:54.060782700Z","tick":195,"type":"check","detail":"Retained color suppliers use native fallback after consumer disposal","passed":true,"name":"closed_color_fallback_1"}
+{"time":"2026-11-06T22:07:54.060782700Z","tick":195,"type":"check","detail":"Native MUI wrappers are released after the panel closes","passed":true,"name":"mui_stack_released_1"}
+{"time":"2026-11-06T22:07:54.060782700Z","tick":195,"type":"check","detail":"Repeated adapter close does not repeat the consumer\u0027s panel lifecycle","passed":true,"name":"repeated_close_harmless_1"}
+{"time":"2026-11-06T22:07:54.784231600Z","tick":210,"type":"panel","epoch":12,"closed":1,"opened":2,"cachedImages":1,"muiStack":1}
+{"time":"2026-11-06T22:07:54.784231600Z","tick":210,"type":"check","detail":"Reopening creates one fresh live consumer binding and one native wrapper","passed":true,"name":"fresh_reopen_1"}
+{"time":"2026-11-06T22:07:55.550206400Z","tick":225,"type":"closed_panel","bindingAdmitted":false,"closed":2,"opened":2,"panelOpen":false,"muiStack":0}
+{"time":"2026-11-06T22:07:55.550206400Z","tick":225,"type":"check","detail":"Native panel close releases the consumer binding exactly once","passed":true,"name":"native_close_2"}
+{"time":"2026-11-06T22:07:55.550206400Z","tick":225,"type":"check","detail":"Retained color suppliers use native fallback after consumer disposal","passed":true,"name":"closed_color_fallback_2"}
+{"time":"2026-11-06T22:07:55.550206400Z","tick":225,"type":"check","detail":"Native MUI wrappers are released after the panel closes","passed":true,"name":"mui_stack_released_2"}
+{"time":"2026-11-06T22:07:55.550206400Z","tick":225,"type":"check","detail":"Repeated adapter close does not repeat the consumer\u0027s panel lifecycle","passed":true,"name":"repeated_close_harmless_2"}
+{"time":"2026-11-06T22:07:56.283625Z","tick":240,"type":"panel","epoch":13,"closed":2,"opened":3,"cachedImages":1,"muiStack":1}
+{"time":"2026-11-06T22:07:56.283625Z","tick":240,"type":"check","detail":"Reopening creates one fresh live consumer binding and one native wrapper","passed":true,"name":"fresh_reopen_2"}
+{"time":"2026-11-06T22:07:57.049801600Z","tick":255,"type":"closed_panel","bindingAdmitted":false,"closed":3,"opened":3,"panelOpen":false,"muiStack":0}
+{"time":"2026-11-06T22:07:57.051309700Z","tick":255,"type":"check","detail":"Native panel close releases the consumer binding exactly once","passed":true,"name":"native_close_3"}
+{"time":"2026-11-06T22:07:57.051309700Z","tick":255,"type":"check","detail":"Retained color suppliers use native fallback after consumer disposal","passed":true,"name":"closed_color_fallback_3"}
+{"time":"2026-11-06T22:07:57.051309700Z","tick":255,"type":"check","detail":"Native MUI wrappers are released after the panel closes","passed":true,"name":"mui_stack_released_3"}
+{"time":"2026-11-06T22:07:57.051309700Z","tick":255,"type":"check","detail":"Repeated adapter close does not repeat the consumer\u0027s panel lifecycle","passed":true,"name":"repeated_close_harmless_3"}
+{"time":"2026-11-06T22:07:57.051309700Z","tick":255,"type":"check","detail":"The host closes its provider lease and clears the owned validation cache","passed":true,"name":"lease_releases_provider"}
+{"time":"2026-11-06T22:07:57.051309700Z","tick":255,"type":"check","detail":"Closing the provider and bridge never deletes Minecraft\u0027s borrowed native texture","passed":true,"name":"borrowed_texture_preserved"}
+{"time":"2026-11-06T22:07:57.102068Z","tick":255,"type":"screenshot","width":1280,"height":720,"path":"screenshots/08-closed.png"}

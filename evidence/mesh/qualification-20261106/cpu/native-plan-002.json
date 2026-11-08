@@ -1,0 +1,3171 @@
+{
+  "schema": 1,
+  "run": "native-plan-002",
+  "candidate": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+    "bytes": 350258,
+    "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b",
+    "ordinaryJava26Classes": 268,
+    "manifest": {
+      "Manifest-Version": "1.0",
+      "ModType": "CRL",
+      "Implementation-Title": "OrthLib",
+      "Implementation-Version": "0.5.0-dev",
+      "OrthLib-Java-Version": "26",
+      "OrthLib-Platform": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+    }
+  },
+  "bindings": {
+    ".local/mesh-native/native-plan-002/preparation.json": {
+      "sha256": "f73bb1bc9e2625abadbebfcd4dc581b36be77a6e708a8cc2cb334e9c8e55602e",
+      "bytes": 309309
+    },
+    ".local/mesh-native/native-plan-002/oracles.json": {
+      "sha256": "c49e346b9c4608cf95b3afa786da5b225ae393c7c5a9bf416f5697e35f482abc",
+      "bytes": 100871
+    },
+    ".local/mesh-native/native-plan-002/calibration/receipt.json": {
+      "sha256": "8f2a4b1bb77cf86df391f22a5729c8f552788d7bfb2ca27754ecc55457d19791",
+      "bytes": 24293
+    },
+    ".local/mesh-native/native-plan-002/packing/receipt.json": {
+      "sha256": "eb7b4c0b9ff4d11b3ec64ed50c4d94f850e2f3da744391d9285a3bc5dc53d73d",
+      "bytes": 59801
+    },
+    ".local/mesh-native/native-plan-002/boundary/receipt.json": {
+      "sha256": "2e03accbfca4b041acbd24c1d0cacb2f6167c36a7cd37f9bcf81b2d1c7e0b141",
+      "bytes": 48959
+    },
+    ".local/mesh-native/native-plan-002/concurrent/receipt.json": {
+      "sha256": "997e6b3d53904f8653b4ce6d08ecd3b9a4e585688ec3be7a2f9aeb1911e32030",
+      "bytes": 21758
+    },
+    ".local/mesh-native/native-plan-002/calibration/jmh.json": {
+      "sha256": "e9f8d7b7bf1de3d07cc56b199d9e190443e0bfdfbd94b0df61dc223a46f48d59",
+      "bytes": 20109
+    },
+    ".local/mesh-native/native-plan-002/packing/jmh.json": {
+      "sha256": "85f9f0ccc2f5b6d2b2582ae974dbf4da5fa344fb06a51945a362dcd4783ba36d",
+      "bytes": 100656
+    },
+    ".local/mesh-native/native-plan-002/boundary/jmh.json": {
+      "sha256": "25b4823362b5f9d2e55ce2785a35dc56a9bf7e776381be41a721c7d238bbd512",
+      "bytes": 75032
+    },
+    ".local/mesh-native/native-plan-002/concurrent/jmh.json": {
+      "sha256": "a364376761c710f6333e322b74a9e30afbad425de0871bacef391322e72d0263",
+      "bytes": 12224
+    }
+  },
+  "sourceArchive": {
+    "path": "<root>\\.local\\mesh-native\\native-plan-002\\source-snapshot.zip",
+    "bytes": 72058,
+    "sha256": "6ee6eb4d93434de750528fc5a384b35cbbf282d31ff72ba727358456e5791a8a"
+  },
+  "oracleAssertions": 434224,
+  "productionDecision": "Root retained the shipped native builder for current R2: sufficient native API, about 4 microseconds six-face actual plan preparation on this host, unchanged retained graph/emission path, and no adopter preparation-frequency or budget evidence requiring replacement. Direct ITEM remains a qualified faster private construction-stage candidate; no extra optimization slice.",
+  "scope": "Packing-stage comparison, separately measured actual exported reference boundaries, native attribute sink only; no whole-plan direct candidate, game performance or peak heap claim.",
+  "results": {
+    "calibration": [
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "1",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 1014.8326006344071,
+        "confidence99_9": [
+          1004.2376966485534,
+          1025.4275046202608
+        ],
+        "relativeError": 0.010440050880539724,
+        "maxPerForkFirstLastDrift": 0.030574131483134332,
+        "stable": true,
+        "bytesAllocatedPerOperation": 3416.0141951699684,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.010440050880539724,
+        "referenceMaxPerForkFirstLastDrift": 0.030574131483134332
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "7",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 4718.75732324962,
+        "confidence99_9": [
+          4552.741662972069,
+          4884.77298352717
+        ],
+        "relativeError": 0.03518207208062614,
+        "maxPerForkFirstLastDrift": 0.04465091934037968,
+        "stable": true,
+        "bytesAllocatedPerOperation": 15056.066106625754,
+        "effectiveMaterialDiversity": 7,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.03518207208062614,
+        "referenceMaxPerForkFirstLastDrift": 0.04465091934037968
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 2373527.817370845,
+        "confidence99_9": [
+          2350190.5551040205,
+          2396865.0796376695
+        ],
+        "relativeError": 0.009832310409858583,
+        "maxPerForkFirstLastDrift": 0.015496025098772162,
+        "stable": true,
+        "bytesAllocatedPerOperation": 7854121.227214358,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.009832310409858583,
+        "referenceMaxPerForkFirstLastDrift": 0.015496025098772162
+      }
+    ],
+    "packing": [
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "1",
+          "quads": "1",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 774.2186761611275,
+        "confidence99_9": [
+          754.5169894455381,
+          793.9203628767169
+        ],
+        "relativeError": 0.025447186075745355,
+        "maxPerForkFirstLastDrift": 0.01361240700535326,
+        "stable": true,
+        "bytesAllocatedPerOperation": 3296.0180163233,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.025447186075745355,
+        "referenceMaxPerForkFirstLastDrift": 0.01361240700535326
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "1",
+          "quads": "1",
+          "strategy": "DIRECT_ITEM"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 200.22638011103606,
+        "confidence99_9": [
+          187.3623257114466,
+          213.09043451062553
+        ],
+        "relativeError": 0.0642475501602519,
+        "maxPerForkFirstLastDrift": 0.08530839416554756,
+        "stable": true,
+        "bytesAllocatedPerOperation": 1728.0046559781106,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "registered benefit threshold met for this stage",
+        "relativeToReference": 0.25861734710900425,
+        "referenceRelativeError": 0.025447186075745355,
+        "referenceMaxPerForkFirstLastDrift": 0.01361240700535326
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "1",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 996.2702912988645,
+        "confidence99_9": [
+          965.1738300084555,
+          1027.3667525892736
+        ],
+        "relativeError": 0.03121287622645833,
+        "maxPerForkFirstLastDrift": 0.0333535449810559,
+        "stable": true,
+        "bytesAllocatedPerOperation": 3416.0231894368003,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.03121287622645833,
+        "referenceMaxPerForkFirstLastDrift": 0.0333535449810559
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "1",
+          "strategy": "DIRECT_ITEM"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 410.89730150599684,
+        "confidence99_9": [
+          405.0807930287902,
+          416.7138099832035
+        ],
+        "relativeError": 0.014155625884833737,
+        "maxPerForkFirstLastDrift": 0.02809068398565612,
+        "stable": true,
+        "bytesAllocatedPerOperation": 1848.009571349618,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "registered benefit threshold met for this stage",
+        "relativeToReference": 0.412435566025259,
+        "referenceRelativeError": 0.03121287622645833,
+        "referenceMaxPerForkFirstLastDrift": 0.0333535449810559
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "1",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 3800.584168766521,
+        "confidence99_9": [
+          3670.242372643576,
+          3930.9259648894663
+        ],
+        "relativeError": 0.03429520050999097,
+        "maxPerForkFirstLastDrift": 0.005020706995953916,
+        "stable": true,
+        "bytesAllocatedPerOperation": 13024.088589370998,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.03429520050999097,
+        "referenceMaxPerForkFirstLastDrift": 0.005020706995953916
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "1",
+          "quads": "6",
+          "strategy": "DIRECT_ITEM"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 466.95993093515955,
+        "confidence99_9": [
+          445.47074381207284,
+          488.44911805824626
+        ],
+        "relativeError": 0.04601933849024543,
+        "maxPerForkFirstLastDrift": 0.04669071142816924,
+        "stable": true,
+        "bytesAllocatedPerOperation": 3616.010870631349,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "registered benefit threshold met for this stage",
+        "relativeToReference": 0.12286530443732056,
+        "referenceRelativeError": 0.03429520050999097,
+        "referenceMaxPerForkFirstLastDrift": 0.005020706995953916
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 4017.9732848585604,
+        "confidence99_9": [
+          3902.9673190911376,
+          4132.979250625984
+        ],
+        "relativeError": 0.028622879649502532,
+        "maxPerForkFirstLastDrift": 0.01719213556612159,
+        "stable": true,
+        "bytesAllocatedPerOperation": 13144.09354683957,
+        "effectiveMaterialDiversity": 6,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.028622879649502532,
+        "referenceMaxPerForkFirstLastDrift": 0.01719213556612159
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "6",
+          "strategy": "DIRECT_ITEM"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 666.6092274448255,
+        "confidence99_9": [
+          659.4501512066375,
+          673.7683036830134
+        ],
+        "relativeError": 0.010739539663483748,
+        "maxPerForkFirstLastDrift": 0.006682984769259304,
+        "stable": true,
+        "bytesAllocatedPerOperation": 3736.015514004298,
+        "effectiveMaterialDiversity": 6,
+        "comparison": "registered benefit threshold met for this stage",
+        "relativeToReference": 0.16590683416360527,
+        "referenceRelativeError": 0.028622879649502532,
+        "referenceMaxPerForkFirstLastDrift": 0.01719213556612159
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "1",
+          "quads": "256",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 182334.34345499758,
+        "confidence99_9": [
+          179434.10916348922,
+          185234.57774650594
+        ],
+        "relativeError": 0.015906132857654267,
+        "maxPerForkFirstLastDrift": 0.025080694466259178,
+        "stable": true,
+        "bytesAllocatedPerOperation": 493180.26219778875,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.015906132857654267,
+        "referenceMaxPerForkFirstLastDrift": 0.025080694466259178
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "1",
+          "quads": "256",
+          "strategy": "DIRECT_ITEM"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 12690.58974841707,
+        "confidence99_9": [
+          11622.469520865301,
+          13758.709975968837
+        ],
+        "relativeError": 0.0841663191960797,
+        "maxPerForkFirstLastDrift": 0.019116718594775196,
+        "stable": true,
+        "bytesAllocatedPerOperation": 91776.29662000955,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "registered benefit threshold met for this stage",
+        "relativeToReference": 0.06960065508201568,
+        "referenceRelativeError": 0.015906132857654267,
+        "referenceMaxPerForkFirstLastDrift": 0.025080694466259178
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "256",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 152156.71999302265,
+        "confidence99_9": [
+          150517.76192476775,
+          153795.67806127755
+        ],
+        "relativeError": 0.010771512873897769,
+        "maxPerForkFirstLastDrift": 0.01683715003382464,
+        "stable": true,
+        "bytesAllocatedPerOperation": 493299.5548805591,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.010771512873897769,
+        "referenceMaxPerForkFirstLastDrift": 0.01683715003382464
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "256",
+          "strategy": "DIRECT_ITEM"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 12612.408378561795,
+        "confidence99_9": [
+          11951.507160861644,
+          13273.309596261946
+        ],
+        "relativeError": 0.05240087363675374,
+        "maxPerForkFirstLastDrift": 0.029925493513150398,
+        "stable": true,
+        "bytesAllocatedPerOperation": 91896.29445163762,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "registered benefit threshold met for this stage",
+        "relativeToReference": 0.082890906028601,
+        "referenceRelativeError": 0.010771512873897769,
+        "referenceMaxPerForkFirstLastDrift": 0.01683715003382464
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "1",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 2779059.889473488,
+        "confidence99_9": [
+          2754014.0886017,
+          2804105.690345276
+        ],
+        "relativeError": 0.009012328581566836,
+        "maxPerForkFirstLastDrift": 0.010985385105356054,
+        "stable": true,
+        "bytesAllocatedPerOperation": 7854032.980633017,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.009012328581566836,
+        "referenceMaxPerForkFirstLastDrift": 0.010985385105356054
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "1",
+          "quads": "4096",
+          "strategy": "DIRECT_ITEM"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 191300.63354860703,
+        "confidence99_9": [
+          185589.7889420169,
+          197011.47815519717
+        ],
+        "relativeError": 0.029852721868477643,
+        "maxPerForkFirstLastDrift": 0.01790208174043617,
+        "stable": true,
+        "bytesAllocatedPerOperation": 1431444.469635115,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "registered benefit threshold met for this stage",
+        "relativeToReference": 0.06883645590842241,
+        "referenceRelativeError": 0.009012328581566836,
+        "referenceMaxPerForkFirstLastDrift": 0.010985385105356054
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 2357779.92307422,
+        "confidence99_9": [
+          2332172.567295352,
+          2383387.2788530877
+        ],
+        "relativeError": 0.010860791343697374,
+        "maxPerForkFirstLastDrift": 0.014920601446045137,
+        "stable": true,
+        "bytesAllocatedPerOperation": 7854143.195884249,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.010860791343697374,
+        "referenceMaxPerForkFirstLastDrift": 0.014920601446045137
+      },
+      {
+        "benchmark": "pack",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "DIRECT_ITEM"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 189234.6441400424,
+        "confidence99_9": [
+          180738.931368867,
+          197730.3569112178
+        ],
+        "relativeError": 0.04489512377494785,
+        "maxPerForkFirstLastDrift": 0.01557978439611783,
+        "stable": true,
+        "bytesAllocatedPerOperation": 1431564.4215198723,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "registered benefit threshold met for this stage",
+        "relativeToReference": 0.08025967236726086,
+        "referenceRelativeError": 0.010860791343697374,
+        "referenceMaxPerForkFirstLastDrift": 0.014920601446045137
+      }
+    ],
+    "boundary": [
+      {
+        "benchmark": "planBake",
+        "params": {
+          "materials": "1",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 3896.0491919326955,
+        "confidence99_9": [
+          3829.7379636768123,
+          3962.3604201885787
+        ],
+        "relativeError": 0.017020120894055888,
+        "maxPerForkFirstLastDrift": 0.008990022374689136,
+        "stable": true,
+        "bytesAllocatedPerOperation": 13264.090822294273,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.017020120894055888,
+        "referenceMaxPerForkFirstLastDrift": 0.008990022374689136
+      },
+      {
+        "benchmark": "planBake",
+        "params": {
+          "materials": "32",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 4423.153937382838,
+        "confidence99_9": [
+          4279.830355743805,
+          4566.477519021872
+        ],
+        "relativeError": 0.032403028171304644,
+        "maxPerForkFirstLastDrift": 0.06091859392138338,
+        "stable": true,
+        "bytesAllocatedPerOperation": 15120.102981949902,
+        "effectiveMaterialDiversity": 6,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.032403028171304644,
+        "referenceMaxPerForkFirstLastDrift": 0.06091859392138338
+      },
+      {
+        "benchmark": "planBake",
+        "params": {
+          "materials": "1",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 2461247.9215958584,
+        "confidence99_9": [
+          2412922.2199471057,
+          2509573.623244611
+        ],
+        "relativeError": 0.01963463380699108,
+        "maxPerForkFirstLastDrift": 0.029615535659445278,
+        "stable": true,
+        "bytesAllocatedPerOperation": 7854257.597531855,
+        "effectiveMaterialDiversity": 1,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.01963463380699108,
+        "referenceMaxPerForkFirstLastDrift": 0.029615535659445278
+      },
+      {
+        "benchmark": "planBake",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 2473163.1483960296,
+        "confidence99_9": [
+          2424079.365577586,
+          2522246.931214473
+        ],
+        "relativeError": 0.019846560810303473,
+        "maxPerForkFirstLastDrift": 0.01681189731045448,
+        "stable": true,
+        "bytesAllocatedPerOperation": 7856113.877593852,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.019846560810303473,
+        "referenceMaxPerForkFirstLastDrift": 0.01681189731045448
+      },
+      {
+        "benchmark": "sourceAdmission",
+        "params": {
+          "materials": "32",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 4069.0634879217732,
+        "confidence99_9": [
+          3915.2432842939115,
+          4222.883691549635
+        ],
+        "relativeError": 0.03780236019527522,
+        "maxPerForkFirstLastDrift": 0.03139647592713782,
+        "stable": true,
+        "bytesAllocatedPerOperation": 9576.094829796448,
+        "effectiveMaterialDiversity": 6,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.03780236019527522,
+        "referenceMaxPerForkFirstLastDrift": 0.03139647592713782
+      },
+      {
+        "benchmark": "sourceAdmission",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 760338.2018152133,
+        "confidence99_9": [
+          753436.0241537921,
+          767240.3794766346
+        ],
+        "relativeError": 0.0090777730816933,
+        "maxPerForkFirstLastDrift": 0.007712103096877623,
+        "stable": true,
+        "bytesAllocatedPerOperation": 2496633.7588597666,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.0090777730816933,
+        "referenceMaxPerForkFirstLastDrift": 0.007712103096877623
+      },
+      {
+        "benchmark": "oneInFourRebake",
+        "params": {
+          "materials": "32",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 1096.3784412278076,
+        "confidence99_9": [
+          1076.1245148227315,
+          1116.6323676328836
+        ],
+        "relativeError": 0.018473481093256545,
+        "maxPerForkFirstLastDrift": 0.00480654247552755,
+        "stable": true,
+        "bytesAllocatedPerOperation": 3784.0255510690854,
+        "effectiveMaterialDiversity": 6,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.018473481093256545,
+        "referenceMaxPerForkFirstLastDrift": 0.00480654247552755
+      },
+      {
+        "benchmark": "oneInFourRebake",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 613402.3641038672,
+        "confidence99_9": [
+          602890.2709310441,
+          623914.4572766903
+        ],
+        "relativeError": 0.017137353534951525,
+        "maxPerForkFirstLastDrift": 0.031180863327126405,
+        "stable": true,
+        "bytesAllocatedPerOperation": 1964032.450820753,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.017137353534951525,
+        "referenceMaxPerForkFirstLastDrift": 0.031180863327126405
+      },
+      {
+        "benchmark": "selection",
+        "params": {
+          "materials": "32",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 2.8818089028854232,
+        "confidence99_9": [
+          2.6273354099067534,
+          3.136282395864093
+        ],
+        "relativeError": 0.08830338914002142,
+        "maxPerForkFirstLastDrift": 0.1590885136506094,
+        "stable": false,
+        "bytesAllocatedPerOperation": 16.00006704348273,
+        "effectiveMaterialDiversity": 6,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.08830338914002142,
+        "referenceMaxPerForkFirstLastDrift": 0.1590885136506094
+      },
+      {
+        "benchmark": "selection",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 2.928330469543032,
+        "confidence99_9": [
+          2.8192321402771032,
+          3.0374287988089606
+        ],
+        "relativeError": 0.03725615342962073,
+        "maxPerForkFirstLastDrift": 0.054766904458912705,
+        "stable": true,
+        "bytesAllocatedPerOperation": 16.000068161502963,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.03725615342962073,
+        "referenceMaxPerForkFirstLastDrift": 0.054766904458912705
+      },
+      {
+        "benchmark": "pipe",
+        "params": {
+          "materials": "32",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 1284.2795534671468,
+        "confidence99_9": [
+          1256.6279463029284,
+          1311.9311606313652
+        ],
+        "relativeError": 0.02153083188902909,
+        "maxPerForkFirstLastDrift": 0.004546290604102166,
+        "stable": true,
+        "bytesAllocatedPerOperation": 336.02980846943234,
+        "effectiveMaterialDiversity": 6,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.02153083188902909,
+        "referenceMaxPerForkFirstLastDrift": 0.004546290604102166
+      },
+      {
+        "benchmark": "pipe",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 1,
+        "nanosecondsPerWholeOperation": 897490.3945688162,
+        "confidence99_9": [
+          888833.379433101,
+          906147.4097045313
+        ],
+        "relativeError": 0.009645802549089368,
+        "maxPerForkFirstLastDrift": 0.009559931188952469,
+        "stable": true,
+        "bytesAllocatedPerOperation": 229396.8197097534,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.009645802549089368,
+        "referenceMaxPerForkFirstLastDrift": 0.009559931188952469
+      }
+    ],
+    "concurrent": [
+      {
+        "benchmark": "pipe",
+        "params": {
+          "materials": "32",
+          "quads": "6",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 4,
+        "nanosecondsPerWholeOperation": 5712.054166602792,
+        "confidence99_9": [
+          5211.921341012723,
+          6212.186992192861
+        ],
+        "relativeError": 0.08755743748269097,
+        "maxPerForkFirstLastDrift": 0.08066339657304569,
+        "stable": true,
+        "bytesAllocatedPerOperation": 336.0433960620114,
+        "effectiveMaterialDiversity": 6,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.08755743748269097,
+        "referenceMaxPerForkFirstLastDrift": 0.08066339657304569
+      },
+      {
+        "benchmark": "pipe",
+        "params": {
+          "materials": "32",
+          "quads": "4096",
+          "strategy": "NATIVE_BUILDER"
+        },
+        "threads": 4,
+        "nanosecondsPerWholeOperation": 3233410.239052802,
+        "confidence99_9": [
+          2995588.50104743,
+          3471231.9770581736
+        ],
+        "relativeError": 0.07355136540763835,
+        "maxPerForkFirstLastDrift": 0.06992971144468274,
+        "stable": true,
+        "bytesAllocatedPerOperation": 229400.21131562995,
+        "effectiveMaterialDiversity": 32,
+        "comparison": "reference",
+        "relativeToReference": 1.0,
+        "referenceRelativeError": 0.07355136540763835,
+        "referenceMaxPerForkFirstLastDrift": 0.06992971144468274
+      }
+    ]
+  },
+  "retention": [
+    {
+      "quads": 1,
+      "materials": 1,
+      "effectiveMaterialDiversity": 1,
+      "packedVertexPayloadBytes": 112,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 128,
+        "objects": 15,
+        "bytesIncludingHeaders": 704,
+        "types": {
+          "[Ljava.lang.Object;": 4,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 1,
+          "java.util.ArrayList": 3,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$List12": 1,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "[I": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 256,
+        "objects": 30,
+        "bytesIncludingHeaders": 1408,
+        "types": {
+          "[Ljava.lang.Object;": 8,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 2,
+          "java.util.ArrayList": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$List12": 2,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "[I": 2
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 3,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 2,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 128,
+        "objects": 13,
+        "bytesIncludingHeaders": 640,
+        "types": {
+          "[I": 1,
+          "java.util.ImmutableCollections$List12": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 1,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 4,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.util.EnumFacing": 6,
+          "java.lang.Object": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 128,
+        "objects": 13,
+        "bytesIncludingHeaders": 640,
+        "types": {
+          "[I": 1,
+          "java.util.ImmutableCollections$List12": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 1,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 4,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.util.EnumFacing": 6,
+          "java.lang.Object": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 16,
+        "bytesIncludingHeaders": 520,
+        "types": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.util.ImmutableCollections$List12": 2,
+          "dev.orthlib.api.geometry.Point3": 5,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshVertex": 4,
+          "[Ljava.lang.Object;": 1,
+          "dev.orthlib.api.mesh.MeshMaterial": 1,
+          "dev.orthlib.api.mesh.MeshQuad": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 1,
+          "java.lang.Object": 1,
+          "java.lang.String": 1
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 768,
+        "objects": 35,
+        "bytesIncludingHeaders": 1312,
+        "types": {
+          "[I": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "[[F": 4,
+          "[[[F": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 1,
+          "java.util.ArrayList": 3,
+          "[F": 20,
+          "[Ljava.lang.Object;": 3,
+          "java.util.ImmutableCollections$List12": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Object": 1,
+          "net.minecraft.util.EnumFacing": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 1,
+        "materials": 1,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 48,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 11,
+          "bytesIncludingHeaders": 320,
+          "types": {
+            "[Ljava.lang.Object;": 2,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 3,
+          "bytesIncludingHeaders": 168,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$List12": 1,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 2
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 17,
+          "bytesIncludingHeaders": 584,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ImmutableCollections$List12": 1,
+            "java.util.EnumMap$EntrySet": 2,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 2,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    },
+    {
+      "quads": 1,
+      "materials": 32,
+      "effectiveMaterialDiversity": 1,
+      "packedVertexPayloadBytes": 112,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 128,
+        "objects": 15,
+        "bytesIncludingHeaders": 704,
+        "types": {
+          "[Ljava.lang.Object;": 4,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 1,
+          "java.util.ArrayList": 3,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$List12": 1,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "[I": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 256,
+        "objects": 30,
+        "bytesIncludingHeaders": 1408,
+        "types": {
+          "[Ljava.lang.Object;": 8,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 2,
+          "java.util.ArrayList": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$List12": 2,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "[I": 2
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 3,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 2,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 128,
+        "objects": 13,
+        "bytesIncludingHeaders": 640,
+        "types": {
+          "[I": 1,
+          "java.util.ImmutableCollections$List12": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 1,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 4,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.util.EnumFacing": 6,
+          "java.lang.Object": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 128,
+        "objects": 13,
+        "bytesIncludingHeaders": 640,
+        "types": {
+          "[I": 1,
+          "java.util.ImmutableCollections$List12": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 1,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 4,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.util.EnumFacing": 6,
+          "java.lang.Object": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 48,
+        "bytesIncludingHeaders": 1656,
+        "types": {
+          "java.util.ImmutableCollections$ListN": 2,
+          "java.util.ImmutableCollections$List12": 1,
+          "dev.orthlib.api.geometry.Point3": 5,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshVertex": 4,
+          "[Ljava.lang.Object;": 2,
+          "dev.orthlib.api.mesh.MeshMaterial": 32,
+          "dev.orthlib.api.mesh.MeshQuad": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 1,
+          "java.lang.Object": 1,
+          "java.lang.String": 32
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 768,
+        "objects": 35,
+        "bytesIncludingHeaders": 1312,
+        "types": {
+          "[I": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "[[F": 4,
+          "[[[F": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 1,
+          "java.util.ArrayList": 3,
+          "[F": 20,
+          "[Ljava.lang.Object;": 3,
+          "java.util.ImmutableCollections$List12": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Object": 1,
+          "net.minecraft.util.EnumFacing": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 1,
+        "materials": 32,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 168,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 11,
+          "bytesIncludingHeaders": 320,
+          "types": {
+            "[Ljava.lang.Object;": 2,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 3,
+          "bytesIncludingHeaders": 168,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$List12": 1,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 2
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 17,
+          "bytesIncludingHeaders": 584,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ImmutableCollections$List12": 1,
+            "java.util.EnumMap$EntrySet": 2,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 2,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    },
+    {
+      "quads": 6,
+      "materials": 1,
+      "effectiveMaterialDiversity": 1,
+      "packedVertexPayloadBytes": 672,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 768,
+        "objects": 28,
+        "bytesIncludingHeaders": 1624,
+        "types": {
+          "java.util.ArrayList": 3,
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "[Ljava.lang.Object;": 5,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "java.util.ImmutableCollections$List12": 2,
+          "[I": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 6
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 1536,
+        "objects": 56,
+        "bytesIncludingHeaders": 3248,
+        "types": {
+          "java.util.ArrayList": 6,
+          "java.util.ImmutableCollections$ListN": 2,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "[Ljava.lang.Object;": 10,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "java.util.ImmutableCollections$List12": 4,
+          "[I": 12,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 12
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 3,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 2,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 768,
+        "objects": 26,
+        "bytesIncludingHeaders": 1560,
+        "types": {
+          "[I": 6,
+          "java.util.ImmutableCollections$MapN": 1,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 6,
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.util.ArrayList": 3,
+          "[Ljava.lang.Object;": 5,
+          "java.util.ImmutableCollections$List12": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.util.EnumFacing": 6,
+          "java.lang.Object": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 768,
+        "objects": 26,
+        "bytesIncludingHeaders": 1560,
+        "types": {
+          "[I": 6,
+          "java.util.ImmutableCollections$MapN": 1,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 6,
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.util.ArrayList": 3,
+          "[Ljava.lang.Object;": 5,
+          "java.util.ImmutableCollections$List12": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.util.EnumFacing": 6,
+          "java.lang.Object": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 79,
+        "bytesIncludingHeaders": 2672,
+        "types": {
+          "java.util.Optional": 2,
+          "dev.orthlib.api.mesh.MeshMaterial": 1,
+          "java.util.ImmutableCollections$ListN": 7,
+          "dev.orthlib.api.geometry.Point3": 30,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshQuad": 6,
+          "dev.orthlib.api.mesh.MeshVertex": 24,
+          "[Ljava.lang.Object;": 7,
+          "java.util.ImmutableCollections$List12": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 6,
+          "java.lang.Object": 1,
+          "java.lang.String": 1
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 4608,
+        "objects": 171,
+        "bytesIncludingHeaders": 6392,
+        "types": {
+          "[I": 6,
+          "[[F": 24,
+          "[[[F": 6,
+          "java.util.ImmutableCollections$ListN": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 6,
+          "java.util.ArrayList": 3,
+          "[F": 120,
+          "[Ljava.lang.Object;": 4,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 6,
+        "materials": 1,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 48,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 13,
+          "bytesIncludingHeaders": 432,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 6,
+          "bytesIncludingHeaders": 248,
+          "types": {
+            "[Ljava.lang.Object;": 2,
+            "java.util.ImmutableCollections$List12": 2,
+            "java.util.ImmutableCollections$ListN": 1,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 2
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 22,
+          "bytesIncludingHeaders": 776,
+          "types": {
+            "java.util.EnumMap": 2,
+            "java.util.ImmutableCollections$ListN": 1,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap$EntrySet": 2,
+            "[Ljava.lang.Object;": 7,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$List12": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 2,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    },
+    {
+      "quads": 6,
+      "materials": 32,
+      "effectiveMaterialDiversity": 6,
+      "packedVertexPayloadBytes": 672,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 768,
+        "objects": 28,
+        "bytesIncludingHeaders": 1624,
+        "types": {
+          "java.util.ArrayList": 3,
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "[Ljava.lang.Object;": 5,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "java.util.ImmutableCollections$List12": 2,
+          "[I": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 6
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 6,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 1536,
+        "objects": 56,
+        "bytesIncludingHeaders": 3248,
+        "types": {
+          "java.util.ArrayList": 6,
+          "java.util.ImmutableCollections$ListN": 2,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "[Ljava.lang.Object;": 10,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "java.util.ImmutableCollections$List12": 4,
+          "[I": 12,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 12
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 3,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 12,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 768,
+        "objects": 26,
+        "bytesIncludingHeaders": 1560,
+        "types": {
+          "[I": 6,
+          "java.util.ImmutableCollections$MapN": 1,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 6,
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.util.ArrayList": 3,
+          "[Ljava.lang.Object;": 5,
+          "java.util.ImmutableCollections$List12": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 6,
+          "java.lang.Integer": 5,
+          "net.minecraft.util.EnumFacing": 6,
+          "java.lang.Object": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 768,
+        "objects": 26,
+        "bytesIncludingHeaders": 1560,
+        "types": {
+          "[I": 6,
+          "java.util.ImmutableCollections$MapN": 1,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 6,
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.util.ArrayList": 3,
+          "[Ljava.lang.Object;": 5,
+          "java.util.ImmutableCollections$List12": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 6,
+          "java.lang.Integer": 5,
+          "net.minecraft.util.EnumFacing": 6,
+          "java.lang.Object": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 111,
+        "bytesIncludingHeaders": 3808,
+        "types": {
+          "java.util.ImmutableCollections$ListN": 8,
+          "java.util.Optional": 2,
+          "dev.orthlib.api.geometry.Point3": 30,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshVertex": 24,
+          "[Ljava.lang.Object;": 8,
+          "dev.orthlib.api.mesh.MeshMaterial": 32,
+          "dev.orthlib.api.mesh.MeshQuad": 6
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 6,
+          "java.lang.String": 32
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 4608,
+        "objects": 171,
+        "bytesIncludingHeaders": 6392,
+        "types": {
+          "[I": 6,
+          "[[F": 24,
+          "[[[F": 6,
+          "java.util.ImmutableCollections$ListN": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 6,
+          "java.util.ArrayList": 3,
+          "[F": 120,
+          "[Ljava.lang.Object;": 4,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 6,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 6,
+        "materials": 32,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 168,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 13,
+          "bytesIncludingHeaders": 432,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 6,
+          "bytesIncludingHeaders": 248,
+          "types": {
+            "[Ljava.lang.Object;": 2,
+            "java.util.ImmutableCollections$List12": 2,
+            "java.util.ImmutableCollections$ListN": 1,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 2
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 22,
+          "bytesIncludingHeaders": 776,
+          "types": {
+            "java.util.EnumMap": 2,
+            "java.util.ImmutableCollections$ListN": 1,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap$EntrySet": 2,
+            "[Ljava.lang.Object;": 7,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$List12": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 2,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    },
+    {
+      "quads": 256,
+      "materials": 1,
+      "effectiveMaterialDiversity": 1,
+      "packedVertexPayloadBytes": 28672,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 32768,
+        "objects": 530,
+        "bytesIncludingHeaders": 44672,
+        "types": {
+          "[Ljava.lang.Object;": 7,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 256,
+          "java.util.ArrayList": 3,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$ListN": 3,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "[I": 256
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 65536,
+        "objects": 1060,
+        "bytesIncludingHeaders": 89344,
+        "types": {
+          "[Ljava.lang.Object;": 14,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 512,
+          "java.util.ArrayList": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$ListN": 6,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "[I": 512
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 2,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 32768,
+        "objects": 528,
+        "bytesIncludingHeaders": 44608,
+        "types": {
+          "[I": 256,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 256,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 32768,
+        "objects": 528,
+        "bytesIncludingHeaders": 44608,
+        "types": {
+          "[I": 256,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 256,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 3162,
+        "bytesIncludingHeaders": 109000,
+        "types": {
+          "java.util.Optional": 85,
+          "dev.orthlib.api.mesh.MeshMaterial": 1,
+          "java.util.ImmutableCollections$ListN": 257,
+          "dev.orthlib.api.geometry.Point3": 1280,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshQuad": 256,
+          "dev.orthlib.api.mesh.MeshVertex": 1024,
+          "[Ljava.lang.Object;": 257,
+          "java.util.ImmutableCollections$List12": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 6,
+          "java.lang.Object": 1,
+          "java.lang.String": 1
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 196608,
+        "objects": 6921,
+        "bytesIncludingHeaders": 259392,
+        "types": {
+          "[I": 256,
+          "[[F": 1024,
+          "[[[F": 256,
+          "java.util.ImmutableCollections$ListN": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 256,
+          "java.util.ArrayList": 3,
+          "[F": 5120,
+          "[Ljava.lang.Object;": 4,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 256,
+        "materials": 1,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 48,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 13,
+          "bytesIncludingHeaders": 1688,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 8,
+          "bytesIncludingHeaders": 1296,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 24,
+          "bytesIncludingHeaders": 3080,
+          "types": {
+            "[Ljava.lang.Object;": 9,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.EnumMap$EntrySet": 2,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    },
+    {
+      "quads": 256,
+      "materials": 32,
+      "effectiveMaterialDiversity": 32,
+      "packedVertexPayloadBytes": 28672,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 32768,
+        "objects": 530,
+        "bytesIncludingHeaders": 44672,
+        "types": {
+          "[Ljava.lang.Object;": 7,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 256,
+          "java.util.ArrayList": 3,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$ListN": 3,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "[I": 256
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 65536,
+        "objects": 1060,
+        "bytesIncludingHeaders": 89344,
+        "types": {
+          "[Ljava.lang.Object;": 14,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 512,
+          "java.util.ArrayList": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$ListN": 6,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "[I": 512
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 64,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 32768,
+        "objects": 528,
+        "bytesIncludingHeaders": 44608,
+        "types": {
+          "[I": 256,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 256,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 32768,
+        "objects": 528,
+        "bytesIncludingHeaders": 44608,
+        "types": {
+          "[I": 256,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 256,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 3194,
+        "bytesIncludingHeaders": 110136,
+        "types": {
+          "java.util.ImmutableCollections$ListN": 258,
+          "java.util.Optional": 85,
+          "dev.orthlib.api.geometry.Point3": 1280,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshVertex": 1024,
+          "[Ljava.lang.Object;": 258,
+          "dev.orthlib.api.mesh.MeshMaterial": 32,
+          "dev.orthlib.api.mesh.MeshQuad": 256
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 6,
+          "java.lang.String": 32
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 196608,
+        "objects": 6921,
+        "bytesIncludingHeaders": 259392,
+        "types": {
+          "[I": 256,
+          "[[F": 1024,
+          "[[[F": 256,
+          "java.util.ImmutableCollections$ListN": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 256,
+          "java.util.ArrayList": 3,
+          "[F": 5120,
+          "[Ljava.lang.Object;": 4,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 256,
+        "materials": 32,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 168,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 13,
+          "bytesIncludingHeaders": 1688,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 8,
+          "bytesIncludingHeaders": 1296,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 24,
+          "bytesIncludingHeaders": 3080,
+          "types": {
+            "[Ljava.lang.Object;": 9,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.EnumMap$EntrySet": 2,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    },
+    {
+      "quads": 4096,
+      "materials": 1,
+      "effectiveMaterialDiversity": 1,
+      "packedVertexPayloadBytes": 458752,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 524288,
+        "objects": 8210,
+        "bytesIncludingHeaders": 705152,
+        "types": {
+          "[Ljava.lang.Object;": 7,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 4096,
+          "java.util.ArrayList": 3,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$ListN": 3,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "[I": 4096
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 1048576,
+        "objects": 16420,
+        "bytesIncludingHeaders": 1410304,
+        "types": {
+          "[Ljava.lang.Object;": 14,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 8192,
+          "java.util.ArrayList": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$ListN": 6,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "[I": 8192
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 2,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 524288,
+        "objects": 8208,
+        "bytesIncludingHeaders": 705088,
+        "types": {
+          "[I": 4096,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 4096,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 524288,
+        "objects": 8208,
+        "bytesIncludingHeaders": 705088,
+        "types": {
+          "[I": 4096,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 4096,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 50522,
+        "bytesIncludingHeaders": 1742280,
+        "types": {
+          "java.util.Optional": 1365,
+          "dev.orthlib.api.mesh.MeshMaterial": 1,
+          "java.util.ImmutableCollections$ListN": 4097,
+          "dev.orthlib.api.geometry.Point3": 20480,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshQuad": 4096,
+          "dev.orthlib.api.mesh.MeshVertex": 16384,
+          "[Ljava.lang.Object;": 4097,
+          "java.util.ImmutableCollections$List12": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 6,
+          "java.lang.Object": 1,
+          "java.lang.String": 1
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 3145728,
+        "objects": 110601,
+        "bytesIncludingHeaders": 4145472,
+        "types": {
+          "[I": 4096,
+          "[[F": 16384,
+          "[[[F": 4096,
+          "java.util.ImmutableCollections$ListN": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 4096,
+          "java.util.ArrayList": 3,
+          "[F": 81920,
+          "[Ljava.lang.Object;": 4,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 4096,
+        "materials": 1,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 48,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 13,
+          "bytesIncludingHeaders": 18008,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 8,
+          "bytesIncludingHeaders": 16656,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 24,
+          "bytesIncludingHeaders": 34760,
+          "types": {
+            "[Ljava.lang.Object;": 9,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.EnumMap$EntrySet": 2,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    },
+    {
+      "quads": 4096,
+      "materials": 32,
+      "effectiveMaterialDiversity": 32,
+      "packedVertexPayloadBytes": 458752,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 524288,
+        "objects": 8210,
+        "bytesIncludingHeaders": 705152,
+        "types": {
+          "[Ljava.lang.Object;": 7,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 4096,
+          "java.util.ArrayList": 3,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$ListN": 3,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "[I": 4096
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 1048576,
+        "objects": 16420,
+        "bytesIncludingHeaders": 1410304,
+        "types": {
+          "[Ljava.lang.Object;": 14,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 8192,
+          "java.util.ArrayList": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$ListN": 6,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "[I": 8192
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 64,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 524288,
+        "objects": 8208,
+        "bytesIncludingHeaders": 705088,
+        "types": {
+          "[I": 4096,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 4096,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 524288,
+        "objects": 8208,
+        "bytesIncludingHeaders": 705088,
+        "types": {
+          "[I": 4096,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 4096,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 50554,
+        "bytesIncludingHeaders": 1743416,
+        "types": {
+          "java.util.ImmutableCollections$ListN": 4098,
+          "java.util.Optional": 1365,
+          "dev.orthlib.api.geometry.Point3": 20480,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshVertex": 16384,
+          "[Ljava.lang.Object;": 4098,
+          "dev.orthlib.api.mesh.MeshMaterial": 32,
+          "dev.orthlib.api.mesh.MeshQuad": 4096
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 6,
+          "java.lang.String": 32
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 3145728,
+        "objects": 110601,
+        "bytesIncludingHeaders": 4145472,
+        "types": {
+          "[I": 4096,
+          "[[F": 16384,
+          "[[[F": 4096,
+          "java.util.ImmutableCollections$ListN": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 4096,
+          "java.util.ArrayList": 3,
+          "[F": 81920,
+          "[Ljava.lang.Object;": 4,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 4096,
+        "materials": 32,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 168,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 13,
+          "bytesIncludingHeaders": 18008,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 8,
+          "bytesIncludingHeaders": 16656,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 24,
+          "bytesIncludingHeaders": 34760,
+          "types": {
+            "[Ljava.lang.Object;": 9,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.EnumMap$EntrySet": 2,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    },
+    {
+      "quads": 16384,
+      "materials": 16384,
+      "effectiveMaterialDiversity": 16384,
+      "packedVertexPayloadBytes": 1835008,
+      "productionPlanOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 2097152,
+        "objects": 32786,
+        "bytesIncludingHeaders": 2818688,
+        "types": {
+          "[Ljava.lang.Object;": 7,
+          "java.util.concurrent.atomic.AtomicBoolean": 1,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 16384,
+          "java.util.ArrayList": 3,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 1,
+          "java.util.ImmutableCollections$ListN": 3,
+          "java.util.ImmutableCollections$MapN": 1,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+          "dev.orthlib.client.mesh.MeshPlan": 1,
+          "[I": 16384
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 1,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 16384,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "completedOldPlusNewPublicationGraph": {
+        "primitiveArrayShallowBytesIncludingHeaders": 4194304,
+        "objects": 65572,
+        "bytesIncludingHeaders": 5637376,
+        "types": {
+          "[Ljava.lang.Object;": 14,
+          "java.util.concurrent.atomic.AtomicBoolean": 2,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 32768,
+          "java.util.ArrayList": 6,
+          "dev.orthlib.client.mesh.MeshPlan$NativeModel": 2,
+          "java.util.ImmutableCollections$ListN": 6,
+          "java.util.ImmutableCollections$MapN": 2,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 2,
+          "dev.orthlib.client.mesh.MeshPlan": 2,
+          "[I": 32768
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.ImmutableCollections$ListN": 1,
+          "java.lang.Object": 2,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 32768,
+          "dev.orthlib.verification.meshnative.NativePlanOracles$$Lambda/0x000000001712cba0": 1,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "nativeBuilderFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 2097152,
+        "objects": 32784,
+        "bytesIncludingHeaders": 2818624,
+        "types": {
+          "[I": 16384,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 16384,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 16384,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "directFinalBatchOwned": {
+        "primitiveArrayShallowBytesIncludingHeaders": 2097152,
+        "objects": 32784,
+        "bytesIncludingHeaders": 2818624,
+        "types": {
+          "[I": 16384,
+          "java.util.ImmutableCollections$ListN": 3,
+          "net.minecraft.client.renderer.block.model.BakedQuad": 16384,
+          "java.util.ImmutableCollections$MapN": 1,
+          "[Ljava.lang.Object;": 7,
+          "dev.orthlib.verification.meshnative.NativePacking$Batch": 1,
+          "java.util.ArrayList": 3,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "java.lang.Integer": 5,
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 16384,
+          "net.minecraft.util.EnumFacing": 6,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "java.util.ImmutableCollections$ListN": 1
+        }
+      },
+      "sourceDescriptionOwnedExcludingBorrowedIds": {
+        "primitiveArrayShallowBytesIncludingHeaders": 0,
+        "objects": 218458,
+        "bytesIncludingHeaders": 7558584,
+        "types": {
+          "java.util.ImmutableCollections$ListN": 16386,
+          "java.util.Optional": 5461,
+          "dev.orthlib.api.geometry.Point3": 81920,
+          "dev.orthlib.api.mesh.MeshDefinition": 1,
+          "dev.orthlib.api.mesh.MeshVertex": 65536,
+          "[Ljava.lang.Object;": 16386,
+          "dev.orthlib.api.mesh.MeshMaterial": 16384,
+          "dev.orthlib.api.mesh.MeshQuad": 16384
+        },
+        "sharedExcludedObjectTypes": {
+          "java.util.Optional": 1,
+          "dev.orthlib.api.geometry.BoxFace": 6,
+          "java.lang.String": 16384
+        }
+      },
+      "counterfactualRetainedUnpackedQuads": {
+        "primitiveArrayShallowBytesIncludingHeaders": 12582912,
+        "objects": 442377,
+        "bytesIncludingHeaders": 16580928,
+        "types": {
+          "[I": 16384,
+          "[[F": 65536,
+          "[[[F": 16384,
+          "java.util.ImmutableCollections$ListN": 1,
+          "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad": 16384,
+          "java.util.ArrayList": 3,
+          "[F": 327680,
+          "[Ljava.lang.Object;": 4,
+          "net.minecraft.client.renderer.vertex.VertexFormat": 1
+        },
+        "sharedExcludedObjectTypes": {
+          "dev.orthlib.verification.meshnative.NativeInputs$Sprite": 16384,
+          "java.lang.Integer": 5,
+          "net.minecraft.client.renderer.vertex.VertexFormatElement": 5,
+          "net.minecraft.util.EnumFacing": 6
+        }
+      },
+      "constructionStagingComponents": {
+        "quads": 16384,
+        "materials": 16384,
+        "nativeBuilderBeforeBuild": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 26,
+          "bytesIncludingHeaders": 880,
+          "types": {
+            "[[F": 4,
+            "net.minecraftforge.client.model.pipeline.UnpackedBakedQuad$Builder": 1,
+            "[F": 20,
+            "[[[F": 1
+          },
+          "sharedExclusions": {
+            "net.minecraft.client.renderer.vertex.VertexFormat": 1,
+            "net.minecraft.util.EnumFacing": 1
+          }
+        },
+        "nativeBuilderFloatArraysSubset": {
+          "primitiveArrayShallowBytesIncludingHeaders": 640,
+          "objects": 25,
+          "bytesIncludingHeaders": 832,
+          "types": {
+            "[F": 20,
+            "[[F": 4,
+            "[[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "oneQuadFloatGeometryScratch": {
+          "primitiveArrayShallowBytesIncludingHeaders": 128,
+          "objects": 5,
+          "bytesIncludingHeaders": 160,
+          "types": {
+            "[F": 4,
+            "[[F": 1
+          },
+          "sharedExclusions": {}
+        },
+        "resolvedSpriteReferenceList": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 2,
+          "bytesIncludingHeaders": 65576,
+          "types": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ArrayList": 1
+          },
+          "sharedExclusions": {
+            "java.lang.Object": 1
+          }
+        },
+        "mutableQuadBuckets": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 13,
+          "bytesIncludingHeaders": 78736,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ArrayList": 7,
+            "java.util.EnumMap$EntrySet": 1,
+            "java.util.EnumMap": 1
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "finalCopiedQuadContainers": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 8,
+          "bytesIncludingHeaders": 65808,
+          "types": {
+            "[Ljava.lang.Object;": 4,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.ImmutableCollections$MapN": 1
+          },
+          "sharedExclusions": {
+            "java.util.ImmutableCollections$ListN": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1
+          }
+        },
+        "mutableStableAndFinalContainerUnion": {
+          "primitiveArrayShallowBytesIncludingHeaders": 0,
+          "objects": 24,
+          "bytesIncludingHeaders": 144640,
+          "types": {
+            "[Ljava.lang.Object;": 9,
+            "java.util.ImmutableCollections$ListN": 3,
+            "java.util.EnumMap$EntrySet": 2,
+            "java.util.ArrayList": 7,
+            "java.util.ImmutableCollections$MapN": 1,
+            "java.util.EnumMap": 2
+          },
+          "sharedExclusions": {
+            "[Ljava.lang.Object;": 1,
+            "java.util.ImmutableCollections$ListN": 1,
+            "[Lnet.minecraft.util.EnumFacing;": 1,
+            "net.minecraft.util.EnumFacing": 6,
+            "java.lang.Object": 1,
+            "java.lang.Class": 1
+          }
+        },
+        "scope": "Exact reachable sizes for representative component objects on this JVM. Native builder is populated but not built, with the shared ITEM format excluded. Reference-container capacities and cull distribution match this definition; marker entries stand for borrowed sprites or separately counted quads. Float-array sizes include every nested array header.",
+        "overlapScope": "The container union deliberately retains mutable buckets, the stable EnumMap intermediary and final copied containers simultaneously. It is a source-level coexistence scenario, not proof that a compiled production method keeps all those locals live.",
+        "notAdditive": "Float arrays are already included in the builder graph; final containers are included in the overlap graph and in a completed plan. Shared objects are counted once within each row, not across rows. Do not sum these categories with plan retention.",
+        "peakClaim": "No total construction peak or conservative total bound is claimed. Unpacked-to-packed transition objects, temporary varargs, copy helpers, iterators and JIT liveness or scalar replacement are not established by these component snapshots. Allocation B/op is a separate measurement and is not live peak memory."
+      }
+    }
+  ],
+  "nativePhaseCostReceipt": {
+    "status": "passed",
+    "assertions": 47,
+    "runId": "mesh-native-costs-01",
+    "receipt": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\receipt.json",
+      "sha256": "0f8bf93c718a8b5a0b2e65075d2e0960de517db0f961df494c8d7facde432bbe",
+      "bytes": 58539
+    },
+    "collection": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\collection.json",
+      "sha256": "88fe862943c8aa9fe3ace8b9e62c23f30dce2edbe849ffd0c23c99578b03cba5",
+      "bytes": 60722
+    },
+    "build": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\evidence\\p0\\mesh-costs-build-01\\build.json",
+      "sha256": "9a77d0d69571fae706322b22488ba163d73f519364f611c52efa40a52fdff875",
+      "bytes": 97860
+    },
+    "buildTestsPassed": 349,
+    "sourceDigest": "dddfbfb9cbd24f68c0e72f57cd7762fd5f2d369b4be5306ddb6a10718e25a464",
+    "developmentArtifactSha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b",
+    "validationDocument": "<root>/docs/mesh-validation.md",
+    "scope": "Independent installed SRG native phase observations; no whole-plan direct candidate or game speedup is inferred from the standalone JMH comparison. Short CPU samples may be 0 at the coarse thread CPU clock resolution; zero samples do not mean zero work. Benchmark source, inputs and raw measurements remain unchanged."
+  }
+}

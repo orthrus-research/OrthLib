@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "runId": "rendering-native-01",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+  },
+  "inputFingerprint": "efa5cb989c0e13e5af07e6c1a6a59e5c6d607918ffe048818d80fae1187b0c05",
+  "status": "passed",
+  "finishedAtUtc": "2026-11-06T22:06:35.308720Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "bootstrap": "official-cleanroom-foundation-client",
+    "mapping": "SRG"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\client",
+    "pid": 38712,
+    "deobfuscatedEnvironment": false,
+    "modSources": {
+      "probe": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\client\\mods\\orthlib-0.5.0-dev-render-probe.jar",
+      "orthlib": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\client\\mods\\orthlib-0.5.0-dev.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "extension_rendering": {
+      "renderingEmission": {
+        "normalScope": "BLOCK uses face/model lighting metadata; per-vertex normal coverage remains R2/R3",
+        "flat": {
+          "vertexDataHashCode": 1161968185,
+          "strideBytes": 28,
+          "vertices": 24,
+          "view": {
+            "calls": {
+              "light": 7
+            },
+            "callLimit": 4096,
+            "maximumChebyshevDistance": 1,
+            "worldOrProviderAttached": false,
+            "radiusLimit": 4,
+            "total": 7
+          }
+        },
+        "nativeBlockFormatHasNormals": false,
+        "translated": {
+          "vertexDataHashCode": 327077515,
+          "strideBytes": 28,
+          "vertices": 24,
+          "view": {
+            "calls": {
+              "state": 27,
+              "light": 27
+            },
+            "callLimit": 4096,
+            "maximumChebyshevDistance": 1,
+            "worldOrProviderAttached": false,
+            "radiusLimit": 4,
+            "total": 54
+          }
+        },
+        "smooth": {
+          "vertexDataHashCode": 499038763,
+          "strideBytes": 28,
+          "vertices": 24,
+          "view": {
+            "calls": {
+              "state": 27,
+              "light": 27
+            },
+            "callLimit": 4096,
+            "maximumChebyshevDistance": 1,
+            "worldOrProviderAttached": false,
+            "radiusLimit": 4,
+            "total": 54
+          }
+        }
+      },
+      "renderingPixels": {
+        "damageDifference": 10819,
+        "damageForeground": 4120,
+        "coverOutsideArgb": -13408615,
+        "blockForeground": 10824,
+        "blendChannelTolerance": 2,
+        "coverCenterArgb": -2139075508,
+        "itemForeground": 4304
+      },
+      "renderingRestoredState": {
+        "2885": 1029,
+        "enabled:3008": true,
+        "colorMask": "[true, true, true, true]",
+        "enabled:3089": false,
+        "32969": 770,
+        "32968": 771,
+        "3317": 4,
+        "depthWrite": true,
+        "texture:33985": 0,
+        "texture:33984": 27,
+        "enabled:2884": true,
+        "clearDepth": 1.0,
+        "36010": 1,
+        "enabled:2912": false,
+        "3333": 4,
+        "2932": 515,
+        "enabled:36281": false,
+        "35725": 0,
+        "textureEnabled:33985": false,
+        "textureEnabled:33984": true,
+        "clearColor": "[0.0, 0.0, 0.0, 0.0]",
+        "alphaReference": 0.1,
+        "2900": 7424,
+        "enabled:32826": false,
+        "enabled:3042": true,
+        "34016": 33984,
+        "2980": 1,
+        "color": "[1.0, 1.0, 1.0, 1.0]",
+        "36007": 3,
+        "36006": 1,
+        "3009": 516,
+        "32971": 1,
+        "32970": 0,
+        "enabled:2896": false,
+        "projection": "[0.004166667, 0.0, 0.0, 0.0, 0.0, -0.0074074073, 0.0, 0.0, 0.0, 0.0, -0.001, 0.0, -1.0, 1.0, -2.0, 1.0]",
+        "2979": 2,
+        "modelView": "[1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, -2000.0, 1.0]",
+        "2976": 5888,
+        "lightmapY": 0.0,
+        "enabled:2929": true,
+        "lightmapX": 0.0,
+        "viewport": "[0, 0, 960, 540]"
+      },
+      "renderingQualification": {
+        "fixtureWorld": "finite synthetic IBlockAccess",
+        "nativeItemTransform": "GUI",
+        "performanceClaim": false,
+        "productionMeshApiIntroduced": false,
+        "maximumVerticesPerCase": 4096,
+        "framebufferSize": 192,
+        "nativeWorldOrChunkWorkerQualified": false
+      }
+    },
+    "extensions": [
+      "rendering"
+    ],
+    "framebuffer": {
+      "height": 540,
+      "width": 960
+    },
+    "codeSources": {
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-0.5-01/run/installed/rendering-native-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-0.5-01/run/installed/rendering-native-01/client/mods/orthlib-0.5.0-dev-render-probe.jar!/dev/orthlib/verification/platform/PlatformProbeMod.class"
+    }
+  },
+  "checks": {
+    "orthlib_loaded": {
+      "detail": "The root OrthLib mod completed native loading",
+      "passed": true
+    },
+    "cleanroom_version": {
+      "detail": "Exact selected loader version",
+      "passed": true
+    },
+    "java_major": {
+      "detail": "Selected Java major",
+      "passed": true
+    },
+    "java_runtime": {
+      "detail": "Exact JDK runtime identity",
+      "passed": true
+    },
+    "java_vendor": {
+      "detail": "Exact JDK vendor identity",
+      "passed": true
+    },
+    "target_identity": {
+      "detail": "Target and input identity supplied by the launcher; collector verifies them against retained inputs",
+      "passed": true
+    },
+    "mapping_environment": {
+      "detail": "Actual FML environment agrees with declared mapping",
+      "passed": true
+    },
+    "mui_absent": {
+      "detail": "Optional ModularUI is absent from the root profile",
+      "passed": true
+    },
+    "adapter_absent": {
+      "detail": "Optional OrthLib MUI adapter is absent",
+      "passed": true
+    },
+    "core_contract_usable": {
+      "detail": "Exported immutable core contracts execute natively",
+      "passed": true
+    },
+    "resource_scope_cleanup": {
+      "detail": "Native host uses identity-safe one-shot core cleanup",
+      "passed": true
+    },
+    "main_menu_only": {
+      "detail": "No world, player or connection was observed during the main-menu fixture",
+      "passed": true
+    },
+    "client_thread": {
+      "detail": "Probe executes on the owning client thread",
+      "passed": true
+    },
+    "lwjgl_version": {
+      "detail": "Recognized runtime LWJGL label agrees with the selected artifact version",
+      "passed": true
+    },
+    "gl_context_current": {
+      "detail": "The loader\u0027s current GL context is usable",
+      "passed": true
+    },
+    "root_png_valid": {
+      "detail": "Production root image backend validates the fixture PNG through the native resource manager",
+      "passed": true
+    },
+    "root_png_dimension_rejection": {
+      "detail": "Production root backend rejects a mismatched size with bounded typed diagnostics",
+      "passed": true
+    },
+    "root_image_cache_invalidation": {
+      "detail": "Root backend invalidates its own validation cache without owning native textures",
+      "passed": true
+    },
+    "rendering_context": {
+      "detail": "Rendering fixture owns the current client thread and borrows the loader\u0027s framebuffer-capable context",
+      "passed": true
+    },
+    "rendering_entry_gl_error": {
+      "detail": "No pre-existing GL error is silently attributed to the fixture",
+      "passed": true
+    },
+    "rendering_native_model": {
+      "detail": "The native baked stone model exposes the ordinary lit block seam",
+      "passed": true
+    },
+    "rendering_borrowed_buffer": {
+      "detail": "Native emission adds six complete faces; only the host starts and finishes each borrowed buffer",
+      "passed": true
+    },
+    "rendering_vertex_attributes": {
+      "detail": "Native BLOCK positions and UVs are finite, alpha is opaque, and packed lightmap channels are bounded",
+      "passed": true
+    },
+    "rendering_negative_translation": {
+      "detail": "Negative-world translation changes only XYZ by the requested exact offset",
+      "passed": true
+    },
+    "rendering_ao_effect": {
+      "detail": "The asymmetric finite neighborhood produces an observable native smooth-lighting color change",
+      "passed": true
+    },
+    "rendering_view_bounds": {
+      "detail": "Flat and smooth paths use the instrumented finite view; every provider read is counted and radius/budget checked",
+      "passed": true
+    },
+    "rendering_cpu_state_unchanged": {
+      "detail": "Native CPU model emission leaves the documented GL state set unchanged",
+      "passed": true
+    },
+    "rendering_block_pixels": {
+      "detail": "Native lit block vertices produce a visible framebuffer region",
+      "passed": true
+    },
+    "rendering_item_pixels": {
+      "detail": "The native item renderer applies the GUI item transform and draws its borrowed model/atlas",
+      "passed": true
+    },
+    "rendering_damage_sprite": {
+      "detail": "The selected native damage-overlay sprite is present in the current atlas generation",
+      "passed": true
+    },
+    "rendering_damage_geometry": {
+      "detail": "Native damage retexturing preserves complete geometry and valid packed attributes",
+      "passed": true
+    },
+    "rendering_damage_pixels": {
+      "detail": "The actual damage atlas changes the rendered block output",
+      "passed": true
+    },
+    "rendering_translucent_cover": {
+      "detail": "Caller-ordered native color vertices apply SRC_ALPHA blending only inside the cover footprint",
+      "passed": true
+    },
+    "rendering_borrowed_atlas_alive": {
+      "detail": "The fixture never closes the borrowed native atlas",
+      "passed": true
+    },
+    "rendering_no_gl_error": {
+      "detail": "The completed native rendering cases produced no GL error",
+      "passed": true
+    },
+    "rendering_state_restored": {
+      "detail": "Fixture-owned framebuffer, matrices, viewport, program, texture units, colors and explicit enables are restored",
+      "passed": true
+    },
+    "rendering_exception_restoration": {
+      "detail": "An exception after host state changes restores the same documented state set",
+      "passed": true
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "screenshots/rendering-block.png",
+    "screenshots/rendering-item.png",
+    "screenshots/rendering-damage.png",
+    "screenshots/rendering-cover.png",
+    "screenshots/main-menu.png"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false
+}

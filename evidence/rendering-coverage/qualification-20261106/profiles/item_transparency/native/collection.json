@@ -1,0 +1,808 @@
+{
+  "schema": 1,
+  "runId": "coverage-item-transparency-01",
+  "profile": "coverage-item_transparency",
+  "group": "item_transparency",
+  "scenario": "client",
+  "status": "passed",
+  "collectedAtUtc": "2026-11-07T00:59:29.655986+00:00",
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "b752fed71dfdf24346ac14608d2c8dc4f89bf2a5079760edd73e6b671302a1f5",
+  "scope": "direct native baked-item FBO draws; explicit traversal and lighting segments; no camera sorting or owner ordering policy",
+  "exercisedMatrixGroups": [
+    "R3-12",
+    "R3-13"
+  ],
+  "semantic": {
+    "cases": [
+      "fallback_unlit_red_blue_front_readonly",
+      "fallback_unlit_red_blue_front_write",
+      "fallback_unlit_red_blue_back_readonly",
+      "fallback_unlit_red_blue_back_write",
+      "fallback_unlit_blue_red_front_readonly",
+      "fallback_unlit_blue_red_front_write",
+      "fallback_unlit_blue_red_back_readonly",
+      "fallback_unlit_blue_red_back_write",
+      "fallback_segments_red_blue_front_readonly",
+      "fallback_segments_red_blue_front_write",
+      "fallback_segments_red_blue_back_readonly",
+      "fallback_segments_red_blue_back_write",
+      "fallback_segments_blue_red_front_readonly",
+      "fallback_segments_blue_red_front_write",
+      "fallback_segments_blue_red_back_readonly",
+      "fallback_segments_blue_red_back_write",
+      "emissive_unlit_red_blue_front_readonly",
+      "emissive_unlit_red_blue_front_write",
+      "emissive_unlit_red_blue_back_readonly",
+      "emissive_unlit_red_blue_back_write",
+      "emissive_unlit_blue_red_front_readonly",
+      "emissive_unlit_blue_red_front_write",
+      "emissive_unlit_blue_red_back_readonly",
+      "emissive_unlit_blue_red_back_write",
+      "emissive_segments_red_blue_front_readonly",
+      "emissive_segments_red_blue_front_write",
+      "emissive_segments_red_blue_back_readonly",
+      "emissive_segments_red_blue_back_write",
+      "emissive_segments_blue_red_front_readonly",
+      "emissive_segments_blue_red_front_write",
+      "emissive_segments_blue_red_back_readonly",
+      "emissive_segments_blue_red_back_write"
+    ],
+    "clientThreadId": 3,
+    "nativeItemDraws": 32,
+    "quadAppends": 128,
+    "branches": 2,
+    "checkedPixels": 700416,
+    "maximumChannelError": 0,
+    "nextItemComparisons": 32,
+    "centerDepthSamples": 32,
+    "cameraSortingClaim": false,
+    "ownerOrderingPolicyQualified": false,
+    "completeR3MatrixQualified": false
+  },
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\launch.json",
+    "bytes": 806805,
+    "sha256": "85b889f82f0ae2d0782fc0d41b67cf9f9c5f7527ef652346f04728374a6a097f"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\receipt.json",
+    "bytes": 12075,
+    "sha256": "adbb07960ac5ea5c2c971ec29e9e5536555126d64bfc341090c0162b168cf147"
+  },
+  "buildReceipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\build-receipt.json",
+    "bytes": 144532,
+    "sha256": "1425ba53b9545ecd71f26caa3dcd10e984ec1e914c1ae2aea7adb626273a94d0"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\process.log",
+    "bytes": 14859,
+    "sha256": "ade47a283c390055608634f79a683e00cab660c28b257016f6175eb2f6f3eec5",
+    "fatalFailureMarkers": 0
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\source-snapshot.zip",
+    "bytes": 1357126,
+    "sha256": "9be5b4045bf311d735babfe8bbba51f98a9368c2f7316778bd24e161caed6558"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 710987,
+      "sha256": "bd90099c1909583e1b07bef2963f722c87e9b510215fe8e8841e9da596f823de",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 710987,
+      "sha256": "bd90099c1909583e1b07bef2963f722c87e9b510215fe8e8841e9da596f823de"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "runtimeInputCount": 1438,
+  "observedRuntimeSources": {
+    "cleanroom": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    "lwjgl": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    "minecraftClient": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    },
+    "minecraftServer": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    }
+  },
+  "classLoads": {
+    "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client\\class-load.log",
+    "bytes": 2850842,
+    "sha256": "d2aaf30c5b69436a683e2db17e18cc0aca66aaec3b9a0681f070f05118a3221b",
+    "loadedClassCount": 13746,
+    "requiredClasses": [
+      "dev.orthlib.OrthLib",
+      "dev.orthlib.verification.coverage.CoverageContext",
+      "dev.orthlib.verification.coverage.CoverageProbeMod",
+      "dev.orthlib.verification.coverage.items.ItemTransparencyScenario",
+      "dev.orthlib.verification.coverage.items.ItemTransparencyScenario$ObservedQuad",
+      "net.minecraft.client.renderer.RenderItem"
+    ],
+    "optionalOwnerIntegrationsAbsent": true
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client\\native-libraries.log",
+      "bytes": 166937,
+      "sha256": "1e80001ff0bfabafe09058862cad280843fd5646123df7372bb15b7172481ffe"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\awt.dll",
+        "bytes": 1428096,
+        "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+      },
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\tmp\\jna-110625440\\jna3581477833668190606.dll",
+        "bytes": 273408,
+        "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+        "bytes": 531456,
+        "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+        "bytes": 364032,
+        "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+      }
+    ],
+    "unresolvedNames": [
+      "Advapi32",
+      "Kernel32",
+      "Ole32.dll",
+      "OleAut32.dll",
+      "PowrProf"
+    ],
+    "lwjglNativeCount": 2,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "assertions": 22,
+  "nativeCases": 32,
+  "screenshots": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-baseline.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-baseline.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_unlit_red_blue_front_readonly.png",
+      "bytes": 989,
+      "sha256": "02f41c50d6b3ee87976f6f3a7d89357ee7f23f57fd332081cb2c224ddcdd1f6a",
+      "relative": "screenshots/item_transparency-fallback_unlit_red_blue_front_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_unlit_red_blue_front_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_unlit_red_blue_front_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_unlit_red_blue_front_write.png",
+      "bytes": 989,
+      "sha256": "02f41c50d6b3ee87976f6f3a7d89357ee7f23f57fd332081cb2c224ddcdd1f6a",
+      "relative": "screenshots/item_transparency-fallback_unlit_red_blue_front_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_unlit_red_blue_front_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_unlit_red_blue_front_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_unlit_red_blue_back_readonly.png",
+      "bytes": 978,
+      "sha256": "ea9b203d78860f99bdc17fc1083091781ebc47b8f2f58df29259dc271e81a86c",
+      "relative": "screenshots/item_transparency-fallback_unlit_red_blue_back_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_unlit_red_blue_back_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_unlit_red_blue_back_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_unlit_red_blue_back_write.png",
+      "bytes": 741,
+      "sha256": "3c197f8c17183eb522040900212dc5d9d80958b36e60eafb6890a4a894445127",
+      "relative": "screenshots/item_transparency-fallback_unlit_red_blue_back_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_unlit_red_blue_back_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_unlit_red_blue_back_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_unlit_blue_red_front_readonly.png",
+      "bytes": 989,
+      "sha256": "5daeced88a0687f117a48bea285eab5954a0f67a78b776821faca555f8afbe7d",
+      "relative": "screenshots/item_transparency-fallback_unlit_blue_red_front_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_unlit_blue_red_front_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_unlit_blue_red_front_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_unlit_blue_red_front_write.png",
+      "bytes": 752,
+      "sha256": "25b5b3ac75a9d7a9e506d4da5c58f89bc167771fbd989f08cc16e387a76afed7",
+      "relative": "screenshots/item_transparency-fallback_unlit_blue_red_front_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_unlit_blue_red_front_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_unlit_blue_red_front_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_unlit_blue_red_back_readonly.png",
+      "bytes": 1007,
+      "sha256": "ad08db88256eb5a356b021d7384f8a76f9f1ee20c5d06695030095891e7e8412",
+      "relative": "screenshots/item_transparency-fallback_unlit_blue_red_back_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_unlit_blue_red_back_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_unlit_blue_red_back_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_unlit_blue_red_back_write.png",
+      "bytes": 1007,
+      "sha256": "ad08db88256eb5a356b021d7384f8a76f9f1ee20c5d06695030095891e7e8412",
+      "relative": "screenshots/item_transparency-fallback_unlit_blue_red_back_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_unlit_blue_red_back_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_unlit_blue_red_back_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_segments_red_blue_front_readonly.png",
+      "bytes": 989,
+      "sha256": "02f41c50d6b3ee87976f6f3a7d89357ee7f23f57fd332081cb2c224ddcdd1f6a",
+      "relative": "screenshots/item_transparency-fallback_segments_red_blue_front_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_segments_red_blue_front_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_segments_red_blue_front_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_segments_red_blue_front_write.png",
+      "bytes": 989,
+      "sha256": "02f41c50d6b3ee87976f6f3a7d89357ee7f23f57fd332081cb2c224ddcdd1f6a",
+      "relative": "screenshots/item_transparency-fallback_segments_red_blue_front_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_segments_red_blue_front_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_segments_red_blue_front_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_segments_red_blue_back_readonly.png",
+      "bytes": 978,
+      "sha256": "ea9b203d78860f99bdc17fc1083091781ebc47b8f2f58df29259dc271e81a86c",
+      "relative": "screenshots/item_transparency-fallback_segments_red_blue_back_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_segments_red_blue_back_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_segments_red_blue_back_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_segments_red_blue_back_write.png",
+      "bytes": 741,
+      "sha256": "3c197f8c17183eb522040900212dc5d9d80958b36e60eafb6890a4a894445127",
+      "relative": "screenshots/item_transparency-fallback_segments_red_blue_back_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_segments_red_blue_back_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_segments_red_blue_back_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_segments_blue_red_front_readonly.png",
+      "bytes": 989,
+      "sha256": "5daeced88a0687f117a48bea285eab5954a0f67a78b776821faca555f8afbe7d",
+      "relative": "screenshots/item_transparency-fallback_segments_blue_red_front_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_segments_blue_red_front_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_segments_blue_red_front_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_segments_blue_red_front_write.png",
+      "bytes": 752,
+      "sha256": "25b5b3ac75a9d7a9e506d4da5c58f89bc167771fbd989f08cc16e387a76afed7",
+      "relative": "screenshots/item_transparency-fallback_segments_blue_red_front_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_segments_blue_red_front_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_segments_blue_red_front_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_segments_blue_red_back_readonly.png",
+      "bytes": 1007,
+      "sha256": "ad08db88256eb5a356b021d7384f8a76f9f1ee20c5d06695030095891e7e8412",
+      "relative": "screenshots/item_transparency-fallback_segments_blue_red_back_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_segments_blue_red_back_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_segments_blue_red_back_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-fallback_segments_blue_red_back_write.png",
+      "bytes": 1007,
+      "sha256": "ad08db88256eb5a356b021d7384f8a76f9f1ee20c5d06695030095891e7e8412",
+      "relative": "screenshots/item_transparency-fallback_segments_blue_red_back_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_fallback_segments_blue_red_back_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_fallback_segments_blue_red_back_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_unlit_red_blue_front_readonly.png",
+      "bytes": 989,
+      "sha256": "02f41c50d6b3ee87976f6f3a7d89357ee7f23f57fd332081cb2c224ddcdd1f6a",
+      "relative": "screenshots/item_transparency-emissive_unlit_red_blue_front_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_unlit_red_blue_front_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_unlit_red_blue_front_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_unlit_red_blue_front_write.png",
+      "bytes": 989,
+      "sha256": "02f41c50d6b3ee87976f6f3a7d89357ee7f23f57fd332081cb2c224ddcdd1f6a",
+      "relative": "screenshots/item_transparency-emissive_unlit_red_blue_front_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_unlit_red_blue_front_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_unlit_red_blue_front_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_unlit_red_blue_back_readonly.png",
+      "bytes": 978,
+      "sha256": "ea9b203d78860f99bdc17fc1083091781ebc47b8f2f58df29259dc271e81a86c",
+      "relative": "screenshots/item_transparency-emissive_unlit_red_blue_back_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_unlit_red_blue_back_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_unlit_red_blue_back_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_unlit_red_blue_back_write.png",
+      "bytes": 741,
+      "sha256": "3c197f8c17183eb522040900212dc5d9d80958b36e60eafb6890a4a894445127",
+      "relative": "screenshots/item_transparency-emissive_unlit_red_blue_back_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_unlit_red_blue_back_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_unlit_red_blue_back_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_unlit_blue_red_front_readonly.png",
+      "bytes": 989,
+      "sha256": "5daeced88a0687f117a48bea285eab5954a0f67a78b776821faca555f8afbe7d",
+      "relative": "screenshots/item_transparency-emissive_unlit_blue_red_front_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_unlit_blue_red_front_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_unlit_blue_red_front_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_unlit_blue_red_front_write.png",
+      "bytes": 752,
+      "sha256": "25b5b3ac75a9d7a9e506d4da5c58f89bc167771fbd989f08cc16e387a76afed7",
+      "relative": "screenshots/item_transparency-emissive_unlit_blue_red_front_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_unlit_blue_red_front_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_unlit_blue_red_front_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_unlit_blue_red_back_readonly.png",
+      "bytes": 1007,
+      "sha256": "ad08db88256eb5a356b021d7384f8a76f9f1ee20c5d06695030095891e7e8412",
+      "relative": "screenshots/item_transparency-emissive_unlit_blue_red_back_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_unlit_blue_red_back_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_unlit_blue_red_back_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_unlit_blue_red_back_write.png",
+      "bytes": 1007,
+      "sha256": "ad08db88256eb5a356b021d7384f8a76f9f1ee20c5d06695030095891e7e8412",
+      "relative": "screenshots/item_transparency-emissive_unlit_blue_red_back_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_unlit_blue_red_back_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_unlit_blue_red_back_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_segments_red_blue_front_readonly.png",
+      "bytes": 989,
+      "sha256": "02f41c50d6b3ee87976f6f3a7d89357ee7f23f57fd332081cb2c224ddcdd1f6a",
+      "relative": "screenshots/item_transparency-emissive_segments_red_blue_front_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_segments_red_blue_front_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_segments_red_blue_front_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_segments_red_blue_front_write.png",
+      "bytes": 989,
+      "sha256": "02f41c50d6b3ee87976f6f3a7d89357ee7f23f57fd332081cb2c224ddcdd1f6a",
+      "relative": "screenshots/item_transparency-emissive_segments_red_blue_front_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_segments_red_blue_front_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_segments_red_blue_front_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_segments_red_blue_back_readonly.png",
+      "bytes": 978,
+      "sha256": "ea9b203d78860f99bdc17fc1083091781ebc47b8f2f58df29259dc271e81a86c",
+      "relative": "screenshots/item_transparency-emissive_segments_red_blue_back_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_segments_red_blue_back_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_segments_red_blue_back_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_segments_red_blue_back_write.png",
+      "bytes": 741,
+      "sha256": "3c197f8c17183eb522040900212dc5d9d80958b36e60eafb6890a4a894445127",
+      "relative": "screenshots/item_transparency-emissive_segments_red_blue_back_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_segments_red_blue_back_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_segments_red_blue_back_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_segments_blue_red_front_readonly.png",
+      "bytes": 989,
+      "sha256": "5daeced88a0687f117a48bea285eab5954a0f67a78b776821faca555f8afbe7d",
+      "relative": "screenshots/item_transparency-emissive_segments_blue_red_front_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_segments_blue_red_front_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_segments_blue_red_front_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_segments_blue_red_front_write.png",
+      "bytes": 752,
+      "sha256": "25b5b3ac75a9d7a9e506d4da5c58f89bc167771fbd989f08cc16e387a76afed7",
+      "relative": "screenshots/item_transparency-emissive_segments_blue_red_front_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_segments_blue_red_front_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_segments_blue_red_front_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_segments_blue_red_back_readonly.png",
+      "bytes": 1007,
+      "sha256": "ad08db88256eb5a356b021d7384f8a76f9f1ee20c5d06695030095891e7e8412",
+      "relative": "screenshots/item_transparency-emissive_segments_blue_red_back_readonly.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_segments_blue_red_back_readonly.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_segments_blue_red_back_readonly.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-emissive_segments_blue_red_back_write.png",
+      "bytes": 1007,
+      "sha256": "ad08db88256eb5a356b021d7384f8a76f9f1ee20c5d06695030095891e7e8412",
+      "relative": "screenshots/item_transparency-emissive_segments_blue_red_back_write.png",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\item_transparency-next_emissive_segments_blue_red_back_write.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/item_transparency-next_emissive_segments_blue_red_back_write.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\screenshots\\main-menu.png",
+      "bytes": 365010,
+      "sha256": "3118cdfe3ea6b064bf3bf18b1e310c29a6b20043058e79fd6c96e68de34f9fcd",
+      "relative": "screenshots/main-menu.png",
+      "width": 960,
+      "height": 540
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\data\\item_transparency-cases.json",
+      "bytes": 924015,
+      "sha256": "f70687a9e4c939dc5e78c599e6107437cd15c84f62d68755029e41ce7c049812",
+      "relative": "data/item_transparency-cases.json"
+    }
+  ],
+  "savedWorld": {
+    "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client\\saves\\orthlib-coverage-coverage-item-transparency-01\\level.dat",
+    "bytes": 13215,
+    "sha256": "186e3ee28495ce47b1a600ebc35a37b9763ccacfc648ab2acaf82af66e8865fc"
+  },
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "installableArtifactRuntimeQualified": true,
+  "completeR3MatrixQualified": false,
+  "ownerMigrationQualified": false,
+  "cclRemovalQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

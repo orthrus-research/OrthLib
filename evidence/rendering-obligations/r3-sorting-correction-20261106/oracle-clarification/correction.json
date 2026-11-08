@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "kind": "r3-ordering-oracle-clarification",
+  "recordedAtUtc": "2026-11-07T00:05:49.770121+00:00",
+  "authority": "Parent explicitly authorized making the remaining resident R3-12 oracle field unambiguous before native execution, preserving prior bytes.",
+  "file": "verification/rendering/r3-coverage.json",
+  "jsonPointer": "/groups/11/requiredFixture/oracles/1",
+  "before": "Native camera ordering preserved rather than insertion-only draw order",
+  "after": "Native chunk camera ordering is preserved; native baked items preserve model traversal/segment order and are checked against the explicit consumer item-order policy",
+  "beforeArchive": "evidence/rendering-obligations/r3-sorting-correction-20261106/oracle-clarification/r3-coverage.before-oracle.json",
+  "beforeSha256": "bfbdfe1cb07d2205a358ac363c29ae82f3f46aab42ed7bde000ca98d674d47cb",
+  "afterSha256": "dc3120560b1334531bb685d24b04620702fa06f1d1579e4cdb2108dbd2d173cc",
+  "priorCorrection": "evidence/rendering-obligations/r3-sorting-correction-20261106/correction.json",
+  "priorCorrectionSha256": "b7d84b153982f5c9adedcec465eec88813bef1f99962d07be25f8c46f09a7d5a",
+  "sourceProof": "The prior correction preserves exact pinned javap outputs for native RenderItem, ForgeHooksClient, RenderChunk and BufferBuilder; this change applies that already-recorded distinction to the remaining generic oracle wording.",
+  "unchanged": [
+    "all source IDs",
+    "all source pins",
+    "statuses",
+    "numeric/image tolerances",
+    "native fixture implementation",
+    "historical disposition ledger",
+    "frozen worktrees"
+  ],
+  "qualificationClaim": false
+}

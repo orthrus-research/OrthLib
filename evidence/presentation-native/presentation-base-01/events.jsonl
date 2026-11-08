@@ -1,0 +1,6 @@
+{"time":"2026-10-29T15:17:55.062347200Z","tick":0,"type":"installed","gameDirectory":"<root>\\run\\native\\presentation-base-01\\client","java":"25.0.3","scenario":"base"}
+{"time":"2026-10-29T15:17:56.179690300Z","tick":30,"type":"check","name":"orthlib_loaded","detail":"The packaged OrthLib mod completed native startup","passed":true}
+{"time":"2026-10-29T15:17:56.179690300Z","tick":30,"type":"check","name":"mui_absent","detail":"Optional ModularUI is absent in the base profile","passed":true}
+{"time":"2026-10-29T15:17:56.181207100Z","tick":30,"type":"check","name":"adapter_absent","detail":"No optional adapter classes are available in the base profile","passed":true}
+{"time":"2026-10-29T15:17:56.183753200Z","tick":30,"type":"check","name":"core_contract_usable","detail":"Core contracts work without optional MUI classes","passed":true}
+{"time":"2026-10-29T15:17:56.249659100Z","tick":30,"type":"screenshot","path":"screenshots/01-base-menu.png","width":1280,"height":720}

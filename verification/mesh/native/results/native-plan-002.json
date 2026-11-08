@@ -3149,8 +3149,8 @@
     "runId": "mesh-native-costs-01",
     "receipt": {
       "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\receipt.json",
-      "sha256": "6b556e755400a2bcafb409384f24c384f86f558455d6cd4b6c43b620b0882fb8",
-      "bytes": 58583
+      "sha256": "0f8bf93c718a8b5a0b2e65075d2e0960de517db0f961df494c8d7facde432bbe",
+      "bytes": 58539
     },
     "collection": {
       "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\collection.json",

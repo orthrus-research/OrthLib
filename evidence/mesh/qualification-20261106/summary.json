@@ -1,0 +1,1692 @@
+{
+  "schema": 1,
+  "kind": "orthlib-mesh-qualification",
+  "capturedAtUtc": "2026-11-06T23:27:16.972278+00:00",
+  "sourceWorkspace": "<root>\\.worktrees\\qualification-mesh-01",
+  "version": "0.5.0-dev",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "sourceDigest": "2e97b2ad2691723aad3f23b3e0d7ea7d596c3d7595a47b8c19669585cfc16dad",
+  "sourceEntries": 271,
+  "artifacts": {
+    "runtime": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    "development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350258,
+      "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b"
+    },
+    "sources": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-sources.jar",
+      "bytes": 111204,
+      "sha256": "fe0ef8d68ac882640d2b82a28dc38f0ce058af2d2d1a5ca8fc66ca4e099b1ab7"
+    },
+    "core": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 235382,
+      "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+    },
+    "core_sources": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev-sources.jar",
+      "bytes": 76037,
+      "sha256": "1e859c8ff8f29602fb7f90e9063cea26acf09dd16b996ea3ce22cd1209cdf99f"
+    },
+    "testkit": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42"
+    },
+    "testkit_sources": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db"
+    },
+    "mui": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    "mui_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f"
+    },
+    "mui_sources": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be"
+    },
+    "platform_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    "platform_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe-mcp.jar",
+      "bytes": 21937,
+      "sha256": "46e9db39b4039e3d0eb83ce30f4c77001aade342ed73433de53741fc819a4ba4"
+    },
+    "native_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-native-probe.jar",
+      "bytes": 26151,
+      "sha256": "2c23da0a3f225348d46cf76a10010bba5f6d1120079ee30b04ac6a693de80641"
+    },
+    "native_probe_installed": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    "program_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-program-probe.jar",
+      "bytes": 44434,
+      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f"
+    },
+    "program_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-program-probe-mcp.jar",
+      "bytes": 43782,
+      "sha256": "a5ce1cd95e63fc4999a2664b396d97e71f7d59749677bba50d330bfcde73f7d4"
+    },
+    "render_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-render-probe.jar",
+      "bytes": 44204,
+      "sha256": "bfe601315fab1f716a5d3bb12b0878223498ff2180238f49774bb054c4b8c850"
+    },
+    "render_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-render-probe-mcp.jar",
+      "bytes": 43524,
+      "sha256": "52f57213de158bdbf22d368bc9e7523d29e375ae82df1f5dc54d619ea44599ce"
+    },
+    "chunk_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-chunk-probe.jar",
+      "bytes": 29872,
+      "sha256": "fe2c4e195f4f775b87381711f0eb52ca514914df7bb0c6f012a45e96eab5e5d0"
+    },
+    "chunk_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-chunk-probe-mcp.jar",
+      "bytes": 29694,
+      "sha256": "ca2eb8518efcdb7e4f77c86fbc9c2eb74046b46b2dfc899d355f6625dac64254"
+    },
+    "mesh_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mesh-probe.jar",
+      "bytes": 59196,
+      "sha256": "ceb20fae3ffd02d8728b741d27608dc76d54346e15109059d30d72a4942059e0"
+    },
+    "mesh_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mesh-probe-mcp.jar",
+      "bytes": 58605,
+      "sha256": "44f45ac38a8ea4e1f07263c171e9e1a2b7bc6e5e748403ec0066c67241408e1c"
+    }
+  },
+  "status": "passed",
+  "gates": {
+    "aggregateBuild": {
+      "status": "passed",
+      "tests": 349,
+      "suites": {
+        "core": 255,
+        "common_client": 74,
+        "testkit": 11,
+        "mui": 9
+      },
+      "receipt": "build/build.json"
+    },
+    "classFileAudit": {
+      "status": "passed",
+      "archiveClassEntries": 479,
+      "receipt": "classfiles/receipt.json"
+    },
+    "exportedConsumers": {
+      "status": "passed",
+      "coreChecksPerArtifact": 36,
+      "rootDataChecks": 12,
+      "nativeExecuted": false,
+      "receipt": "consumer/receipt.json"
+    },
+    "nativeMesh": {
+      "status": "passed",
+      "assertions": 46,
+      "attempts": 7,
+      "screenshots": 2,
+      "receipt": "native/collection.json"
+    },
+    "performanceSelection": {
+      "status": "complete",
+      "decision": "retain shipped native builder",
+      "report": "cpu/native-plan-002.json",
+      "explanation": "Private direct ITEM construction passes parity and all eight stage-benefit gates. The native API is sufficient and no adopter preparation-frequency or budget evidence requires replacement. Six-quad selection timing remains inconclusive; no game-time, zero-allocation or total-construction-peak claim."
+    },
+    "serverRegression": {
+      "status": "passed",
+      "assertions": 15,
+      "receipt": "regression/mesh-server-01/collection.json"
+    },
+    "programRegression": {
+      "status": "passed",
+      "assertions": 50,
+      "receipt": "regression/mesh-programs-01/collection.json"
+    },
+    "muiRegression": {
+      "status": "passed",
+      "presenceAssertions": 48,
+      "absenceAssertions": 5,
+      "receipts": [
+        "regression/mesh-mui-01/collection.json",
+        "regression/mesh-base-01/collection.json"
+      ]
+    },
+    "nativePhaseCosts": {
+      "status": "passed",
+      "assertions": 47,
+      "bakeGenerations": 2,
+      "planBakes": 6,
+      "directCalls": 15,
+      "wholeChunkRebuilds": 7,
+      "publishedRequests": [
+        1,
+        3,
+        5
+      ],
+      "receipt": "native-costs/collection.json",
+      "build": "native-costs/build/build.json",
+      "timingScope": "Labeled single-workload observations only; whole-chunk/direct/held/upload-scheduling phases remain separate, CPU samples have coarse resolution."
+    }
+  },
+  "nativeObservations": {
+    "world": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\client\\saves\\orthlib-mesh-mesh-native-01",
+    "clientThreadId": 3,
+    "workerThreadId": 60,
+    "capturedRequestId": 2,
+    "currentRequestId": 5,
+    "publishedRequestId": 5,
+    "stalePreparations": 3,
+    "stalePublications": 0,
+    "createdVbos": 4,
+    "deletedVbos": 4,
+    "liveVbos": 0,
+    "atlasGenerationBefore": 1,
+    "atlasGenerationAfter": 2,
+    "liveBlockReads": 47812,
+    "liveLightReads": 13973,
+    "uploadedBytes": 31584,
+    "retiredRequestId": 7,
+    "directWrittenVertices": 24,
+    "machineBodyQuads": 6,
+    "overlayQuads": 1,
+    "plateQuads": 6,
+    "nativeMachineVertices": 24,
+    "nativePlateVertices": 24,
+    "nativeOverlayBytes": 112,
+    "nativeModelCalls": 21,
+    "nativeMachineCalls": 7,
+    "nativeOverlayCalls": 7,
+    "nativePlateCalls": 7,
+    "aoColorDifferences": 15,
+    "ownedWorkerThreadIds": [
+      61,
+      60
+    ],
+    "plansCreated": 6,
+    "plansRetired": 6,
+    "livePlans": 0
+  },
+  "nativeAttemptSummary": [
+    {
+      "case": "baseline",
+      "request": 1,
+      "atlasGeneration": 1,
+      "workerThread": 60,
+      "published": true,
+      "publicationThread": 3,
+      "directAfterInvalidation": null
+    },
+    {
+      "case": "superseded",
+      "request": 2,
+      "atlasGeneration": 1,
+      "workerThread": 61,
+      "published": false,
+      "publicationThread": 0,
+      "directAfterInvalidation": {
+        "reason": "REQUEST_CHANGED",
+        "sentinelUnchanged": true,
+        "allBytesUnchanged": true,
+        "beforeBytes": 112,
+        "beforeVertices": 4,
+        "kind": "Rejected",
+        "hostReset": true,
+        "afterVertices": 4,
+        "vertices": 0,
+        "actualNativeTaskFinished": true,
+        "injectedCaught": false,
+        "afterBytes": 112,
+        "callbackFired": false,
+        "hostFinalized": true
+      }
+    },
+    {
+      "case": "replacement",
+      "request": 3,
+      "atlasGeneration": 1,
+      "workerThread": 60,
+      "published": true,
+      "publicationThread": 3,
+      "directAfterInvalidation": null
+    },
+    {
+      "case": "reload-stale",
+      "request": 4,
+      "atlasGeneration": 1,
+      "workerThread": 61,
+      "published": false,
+      "publicationThread": 0,
+      "directAfterInvalidation": {
+        "reason": "ATLAS_CHANGED",
+        "sentinelUnchanged": true,
+        "allBytesUnchanged": true,
+        "beforeBytes": 112,
+        "beforeVertices": 4,
+        "kind": "Rejected",
+        "hostReset": true,
+        "afterVertices": 4,
+        "vertices": 0,
+        "actualNativeTaskFinished": true,
+        "injectedCaught": false,
+        "afterBytes": 112,
+        "callbackFired": false,
+        "hostFinalized": true
+      }
+    },
+    {
+      "case": "reload-current",
+      "request": 5,
+      "atlasGeneration": 2,
+      "workerThread": 60,
+      "published": true,
+      "publicationThread": 3,
+      "directAfterInvalidation": null
+    },
+    {
+      "case": "callback-invalidated",
+      "request": 6,
+      "atlasGeneration": 2,
+      "workerThread": 61,
+      "published": false,
+      "publicationThread": 0,
+      "directAfterInvalidation": {
+        "reason": "REQUEST_CHANGED",
+        "sentinelUnchanged": true,
+        "allBytesUnchanged": false,
+        "beforeBytes": 112,
+        "beforeVertices": 4,
+        "kind": "Invalidated",
+        "hostReset": true,
+        "afterVertices": 28,
+        "vertices": 24,
+        "actualNativeTaskFinished": true,
+        "injectedCaught": false,
+        "afterBytes": 784,
+        "callbackFired": true,
+        "hostFinalized": true
+      }
+    },
+    {
+      "case": "world-retired",
+      "request": 7,
+      "atlasGeneration": 2,
+      "workerThread": 60,
+      "published": false,
+      "publicationThread": 0,
+      "directAfterInvalidation": {
+        "reason": "WORLD_CHANGED",
+        "sentinelUnchanged": true,
+        "allBytesUnchanged": true,
+        "beforeBytes": 112,
+        "beforeVertices": 4,
+        "kind": "Rejected",
+        "hostReset": true,
+        "afterVertices": 4,
+        "vertices": 0,
+        "actualNativeTaskFinished": true,
+        "injectedCaught": false,
+        "afterBytes": 112,
+        "callbackFired": false,
+        "hostFinalized": true
+      }
+    }
+  ],
+  "boundaries": [
+    "World screenshot is drawn by the normal Minecraft renderer; separate VBO readback and callback evidence qualify the fixture-owned native chunk.",
+    "Preflight rejection preserves the caller buffer; mid-call invalidation leaves writes and requires host discard.",
+    "Actual task cancellation belongs to the fixture host; OrthLib tokens do not automatically cancel native tasks.",
+    "No loaded-only world-read guarantee, complete R3 coverage, consumer migration or full-pack acceptance.",
+    "R2 first machine/plate profile is qualified with explicit native-builder selection and recorded cost limitations; R3 behavior coverage remains open."
+  ],
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false,
+  "r2Complete": true,
+  "r3Complete": false,
+  "masterPlanComplete": false,
+  "regressionRuns": [
+    {
+      "runId": "mesh-server-01",
+      "status": "passed",
+      "assertions": 15,
+      "screenshots": 0,
+      "inputFingerprint": "0311a28e0341acba8c69318f7ab9380517bcbc4266a4d61054f7ed35478fb505",
+      "collection": "regression/mesh-server-01/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    },
+    {
+      "runId": "mesh-programs-01",
+      "status": "passed",
+      "assertions": 50,
+      "screenshots": 4,
+      "inputFingerprint": "4a7fa837a16ca777d421f12e776dd12439d6d9e4f4d5a2aa27a68790067ff827",
+      "collection": "regression/mesh-programs-01/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    },
+    {
+      "runId": "mesh-mui-01",
+      "status": "passed",
+      "assertions": 48,
+      "screenshots": 8,
+      "inputFingerprint": "6ea97bed3f024b8ec32ffdae7fc7239eaf603c2c8f8d8ae025509528c5f8a5df",
+      "collection": "regression/mesh-mui-01/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    },
+    {
+      "runId": "mesh-base-01",
+      "status": "passed",
+      "assertions": 5,
+      "screenshots": 1,
+      "inputFingerprint": "e63bb80b00dc6cc0477ba2b91b7ea11284059c785b721a0166654350993d00b7",
+      "collection": "regression/mesh-base-01/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    }
+  ],
+  "sourceGenerations": {
+    "initial": {
+      "workspace": "<root>\\.worktrees\\qualification-mesh-01",
+      "digest": "2e97b2ad2691723aad3f23b3e0d7ea7d596c3d7595a47b8c19669585cfc16dad",
+      "entries": 271
+    },
+    "nativeCosts": {
+      "workspace": "<root>\\.worktrees\\qualification-mesh-costs-02",
+      "digest": "dddfbfb9cbd24f68c0e72f57cd7762fd5f2d369b4be5306ddb6a10718e25a464",
+      "entries": 274,
+      "changedPaths": [
+        "src/meshProbe/java/dev/orthlib/verification/mesh/DirectMeshChecks.java",
+        "src/meshProbe/java/dev/orthlib/verification/mesh/MeshCosts.java",
+        "src/meshProbe/java/dev/orthlib/verification/mesh/MeshModels.java",
+        "src/meshProbe/java/dev/orthlib/verification/mesh/MeshProbeClient.java",
+        "src/meshProbe/java/dev/orthlib/verification/mesh/MeshReceipt.java",
+        "src/meshProbe/java/dev/orthlib/verification/mesh/ObservedMeshChunk.java",
+        "verification/mesh_native/README.md",
+        "verification/mesh_native/costs.py",
+        "verification/mesh_native/profile.json",
+        "verification/mesh_native/runtime.py",
+        "verification/mesh_native/test_mesh_tools.py",
+        "verification/mesh_native/test_native_costs.py"
+      ],
+      "changedArtifacts": [
+        "mesh_probe",
+        "mesh_probe_development"
+      ],
+      "productionArtifactsUnchanged": true
+    }
+  },
+  "nativeCostProbe": {
+    "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mesh-probe.jar",
+    "bytes": 67268,
+    "sha256": "59fd790f85ee1c595925495440419fb44575309b46a6f4e21550a8c1bb509b5e"
+  },
+  "nativeCostBuildArtifacts": {
+    "runtime": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    "development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350258,
+      "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b"
+    },
+    "sources": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-sources.jar",
+      "bytes": 111204,
+      "sha256": "fe0ef8d68ac882640d2b82a28dc38f0ce058af2d2d1a5ca8fc66ca4e099b1ab7"
+    },
+    "core": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 235382,
+      "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+    },
+    "core_sources": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\libs\\orthlib-core-0.5.0-dev-sources.jar",
+      "bytes": 76037,
+      "sha256": "1e859c8ff8f29602fb7f90e9063cea26acf09dd16b996ea3ce22cd1209cdf99f"
+    },
+    "testkit": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42"
+    },
+    "testkit_sources": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db"
+    },
+    "mui": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    "mui_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f"
+    },
+    "mui_sources": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be"
+    },
+    "platform_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    "platform_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-platform-probe-mcp.jar",
+      "bytes": 21937,
+      "sha256": "46e9db39b4039e3d0eb83ce30f4c77001aade342ed73433de53741fc819a4ba4"
+    },
+    "native_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-native-probe.jar",
+      "bytes": 26151,
+      "sha256": "2c23da0a3f225348d46cf76a10010bba5f6d1120079ee30b04ac6a693de80641"
+    },
+    "native_probe_installed": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    "program_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-program-probe.jar",
+      "bytes": 44434,
+      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f"
+    },
+    "program_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-program-probe-mcp.jar",
+      "bytes": 43782,
+      "sha256": "a5ce1cd95e63fc4999a2664b396d97e71f7d59749677bba50d330bfcde73f7d4"
+    },
+    "render_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-render-probe.jar",
+      "bytes": 44204,
+      "sha256": "bfe601315fab1f716a5d3bb12b0878223498ff2180238f49774bb054c4b8c850"
+    },
+    "render_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-render-probe-mcp.jar",
+      "bytes": 43524,
+      "sha256": "52f57213de158bdbf22d368bc9e7523d29e375ae82df1f5dc54d619ea44599ce"
+    },
+    "chunk_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-chunk-probe.jar",
+      "bytes": 29872,
+      "sha256": "fe2c4e195f4f775b87381711f0eb52ca514914df7bb0c6f012a45e96eab5e5d0"
+    },
+    "chunk_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-chunk-probe-mcp.jar",
+      "bytes": 29694,
+      "sha256": "ca2eb8518efcdb7e4f77c86fbc9c2eb74046b46b2dfc899d355f6625dac64254"
+    },
+    "mesh_probe": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mesh-probe.jar",
+      "bytes": 67268,
+      "sha256": "59fd790f85ee1c595925495440419fb44575309b46a6f4e21550a8c1bb509b5e"
+    },
+    "mesh_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mesh-probe-mcp.jar",
+      "bytes": 66726,
+      "sha256": "e67abffdceee67a4009bb2d7d8c82416fd382f4a524dca46f980bd4464ef96ef"
+    }
+  },
+  "nativeCostObservations": {
+    "schema": 1,
+    "clock": "System.nanoTime-relative-nanoseconds",
+    "cpuClock": "ThreadMXBean.currentThreadCpuTime",
+    "cpuTimingEnabled": true,
+    "bakes": [
+      {
+        "thread": 3,
+        "atlasGeneration": 1,
+        "plans": [
+          {
+            "component": "body",
+            "quads": 6,
+            "duration": {
+              "wallNanos": 4829800,
+              "cpuNanos": 0
+            },
+            "packedPayloadBytes": 672
+          },
+          {
+            "component": "overlay",
+            "quads": 1,
+            "duration": {
+              "wallNanos": 47900,
+              "cpuNanos": 0
+            },
+            "packedPayloadBytes": 112
+          },
+          {
+            "component": "plate",
+            "quads": 6,
+            "duration": {
+              "wallNanos": 80000,
+              "cpuNanos": 0
+            },
+            "packedPayloadBytes": 672
+          }
+        ],
+        "setup": {
+          "wallNanos": 2970800,
+          "cpuNanos": 0
+        },
+        "phase": "initial-observed-bake"
+      },
+      {
+        "thread": 3,
+        "atlasGeneration": 2,
+        "plans": [
+          {
+            "component": "body",
+            "quads": 6,
+            "duration": {
+              "wallNanos": 99200,
+              "cpuNanos": 0
+            },
+            "packedPayloadBytes": 672
+          },
+          {
+            "component": "overlay",
+            "quads": 1,
+            "duration": {
+              "wallNanos": 27000,
+              "cpuNanos": 0
+            },
+            "packedPayloadBytes": 112
+          },
+          {
+            "component": "plate",
+            "quads": 6,
+            "duration": {
+              "wallNanos": 69500,
+              "cpuNanos": 0
+            },
+            "packedPayloadBytes": 672
+          }
+        ],
+        "setup": {
+          "wallNanos": 184900,
+          "cpuNanos": 0
+        },
+        "phase": "reload-bake"
+      }
+    ],
+    "attempts": [
+      {
+        "request": 1,
+        "worldIncarnation": 1,
+        "atlasGeneration": 1,
+        "captureThread": 3,
+        "workerThread": 60,
+        "publicationThread": 3,
+        "held": false,
+        "bufferScope": "whole-native-chunk-all-layers",
+        "capturedAt": 3234087600,
+        "workerEnteredAt": 3235118900,
+        "rebuildStartedAt": 3235168500,
+        "rebuildFinishedAt": 3266690600,
+        "workerReturnedAt": 3270696300,
+        "publicationEnteredAt": 3325240400,
+        "publicationFinishedAt": 3325266300,
+        "workerReturnToPublicationNanos": 54570000,
+        "postRebuildToPublicationNanos": 58575700,
+        "nativeRebuild": {
+          "wallNanos": 31489000,
+          "cpuNanos": 31250000
+        },
+        "adversarialHold": null,
+        "ownerPublicationCallback": {
+          "wallNanos": 6500,
+          "cpuNanos": 0
+        },
+        "nativeLayerBuffers": [
+          {
+            "capacityBytes": 8388608,
+            "vertices": 1128,
+            "layer": "SOLID",
+            "usedBytes": 31584
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 1012,
+            "layer": "CUTOUT_MIPPED",
+            "usedBytes": 28336
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 4,
+            "layer": "CUTOUT",
+            "usedBytes": 112
+          },
+          {
+            "capacityBytes": 1048576,
+            "vertices": 0,
+            "layer": "TRANSLUCENT",
+            "usedBytes": 0
+          }
+        ],
+        "directCalls": [
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 900,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 170400,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 1,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 319800,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 17800,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "first-observed-direct"
+          },
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 400,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 121600,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 2,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 35100,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 6200,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "subsequent-direct"
+          },
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 400,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 72500,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": false,
+            "call": 3,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 11400,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 4600,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "subsequent-direct"
+          },
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 400,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 40100,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "THROW",
+            "smooth": true,
+            "call": 4,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": true,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Exception",
+              "hostReset": true,
+              "afterVertices": 4,
+              "vertices": 0,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": true,
+              "afterBytes": 112,
+              "callbackFired": true,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 685400,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 11600,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "subsequent-direct"
+          },
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 300,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 96200,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 5,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 20000,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 5000,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "subsequent-direct"
+          }
+        ]
+      },
+      {
+        "request": 2,
+        "worldIncarnation": 1,
+        "atlasGeneration": 1,
+        "captureThread": 3,
+        "workerThread": 61,
+        "publicationThread": null,
+        "held": true,
+        "bufferScope": "whole-native-chunk-all-layers",
+        "capturedAt": 3327407200,
+        "workerEnteredAt": 3327489200,
+        "rebuildStartedAt": 3327509800,
+        "rebuildFinishedAt": 3359206900,
+        "workerReturnedAt": 3465687400,
+        "publicationEnteredAt": null,
+        "publicationFinishedAt": null,
+        "workerReturnToPublicationNanos": null,
+        "postRebuildToPublicationNanos": null,
+        "nativeRebuild": {
+          "wallNanos": 31676700,
+          "cpuNanos": 31250000
+        },
+        "adversarialHold": {
+          "wallNanos": 104902500,
+          "cpuNanos": 0
+        },
+        "ownerPublicationCallback": null,
+        "nativeLayerBuffers": [
+          {
+            "capacityBytes": 8388608,
+            "vertices": 1128,
+            "layer": "SOLID",
+            "usedBytes": 31584
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 1012,
+            "layer": "CUTOUT_MIPPED",
+            "usedBytes": 28336
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 4,
+            "layer": "CUTOUT",
+            "usedBytes": 112
+          },
+          {
+            "capacityBytes": 1048576,
+            "vertices": 0,
+            "layer": "TRANSLUCENT",
+            "usedBytes": 0
+          }
+        ],
+        "directCalls": [
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 700,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 124800,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 1,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 48400,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 7200,
+              "cpuNanos": 0
+            },
+            "thread": 61,
+            "sequence": "subsequent-direct"
+          },
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 1100,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 1192900,
+              "cpuNanos": 15625000
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 2,
+            "outcome": {
+              "reason": "REQUEST_CHANGED",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": true,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Rejected",
+              "hostReset": true,
+              "afterVertices": 4,
+              "vertices": 0,
+              "actualNativeTaskFinished": true,
+              "injectedCaught": false,
+              "afterBytes": 112,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 58700,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 31900,
+              "cpuNanos": 0
+            },
+            "thread": 61,
+            "sequence": "subsequent-direct"
+          }
+        ]
+      },
+      {
+        "request": 3,
+        "worldIncarnation": 1,
+        "atlasGeneration": 1,
+        "captureThread": 3,
+        "workerThread": 60,
+        "publicationThread": 3,
+        "held": false,
+        "bufferScope": "whole-native-chunk-all-layers",
+        "capturedAt": 3464203300,
+        "workerEnteredAt": 3465725400,
+        "rebuildStartedAt": 3465743500,
+        "rebuildFinishedAt": 3500852000,
+        "workerReturnedAt": 3501273900,
+        "publicationEnteredAt": 3557666700,
+        "publicationFinishedAt": 3557698200,
+        "workerReturnToPublicationNanos": 56424300,
+        "postRebuildToPublicationNanos": 56846200,
+        "nativeRebuild": {
+          "wallNanos": 35073300,
+          "cpuNanos": 31250000
+        },
+        "adversarialHold": null,
+        "ownerPublicationCallback": {
+          "wallNanos": 6900,
+          "cpuNanos": 0
+        },
+        "nativeLayerBuffers": [
+          {
+            "capacityBytes": 8388608,
+            "vertices": 1128,
+            "layer": "SOLID",
+            "usedBytes": 31584
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 1012,
+            "layer": "CUTOUT_MIPPED",
+            "usedBytes": 28336
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 4,
+            "layer": "CUTOUT",
+            "usedBytes": 112
+          },
+          {
+            "capacityBytes": 1048576,
+            "vertices": 0,
+            "layer": "TRANSLUCENT",
+            "usedBytes": 0
+          }
+        ],
+        "directCalls": [
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 600,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 227000,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 1,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 113500,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 8300,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "subsequent-direct"
+          }
+        ]
+      },
+      {
+        "request": 4,
+        "worldIncarnation": 1,
+        "atlasGeneration": 1,
+        "captureThread": 3,
+        "workerThread": 61,
+        "publicationThread": null,
+        "held": true,
+        "bufferScope": "whole-native-chunk-all-layers",
+        "capturedAt": 3557779400,
+        "workerEnteredAt": 3557865300,
+        "rebuildStartedAt": 3557893100,
+        "rebuildFinishedAt": 3586346300,
+        "workerReturnedAt": 5659060100,
+        "publicationEnteredAt": null,
+        "publicationFinishedAt": null,
+        "workerReturnToPublicationNanos": null,
+        "postRebuildToPublicationNanos": null,
+        "nativeRebuild": {
+          "wallNanos": 28434300,
+          "cpuNanos": 31250000
+        },
+        "adversarialHold": {
+          "wallNanos": 2072306800,
+          "cpuNanos": 0
+        },
+        "ownerPublicationCallback": null,
+        "nativeLayerBuffers": [
+          {
+            "capacityBytes": 8388608,
+            "vertices": 1128,
+            "layer": "SOLID",
+            "usedBytes": 31584
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 1012,
+            "layer": "CUTOUT_MIPPED",
+            "usedBytes": 28336
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 4,
+            "layer": "CUTOUT",
+            "usedBytes": 112
+          },
+          {
+            "capacityBytes": 1048576,
+            "vertices": 0,
+            "layer": "TRANSLUCENT",
+            "usedBytes": 0
+          }
+        ],
+        "directCalls": [
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 700,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 96600,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 1,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 53200,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 6200,
+              "cpuNanos": 0
+            },
+            "thread": 61,
+            "sequence": "subsequent-direct"
+          },
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 1400,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 21100,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 2,
+            "outcome": {
+              "reason": "ATLAS_CHANGED",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": true,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Rejected",
+              "hostReset": true,
+              "afterVertices": 4,
+              "vertices": 0,
+              "actualNativeTaskFinished": true,
+              "injectedCaught": false,
+              "afterBytes": 112,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 112800,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 8100,
+              "cpuNanos": 0
+            },
+            "thread": 61,
+            "sequence": "subsequent-direct"
+          }
+        ]
+      },
+      {
+        "request": 5,
+        "worldIncarnation": 1,
+        "atlasGeneration": 2,
+        "captureThread": 3,
+        "workerThread": 60,
+        "publicationThread": 3,
+        "held": false,
+        "bufferScope": "whole-native-chunk-all-layers",
+        "capturedAt": 5658637200,
+        "workerEnteredAt": 5659090000,
+        "rebuildStartedAt": 5659107800,
+        "rebuildFinishedAt": 5663755300,
+        "workerReturnedAt": 5663877400,
+        "publicationEnteredAt": 5701620900,
+        "publicationFinishedAt": 5701636500,
+        "workerReturnToPublicationNanos": 37759100,
+        "postRebuildToPublicationNanos": 37881200,
+        "nativeRebuild": {
+          "wallNanos": 4632500,
+          "cpuNanos": 0
+        },
+        "adversarialHold": null,
+        "ownerPublicationCallback": {
+          "wallNanos": 2900,
+          "cpuNanos": 0
+        },
+        "nativeLayerBuffers": [
+          {
+            "capacityBytes": 8388608,
+            "vertices": 1128,
+            "layer": "SOLID",
+            "usedBytes": 31584
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 1012,
+            "layer": "CUTOUT_MIPPED",
+            "usedBytes": 28336
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 4,
+            "layer": "CUTOUT",
+            "usedBytes": 112
+          },
+          {
+            "capacityBytes": 1048576,
+            "vertices": 0,
+            "layer": "TRANSLUCENT",
+            "usedBytes": 0
+          }
+        ],
+        "directCalls": [
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 400,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 38000,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 1,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 42700,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 5700,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "subsequent-direct"
+          }
+        ]
+      },
+      {
+        "request": 6,
+        "worldIncarnation": 1,
+        "atlasGeneration": 2,
+        "captureThread": 3,
+        "workerThread": 61,
+        "publicationThread": null,
+        "held": false,
+        "bufferScope": "whole-native-chunk-all-layers",
+        "capturedAt": 6701516900,
+        "workerEnteredAt": 6701687200,
+        "rebuildStartedAt": 6701714100,
+        "rebuildFinishedAt": 6704870000,
+        "workerReturnedAt": 6705135200,
+        "publicationEnteredAt": null,
+        "publicationFinishedAt": null,
+        "workerReturnToPublicationNanos": null,
+        "postRebuildToPublicationNanos": null,
+        "nativeRebuild": {
+          "wallNanos": 3137000,
+          "cpuNanos": 0
+        },
+        "adversarialHold": null,
+        "ownerPublicationCallback": null,
+        "nativeLayerBuffers": [
+          {
+            "capacityBytes": 8388608,
+            "vertices": 1128,
+            "layer": "SOLID",
+            "usedBytes": 31584
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 1012,
+            "layer": "CUTOUT_MIPPED",
+            "usedBytes": 28336
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 4,
+            "layer": "CUTOUT",
+            "usedBytes": 112
+          },
+          {
+            "capacityBytes": 1048576,
+            "vertices": 0,
+            "layer": "TRANSLUCENT",
+            "usedBytes": 0
+          }
+        ],
+        "directCalls": [
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 400,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 43300,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 1,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 39900,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 6100,
+              "cpuNanos": 0
+            },
+            "thread": 61,
+            "sequence": "subsequent-direct"
+          },
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 300,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 74300,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "CANCEL_REQUEST",
+            "smooth": true,
+            "call": 2,
+            "outcome": {
+              "reason": "REQUEST_CHANGED",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Invalidated",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": true,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": true,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 12900,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 9100,
+              "cpuNanos": 0
+            },
+            "thread": 61,
+            "sequence": "subsequent-direct"
+          }
+        ]
+      },
+      {
+        "request": 7,
+        "worldIncarnation": 1,
+        "atlasGeneration": 2,
+        "captureThread": 3,
+        "workerThread": 60,
+        "publicationThread": null,
+        "held": true,
+        "bufferScope": "whole-native-chunk-all-layers",
+        "capturedAt": 6726474500,
+        "workerEnteredAt": 6726562800,
+        "rebuildStartedAt": 6726574400,
+        "rebuildFinishedAt": 6730372900,
+        "workerReturnedAt": 6745254200,
+        "publicationEnteredAt": null,
+        "publicationFinishedAt": null,
+        "workerReturnToPublicationNanos": null,
+        "postRebuildToPublicationNanos": null,
+        "nativeRebuild": {
+          "wallNanos": 3781900,
+          "cpuNanos": 0
+        },
+        "adversarialHold": {
+          "wallNanos": 14663700,
+          "cpuNanos": 0
+        },
+        "ownerPublicationCallback": null,
+        "nativeLayerBuffers": [
+          {
+            "capacityBytes": 8388608,
+            "vertices": 1128,
+            "layer": "SOLID",
+            "usedBytes": 31584
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 1012,
+            "layer": "CUTOUT_MIPPED",
+            "usedBytes": 28336
+          },
+          {
+            "capacityBytes": 524288,
+            "vertices": 4,
+            "layer": "CUTOUT",
+            "usedBytes": 112
+          },
+          {
+            "capacityBytes": 1048576,
+            "vertices": 0,
+            "layer": "TRANSLUCENT",
+            "usedBytes": 0
+          }
+        ],
+        "directCalls": [
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 500,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 29100,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 1,
+            "outcome": {
+              "reason": "",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": false,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Written",
+              "hostReset": true,
+              "afterVertices": 28,
+              "vertices": 24,
+              "actualNativeTaskFinished": false,
+              "injectedCaught": false,
+              "afterBytes": 784,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 45100,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 6200,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "subsequent-direct"
+          },
+          {
+            "capacityAfterBytes": 16384,
+            "hostFinalizeReset": {
+              "wallNanos": 700,
+              "cpuNanos": 0
+            },
+            "emission": {
+              "wallNanos": 5700,
+              "cpuNanos": 0
+            },
+            "capacityBeforeBytes": 16384,
+            "requestedCapacityInts": 4096,
+            "bufferScope": "separate-mesh-only-host-buffer",
+            "mode": "NORMAL",
+            "smooth": true,
+            "call": 2,
+            "outcome": {
+              "reason": "WORLD_CHANGED",
+              "sentinelUnchanged": true,
+              "allBytesUnchanged": true,
+              "beforeBytes": 112,
+              "beforeVertices": 4,
+              "kind": "Rejected",
+              "hostReset": true,
+              "afterVertices": 4,
+              "vertices": 0,
+              "actualNativeTaskFinished": true,
+              "injectedCaught": false,
+              "afterBytes": 112,
+              "callbackFired": false,
+              "hostFinalized": true
+            },
+            "setup": {
+              "wallNanos": 47500,
+              "cpuNanos": 0
+            },
+            "inspection": {
+              "wallNanos": 5500,
+              "cpuNanos": 0
+            },
+            "thread": 60,
+            "sequence": "subsequent-direct"
+          }
+        ]
+      }
+    ]
+  },
+  "cpuDecision": {
+    "run": "native-plan-002",
+    "oracleAssertions": 434224,
+    "productionDecision": "Root retained the shipped native builder for current R2: sufficient native API, about 4 microseconds six-face actual plan preparation on this host, unchanged retained graph/emission path, and no adopter preparation-frequency or budget evidence requiring replacement. Direct ITEM remains a qualified faster private construction-stage candidate; no extra optimization slice.",
+    "scope": "Packing-stage comparison, separately measured actual exported reference boundaries, native attribute sink only; no whole-plan direct candidate, game performance or peak heap claim.",
+    "report": "cpu/native-plan-002.json"
+  }
+}

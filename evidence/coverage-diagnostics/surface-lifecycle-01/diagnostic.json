@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "status": "not-qualified",
+  "diagnosticOnly": true,
+  "nativeQualification": false,
+  "retroactiveQualification": false,
+  "createdAtUtc": "2026-11-07T02:07:09.504540+00:00",
+  "sourceWorkspace": "<root>\\.worktrees\\qualification-coverage-13",
+  "nativeRun": "coverage-surface-lifecycle-01",
+  "target": {
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+  },
+  "inputFingerprint": "66a8ff082335eeb6e9a431f190fd4ef538688be9e543a3cbbbc4c29544fc2806",
+  "originalNativeExitCode": 0,
+  "originalProducerReceiptStatus": "passed",
+  "originalProducerChecks": 29,
+  "originalCollectionAccepted": false,
+  "originalSemanticFailure": "Surface lifecycle: native BLOCK sentinel differs",
+  "originalFailureReproduction": {
+    "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\original-semantic-failure.txt",
+    "bytes": 1407,
+    "sha256": "8f8c3619747e99764817de0476425d7660b58c0ae5bd13e7749a1a6de9546e21"
+  },
+  "reasons": [
+    {
+      "id": "sentinel-oracle-short-order",
+      "cause": "The original independent collector expected the two native lightmap shorts in the wrong order.",
+      "registeredNativeCall": "BufferBuilder.lightmap(32,48)",
+      "originalCollectorWord": "0x00300020",
+      "correctNativeWord": "0x00200030",
+      "observedNativeWords": [
+        2097200,
+        2097200,
+        2097200,
+        2097200
+      ],
+      "littleEndianShortOrder": [
+        48,
+        32
+      ],
+      "repair": "Correct only the independently expected sentinel word; preserve exact nonempty-prefix equality and all rejection gates."
+    },
+    {
+      "id": "missing-post-reload-ordinary-reader",
+      "cause": "The retained log contains no ordinary native reader using generation 2. The actual post-reload damage callback does not establish an ordinary callback.",
+      "ordinaryReaderEntriesByGeneration": {
+        "1": 9,
+        "2": 0
+      },
+      "readersAtReload": 0,
+      "readersAtRetirement": 0,
+      "repair": "Wait for an actual ordinary native callback using the new generation before arming post-reload damage; require completion 1..1200 frames after reload and retain the existing reader/retirement gates."
+    }
+  ],
+  "selectedNativeProof": {
+    "patchedMinecraftArchive": {
+      "path": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "bytes": 7002985,
+      "sha256": "934fabe632d355de5e9074f01f81e824b7364e771c2ea8946ed227755643e5ec"
+    },
+    "patchedClasses": [
+      {
+        "entry": "net/minecraft/client/renderer/BufferBuilder.class",
+        "bytes": 16230,
+        "sha256": "beed515c404de4319f6e01e55a142967882b97a565a9f8e8329e5091d7a168ca"
+      },
+      {
+        "entry": "net/minecraft/client/renderer/RenderGlobal.class",
+        "bytes": 85709,
+        "sha256": "9f8267f050d45c78577b37c75c3110680c6ab74a777b3caa08459c11856de074"
+      },
+      {
+        "entry": "net/minecraft/client/Minecraft.class",
+        "bytes": 106961,
+        "sha256": "740c066f6a0cee0252dd4a80d8ce4e67e5939322fc5d4ea14bfdf6c919930fd0"
+      }
+    ],
+    "installedMinecraftArchive": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    },
+    "installedBufferBuilderClass": {
+      "entry": "buk.class",
+      "bytes": 11961,
+      "sha256": "88537a31161e0750e129e038db9a8678dad834d8e333090f82e5227f647bf15f"
+    },
+    "classLoadSource": {
+      "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\client\\class-load.log",
+      "bytes": 2864401,
+      "sha256": "6e5066954ed2aab41606d6f05667240f9c4698a3d0628267b5dc1ebf67b69643"
+    },
+    "classLoadExcerpt": {
+      "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\native-class-load.txt",
+      "bytes": 267,
+      "sha256": "a4fd42ac65296b20aa3abba4f38c72d0dc1763dd56cc95e5455286be0cdb660a"
+    },
+    "contract": "The selected native little-endian BufferBuilder lightmap call writes the second argument in the low short and the first in the high short. Resource refresh invokes renderer reload; ordinary tile readers depend on rebuilt visible chunk render lists, while damage callbacks use the separate world-tile path. No older whole-archive hash is claimed as the selected target."
+  },
+  "files": [
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\process.log",
+        "bytes": 16905,
+        "sha256": "8706c9829549a407fafa39030556f56d8370367c69d1e2ffe83dcf8069356fdb"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\process.log",
+        "bytes": 16905,
+        "sha256": "8706c9829549a407fafa39030556f56d8370367c69d1e2ffe83dcf8069356fdb"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\launch.json",
+        "bytes": 799999,
+        "sha256": "a5ee6909b6e3e54392870e91ca289fc75c14b5dea03ba52d58afc2ed244df194"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\launch.json",
+        "bytes": 799999,
+        "sha256": "a5ee6909b6e3e54392870e91ca289fc75c14b5dea03ba52d58afc2ed244df194"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\receipt.json",
+        "bytes": 9051,
+        "sha256": "a31ecfe79981955f82ea4705b384a4eee7c029bb1f26fa4bbd6d9aafa6b27898"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\receipt.json",
+        "bytes": 9051,
+        "sha256": "a31ecfe79981955f82ea4705b384a4eee7c029bb1f26fa4bbd6d9aafa6b27898"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\build-receipt.json",
+        "bytes": 154392,
+        "sha256": "a8f0d3a378fcc0aaf177db405534fb6ea9f762c98b33810fe72b92b54ebfd3d8"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\build-receipt.json",
+        "bytes": 154392,
+        "sha256": "a8f0d3a378fcc0aaf177db405534fb6ea9f762c98b33810fe72b92b54ebfd3d8"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\source-snapshot.zip",
+        "bytes": 1471296,
+        "sha256": "fec2a4e6f1e602183e7af1c15d1fabed2805ae6959f24a06e654b6e1840b6d69"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\source-snapshot.zip",
+        "bytes": 1471296,
+        "sha256": "fec2a4e6f1e602183e7af1c15d1fabed2805ae6959f24a06e654b6e1840b6d69"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\verification\\coverage_native\\profiles\\surface_lifecycle.json",
+        "bytes": 4649,
+        "sha256": "69710f95f78ee296ab99b56c19be61b6c76b6a2a106a4d55576405d7ee3e93de"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\profile.json",
+        "bytes": 4649,
+        "sha256": "69710f95f78ee296ab99b56c19be61b6c76b6a2a106a4d55576405d7ee3e93de"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\verification\\coverage_native\\surface_lifecycle.py",
+        "bytes": 48250,
+        "sha256": "ec5f40448eaf2e4c5fd5a971601b915bb0bea9cdc606f388767d194d5683dfbf"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\source\\frozen_surface_lifecycle.py",
+        "bytes": 48250,
+        "sha256": "ec5f40448eaf2e4c5fd5a971601b915bb0bea9cdc606f388767d194d5683dfbf"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\src\\coverageProbe\\java\\dev\\orthlib\\verification\\coverage\\surface_lifecycle\\SurfaceLifecycleScenario.java",
+        "bytes": 34726,
+        "sha256": "7beac5e8e2d21862e8dedec13716cf66e02643a71351f3bd501a32d55f25213a"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\source\\frozen_SurfaceLifecycleScenario.java",
+        "bytes": 34726,
+        "sha256": "7beac5e8e2d21862e8dedec13716cf66e02643a71351f3bd501a32d55f25213a"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\data\\surface_lifecycle-cases.json",
+        "bytes": 1127621,
+        "sha256": "d4963c3a22fbeeea65921174555d14606e3d2dc2d20dc0c4902538e5df3d56fa"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\data\\surface_lifecycle-cases.json",
+        "bytes": 1127621,
+        "sha256": "d4963c3a22fbeeea65921174555d14606e3d2dc2d20dc0c4902538e5df3d56fa"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\surface_lifecycle-depth_before_far_first.png",
+        "bytes": 1218,
+        "sha256": "26d66eb2f6a9136b9d8d4a010b3396369ee3de7d6a5de19dd57cdd45f8ed3544"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\surface_lifecycle-depth_before_far_first.png",
+        "bytes": 1218,
+        "sha256": "26d66eb2f6a9136b9d8d4a010b3396369ee3de7d6a5de19dd57cdd45f8ed3544"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\surface_lifecycle-depth_before_near_first.png",
+        "bytes": 1218,
+        "sha256": "26d66eb2f6a9136b9d8d4a010b3396369ee3de7d6a5de19dd57cdd45f8ed3544"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\surface_lifecycle-depth_before_near_first.png",
+        "bytes": 1218,
+        "sha256": "26d66eb2f6a9136b9d8d4a010b3396369ee3de7d6a5de19dd57cdd45f8ed3544"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\surface_lifecycle-damage_before.png",
+        "bytes": 1034,
+        "sha256": "cb29913e523423d6c1aa627b7f1cad2063a6395e589f493d22f7d93782bb5198"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\surface_lifecycle-damage_before.png",
+        "bytes": 1034,
+        "sha256": "cb29913e523423d6c1aa627b7f1cad2063a6395e589f493d22f7d93782bb5198"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\surface_lifecycle-damage_world_before.png",
+        "bytes": 215778,
+        "sha256": "7d865572b0db9bfd414eb010eaf18da96685691d744def1698863a5e9a719b78"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\surface_lifecycle-damage_world_before.png",
+        "bytes": 215778,
+        "sha256": "7d865572b0db9bfd414eb010eaf18da96685691d744def1698863a5e9a719b78"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\surface_lifecycle-depth_after_far_first.png",
+        "bytes": 1218,
+        "sha256": "26d66eb2f6a9136b9d8d4a010b3396369ee3de7d6a5de19dd57cdd45f8ed3544"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\surface_lifecycle-depth_after_far_first.png",
+        "bytes": 1218,
+        "sha256": "26d66eb2f6a9136b9d8d4a010b3396369ee3de7d6a5de19dd57cdd45f8ed3544"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\surface_lifecycle-depth_after_near_first.png",
+        "bytes": 1218,
+        "sha256": "26d66eb2f6a9136b9d8d4a010b3396369ee3de7d6a5de19dd57cdd45f8ed3544"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\surface_lifecycle-depth_after_near_first.png",
+        "bytes": 1218,
+        "sha256": "26d66eb2f6a9136b9d8d4a010b3396369ee3de7d6a5de19dd57cdd45f8ed3544"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\surface_lifecycle-damage_after.png",
+        "bytes": 1034,
+        "sha256": "cb29913e523423d6c1aa627b7f1cad2063a6395e589f493d22f7d93782bb5198"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\surface_lifecycle-damage_after.png",
+        "bytes": 1034,
+        "sha256": "cb29913e523423d6c1aa627b7f1cad2063a6395e589f493d22f7d93782bb5198"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\surface_lifecycle-damage_world_after.png",
+        "bytes": 218619,
+        "sha256": "82845c20f41a47b22c9c06b5e4157d4c5ea427dbc7114500da7ca53b1b7a023d"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\surface_lifecycle-damage_world_after.png",
+        "bytes": 218619,
+        "sha256": "82845c20f41a47b22c9c06b5e4157d4c5ea427dbc7114500da7ca53b1b7a023d"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-surface-lifecycle-01\\evidence\\screenshots\\main-menu.png",
+        "bytes": 365435,
+        "sha256": "ff0a7be46a6d213565e396fb228cee11e7dbb9f854ba3aa94393621643802bbc"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\surface-lifecycle-01\\screenshots\\main-menu.png",
+        "bytes": 365435,
+        "sha256": "ff0a7be46a6d213565e396fb228cee11e7dbb9f854ba3aa94393621643802bbc"
+      }
+    }
+  ],
+  "remainingBoundary": "Only a fresh passing source-bound native run and independent collection can qualify the repaired fixture. No source-row or full R3 matrix acceptance follows from this diagnostic."
+}

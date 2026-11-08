@@ -113299,12 +113299,12 @@
       },
       "NS": {
         "path": "evidence/world-owner/qualification-20261106/w0-server-002-world-receipt.json",
-        "sha256": "6ad6d01e156f58fc3425c574834acb98b4790cd85796fb05f296f3cd191f5b01",
+        "sha256": "57fef493219c853383ac85c1460606f3726dcaf48180caed1362ef4963b6b8ab",
         "scope": "38 native server assertions on the exact recorded artifact; measured observation windows only."
       },
       "NC": {
         "path": "evidence/world-owner/qualification-20261106/w0-client-001-receipt.json",
-        "sha256": "23cf3b1541e68338ded35d68a1da3e8f69dee85999d74cffa7bbfc0bf008bc45",
+        "sha256": "4288882fe4b744899a63461535db2b9a3f0042edee56545849685a73ac6b76a3",
         "scope": "43 native client assertions on the exact recorded artifact; detached/unconnected client world, not connected delivery."
       },
       "S": {

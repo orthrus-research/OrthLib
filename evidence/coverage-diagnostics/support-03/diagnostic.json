@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "kind": "support-startup-admission-diagnostic",
+  "nativeReceiptStatus": "passed",
+  "collectionStatus": "failed",
+  "collectionError": "Particle camera left the registered stationary native pose",
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-support-03\\evidence\\receipt.json",
+    "sha256": "e3e29c6d07e894e581f4bf080b5dc9d52a459939822675f6923f58ce34e04f07"
+  },
+  "originalSource": {
+    "path": "<root>\\.worktrees\\qualification-coverage-03\\src\\coverageProbe\\java\\dev\\orthlib\\verification\\coverage\\support\\SupportScenario.java",
+    "sha256": "b8522109b7fb1f7e63b5b538c6c9fad939c18237eedc91020c4c8769ca0b8f7a"
+  },
+  "correctedSource": {
+    "path": "<root>\\src\\coverageProbe\\java\\dev\\orthlib\\verification\\coverage\\support\\SupportScenario.java",
+    "sha256": "a715e01b8cc935ea8bc4a5f83d05bc14a4925d35b2309f15b9f4f02521fd713d"
+  },
+  "observedInitialCamera": {
+    "motion": [
+      0.0,
+      -0.0784000015258789,
+      0.0
+    ],
+    "position": [
+      25.5,
+      4.0,
+      -113.5
+    ],
+    "isFlying": false,
+    "creativeMode": true,
+    "yaw": 0.0,
+    "allowFlying": true,
+    "pitch": 0.0
+  },
+  "observedCaptureCamera": {
+    "motion": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "position": [
+      0.75,
+      6.5,
+      -5.0
+    ],
+    "isFlying": true,
+    "creativeMode": true,
+    "yaw": 0.0,
+    "allowFlying": true,
+    "pitch": 25.0
+  },
+  "reloadFrames": [
+    {
+      "tick": 65,
+      "elapsedTicks": 10,
+      "stableFrames": 0,
+      "frame": 46
+    },
+    {
+      "tick": 65,
+      "elapsedTicks": 0,
+      "stableFrames": 1,
+      "frame": 47
+    },
+    {
+      "tick": 65,
+      "elapsedTicks": 0,
+      "stableFrames": 2,
+      "frame": 48
+    }
+  ],
+  "cause": "The original one-sided player.posZ < originZ - 4 readiness test admits the initial negative-Z spawn before native server position and ability packets arrive. The new predicate requires the complete exact registered pose, stationary motion and native creative flight abilities.",
+  "diagnosticReplay": {
+    "scope": "Read-only semantic replay retained camera failures instead of throwing; no evidence bytes changed.",
+    "cameraObservations": 7,
+    "cameraFailures": 1,
+    "otherSemanticCases": 115,
+    "nativeQualification": false
+  },
+  "support02Boundary": "The earlier missing-reload-pixels receipt did not retain age/camera counters. Run03 observes a ten-tick catch-up frame; its successful draw after bounded settling supports the corrected admission sequence without retroactively proving the old cause.",
+  "originalAttemptQualified": false,
+  "freshQualificationRequired": true
+}

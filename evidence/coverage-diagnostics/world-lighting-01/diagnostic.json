@@ -1,0 +1,65 @@
+{
+  "status": "not-qualified",
+  "sourceWorkspace": "<root>\\.worktrees\\qualification-coverage-12",
+  "nativeRun": "coverage-world-lighting-01",
+  "cause": "First native pixel draw restored default-unit GL_TEXTURE_2D enable true to false: raw glPopAttrib restored unit0 while GlStateManager active-unit cache still reported unit1. Subsequent per-unit restore disabled the wrong unit.",
+  "repair": "After glPopAttrib, explicitly select default then lightmap unit through GlStateManager before existing per-unit restoration; retain strict snapshot equality and all pixel tolerances.",
+  "diagnosticPartialChecks": {
+    "worldCases": 6,
+    "nativeOutputs": 18,
+    "pixels": 165888,
+    "maximumRgbError": 1,
+    "alphaExact": true,
+    "qualification": false
+  },
+  "files": [
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-12\\run\\coverage-native\\coverage-world-lighting-01\\process.log",
+        "bytes": 17275,
+        "sha256": "e29122a1f9c367dae99f1815e4e9c2225256f5284b72476c11126f047c2c8c28"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\world-lighting-01\\process.log",
+        "bytes": 17275,
+        "sha256": "e29122a1f9c367dae99f1815e4e9c2225256f5284b72476c11126f047c2c8c28"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-12\\run\\coverage-native\\coverage-world-lighting-01\\evidence\\receipt.json",
+        "bytes": 5469,
+        "sha256": "e17dbe990d0f2f368fef0a1cdb01f02989b5dcb7ef4c3aa245596df71ab7c1cd"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\world-lighting-01\\receipt.json",
+        "bytes": 5469,
+        "sha256": "e17dbe990d0f2f368fef0a1cdb01f02989b5dcb7ef4c3aa245596df71ab7c1cd"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-12\\run\\coverage-native\\coverage-world-lighting-01\\evidence\\data\\world_lighting-part_00.json",
+        "bytes": 1175697,
+        "sha256": "0f8d38192b5ae07fbf2c61ae84e1735a09e299a17b5f9945136cad0ca305c2cc"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\world-lighting-01\\world_lighting-part_00.json",
+        "bytes": 1175697,
+        "sha256": "0f8d38192b5ae07fbf2c61ae84e1735a09e299a17b5f9945136cad0ca305c2cc"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-coverage-12\\run\\coverage-native\\coverage-world-lighting-01\\evidence\\screenshots\\world_lighting-part_00.png",
+        "bytes": 22936,
+        "sha256": "09ec1c834caffde3cc450946460173c9821213c82b7c65bb9dbcc5a67a897222"
+      },
+      "copy": {
+        "path": "<root>\\evidence\\coverage-diagnostics\\world-lighting-01\\world_lighting-part_00.png",
+        "bytes": 22936,
+        "sha256": "09ec1c834caffde3cc450946460173c9821213c82b7c65bb9dbcc5a67a897222"
+      }
+    }
+  ]
+}

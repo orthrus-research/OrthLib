@@ -1,0 +1,455 @@
+{
+  "schema": 2,
+  "capturedAtUtc": "2026-11-06T18:38:06.828215+00:00",
+  "version": "0.4.0-dev",
+  "profile": "root",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "target": {
+    "schema": 1,
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "java": {
+      "major": 26,
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "runtimeVersion": "26.0.2.1+1",
+      "vendor": "Eclipse Adoptium",
+      "defaultHome": "<jdk>"
+    },
+    "cleanroom": {
+      "version": "0.7.14-alpha",
+      "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+    },
+    "cleanroomGradle": {
+      "version": "0.23.0",
+      "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+    },
+    "lwjgl": {
+      "version": "3.4.3"
+    },
+    "preview": false
+  },
+  "jdk": {
+    "home": "<jdk>",
+    "properties": {
+      "java.runtime.version": "26.0.2.1+1",
+      "java.vendor": "Eclipse Adoptium",
+      "java.version": "26.0.2.1"
+    },
+    "compiler": "javac 26.0.2.1",
+    "javaExecutableSha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+    "javacExecutableSha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7"
+  },
+  "artifacts": {
+    "runtime": {
+      "path": "build\\libs\\orthlib-0.4.0-dev.jar",
+      "bytes": 211034,
+      "sha256": "74b7fb7a20b5018631b20b514752e8ecd952100245cc1bcb6d8931a4b688f90f",
+      "classes": 163,
+      "classfileMajors": [
+        70
+      ],
+      "classfileVersions": [
+        {
+          "major": 70,
+          "minor": 0
+        }
+      ]
+    },
+    "development": {
+      "path": "build\\libs\\orthlib-0.4.0-dev-mcp.jar",
+      "bytes": 208010,
+      "sha256": "75b2a8337b43957ad8c50ab3161c3bf1ece964a2b8296b39cf2ba5d806141548",
+      "classes": 163,
+      "classfileMajors": [
+        70
+      ],
+      "classfileVersions": [
+        {
+          "major": 70,
+          "minor": 0
+        }
+      ]
+    },
+    "core": {
+      "path": "core\\build\\libs\\orthlib-core-0.4.0-dev.jar",
+      "bytes": 166867,
+      "sha256": "08981eac5f72b7e76b0f9e7e79841c215c4596162e3f8a9607100904b0b700bf",
+      "classes": 138,
+      "classfileMajors": [
+        70
+      ],
+      "classfileVersions": [
+        {
+          "major": 70,
+          "minor": 0
+        }
+      ]
+    },
+    "sources": {
+      "path": "build\\libs\\orthlib-0.4.0-dev-sources.jar",
+      "bytes": 70857,
+      "sha256": "2f48eafdf731d4b972a921e224f515446ee0f11cd4bc5002b3c781e8f3ea005f",
+      "classes": 0,
+      "classfileMajors": [],
+      "classfileVersions": []
+    },
+    "testkit": {
+      "path": "testkit\\build\\libs\\orthlib-testkit-0.4.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42",
+      "classes": 16,
+      "classfileMajors": [
+        70
+      ],
+      "classfileVersions": [
+        {
+          "major": 70,
+          "minor": 0
+        }
+      ]
+    }
+  },
+  "tests": {
+    "core": {
+      "tests": 193,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "reports": [
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.animation.SampledTrackTest.xml",
+          "sha256": "a9292302964276587fa5a87c684980009ce50fdb99c1757689b230ab8cd4215d"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.change.ChangePlanTest.xml",
+          "sha256": "b4c6f413c6a5f67be679bf0497465253feb9aea2ed6c66a2895e430d6b054a23"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.diagnostics.StatusCaptureTest.xml",
+          "sha256": "04eb00eab7a6ba49caecbcfc6df33fe767f6691803ca191595ad83ba07270631"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.diagnostics.StatusSnapshotTest.xml",
+          "sha256": "08a5a2fb603f7102d81074eac5535cde8de6cdf5f21472b7640aac99270ebf30"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.document.DocumentLoaderTest.xml",
+          "sha256": "cbe2bed37fd2c255c8c3a8ea38cb977a3d771b63307dff1f981429e90d55a163"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.editing.SnapshotEditSessionTest.xml",
+          "sha256": "277653b254ddc154a8bcea71046d09ebc6e514e77ebba5c2c973c4c41c2fbbc9"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.ownership.GuardedOwnerTest.xml",
+          "sha256": "ddd614ce791f3e46d14860b7305a7dbf702476b0247c66540ec13216c810d339"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.ownership.ResourceScopeTest.xml",
+          "sha256": "d1edee85cfa1371dbb32d35f155b15892c56bb3e90fc09b9f4612378747d5a4d"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.persistence.AtomicFilesTest.xml",
+          "sha256": "3f8d36633da50eeba34f78d2b82f34dc48139a936fc30ae5e76f47a85287f9a3"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.FaceAuthorizationTest.xml",
+          "sha256": "9a67e9b8da29088904de9f167f070b9d2332d4885087e27013ab2d781b7c29ff"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.ManifestDiagnosticsTest.xml",
+          "sha256": "cf0bcb36581bc61a0a2748534986f4272b1f8480b47100e2e482e2ad6e69eff5"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.RegistryIsolationTest.xml",
+          "sha256": "dd8f551e2c6708ff4df123b7d49908f789363f836b39c9970438edce58f26cc0"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.StyleCatalogTest.xml",
+          "sha256": "7d3747089ae58e917c554eb01364eff87bed3552f6922592dbf803bf79683633"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.VisualCatalogTest.xml",
+          "sha256": "5a2d72a4f4d6b0a9be1890c5d5e86cad7932635ac1a92561abf3da99dc73a822"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.VisualJsonBudgetTest.xml",
+          "sha256": "98fc3c13562eb7390ebaae2b1eef4ddc0efba3e2abf9594783ef9535a5a2592d"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.quantity.OwnedRemainderTest.xml",
+          "sha256": "0e1dc79e542a3032f1e0b6ea7433cbd299ed3837fd78ebdd28080774e1fd47b5"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.rules.RuleBoundsTest.xml",
+          "sha256": "c017be967218b2b17aa01be8bd687963833a0835c3f6d85d83374edfd1e61fa4"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.rules.RuleCompositionTest.xml",
+          "sha256": "4d11f530d5811fa0987465d78db56a633590db66d510b903a6bd135efd82baf9"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.scheduling.LatestTaskGateTest.xml",
+          "sha256": "8817f9a8da3585f8e1d0cfcbda4f52f600e03bfb0e225e5859c3f999043decee"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.scheduling.WakeGateTest.xml",
+          "sha256": "331f4a9c3bb964317ac31353e357d2bdc7852274544e1a5e569b902943507ce3"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformAttemptTest.xml",
+          "sha256": "9ba8388fc933ff5dc2134620191e8696d3c8c87cef8416ed871e6ced6b4a05b3"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformOwnershipTest.xml",
+          "sha256": "f0dabb97ae1b58b5434571025435cab6c0dd3dce18884638e2cc4fd025cb4127"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformPipelineTest.xml",
+          "sha256": "e24a0fccc21fb2ccb5248a31a888913f219dfed13a31b72b70ecc7b198120c7e"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.api.validation.DecodeBudgetTest.xml",
+          "sha256": "943fa11847a40b236c57fdd9024b0cdefaf28de66be4c22c401230d7740e17ee"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.internal.RegistrationHandleTest.xml",
+          "sha256": "59d71f5ea7a6325cf2b55b27f9e578762a0392d227aff6ef30f6c08ad3de68e7"
+        },
+        {
+          "path": "core\\build\\test-results\\test\\TEST-dev.orthlib.internal.ReleaseBatchTest.xml",
+          "sha256": "f052c6dce06e02944d77daec86cecb44aa2296462049c8a4a04870f1f8f73bb0"
+        }
+      ]
+    },
+    "common_client": {
+      "tests": 38,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "reports": [
+        {
+          "path": "build\\test-results\\test\\TEST-dev.orthlib.client.presentation.MinecraftImagesTest.xml",
+          "sha256": "c82756aa101889a8a1c5fc308eb7b5c68f11cbb3919b7e78a72251ed6a07f8d6"
+        },
+        {
+          "path": "build\\test-results\\test\\TEST-dev.orthlib.client.presentation.VisualResourceServiceTest.xml",
+          "sha256": "78799c085a89e8e47a048656e5162fb18c37e78e731cff335b9d85bb1fa40275"
+        },
+        {
+          "path": "build\\test-results\\test\\TEST-dev.orthlib.minecraft.nbt.NbtDecoderTest.xml",
+          "sha256": "969cc11d099f8047215ae535dac50eeb6d4ba8fcda965d495f7f2dbb19bf665d"
+        }
+      ]
+    },
+    "testkit": {
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "reports": [
+        {
+          "path": "testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.AssetAndConservationTest.xml",
+          "sha256": "bfe1d8e51473e1da0beb89836a9557f1f6c4d201dfe537731f1e9b283af6b6f5"
+        },
+        {
+          "path": "testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.ParityProbeTest.xml",
+          "sha256": "e6e5d84c755255b5940215b5ab569ad04d0699f002d76873d8ec67891b4029ce"
+        },
+        {
+          "path": "testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.ProcessCheckpointTest.xml",
+          "sha256": "54b4e7e5668cbb9ad3da5ef166386da958d0d93ac966491b5093c51d4ff64398"
+        }
+      ]
+    }
+  },
+  "exportedCoreConsumer": [
+    {
+      "checks": 11,
+      "pid": 71300,
+      "resume": false,
+      "sourceVersion": 1,
+      "targetVersion": 3
+    },
+    {
+      "checks": 11,
+      "pid": 66272,
+      "resume": true,
+      "sourceVersion": 3,
+      "targetVersion": 3
+    }
+  ],
+  "consumerCompileDiagnostics": "",
+  "source": {
+    "files": {
+      ".gitattributes": "2d43022bafc256b87082f0156c6afe34700bfd4f3b51bc909f1e7b6052cb5501",
+      ".github/assets/banner.svg": "c6af72ae1de489885502ad84f2fd682b17943aff7558b575c72ddc1a82704883",
+      ".gitignore": "2bfd10bc8fe239d10e9880f221b37a35d47de1fe782b299ce1d7795c8ab12d46",
+      "NOTICE": "62c39c1c825765610e7b8ad8ee03663043e0b55f7a18fe11f665654da6f1fe69",
+      "README.md": "f75b9f20a35a1f7a5120df72d0a6c0aaf205d4dfc5d8ccc481ee22f5d1de8024",
+      "build.gradle": "cdadd749fb0039050b3196e74261058bbdbdb24504ea46a03ad952e015864c59",
+      "core/build.gradle": "c48c831d8c2af43423b4734331e0f48da84e0acdbeaab11f9a69af394d5f25a3",
+      "core/src/main/java/dev/orthlib/api/animation/SampledTrack.java": "97e9996555b52d9564b381be4230bc6322c28bc3f37aa39be01ce8eda8d63a70",
+      "core/src/main/java/dev/orthlib/api/animation/package-info.java": "95a094726da5778c46cd939306ee82c4797a1e90b05789adb6162ae8254c548c",
+      "core/src/main/java/dev/orthlib/api/change/ChangePlan.java": "9514cac51255a8a49b6a7787bdddd79e83200509e4ec06d2e3614ea6d28c0741",
+      "core/src/main/java/dev/orthlib/api/change/PreparedChange.java": "df0203513e84e082650d3e91cd400ab6e4b6ae024d9acc7e42f0dd7b5422f930",
+      "core/src/main/java/dev/orthlib/api/diagnostics/StatusCapture.java": "7ecce0bc5d788e7985434d2ec4cc545141463759823b93c93d2d9d3fe3b07087",
+      "core/src/main/java/dev/orthlib/api/diagnostics/StatusSnapshot.java": "fc8cf8ce13df6d6b70815c36e9c4c8556ae34cd76cb7c85039eb8a5d56a0c071",
+      "core/src/main/java/dev/orthlib/api/diagnostics/package-info.java": "1bef184e2e1819fe2a0e5a276ce93085dad41493b3e33bc1592623c60f7ef646",
+      "core/src/main/java/dev/orthlib/api/document/DocumentLoader.java": "ba04fe4200b1fcddd9230c5c02c6aea312611f36d28914d5e2de0d95c609e10b",
+      "core/src/main/java/dev/orthlib/api/document/package-info.java": "72934d91a1b501000a8a82aaa398924909b8ce6d73071442967a5e165ba56ae1",
+      "core/src/main/java/dev/orthlib/api/editing/EditFailureException.java": "f7f46f4299d5359a8cded704f962e2c5b7f8d4c2ee4414ea9f69e1a24ec41b7e",
+      "core/src/main/java/dev/orthlib/api/editing/SnapshotEditSession.java": "e0e975c70fc095c7b170577eb17d6a605dacf6eab92d798c98bfc1fcaf63ad85",
+      "core/src/main/java/dev/orthlib/api/editing/package-info.java": "b706e2586a083ab67069e5ce63590394d53d525f829bffbd622dab51265e9a01",
+      "core/src/main/java/dev/orthlib/api/ownership/GuardedOwner.java": "2a8243ebcf4cb7b57371e6ec25c085577d93f628b8d92c3385618ac780d4822f",
+      "core/src/main/java/dev/orthlib/api/ownership/ObservedHandle.java": "a3a001f4eb4c08252765b563c82e82e4d8bfc7046101860e569dec2a70daee4e",
+      "core/src/main/java/dev/orthlib/api/ownership/OwnerIdentity.java": "5e4bd735d5333b2995025e68af0711716c3aab8e16e0db3c5333373d6cbd8e20",
+      "core/src/main/java/dev/orthlib/api/ownership/ResourceScope.java": "0e1afe3f3f915760d3e6842f6620ef9d49bb2e3445f6d1a25218aca4f8ae0290",
+      "core/src/main/java/dev/orthlib/api/ownership/package-info.java": "660df84422ae18bd1ef83fadb8cd7b8387315727209bd5fb50a418166b2698a7",
+      "core/src/main/java/dev/orthlib/api/persistence/AtomicFiles.java": "e8207b22dc87c21662dd0e54b08af3f937e026c4b7036883c896dcbdc2a022e0",
+      "core/src/main/java/dev/orthlib/api/persistence/package-info.java": "00ba815fb0d88f6114c38a281ce9920da45583a805957b86671a234b7cd32414",
+      "core/src/main/java/dev/orthlib/api/presentation/JsonBudgetReader.java": "562df663cca802cc3fc44c652145febb1ef86c6ca360c1f9e2033ec9a261a5a3",
+      "core/src/main/java/dev/orthlib/api/presentation/ManifestException.java": "7a89fb71584e57259ce6cb3afa9fbf9426e8450b2b40a335e87614d853dd48a4",
+      "core/src/main/java/dev/orthlib/api/presentation/ManifestNode.java": "d60b0d0960013374911defb672374605bc5c32bdad07f58d4eddbe8a3f4aec7e",
+      "core/src/main/java/dev/orthlib/api/presentation/StyleToken.java": "40d6c5716cd3f2eb27dacc528eaf3d6972fe16be383528756dec20829d220260",
+      "core/src/main/java/dev/orthlib/api/presentation/VisualJson.java": "a4b69e0ceccc37dbb1827d45096d22fc0feacbc27117b694c2ada5c7f65dc2f7",
+      "core/src/main/java/dev/orthlib/api/presentation/VisualModule.java": "9050fd607192cbf0139a2634e0b253cfc87a0e4f216f7473a7ae3491c8a2ea48",
+      "core/src/main/java/dev/orthlib/api/presentation/VisualRegistry.java": "b35b5d6737cd8dd70fc85963ab4a46d93a216c612cc8ec2e89fb6735cba2b019",
+      "core/src/main/java/dev/orthlib/api/presentation/VisualSlot.java": "b0f91ab2d7e4293b63f25b6770199b76e8e2550f2ee6523c57bc776588b72b57",
+      "core/src/main/java/dev/orthlib/api/presentation/package-info.java": "d53120c552511220ba2d11e602d3c2cfb38f9983cd6098eba48b29afe6b8f4c4",
+      "core/src/main/java/dev/orthlib/api/quantity/OwnedRemainder.java": "5345a5d89f9d4d5110e2f76a0bb34712ad5aa4d6c9b9d5c9dfb7a97895d2ad86",
+      "core/src/main/java/dev/orthlib/api/quantity/Quantity.java": "89b992d941d1b703393a80ff5da0a03bf85d0b4ff5e8e5b14de92915b5115599",
+      "core/src/main/java/dev/orthlib/api/rules/Rule.java": "bb1edf63a8a74528f99ea1da36744d1cbcbf7fff56cddd9bef3c620c560ad91d",
+      "core/src/main/java/dev/orthlib/api/rules/RuleEvaluation.java": "6edca8b0a9e28a62c4daf9a0106bf98cccb55992cf01df49f1fe038ce7d6e3d5",
+      "core/src/main/java/dev/orthlib/api/rules/RuleEvaluationException.java": "ec9f26748f6ebf25d37d4baf1f90b49338c2ba81f891dd2152ca1c19bd8b4ef3",
+      "core/src/main/java/dev/orthlib/api/rules/RulePlan.java": "50366ba652b1743efca20de92cdc743d562ec47724c40c2c2508db707dd3fbf8",
+      "core/src/main/java/dev/orthlib/api/rules/RuleState.java": "146e15342ad4e2d2cd3283de79251639176eb37990ed803a4d2ab5348eb5288c",
+      "core/src/main/java/dev/orthlib/api/rules/package-info.java": "0ad75ab2ce778ef60d78904616b4937f86b1f8af8a10d5e51fa01a6974bac89c",
+      "core/src/main/java/dev/orthlib/api/scheduling/LatestTaskGate.java": "d79eeffba2a7434f7af80b17cd9b05de3772ec10841544d095e79442e41f90bd",
+      "core/src/main/java/dev/orthlib/api/scheduling/WakeGate.java": "e0a6cd4b0cd93c79c142123c5b338ee1920bdecb10e885cff78ad661242ef3a3",
+      "core/src/main/java/dev/orthlib/api/scheduling/package-info.java": "ac0aa7f0434ac8ff4866b40f17dc9eff34a0717df25f9d368f62750a2fa19da6",
+      "core/src/main/java/dev/orthlib/api/transform/OwnedValuePolicy.java": "99300602d3aadc07ba723b4c1ee645b244aa8b0cdd201d3b87ce0e83a7442c3c",
+      "core/src/main/java/dev/orthlib/api/transform/TransformAttempt.java": "98010dbb37f186c8f587ad95ccf5d44b673277b8cd840afe606384b9e767e5f8",
+      "core/src/main/java/dev/orthlib/api/transform/TransformDecision.java": "c11eefc68f0ee2f2679055eb7d79d19c030757039214d205ab4bd6ea583a296a",
+      "core/src/main/java/dev/orthlib/api/transform/TransformPipeline.java": "4c48531bff4a97fc81e4d254a236247eb38617f7c59fef30012b75107e998b6b",
+      "core/src/main/java/dev/orthlib/api/transform/TransformResult.java": "093872d7c04160decfb3316def5289ab5a3041b1ef785f173cefb8b698021ac3",
+      "core/src/main/java/dev/orthlib/api/transform/TransformStep.java": "95580f2122405dfd348766017f87d7f2ea2aa062db455171bf0b090bdc801c4a",
+      "core/src/main/java/dev/orthlib/api/transform/package-info.java": "4a55d66c33eab8aa44200300da77772a552c0886fa1fbb61cb42b801ea03b2cf",
+      "core/src/main/java/dev/orthlib/api/validation/BoundedReader.java": "9740086f52b7e8fb9fdcadac29e7437f70f0009388c2f8d2c170ced470721d6d",
+      "core/src/main/java/dev/orthlib/api/validation/DecodeBudget.java": "77ae60d700c5aafb54799c8ea664ef3b05e534e877cde3bbc7a1d1dd32d2833b",
+      "core/src/main/java/dev/orthlib/api/validation/DecodeException.java": "80756575247cab0a0f4e68420232eb70ec3e70fbc6d425d79ce9ee93c2614c57",
+      "core/src/main/java/dev/orthlib/api/validation/DecodeLimits.java": "b005592239db126a106dce30fb036abf56c3d38e675da9cc722850b3d97753cc",
+      "core/src/main/java/dev/orthlib/api/validation/DecodePath.java": "a9d2e1035fdb97b088cc69d95acb56408cc6cca1e6a2f1df3688765eccf476d8",
+      "core/src/main/java/dev/orthlib/api/validation/DecodeProblem.java": "db70f3cc0b5a6dd8dc6f2ccb91f45bdd310f8d2c86d98f6a8f7040202015024d",
+      "core/src/main/java/dev/orthlib/api/validation/DecodeResult.java": "8b0181fc78d97efa77b637a02a9abaae7ac776085172d7e9e159b4326fed4932",
+      "core/src/main/java/dev/orthlib/api/validation/RejectedData.java": "cb8b4195846c6fe9a12702cf2ac5aea47d14a346c7165c32045cc0dd38f87074",
+      "core/src/main/java/dev/orthlib/api/validation/package-info.java": "40c25e0d9df923e38ed8175b5922a65543fadcabb3e00ce3124daa590eee7c43",
+      "core/src/main/java/dev/orthlib/internal/RegistrationHandle.java": "a37a566c774b63e2bf33210501fa112355a2b9c2636fadf832def17d2dc0a671",
+      "core/src/main/java/dev/orthlib/internal/ReleaseBatch.java": "1e1ff4247a53a73d1f90cf54e195aee0d3e5aff9d9388ee08dc718cfaffdf4a2",
+      "core/src/test/java/dev/orthlib/api/animation/SampledTrackTest.java": "920c511cf1d1540b4369c3998855da45bc1718f11ca8007c119e8709caeaed51",
+      "core/src/test/java/dev/orthlib/api/change/ChangePlanTest.java": "1a09a528242479f26d0a2de5f5caf8218469383b05fcde93d9f815a113f45581",
+      "core/src/test/java/dev/orthlib/api/diagnostics/StatusCaptureTest.java": "e74024d4e97a4ef84de0547cdeca8b19da357872ca2ffa22a9c24ede65b7261b",
+      "core/src/test/java/dev/orthlib/api/diagnostics/StatusSnapshotTest.java": "833281753bd76335cb7c0c159582d1a0bac45a2b14d9f9a2f9a647482e91321b",
+      "core/src/test/java/dev/orthlib/api/document/DocumentLoaderTest.java": "d2f6ee1687831bdbf6a1ab5dcf5d3c2ae9a45952fe85cbe81387e53db2a3a74a",
+      "core/src/test/java/dev/orthlib/api/editing/SnapshotEditSessionTest.java": "f6b2cd91715ff07c886d27683b5cc40fad53aaaeb0f84a2f7740f1da8a2a6f8b",
+      "core/src/test/java/dev/orthlib/api/ownership/GuardedOwnerTest.java": "ec9f409c20f6b35edce5ecd155cb8bc803c5a7c518fb809a4cc2e6559da96471",
+      "core/src/test/java/dev/orthlib/api/ownership/ResourceScopeTest.java": "d981972b0fd9cf965e87d2306f941f3529f479fba19b6947276185cbe16402bf",
+      "core/src/test/java/dev/orthlib/api/persistence/AtomicFilesTest.java": "be8582817f8edb215f3b08f712716617bed42be84a8b6552b6ed28c8c33e72a5",
+      "core/src/test/java/dev/orthlib/api/presentation/FaceAuthorizationTest.java": "e97fe928e253296cd61ca2100709d388836f04588523eaab289c30c8c2a5e977",
+      "core/src/test/java/dev/orthlib/api/presentation/ManifestDiagnosticsTest.java": "3670e24f7a896bd7cb1a85cece86f9f9620ea423c0aa64b71c876224b673ac0b",
+      "core/src/test/java/dev/orthlib/api/presentation/RegistryIsolationTest.java": "77027ee14a00f936f14d5ea80d9b31b8a01c32e8bac9b5d41b25fffa34752682",
+      "core/src/test/java/dev/orthlib/api/presentation/StyleCatalogTest.java": "0dd0805bf3bf9477bd01791d1f3ec9a00a9523276c07919d2cadc2dd14a144c9",
+      "core/src/test/java/dev/orthlib/api/presentation/VisualCatalogTest.java": "5b7bc8a18f974629fff696650b2055147e6e995c230d55eeea9f7fb7823cf8ed",
+      "core/src/test/java/dev/orthlib/api/presentation/VisualJsonBudgetTest.java": "4fc89544604cbc87f668806e5eafefb1ac15a7204bc1b06135a48bab9536ec06",
+      "core/src/test/java/dev/orthlib/api/quantity/OwnedRemainderTest.java": "6986af0c115526279482028745d1bfae2e30a924ff4fb3399f32223a588de9fa",
+      "core/src/test/java/dev/orthlib/api/rules/RuleBoundsTest.java": "60ce7e6980a8bd740dbfb084f677f03e559031fb53b6c38a4a99ec2d3d020300",
+      "core/src/test/java/dev/orthlib/api/rules/RuleCompositionTest.java": "086c2a48c07aca9d595383e8144612c3c4cd1c69dab60ab8a77cb844068ff60a",
+      "core/src/test/java/dev/orthlib/api/scheduling/LatestTaskGateTest.java": "734e13f79cb76b8cc5dbba848f4ad4b0ff219f15af8712fe6970e0b26c654cac",
+      "core/src/test/java/dev/orthlib/api/scheduling/WakeGateTest.java": "604aa41005e1b17b7a1d70cc1719df69d500db68d3fd4d63d4a65983292f92e9",
+      "core/src/test/java/dev/orthlib/api/transform/TransformAttemptTest.java": "5a5314dc3aa7f2292f599c8ce9f9bcf8ad01e18bc842e21e3b8896e2d320e317",
+      "core/src/test/java/dev/orthlib/api/transform/TransformOwnershipTest.java": "7fa9a8a3d06ac27ed1b087a5e5519d4368693cdfd7ffe786f8b47cb84f15f484",
+      "core/src/test/java/dev/orthlib/api/transform/TransformPipelineTest.java": "24a8299683d689f1e1d2f99e4e611daf50588d6e2c14e049d8d617f9ab3382ad",
+      "core/src/test/java/dev/orthlib/api/transform/TransformTestSupport.java": "b35d2ec9ccafe9045a54e7ad053fb03361b3e41a8a92b7f7cc68ead12dbc523e",
+      "core/src/test/java/dev/orthlib/api/validation/DecodeBudgetTest.java": "e0bae97c6dc4ed1361d3d67c3ef8079f656dddabbcb444b8a96125e861152250",
+      "core/src/test/java/dev/orthlib/internal/RegistrationHandleTest.java": "188e475709b4c9c1c5ad9285b7c4b82754ee4df1ff3657eb3aa22b472d5846b6",
+      "core/src/test/java/dev/orthlib/internal/ReleaseBatchTest.java": "5e7db8f7dbeb3da0f77df04275e53338ba9f9ac280c5d0a8aa3a44d12e41d36d",
+      "gradle.properties": "d57fc8cb655abe0126c32624579567c42ccea3747ab744f0b53146d0b3f438e5",
+      "gradle/wrapper/gradle-wrapper.jar": "3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98",
+      "gradle/wrapper/gradle-wrapper.properties": "db7a6b948fb1e4fd362a4bd6ee3ef9cdb90967be4c403e45d75891f052d00965",
+      "gradlew": "a5a5c199ba02189ae8c46a334223371a20599d9c298ef65e7540ede4a3f72d59",
+      "gradlew.bat": "f17917f8dbe61182b149273ee78090fec1197442c3f38276af907bfa5190db16",
+      "settings.gradle": "4e7ac7c6164b8803e8404b31d79caca8ef1434143ec36f224aca43e8f04d58d0",
+      "src/main/java/dev/orthlib/OrthLib.java": "4ce0b559ec33c70a959de113719bb4f885c1e02ab4661dcb24e1b9e2c5c59934",
+      "src/main/java/dev/orthlib/client/presentation/MinecraftImages.java": "7e2b36d76da27f56134534d6c578159c9587573c259075e118d9f6b183173e71",
+      "src/main/java/dev/orthlib/client/presentation/ResourceFailures.java": "7575ba63a5ae805b9b1f64ac78a73ba4335e5b9b2e3e0783d90ead216ed15447",
+      "src/main/java/dev/orthlib/client/presentation/VisualResourceService.java": "329d60599298911fbf9e385a6873b2732397b486f778b8bbb985e9509bb46b33",
+      "src/main/java/dev/orthlib/minecraft/nbt/NbtDecoder.java": "9ea5a39c1217910a7f60910259e1f12e314fbe43ab726db8d1b8755bd86fabff",
+      "src/main/java/dev/orthlib/minecraft/nbt/NbtLimits.java": "af7526a24b33988c68941364c194ae999d0feddde63bb98a91264952e198d3db",
+      "src/main/java/dev/orthlib/minecraft/nbt/NbtNode.java": "b26783a6b33a9aa812812f75cac792e566ee99ca0f5a898df5595b4ece02929f",
+      "src/main/java/dev/orthlib/minecraft/nbt/NbtSchema.java": "c7dcff85ab411635e7123e94947104b568daffe38cd7473e1f805671abd5ce60",
+      "src/main/java/dev/orthlib/minecraft/nbt/NbtType.java": "cfc7e6e4f2e9d2c1c06b98cbef5341045093c52f69c3518e8e4aedc582823e9c",
+      "src/main/java/dev/orthlib/minecraft/nbt/NbtValidation.java": "3125b8ca410571681c69e78677e35822a1093ef9b3a30edfcab17a2a3e9cf45b",
+      "src/main/java/dev/orthlib/minecraft/nbt/package-info.java": "e2dae7dbc8331e4f3c66ab949ec5b98822c0fccd07d9adfec1ea947d8195d570",
+      "src/main/resources/mcmod.info": "d682b29fe18e82400a1aefef322988d4ed3351897522ca19c0dbaea058f32cc9",
+      "src/mui/java/dev/orthlib/integration/mui/MuiPresentation.java": "c9c25f0bc85f686d8aa95ed3717bf5a55b6142f5f72f2258072513d21466a1e1",
+      "src/mui/java/dev/orthlib/integration/mui/package-info.java": "f04e47831174915121be6dc5135517ba668f927b82dd7646fa33319b9a481bd3",
+      "src/muiTest/java/dev/orthlib/integration/mui/MuiPresentationTest.java": "54fda035614702381f552fda338b4d9aabfb8caff9214a6409330eea9216d875",
+      "src/nativeProbe/java/dev/orthlib/verification/BaseClientProbe.java": "898ee2ff11fd70c4963d2cacf0b422f6cb75dfc6ddd47f92daa7d8f2eb37ee63",
+      "src/nativeProbe/java/dev/orthlib/verification/ClientProbe.java": "26a3210947521d5289f3634df714c7fc58eeb0570b1cbbdb2b01157a4177f945",
+      "src/nativeProbe/java/dev/orthlib/verification/MuiClientProbe.java": "fa22e0dd89b1d1a85ad32e3f1917c2e9894c4785eaa6eb8abe39281199e38ccc",
+      "src/nativeProbe/java/dev/orthlib/verification/NativeProbeClient.java": "2de1af00e084d9ddf3b2aabd3d2ec440fc1fefd40fff29ab9dbcaecb6ab39289",
+      "src/nativeProbe/java/dev/orthlib/verification/NativeProbeCommon.java": "f44490bb63dcab0b99c8fe4b8f2777563c5f7862df2a52619ea02cb4bae31a08",
+      "src/nativeProbe/java/dev/orthlib/verification/NativeProbeMod.java": "a2bcc69be60c4010034577af05c99537522774a32ec8e82e4f7c955b382c6e94",
+      "src/nativeProbe/resources/mcmod.info": "81632ccac21aab749b04ea8d64866f97cfeb614b9b94fb5c095e54fa7dd26ee1",
+      "src/platformProbe/java/dev/orthlib/verification/platform/PlatformProbeClient.java": "ce9ca77c9130b3682ec0d2be481ad665edbeae0ded5e960f96eda228bdcb4481",
+      "src/platformProbe/java/dev/orthlib/verification/platform/PlatformProbeCommon.java": "91d496c0f7bd8ea330c5e16423d42003b3e7b3e2268116d65a804d3432d3b634",
+      "src/platformProbe/java/dev/orthlib/verification/platform/PlatformProbeMod.java": "80270905a198b148291246e8e6d5d35aa0511beba8110467404d5d04fb3d9fed",
+      "src/platformProbe/java/dev/orthlib/verification/platform/PlatformReceipt.java": "8d4ee2c902973244730493d3b0d30b71864f8e6fa823f31a8a0b17646f66eb71",
+      "src/platformProbe/resources/assets/orthlib_platform_probe/textures/probe.png": "8e546007599fa6df13786602a501cc2933ae498bb8ed8ff0fa4664f551cad2be",
+      "src/platformProbe/resources/mcmod.info": "218428c3b7e2e45f216064cceec5577dc626b8fea05173d1fc8ba48ee4a197b5",
+      "src/test/java/dev/orthlib/client/presentation/MinecraftImagesTest.java": "d2af225785f607858802a54ba5947e7a989b883957549a5fd0eb8b657ba6ff3f",
+      "src/test/java/dev/orthlib/client/presentation/VisualResourceServiceTest.java": "a15c9dd0e8cd15d82f2511c879fcc9bfceea36c033b2aebd1d004b722387e46f",
+      "src/test/java/dev/orthlib/minecraft/nbt/NbtDecoderTest.java": "62cfe2883d74d861a86f4d0f58b03e8680acc0eb39c09c33ec7152353372b93a",
+      "testkit/build.gradle": "25675c08b6e07fc432547b444fedd23d208ca32b84cf733cc231f46ee7e005b8",
+      "testkit/src/main/java/dev/orthlib/testkit/Conservation.java": "46fd6ae8938c6a9711109cf2b9614fe2a9460e6606077564ddfeffc5e491e7af",
+      "testkit/src/main/java/dev/orthlib/testkit/EvidenceHash.java": "fb733e045837d65d3660adfd52e54c362667fb43ae19ef051ba9167c342d1e2e",
+      "testkit/src/main/java/dev/orthlib/testkit/ParityProbe.java": "695d869c6b8d449e999d77b121dab3a8766516351f665c5c5cea30e582dfaffa",
+      "testkit/src/main/java/dev/orthlib/testkit/ProcessCheckpoint.java": "6192a12a9099d114fa9db3ef7dda3e5b0e6992eba4b35a0d4d6eac12d015b5df",
+      "testkit/src/main/java/dev/orthlib/testkit/RegionVisibility.java": "8c6809c5007d1b6b525b5a4360cd305ee71ab09cd758629f982f8e9dc3363d2b",
+      "testkit/src/test/java/dev/orthlib/testkit/AssetAndConservationTest.java": "cc942535e83018221368cc8c49ebe7b188889ec775ca01a44a9ec4d0f8c67dd8",
+      "testkit/src/test/java/dev/orthlib/testkit/CheckpointChild.java": "96292ed04670b70b24590a178d0fb06e8dfe184516fc63439b78bf6b66d7acc4",
+      "testkit/src/test/java/dev/orthlib/testkit/ParityProbeTest.java": "13ad49f1808f4722c18ed90b319d0d7dd985abce45af4cb10e078df401bf89be",
+      "testkit/src/test/java/dev/orthlib/testkit/ProcessCheckpointTest.java": "f4253663250988fc452e988f821ca5cbb3d982e3faaf9b4eddf16fe342e56dc0",
+      "verification/ContractConsumerProbe.java": "d9e4db4ec2e14ca70bb6ea5408ba8afd176ee85d59bf28b2be8d93c61df01aa3",
+      "verification/InfrastructureConsumerProbe.java": "7944e2b3f5acbd19aed08ed3e704a8de982c3b2446ed30c488716e167c25fc99",
+      "verification/MuiBaselineProbe.java": "d54e710cb558256f996314d68bbb8f17a61e5c708902204360817495dd06d54f",
+      "verification/README.md": "c8a7657390fc1ba21dd5dab418eddc25c078abd0f606d7fbc06187bd410a03de",
+      "verification/RuntimeCoreProbe.java": "4e9926af47a28e1c626f03d84ac317743c07065a41788dd75bd09a95afb37eb3",
+      "verification/SignalCatalogProbe.java": "6862c0980dd827f186a094ed9613816879e5374aed6dc57a409e6ec6ff0f2bc2",
+      "verification/contracts.init.gradle": "aa4be63ef6154b55320ec0b85352621c3cb01e50c483e50800593ff172fb4b61",
+      "verification/evidence_inputs.py": "6ab6a659a33c1abbf93177b4629b6e1f7de37292142441e9f6d8029b3c12fb22",
+      "verification/inspect_artifacts.py": "6815d5afbd80fdd98a41265f6423afe8365d8f0182432c18535c95a873a2afd6",
+      "verification/inspect_infrastructure.py": "e340ac0777adacb4f783bed9df4c4570178fc7852d2cbcfe6797247ee5261bde",
+      "verification/mui-baseline.init.gradle": "9621e7929cbb8acdadf63d63487dd38c20f331a8f909877125fc9decd0b83526",
+      "verification/mui-baseline.properties": "94ce6da0b58f8b59bed34d3f95008c587b520e189b4e12b4dfba9fc6a29467c1",
+      "verification/native/README.md": "7b5ac669eb85e2c3ba7dae6e65659fa4fe59f96bb64c2cdb97b7292d5e414c6e",
+      "verification/native/collect.py": "7c0006f4cb8726715f7e2964e26fa1f500470f441ba629fa2277801217453fc6",
+      "verification/native/launch.py": "3ffe83e1a0f6a470114b729da9812c167181f66bbdccf32c4772d05b906403d5",
+      "verification/native/native-run.init.gradle": "1c0484d2b3e79acd407179934f1d2860019faf0a4abe4b365ecb071ee1a78184",
+      "verification/native/test_native_tools.py": "60a1a23d5bd59f5cc3fabf9dcacd2f06a8de32308d88e975449eec49786bf0d3",
+      "verification/platform.json": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+      "verification/platform_target.py": "6b7f7a56d0cdb4d5cec65cfdc3d32258c968351988f7f76d876af15e8d49e685",
+      "verification/run_contract_probe.py": "8ccebecb23be2baa3b23fa1ef10934bd21f67992202c7c007cb89ed1eedd733b"
+    },
+    "digest": "888a7e2452f8fb84165231b343b2bd1092c03fec7adfa1c86a47aa1c3c74128e"
+  },
+  "artifactIsolationPassed": true,
+  "standalonePassed": true,
+  "nativeQualification": "see separate native receipts",
+  "fullPackQualified": false,
+  "strictFinalFieldMutation": "deny for the exported standalone consumer",
+  "buildProvenance": "Observed artifacts and source; actual build result belongs to the separate build receipt"
+}

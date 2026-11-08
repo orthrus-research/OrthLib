@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "sourceDigest": "4be9133d6f108e05d53e1d3a8e190d367ae1acbc382bdd82eb8d560008ad5c14",
+  "jdk": {
+    "home": "<jdk>",
+    "properties": {
+      "java.runtime.version": "26.0.2.1+1",
+      "java.vendor": "Eclipse Adoptium",
+      "java.version": "26.0.2.1"
+    },
+    "compiler": "javac 26.0.2.1",
+    "javaExecutableSha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+    "javacExecutableSha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7"
+  },
+  "coreSha256": "88ad70336ad34953de3f5161286a835565ae765a167113c12c1e8d19dfeeae90",
+  "compilationDiagnostics": "",
+  "results": [
+    {
+      "consumer": "GeometryConsumerProbe",
+      "stdout": "{\"checks\":8,\"java\":\"26.0.2.1+1\"}\n",
+      "stderr": "",
+      "exitCode": 0
+    },
+    {
+      "consumer": "WorldConsumerProbe",
+      "stdout": "{\"checks\":14,\"status\":\"passed\",\"nativeQualified\":false}\n",
+      "stderr": "",
+      "exitCode": 0
+    }
+  ],
+  "nativeQualification": false
+}

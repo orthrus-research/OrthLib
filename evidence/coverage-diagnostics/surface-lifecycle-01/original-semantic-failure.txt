@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<stdin>", line 25, in <module>
+  File "<root>\.worktrees\qualification-coverage-13\verification\coverage_native\surface_lifecycle.py", line 705, in validate
+    cover = _cover_rows(data['cover'], data['transitions'], data['stale_atlas'], owner, before, after, data['depth'][0]['sprite_bounds'])
+  File "<root>\.worktrees\qualification-coverage-13\verification\coverage_native\surface_lifecycle.py", line 469, in _cover_rows
+    checked = [_admission(row, case, captured, current, before, owner, sprite)
+               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<root>\.worktrees\qualification-coverage-13\verification\coverage_native\surface_lifecycle.py", line 453, in _admission
+    _same(_words(row['prefix_before'], 28, 'nonempty sink prefix'), _sentinel(), 'native BLOCK sentinel')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<root>\.worktrees\qualification-coverage-13\verification\coverage_native\surface_lifecycle.py", line 51, in _same
+    _require(a == b, label + " differs")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<root>\.worktrees\qualification-coverage-13\verification\coverage_native\surface_lifecycle.py", line 17, in _require
+    raise ValueError("Surface lifecycle: " + label)
+ValueError: Surface lifecycle: native BLOCK sentinel differs

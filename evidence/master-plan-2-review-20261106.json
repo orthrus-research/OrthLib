@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "verified_utc": "2026-11-06T18:25:53.404777+00:00",
+  "scope": "Document and provenance checks only; no build or Minecraft execution",
+  "checks": [
+    {
+      "path": "docs/master-plan-2.md",
+      "lines": 550,
+      "words": 4997,
+      "local_paths_checked": 6,
+      "reference_links_checked": 14
+    },
+    {
+      "path": "docs/master-plan-critique.md",
+      "lines": 76,
+      "words": 1023,
+      "local_paths_checked": 11,
+      "reference_links_checked": 0
+    }
+  ],
+  "world_candidate_groups_accounted_for": 25,
+  "input_snapshots_verified": 15,
+  "primary_source_snapshots_verified": 15,
+  "unchanged_build_and_harness_files": 8,
+  "unchanged_recorded_java_sources": 68,
+  "review_topics": [
+    "Architecture and rendering",
+    "Validation and executable gates",
+    "World consistency and arrival",
+    "Java26 feature status and adoption"
+  ],
+  "remaining_implementation_gates": "All capability and P0 runtime gates remain pending as stated in plan2",
+  "outputs": [
+    {
+      "path": "docs/master-plan-2.md",
+      "sha256": "451c6fd0e58fa128f936af1c98465757bc5762bd8af1c4ab161f6566535120a3",
+      "bytes": 38305
+    },
+    {
+      "path": "docs/master-plan-critique.md",
+      "sha256": "88518b90a4a4e2c478d35770d2f17c655d7fd0971f6730092a52eb39a93492d5",
+      "bytes": 7411
+    },
+    {
+      "path": "docs/master-plan.md",
+      "sha256": "00763e7020df813c6c107cb5fb10a6b63e17f7167a17d165643f4ec9271a27d7",
+      "bytes": 34484
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "37c00326069f635ec4c43ba4537f78efee51e601b4c724cfd301e3d15070809c",
+      "bytes": 4151
+    },
+    {
+      "path": "README.md",
+      "sha256": "f75b9f20a35a1f7a5120df72d0a6c0aaf205d4dfc5d8ccc481ee22f5d1de8024",
+      "bytes": 10531
+    },
+    {
+      "path": "docs/development-sequence.md",
+      "sha256": "4a35d1915e3a69826a0fe7cee7e512235de6a6d6ac6e7a25eadf7fbefcc77e76",
+      "bytes": 1923
+    },
+    {
+      "path": "docs/cleanroom-api-seams.md",
+      "sha256": "21a1f1a0e07afd509299c92a2da9436bbde112af93bd18846ea1069eca5bf84c",
+      "bytes": 14032
+    },
+    {
+      "path": "docs/world-compatibility-candidates.md",
+      "sha256": "9632c1df1dfbb8fc34ba10b4498c904e8f68f9e61e37c40282696414a0250c1a",
+      "bytes": 42404
+    },
+    {
+      "path": "docs/workspace.md",
+      "sha256": "3f9a246256172ac097e97ff9e63381889bcfa530b7137ed015dbdd6678406c6f",
+      "bytes": 1537
+    }
+  ]
+}

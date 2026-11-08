@@ -1,0 +1,3851 @@
+{
+  "schema": 1,
+  "capturedAtUtc": "2026-11-06T23:27:16.972278+00:00",
+  "sourceWorkspace": "<root>\\.worktrees\\qualification-mesh-01",
+  "copiedFiles": [
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\p0\\mesh-build-01\\build.json",
+        "bytes": 97080,
+        "sha256": "fd99ea7f70bf0e32386c2e68522fac724f3ddb9fcfb2ea16c029c07c0172a269"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/build/build.json",
+        "bytes": 97080,
+        "sha256": "fd99ea7f70bf0e32386c2e68522fac724f3ddb9fcfb2ea16c029c07c0172a269"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\p0\\mesh-build-01\\build.log",
+        "bytes": 5504,
+        "sha256": "628d86b0a0c3faceffe7b9582069880c951a65b6009506877d2c808a39386763"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/build/build.log",
+        "bytes": 5504,
+        "sha256": "628d86b0a0c3faceffe7b9582069880c951a65b6009506877d2c808a39386763"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\platform.json",
+        "bytes": 576,
+        "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/platform.json",
+        "bytes": 576,
+        "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\classfiles\\mesh-classfiles-01\\receipt.json",
+        "bytes": 40767,
+        "sha256": "57e04387ad16a31707340be1fff7020023f0aae4414c140522badbfd757acbd8"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/classfiles/receipt.json",
+        "bytes": 40767,
+        "sha256": "57e04387ad16a31707340be1fff7020023f0aae4414c140522badbfd757acbd8"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\classfiles\\mesh-classfiles-01\\scanner.json",
+        "bytes": 463018,
+        "sha256": "25c5dae808f65703a467b6f3ae9783b6b44eb42442909e093b9ac2c6353e1983"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/classfiles/scanner.json",
+        "bytes": 463018,
+        "sha256": "25c5dae808f65703a467b6f3ae9783b6b44eb42442909e093b9ac2c6353e1983"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\classfiles\\mesh-classfiles-01\\compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/classfiles/compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\classfiles\\mesh-classfiles-01\\scanner.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/classfiles/scanner.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\receipt.json",
+        "bytes": 31361,
+        "sha256": "4b6d9f58321d98a34325db10d97e7479e36672751dee8e06e0c3723c92ca1289"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/consumer/receipt.json",
+        "bytes": 31361,
+        "sha256": "4b6d9f58321d98a34325db10d97e7479e36672751dee8e06e0c3723c92ca1289"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/consumer/core-compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-execution.log",
+        "bytes": 1151,
+        "sha256": "23beab9ba16dbcdf4ed59ad94ae4c8ae26acd38a8fe4b5f036ff0bb2937b2862"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/consumer/core-execution.log",
+        "bytes": 1151,
+        "sha256": "23beab9ba16dbcdf4ed59ad94ae4c8ae26acd38a8fe4b5f036ff0bb2937b2862"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/consumer/embedded-core-compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-execution.log",
+        "bytes": 1145,
+        "sha256": "c3476ee163df306845a53979c5b491550feaae2b3ee6539bd2e05fbfad383f26"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/consumer/embedded-core-execution.log",
+        "bytes": 1145,
+        "sha256": "c3476ee163df306845a53979c5b491550feaae2b3ee6539bd2e05fbfad383f26"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/consumer/root-admission-compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-execution.log",
+        "bytes": 480,
+        "sha256": "03497b8054f90cfde53d5ea8eb7b9f82c733d6f4630cbd0aae15a818c010a1aa"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/consumer/root-admission-execution.log",
+        "bytes": 480,
+        "sha256": "03497b8054f90cfde53d5ea8eb7b9f82c733d6f4630cbd0aae15a818c010a1aa"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\collection.json",
+        "bytes": 23423,
+        "sha256": "eb033259087709b4d870402839ef018d7aa67d0a8528452776e71a6dec460d42"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native/collection.json",
+        "bytes": 23423,
+        "sha256": "eb033259087709b4d870402839ef018d7aa67d0a8528452776e71a6dec460d42"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\receipt.json",
+        "bytes": 23133,
+        "sha256": "506b80964dea26e4de813e44ae21915f725d5adfaa2a7a36278356eba616125d"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native/receipt.json",
+        "bytes": 23133,
+        "sha256": "506b80964dea26e4de813e44ae21915f725d5adfaa2a7a36278356eba616125d"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\process.log",
+        "bytes": 17496,
+        "sha256": "b4f85341a02f64c9c68cd50be2c9305a36c6bcfa9c784ee556d068f80546cf5c"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native/process.log",
+        "bytes": 17496,
+        "sha256": "b4f85341a02f64c9c68cd50be2c9305a36c6bcfa9c784ee556d068f80546cf5c"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\screenshots\\mesh-world.png",
+        "bytes": 302010,
+        "sha256": "eb5a304456b113b3a166c5c7bfcabcf7984d08a3ca079a9000e732464f081b1b"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native/screenshots/mesh-world.png",
+        "bytes": 302010,
+        "sha256": "eb5a304456b113b3a166c5c7bfcabcf7984d08a3ca079a9000e732464f081b1b"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\screenshots\\mesh-main-menu.png",
+        "bytes": 364783,
+        "sha256": "c104474f4a357836ec9ffabeb5e93074f399e9c515a19e5cf3856cc1b99b7613"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native/screenshots/mesh-main-menu.png",
+        "bytes": 364783,
+        "sha256": "c104474f4a357836ec9ffabeb5e93074f399e9c515a19e5cf3856cc1b99b7613"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\evidence\\collection.json",
+        "bytes": 6906,
+        "sha256": "5571854b203968efdddf52470d3d1314ef2ce0caa76a8566e72b3d32664b1446"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-server-01/collection.json",
+        "bytes": 6906,
+        "sha256": "5571854b203968efdddf52470d3d1314ef2ce0caa76a8566e72b3d32664b1446"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\evidence\\receipt.json",
+        "bytes": 4064,
+        "sha256": "d12432144bb9ece18f59b5311d2dd9a47fa3afd097283f67abc5018d07e984bd"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-server-01/receipt.json",
+        "bytes": 4064,
+        "sha256": "d12432144bb9ece18f59b5311d2dd9a47fa3afd097283f67abc5018d07e984bd"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\process.log",
+        "bytes": 9449,
+        "sha256": "a4c1c5450551395623f8f35c1fa64fcba51fc9410f047962badee99f9c042ae2"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-server-01/process.log",
+        "bytes": 9449,
+        "sha256": "a4c1c5450551395623f8f35c1fa64fcba51fc9410f047962badee99f9c042ae2"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\collection.json",
+        "bytes": 9808,
+        "sha256": "029def5a48b7fc514304e3738f1a4794086bf96a9e3ea78f2765738e4b786bc5"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-programs-01/collection.json",
+        "bytes": 9808,
+        "sha256": "029def5a48b7fc514304e3738f1a4794086bf96a9e3ea78f2765738e4b786bc5"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\receipt.json",
+        "bytes": 13292,
+        "sha256": "303dd07177472cb4f1067039bdf8f7c08309b4d9e4dfe7ac3a929a2bdeff00d1"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-programs-01/receipt.json",
+        "bytes": 13292,
+        "sha256": "303dd07177472cb4f1067039bdf8f7c08309b4d9e4dfe7ac3a929a2bdeff00d1"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\process.log",
+        "bytes": 10792,
+        "sha256": "3a6f2c69352aa66565e47e3d58b4490c52c9c2890e973a259d3348b000560222"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-programs-01/process.log",
+        "bytes": 10792,
+        "sha256": "3a6f2c69352aa66565e47e3d58b4490c52c9c2890e973a259d3348b000560222"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\screenshots\\program-gui.png",
+        "bytes": 290,
+        "sha256": "2fa96e57bb325e0a9af30f12b040a67fad096fcb119da18487c71b6b18d09452"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-programs-01/screenshots/program-gui.png",
+        "bytes": 290,
+        "sha256": "2fa96e57bb325e0a9af30f12b040a67fad096fcb119da18487c71b6b18d09452"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\screenshots\\program-replacement.png",
+        "bytes": 288,
+        "sha256": "396f449f53a49238aa047220a95d90973641692a9bddeeedf4d44e0b3ceb358c"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-programs-01/screenshots/program-replacement.png",
+        "bytes": 288,
+        "sha256": "396f449f53a49238aa047220a95d90973641692a9bddeeedf4d44e0b3ceb358c"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\screenshots\\program-full-image.png",
+        "bytes": 293,
+        "sha256": "aba237bd96d98d0d7f1a849ec8e68bf725662315e4cf6490a5dd7ce2657390ce"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-programs-01/screenshots/program-full-image.png",
+        "bytes": 293,
+        "sha256": "aba237bd96d98d0d7f1a849ec8e68bf725662315e4cf6490a5dd7ce2657390ce"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\screenshots\\main-menu.png",
+        "bytes": 342237,
+        "sha256": "b92dd38956b684ee75bd8557278edec8501a0dd05e69bfcfcb2a5015fe1d8950"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-programs-01/screenshots/main-menu.png",
+        "bytes": 342237,
+        "sha256": "b92dd38956b684ee75bd8557278edec8501a0dd05e69bfcfcb2a5015fe1d8950"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\collection.json",
+        "bytes": 13536,
+        "sha256": "5ad0861b19270d5b2b71241d2c4ed84a09967fdc84bc3e79bff7d6d7e16208ad"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/collection.json",
+        "bytes": 13536,
+        "sha256": "5ad0861b19270d5b2b71241d2c4ed84a09967fdc84bc3e79bff7d6d7e16208ad"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\receipt.json",
+        "bytes": 9881,
+        "sha256": "ec91848b1241e5991150334f8692315ecfb9ba901188ca2c0d94cd6988f1c655"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/receipt.json",
+        "bytes": 9881,
+        "sha256": "ec91848b1241e5991150334f8692315ecfb9ba901188ca2c0d94cd6988f1c655"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\events.jsonl",
+        "bytes": 11365,
+        "sha256": "82328c3692dbfe99d0e51c46cc242475932edd3ec3392ef4a56602a1c6bc5182"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/events.jsonl",
+        "bytes": 11365,
+        "sha256": "82328c3692dbfe99d0e51c46cc242475932edd3ec3392ef4a56602a1c6bc5182"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\process.log",
+        "bytes": 37137,
+        "sha256": "b8383f9ba51d6cb217d84cb0ecb019a631acc774a3b003822613df3dfc56c49b"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/process.log",
+        "bytes": 37137,
+        "sha256": "b8383f9ba51d6cb217d84cb0ecb019a631acc774a3b003822613df3dfc56c49b"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\01-initial.png",
+        "bytes": 398710,
+        "sha256": "da33d02ccf902c2d9d6716fbbe70f1a15b93f4390acc821068a5b2898f3e0250"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/screenshots/01-initial.png",
+        "bytes": 398710,
+        "sha256": "da33d02ccf902c2d9d6716fbbe70f1a15b93f4390acc821068a5b2898f3e0250"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\02-manifest-reload.png",
+        "bytes": 398716,
+        "sha256": "d3623e239c941d8095a7980d5e228105547d6044fe348cb9266db8b5f10390e0"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/screenshots/02-manifest-reload.png",
+        "bytes": 398716,
+        "sha256": "d3623e239c941d8095a7980d5e228105547d6044fe348cb9266db8b5f10390e0"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\03-texture-reload.png",
+        "bytes": 398701,
+        "sha256": "21e3c3b92a8431164148807609cd23899a8a8681c8dae69b7085cada02644f8f"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/screenshots/03-texture-reload.png",
+        "bytes": 398701,
+        "sha256": "21e3c3b92a8431164148807609cd23899a8a8681c8dae69b7085cada02644f8f"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\04-missing-fallback.png",
+        "bytes": 397709,
+        "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/screenshots/04-missing-fallback.png",
+        "bytes": 397709,
+        "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\05-malformed-fallback.png",
+        "bytes": 397709,
+        "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/screenshots/05-malformed-fallback.png",
+        "bytes": 397709,
+        "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\06-explicit-null.png",
+        "bytes": 397709,
+        "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/screenshots/06-explicit-null.png",
+        "bytes": 397709,
+        "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\07-resized.png",
+        "bytes": 228372,
+        "sha256": "490ae27c3e08eb06d89f7a31ad7ecc2d86f01046a78bd4a2722051ffb5ff146b"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/screenshots/07-resized.png",
+        "bytes": 228372,
+        "sha256": "490ae27c3e08eb06d89f7a31ad7ecc2d86f01046a78bd4a2722051ffb5ff146b"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\08-closed.png",
+        "bytes": 481692,
+        "sha256": "9db9a4ac529bf7de6a2ed5b79cc1374551bc36c2edb4fffebc59b9fcc324aaa6"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-mui-01/screenshots/08-closed.png",
+        "bytes": 481692,
+        "sha256": "9db9a4ac529bf7de6a2ed5b79cc1374551bc36c2edb4fffebc59b9fcc324aaa6"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\collection.json",
+        "bytes": 9592,
+        "sha256": "4e838babe68b4ceed0e029072e646c1bc7d466d6f746c087eecf69e7e2b1f21c"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-base-01/collection.json",
+        "bytes": 9592,
+        "sha256": "4e838babe68b4ceed0e029072e646c1bc7d466d6f746c087eecf69e7e2b1f21c"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\receipt.json",
+        "bytes": 2917,
+        "sha256": "67c8bfc48b369e677414ae406d87f787149dd6fb8ae87e0ade43e7325a99af0a"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-base-01/receipt.json",
+        "bytes": 2917,
+        "sha256": "67c8bfc48b369e677414ae406d87f787149dd6fb8ae87e0ade43e7325a99af0a"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\events.jsonl",
+        "bytes": 1020,
+        "sha256": "0dc11faacf83f1363c27b75efa879c704c46ea7e58a1a0bc4c97202c1089e292"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-base-01/events.jsonl",
+        "bytes": 1020,
+        "sha256": "0dc11faacf83f1363c27b75efa879c704c46ea7e58a1a0bc4c97202c1089e292"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\process.log",
+        "bytes": 10786,
+        "sha256": "32ec7792a3c80d459626aa04f2fa5b98da4e623efd140956b3c3b0e639d5b63b"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-base-01/process.log",
+        "bytes": 10786,
+        "sha256": "32ec7792a3c80d459626aa04f2fa5b98da4e623efd140956b3c3b0e639d5b63b"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\screenshots\\01-base-menu.png",
+        "bytes": 558694,
+        "sha256": "107552a6ed3ab9801a4a656d1f87920d2a2d0ddf318c1e3a04a1c3019c2052a4"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/regression/mesh-base-01/screenshots/01-base-menu.png",
+        "bytes": 558694,
+        "sha256": "107552a6ed3ab9801a4a656d1f87920d2a2d0ddf318c1e3a04a1c3019c2052a4"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\evidence\\p0\\mesh-costs-build-01\\build.json",
+        "bytes": 97860,
+        "sha256": "9a77d0d69571fae706322b22488ba163d73f519364f611c52efa40a52fdff875"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native-costs/build/build.json",
+        "bytes": 97860,
+        "sha256": "9a77d0d69571fae706322b22488ba163d73f519364f611c52efa40a52fdff875"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\evidence\\p0\\mesh-costs-build-01\\build.log",
+        "bytes": 5546,
+        "sha256": "773634c11a45dc533ddb482a132e201d9dfaa3efb8866adb9c81ac18857ccf0a"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native-costs/build/build.log",
+        "bytes": 5546,
+        "sha256": "773634c11a45dc533ddb482a132e201d9dfaa3efb8866adb9c81ac18857ccf0a"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\collection.json",
+        "bytes": 60722,
+        "sha256": "88fe862943c8aa9fe3ace8b9e62c23f30dce2edbe849ffd0c23c99578b03cba5"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native-costs/collection.json",
+        "bytes": 60722,
+        "sha256": "88fe862943c8aa9fe3ace8b9e62c23f30dce2edbe849ffd0c23c99578b03cba5"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\receipt.json",
+        "bytes": 58539,
+        "sha256": "0f8bf93c718a8b5a0b2e65075d2e0960de517db0f961df494c8d7facde432bbe"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native-costs/receipt.json",
+        "bytes": 58539,
+        "sha256": "0f8bf93c718a8b5a0b2e65075d2e0960de517db0f961df494c8d7facde432bbe"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\r2-native-costs-registration.md",
+        "bytes": 5274,
+        "sha256": "4396bf14c9cdbe8a99aeda9943a56ec49189a98d1fdc301a369310d35d64336d"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native-costs/r2-native-costs-registration.md",
+        "bytes": 5274,
+        "sha256": "4396bf14c9cdbe8a99aeda9943a56ec49189a98d1fdc301a369310d35d64336d"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\process.log",
+        "bytes": 17532,
+        "sha256": "518a77a00526fd953a07bf1ea8e00d10dc14b984769a330e08bddb7fc74cc213"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native-costs/process.log",
+        "bytes": 17532,
+        "sha256": "518a77a00526fd953a07bf1ea8e00d10dc14b984769a330e08bddb7fc74cc213"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\screenshots\\mesh-world.png",
+        "bytes": 301833,
+        "sha256": "4998ce129888b4cd6d3b4cac1388b3e8ab7c087e54283a834eaef9fbc1cafd90"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native-costs/screenshots/mesh-world.png",
+        "bytes": 301833,
+        "sha256": "4998ce129888b4cd6d3b4cac1388b3e8ab7c087e54283a834eaef9fbc1cafd90"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\screenshots\\mesh-main-menu.png",
+        "bytes": 365151,
+        "sha256": "042e10962c657becdab24c746a122afa8119f35c6a9b56233b46f2ee3045b1ac"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/native-costs/screenshots/mesh-main-menu.png",
+        "bytes": 365151,
+        "sha256": "042e10962c657becdab24c746a122afa8119f35c6a9b56233b46f2ee3045b1ac"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\mesh\\native\\results\\native-plan-002.json",
+        "bytes": 130833,
+        "sha256": "1079006122613a47d36c1242cb3e1edbc2c8039c8af7d50724fe295186cd5477"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/native-plan-002.json",
+        "bytes": 130833,
+        "sha256": "1079006122613a47d36c1242cb3e1edbc2c8039c8af7d50724fe295186cd5477"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\verification\\mesh\\native\\results\\native-plan-002.md",
+        "bytes": 10210,
+        "sha256": "4463580e1d5ee88d4791829f844a9fd53359099b7d9a57ba8eea97957214bd9e"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/native-plan-002.md",
+        "bytes": 10210,
+        "sha256": "4463580e1d5ee88d4791829f844a9fd53359099b7d9a57ba8eea97957214bd9e"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\preparation.json",
+        "bytes": 309309,
+        "sha256": "f73bb1bc9e2625abadbebfcd4dc581b36be77a6e708a8cc2cb334e9c8e55602e"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/preparation.json",
+        "bytes": 309309,
+        "sha256": "f73bb1bc9e2625abadbebfcd4dc581b36be77a6e708a8cc2cb334e9c8e55602e"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\oracles.json",
+        "bytes": 100871,
+        "sha256": "c49e346b9c4608cf95b3afa786da5b225ae393c7c5a9bf416f5697e35f482abc"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/oracles.json",
+        "bytes": 100871,
+        "sha256": "c49e346b9c4608cf95b3afa786da5b225ae393c7c5a9bf416f5697e35f482abc"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\calibration\\receipt.json",
+        "bytes": 24293,
+        "sha256": "8f2a4b1bb77cf86df391f22a5729c8f552788d7bfb2ca27754ecc55457d19791"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/calibration/receipt.json",
+        "bytes": 24293,
+        "sha256": "8f2a4b1bb77cf86df391f22a5729c8f552788d7bfb2ca27754ecc55457d19791"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\packing\\receipt.json",
+        "bytes": 59801,
+        "sha256": "eb7b4c0b9ff4d11b3ec64ed50c4d94f850e2f3da744391d9285a3bc5dc53d73d"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/packing/receipt.json",
+        "bytes": 59801,
+        "sha256": "eb7b4c0b9ff4d11b3ec64ed50c4d94f850e2f3da744391d9285a3bc5dc53d73d"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\receipt.json",
+        "bytes": 48959,
+        "sha256": "2e03accbfca4b041acbd24c1d0cacb2f6167c36a7cd37f9bcf81b2d1c7e0b141"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/boundary/receipt.json",
+        "bytes": 48959,
+        "sha256": "2e03accbfca4b041acbd24c1d0cacb2f6167c36a7cd37f9bcf81b2d1c7e0b141"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\concurrent\\receipt.json",
+        "bytes": 21758,
+        "sha256": "997e6b3d53904f8653b4ce6d08ecd3b9a4e585688ec3be7a2f9aeb1911e32030"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/concurrent/receipt.json",
+        "bytes": 21758,
+        "sha256": "997e6b3d53904f8653b4ce6d08ecd3b9a4e585688ec3be7a2f9aeb1911e32030"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\calibration\\jmh.json",
+        "bytes": 20109,
+        "sha256": "e9f8d7b7bf1de3d07cc56b199d9e190443e0bfdfbd94b0df61dc223a46f48d59"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/calibration/jmh.json",
+        "bytes": 20109,
+        "sha256": "e9f8d7b7bf1de3d07cc56b199d9e190443e0bfdfbd94b0df61dc223a46f48d59"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\packing\\jmh.json",
+        "bytes": 100656,
+        "sha256": "85f9f0ccc2f5b6d2b2582ae974dbf4da5fa344fb06a51945a362dcd4783ba36d"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/packing/jmh.json",
+        "bytes": 100656,
+        "sha256": "85f9f0ccc2f5b6d2b2582ae974dbf4da5fa344fb06a51945a362dcd4783ba36d"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\jmh.json",
+        "bytes": 75032,
+        "sha256": "25b4823362b5f9d2e55ce2785a35dc56a9bf7e776381be41a721c7d238bbd512"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/boundary/jmh.json",
+        "bytes": 75032,
+        "sha256": "25b4823362b5f9d2e55ce2785a35dc56a9bf7e776381be41a721c7d238bbd512"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\concurrent\\jmh.json",
+        "bytes": 12224,
+        "sha256": "a364376761c710f6333e322b74a9e30afbad425de0871bacef391322e72d0263"
+      },
+      "copy": {
+        "path": "evidence/mesh/qualification-20261106/cpu/receipts/concurrent/jmh.json",
+        "bytes": 12224,
+        "sha256": "a364376761c710f6333e322b74a9e30afbad425de0871bacef391322e72d0263"
+      }
+    }
+  ],
+  "retainedFiles": [
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350258,
+      "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-sources.jar",
+      "bytes": 111204,
+      "sha256": "fe0ef8d68ac882640d2b82a28dc38f0ce058af2d2d1a5ca8fc66ca4e099b1ab7"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 235382,
+      "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev-sources.jar",
+      "bytes": 76037,
+      "sha256": "1e859c8ff8f29602fb7f90e9063cea26acf09dd16b996ea3ce22cd1209cdf99f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe-mcp.jar",
+      "bytes": 21937,
+      "sha256": "46e9db39b4039e3d0eb83ce30f4c77001aade342ed73433de53741fc819a4ba4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-native-probe.jar",
+      "bytes": 26151,
+      "sha256": "2c23da0a3f225348d46cf76a10010bba5f6d1120079ee30b04ac6a693de80641"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-program-probe.jar",
+      "bytes": 44434,
+      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-program-probe-mcp.jar",
+      "bytes": 43782,
+      "sha256": "a5ce1cd95e63fc4999a2664b396d97e71f7d59749677bba50d330bfcde73f7d4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-render-probe.jar",
+      "bytes": 44204,
+      "sha256": "bfe601315fab1f716a5d3bb12b0878223498ff2180238f49774bb054c4b8c850"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-render-probe-mcp.jar",
+      "bytes": 43524,
+      "sha256": "52f57213de158bdbf22d368bc9e7523d29e375ae82df1f5dc54d619ea44599ce"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-chunk-probe.jar",
+      "bytes": 29872,
+      "sha256": "fe2c4e195f4f775b87381711f0eb52ca514914df7bb0c6f012a45e96eab5e5d0"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-chunk-probe-mcp.jar",
+      "bytes": 29694,
+      "sha256": "ca2eb8518efcdb7e4f77c86fbc9c2eb74046b46b2dfc899d355f6625dac64254"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mesh-probe.jar",
+      "bytes": 59196,
+      "sha256": "ceb20fae3ffd02d8728b741d27608dc76d54346e15109059d30d72a4942059e0"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mesh-probe-mcp.jar",
+      "bytes": 58605,
+      "sha256": "44f45ac38a8ea4e1f07263c171e9e1a2b7bc6e5e748403ec0066c67241408e1c"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.animation.SampledTrackTest.xml",
+      "bytes": 1041,
+      "sha256": "0a4ea5cc901c2594d7410cffabedfcf2dd6b28cf481bb62486aaf604a16d19f4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.change.ChangePlanTest.xml",
+      "bytes": 1404,
+      "sha256": "0024d2692a3ef16610c1fd28718765aaed2825e24126ab6de5c48140013f4e54"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.diagnostics.StatusCaptureTest.xml",
+      "bytes": 1231,
+      "sha256": "00738b5f356b99f8a284ec3eec9b6f941dfe5c869f9c73a37fbaba836899de6f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.diagnostics.StatusSnapshotTest.xml",
+      "bytes": 1086,
+      "sha256": "1f86c81786c333e92bc0ca654c17a6aa47f1ad6142aa349da09d01739c4b3f38"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.document.DocumentLoaderTest.xml",
+      "bytes": 2483,
+      "sha256": "0a22ede3785f5d13395db9b3327054fc7d218b28c1b8f83eea4717db327206e9"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.editing.SnapshotEditSessionTest.xml",
+      "bytes": 3058,
+      "sha256": "5314a587ff44cd738e2a45a3e2cf8fab0c3061d071923916f6a01020d6f1c64e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.geometry.PickingTest.xml",
+      "bytes": 2614,
+      "sha256": "55dec8d1a162159dc60a341675e84c98749986605edc3183d08c43ef09b17abd"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.mesh.MeshContractsTest.xml",
+      "bytes": 2873,
+      "sha256": "8a22e506ef29c3f42183124597501aef4cc6353f05b06d061324c7ca7004f711"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.ownership.GuardedOwnerTest.xml",
+      "bytes": 1512,
+      "sha256": "af8ad551ef126c4d4bbba8919bbf1a62d44fee150fa4f2add5ac50bda92d2a3a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.ownership.ResourceScopeTest.xml",
+      "bytes": 1857,
+      "sha256": "dbbb4d0fe28d46ab76b6933125f3894c99f320e53aa47e4d24a4e476d8455497"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.persistence.AtomicFilesTest.xml",
+      "bytes": 2341,
+      "sha256": "eb27c3b3289f169c29b6c9e46f4ce6094eb8896bb46ea85b3aeeff38288479f4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.FaceAuthorizationTest.xml",
+      "bytes": 1238,
+      "sha256": "708d1acb01096a6509a9b2f79c2acfe98c2e90080ef62913dbcf845ceb8d5b1b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.ManifestDiagnosticsTest.xml",
+      "bytes": 618,
+      "sha256": "01249882bda3c3b20755aa50b133f76149f0feaa960d10fafb85211198473d2a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.RegistryIsolationTest.xml",
+      "bytes": 788,
+      "sha256": "5e2479d1a00ed31e7e932c231e4a88eb73b650e2a4df8cdbe6de68533bd604b4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.StyleCatalogTest.xml",
+      "bytes": 951,
+      "sha256": "271dad1b18f2643d3feec0a824c70b2bd22d700e952665bb6a0196868d46e445"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.VisualCatalogTest.xml",
+      "bytes": 1127,
+      "sha256": "08f7c34330a6a58de550d28c73b4ab904e9efe81e80cbd16b9483212e77b3363"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.VisualJsonBudgetTest.xml",
+      "bytes": 1488,
+      "sha256": "807c44a7724163a2950ff22d9959cbdbf0f7e4659892e1cc3bf0aaa33db0ad45"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.quantity.OwnedRemainderTest.xml",
+      "bytes": 1175,
+      "sha256": "a6815af488e639e096750a6455d5e146fa4412355cb1f20438c09d2bd8ed0bae"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.rules.RuleBoundsTest.xml",
+      "bytes": 1100,
+      "sha256": "6d8b85a1dae2c164914b9e140db3f341adac4510ad7e1ca82a524f118d924e51"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.rules.RuleCompositionTest.xml",
+      "bytes": 1541,
+      "sha256": "5daa79dfdbda7ff666cb22dcfe8a4abef43ac001243a4b2226e0ab166852fc69"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.scheduling.LatestTaskGateTest.xml",
+      "bytes": 1863,
+      "sha256": "13267a05beeded71888d7783c65ac7d7dca6e09c47bab580c8594aa3553475cd"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.scheduling.WakeGateTest.xml",
+      "bytes": 2099,
+      "sha256": "fdf9a4dd7a32ecfd587d5cef63bd5f047621b98b9161cfc177f7935dc636db2e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformAttemptTest.xml",
+      "bytes": 2088,
+      "sha256": "38cca89c08a1f4dea0bf553cf4432d3c14f61b445e60140ad9ed4e69f88ea5a6"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformOwnershipTest.xml",
+      "bytes": 1414,
+      "sha256": "3bb989346df4e549c22f62004743f0bf3c628bc296e9a6768f3a0ac2253032ab"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformPipelineTest.xml",
+      "bytes": 1509,
+      "sha256": "5971cf376335572a6d1ea627ab68b38adcf7d5025c8abce9b960dd111631540b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.validation.DecodeBudgetTest.xml",
+      "bytes": 1054,
+      "sha256": "5461cd8924d594d29cbb9c189dcb41ab3f2b9aed5bc7985b4576061dbb2c32ba"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.world.VerticalQueryTest.xml",
+      "bytes": 2416,
+      "sha256": "841e8d6828dffe55920127541d04d06306f9fa078fad86c4676e06dd2161c970"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.world.WorldObservationsTest.xml",
+      "bytes": 2266,
+      "sha256": "e911bc97a535dad617a418f931e9c9596734765d06355600c3e8a98a3392f273"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.internal.RegistrationHandleTest.xml",
+      "bytes": 583,
+      "sha256": "0d573bacd6adc87e46db18a6d4f4ba24529ecf176132db127cd49d22cde8b768"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.internal.ReleaseBatchTest.xml",
+      "bytes": 618,
+      "sha256": "66be6b11f6e81f039adab3ae3cf17edbe6c2558ba879f03bd63ea2764931697b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\test-results\\test\\TEST-dev.orthlib.client.mesh.MeshCaptureTest.xml",
+      "bytes": 1119,
+      "sha256": "0cfb1d57227aeb5b40874b61f1c34c8f99a247256f362a11bf832084ed9bdb2b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\test-results\\test\\TEST-dev.orthlib.client.mesh.MeshPlanTest.xml",
+      "bytes": 1548,
+      "sha256": "e0e5e76a3c7b9a9ed0a6007004358643fa33b76a9a4fd3e577fec74bdbad10a9"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\test-results\\test\\TEST-dev.orthlib.client.presentation.MinecraftImagesTest.xml",
+      "bytes": 1970,
+      "sha256": "f56704a212688e7f722e1b26090fec9bafd8fe2331fffc3c95203f4348e82bf5"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\test-results\\test\\TEST-dev.orthlib.client.presentation.VisualResourceServiceTest.xml",
+      "bytes": 2796,
+      "sha256": "01b1c56b2957253f69b559175b085e54ade96ff422f3813f878f92884174ea2b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\test-results\\test\\TEST-dev.orthlib.client.program.ProgramResourceTest.xml",
+      "bytes": 3527,
+      "sha256": "c19fbcf9ce011ad906d998f30d62a7f946e19e5f70efb122869c16cac1cacae3"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\test-results\\test\\TEST-dev.orthlib.minecraft.nbt.NbtDecoderTest.xml",
+      "bytes": 2137,
+      "sha256": "ad2e9716afb6c588c5b0635ba919a60ccb8eb1cb4fc42d97c4af9f64b2c1fba5"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.AssetAndConservationTest.xml",
+      "bytes": 757,
+      "sha256": "09f5ace55e54635dc1b8c87c3b47688cc13dc7aba1dde0bc7b7c80882f289b5b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.ParityProbeTest.xml",
+      "bytes": 960,
+      "sha256": "b4942c1984a38189be9676e460e65b4ddda7aa363b2ebddc7d58248534ef612e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.ProcessCheckpointTest.xml",
+      "bytes": 717,
+      "sha256": "e255e3cd4aca53c10df18bc4f1851c62dcb344826e2a504b2c59bdf4ab9132d2"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\test-results\\muiTest\\TEST-dev.orthlib.integration.mui.MuiPresentationTest.xml",
+      "bytes": 1765,
+      "sha256": "394feb22c2958ffe1e102124e2cf02b0ede837931c68411b54d0ef1d86be4d79"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\p0\\mesh-build-01\\build.log",
+      "bytes": 5504,
+      "sha256": "628d86b0a0c3faceffe7b9582069880c951a65b6009506877d2c808a39386763"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\classfiles\\mesh-classfiles-01\\compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\classfiles\\mesh-classfiles-01\\scanner.json",
+      "bytes": 463018,
+      "sha256": "25c5dae808f65703a467b6f3ae9783b6b44eb42442909e093b9ac2c6353e1983"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\classfiles\\mesh-classfiles-01\\scanner.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\MeshConsumerProbe.java",
+      "bytes": 12993,
+      "sha256": "79dc7b05c8d63a9decd2b1e58f751c82412e52e760b5a509dd6aeb58893e0b02"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe$1.class",
+      "bytes": 997,
+      "sha256": "4664150a7e981917110d8425445b7770a05ea519ba315b3cb4ddef87858133fe"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe$2.class",
+      "bytes": 702,
+      "sha256": "4776a3e3a6f39c77658c0dfc73dbe44e994c80475cc649633fde47fd886dfe60"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe$3.class",
+      "bytes": 912,
+      "sha256": "cb329e0b69e2d9406232e2c2a77284a225ba1d3777da059780c8442c6ec667a9"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe$4.class",
+      "bytes": 870,
+      "sha256": "7fe1358075776e307768d5ccf092f358c581587c8acbe90ecf8dc82aef84dde4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe.class",
+      "bytes": 17416,
+      "sha256": "3f44d6b29fff37ac1fab5ece0d9688c34d21cf0df07591b00b8e94f2dfe910fa"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-class-load.log",
+      "bytes": 114388,
+      "sha256": "c0c19affd23336e6795bb81b9088ce77fbb3632d4e9d0e4c64bd959d6e7e0783"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe$1.class",
+      "bytes": 997,
+      "sha256": "4664150a7e981917110d8425445b7770a05ea519ba315b3cb4ddef87858133fe"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe$2.class",
+      "bytes": 702,
+      "sha256": "4776a3e3a6f39c77658c0dfc73dbe44e994c80475cc649633fde47fd886dfe60"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe$3.class",
+      "bytes": 912,
+      "sha256": "cb329e0b69e2d9406232e2c2a77284a225ba1d3777da059780c8442c6ec667a9"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe$4.class",
+      "bytes": 870,
+      "sha256": "7fe1358075776e307768d5ccf092f358c581587c8acbe90ecf8dc82aef84dde4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe.class",
+      "bytes": 17416,
+      "sha256": "3f44d6b29fff37ac1fab5ece0d9688c34d21cf0df07591b00b8e94f2dfe910fa"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-class-load.log",
+      "bytes": 114373,
+      "sha256": "f9ce94a1aaf1e711b3f30b9e4e39e348190bb2ffd1d6cdc06088560e0ac7042f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\MeshNativeConsumerProbe.java",
+      "bytes": 5624,
+      "sha256": "aa75ce55e9ebeaf6991d249b5516077557d233cc5bb46325a3f7b6bbc21e9fdd"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\root-admission\\classes\\MeshNativeConsumerProbe$Workflow.class",
+      "bytes": 2967,
+      "sha256": "d6b5e06ff813de6275fdb5767e1112ef6bc1349549534eeba60cf670769e4beb"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\root-admission\\classes\\MeshNativeConsumerProbe.class",
+      "bytes": 7815,
+      "sha256": "b82de133e135a3cae2102780b491c7e50029d2f8f1a581e7cf6fb223a7af4b18"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-class-load.log",
+      "bytes": 96264,
+      "sha256": "8f30f0f2fe8629c9c3934f92b9ded64ea4d0c74fe633879876c54de29b0e8661"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\inspect_mesh_consumer.py",
+      "bytes": 26572,
+      "sha256": "2817042db92bfcf53243e25fc81bc7dc2734fd9487d03053c6ca5d2d3c8638fb"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\platform_target.py",
+      "bytes": 6547,
+      "sha256": "0d1bb1fe5681d9d5db744b2a19210bcb36360aa18166eb46d6945150e7a48f37"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\evidence_inputs.py",
+      "bytes": 723,
+      "sha256": "6ab6a659a33c1abbf93177b4629b6e1f7de37292142441e9f6d8029b3c12fb22"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\docs\\acceptance\\r2-exported.md",
+      "bytes": 3831,
+      "sha256": "25115270f8b47b1701b7b4a0265e7c17c302d1e900a7ce707234d2e9a018ec54"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\p0\\mesh-build-01\\build.json",
+      "bytes": 97080,
+      "sha256": "fd99ea7f70bf0e32386c2e68522fac724f3ddb9fcfb2ea16c029c07c0172a269"
+    },
+    {
+      "path": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "bytes": 7002985,
+      "sha256": "934fabe632d355de5e9074f01f81e824b7364e771c2ea8946ed227755643e5ec"
+    },
+    {
+      "path": "<gradle-home>\\caches\\9.8.1\\transforms\\fc335181dc4b005ad9d86c2c92fcc26d\\transformed\\cleanroom-userdev.jar",
+      "bytes": 5341874,
+      "sha256": "9f49f3805d79a1b3dd4b30c0dd2adebc6804285b2040fb91e1922aecbbdbc020"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\guava\\33.6.0-jre\\c376b13067cc99a5774403530953f7b05a91e218\\guava-33.6.0-jre.jar",
+      "bytes": 3064793,
+      "sha256": "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.jspecify\\jspecify\\1.0.0\\7425a601c1c7ec76645a78d22b8c6a627edee507\\jspecify-1.0.0.jar",
+      "bytes": 3819,
+      "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\consumer.java",
+      "bytes": 12993,
+      "sha256": "79dc7b05c8d63a9decd2b1e58f751c82412e52e760b5a509dd6aeb58893e0b02"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\runner.py",
+      "bytes": 26572,
+      "sha256": "2817042db92bfcf53243e25fc81bc7dc2734fd9487d03053c6ca5d2d3c8638fb"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\platformHelper.py",
+      "bytes": 6547,
+      "sha256": "0d1bb1fe5681d9d5db744b2a19210bcb36360aa18166eb46d6945150e7a48f37"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\sourceHelper.py",
+      "bytes": 723,
+      "sha256": "6ab6a659a33c1abbf93177b4629b6e1f7de37292142441e9f6d8029b3c12fb22"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\profile.md",
+      "bytes": 3831,
+      "sha256": "25115270f8b47b1701b7b4a0265e7c17c302d1e900a7ce707234d2e9a018ec54"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\buildReceipt.json",
+      "bytes": 97080,
+      "sha256": "fd99ea7f70bf0e32386c2e68522fac724f3ddb9fcfb2ea16c029c07c0172a269"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-execution.log",
+      "bytes": 1151,
+      "sha256": "23beab9ba16dbcdf4ed59ad94ae4c8ae26acd38a8fe4b5f036ff0bb2937b2862"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-execution.log",
+      "bytes": 1145,
+      "sha256": "c3476ee163df306845a53979c5b491550feaae2b3ee6539bd2e05fbfad383f26"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-execution.log",
+      "bytes": 480,
+      "sha256": "03497b8054f90cfde53d5ea8eb7b9f82c733d6f4630cbd0aae15a818c010a1aa"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\launch.json",
+      "bytes": 766026,
+      "sha256": "724d1a620f85f09fcfdd27db4ab1c5ddb6c136a712d7b50a8d1c04b833bfd870"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\receipt.json",
+      "bytes": 23133,
+      "sha256": "506b80964dea26e4de813e44ae21915f725d5adfaa2a7a36278356eba616125d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\process.log",
+      "bytes": 17496,
+      "sha256": "b4f85341a02f64c9c68cd50be2c9305a36c6bcfa9c784ee556d068f80546cf5c"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\source-snapshot.zip",
+      "bytes": 554168,
+      "sha256": "6c3825cdc8ec3879320fc3cd07dbd27a0aaa1010e4cdd6655e0739e61e146c19"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\client\\mods\\orthlib-0.5.0-dev-mesh-probe.jar",
+      "bytes": 59196,
+      "sha256": "ceb20fae3ffd02d8728b741d27608dc76d54346e15109059d30d72a4942059e0"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+      "bytes": 684590,
+      "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\client\\class-load.log",
+      "bytes": 2860605,
+      "sha256": "db64f9b1e01342e5f6cf14d728391f22ae81a95c333d5719a1dc26096c80c39b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\client\\native-libraries.log",
+      "bytes": 160702,
+      "sha256": "0bfc284e05480033a7ab944222cf1bae5af6b64fb644ef578b8b3a136504d7af"
+    },
+    {
+      "path": "<jdk>\\bin\\awt.dll",
+      "bytes": 1428096,
+      "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+    },
+    {
+      "path": "<jdk>\\bin\\extnet.dll",
+      "bytes": 24696,
+      "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+    },
+    {
+      "path": "<jdk>\\bin\\jimage.dll",
+      "bytes": 33408,
+      "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+    },
+    {
+      "path": "<jdk>\\bin\\management.dll",
+      "bytes": 29816,
+      "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+    },
+    {
+      "path": "<jdk>\\bin\\management_ext.dll",
+      "bytes": 36472,
+      "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+    },
+    {
+      "path": "<jdk>\\bin\\net.dll",
+      "bytes": 61048,
+      "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+    },
+    {
+      "path": "<jdk>\\bin\\nio.dll",
+      "bytes": 81536,
+      "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+    },
+    {
+      "path": "<jdk>\\bin\\sunmscapi.dll",
+      "bytes": 49792,
+      "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+    },
+    {
+      "path": "<jdk>\\bin\\syslookup.dll",
+      "bytes": 28800,
+      "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+    },
+    {
+      "path": "<jdk>\\bin\\zip.dll",
+      "bytes": 82048,
+      "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+    },
+    {
+      "path": "<windir>\\System32\\ucrtbase.dll",
+      "bytes": 1399656,
+      "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\tmp\\jna-110625440\\jna3199999213134282662.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\screenshots\\mesh-world.png",
+      "bytes": 302010,
+      "sha256": "eb5a304456b113b3a166c5c7bfcabcf7984d08a3ca079a9000e732464f081b1b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\screenshots\\mesh-main-menu.png",
+      "bytes": 364783,
+      "sha256": "c104474f4a357836ec9ffabeb5e93074f399e9c515a19e5cf3856cc1b99b7613"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\client\\saves\\orthlib-mesh-mesh-native-01\\level.dat",
+      "bytes": 13237,
+      "sha256": "5ea3da4d5ecffe72020c9dec48355966b09c6ed76a308b16fbd1688fc1d77f21"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\java.args",
+      "bytes": 23789,
+      "sha256": "6134e77088ce1bf63b704646b496d5bfda798f1968844ee5bab9278dd9afcbf2"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\launch.json",
+      "bytes": 180209,
+      "sha256": "cf107f84dc8a27e6901fef9e529181ca62de11159f3b2094da1241cdc3785489"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\evidence\\receipt.json",
+      "bytes": 4064,
+      "sha256": "d12432144bb9ece18f59b5311d2dd9a47fa3afd097283f67abc5018d07e984bd"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\process.log",
+      "bytes": 9449,
+      "sha256": "a4c1c5450551395623f8f35c1fa64fcba51fc9410f047962badee99f9c042ae2"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\evidence\\source-snapshot.zip",
+      "bytes": 554168,
+      "sha256": "9d9e76108e12920bd9ea913dda6f2655fb5262b55dc2e643c51f96968e553453"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\minecraft-server-1.12.2.jar",
+      "bytes": 30222121,
+      "sha256": "fe1f9274e6dad9191bf6e6e8e36ee6ebc737f373603df0946aafcded0d53167e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\class-load.log",
+      "bytes": 1852190,
+      "sha256": "c9e06ed24f2c661dc9225841b8fa18dc555dec71e4eddd7700c33465d5d47de7"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\native-libraries.log",
+      "bytes": 81374,
+      "sha256": "08b7ae7f3ac54bca7e3c36045b2a529cf2494df675c0e82da99b436d6f67f393"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\launch.json",
+      "bytes": 765052,
+      "sha256": "a6ef1de74e98c316683bfb05c1700bf5b24829ba0b0c6758d985b75232c812ff"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\receipt.json",
+      "bytes": 13292,
+      "sha256": "303dd07177472cb4f1067039bdf8f7c08309b4d9e4dfe7ac3a929a2bdeff00d1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\process.log",
+      "bytes": 10792,
+      "sha256": "3a6f2c69352aa66565e47e3d58b4490c52c9c2890e973a259d3348b000560222"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\source-snapshot.zip",
+      "bytes": 554168,
+      "sha256": "537511b502439b3b6321a2675419d69f1c038905805690d12c22196ef2a88260"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\client\\mods\\orthlib-0.5.0-dev-program-probe.jar",
+      "bytes": 44434,
+      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\client\\class-load.log",
+      "bytes": 2520358,
+      "sha256": "203ca24326fde165944cf6f3c5651f95a50782bd6b57efb5760d1e805d047dac"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\client\\native-libraries.log",
+      "bytes": 144925,
+      "sha256": "626ce4afd19ebca173bbf71aea94a170350c3382e8980a8e650f1aecb4e03d2d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\tmp\\jna-110625440\\jna1243929542678369078.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\screenshots\\program-gui.png",
+      "bytes": 290,
+      "sha256": "2fa96e57bb325e0a9af30f12b040a67fad096fcb119da18487c71b6b18d09452"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\screenshots\\program-replacement.png",
+      "bytes": 288,
+      "sha256": "396f449f53a49238aa047220a95d90973641692a9bddeeedf4d44e0b3ceb358c"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\screenshots\\program-full-image.png",
+      "bytes": 293,
+      "sha256": "aba237bd96d98d0d7f1a849ec8e68bf725662315e4cf6490a5dd7ce2657390ce"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\screenshots\\main-menu.png",
+      "bytes": 342237,
+      "sha256": "b92dd38956b684ee75bd8557278edec8501a0dd05e69bfcfcb2a5015fe1d8950"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\launch.json",
+      "bytes": 765177,
+      "sha256": "7178f7166d930a94639dac0ed352b5b03f1d16a80cb2c90ee2147a46ccadd8ab"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\receipt.json",
+      "bytes": 9881,
+      "sha256": "ec91848b1241e5991150334f8692315ecfb9ba901188ca2c0d94cd6988f1c655"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\events.jsonl",
+      "bytes": 11365,
+      "sha256": "82328c3692dbfe99d0e51c46cc242475932edd3ec3392ef4a56602a1c6bc5182"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\process.log",
+      "bytes": 37137,
+      "sha256": "b8383f9ba51d6cb217d84cb0ecb019a631acc774a3b003822613df3dfc56c49b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\source-snapshot.zip",
+      "bytes": 554168,
+      "sha256": "4875d20d9dcd5100e490e414ea0e36d77cc9e962c82aea6fb284e4288bf69e20"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\modularui\\3.1.6\\be2d067fe4e8815c5c025416019f9a8037d26be0\\modularui-3.1.6.jar",
+      "bytes": 2338491,
+      "sha256": "4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\mods\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\mods\\modularui-3.1.6.jar",
+      "bytes": 2338491,
+      "sha256": "4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\class-load.log",
+      "bytes": 2766021,
+      "sha256": "96b51cd8671e8b0f42300fbb383fd1ef6115e6ef34bf4a6aa9e318deef53c59d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\native-libraries.log",
+      "bytes": 158253,
+      "sha256": "f3df51f9095ca17c01bd27927481972d64d7a9d9ec48dd7de6a37645949f5cfc"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\tmp\\jna-110625440\\jna1132906227250323536.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\01-initial.png",
+      "bytes": 398710,
+      "sha256": "da33d02ccf902c2d9d6716fbbe70f1a15b93f4390acc821068a5b2898f3e0250"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\02-manifest-reload.png",
+      "bytes": 398716,
+      "sha256": "d3623e239c941d8095a7980d5e228105547d6044fe348cb9266db8b5f10390e0"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\03-texture-reload.png",
+      "bytes": 398701,
+      "sha256": "21e3c3b92a8431164148807609cd23899a8a8681c8dae69b7085cada02644f8f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\04-missing-fallback.png",
+      "bytes": 397709,
+      "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\05-malformed-fallback.png",
+      "bytes": 397709,
+      "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\06-explicit-null.png",
+      "bytes": 397709,
+      "sha256": "5f31f63971f53e3d403ac5a1bdcb759b09279365325708a0373c4dc6607f8bf8"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\07-resized.png",
+      "bytes": 228372,
+      "sha256": "490ae27c3e08eb06d89f7a31ad7ecc2d86f01046a78bd4a2722051ffb5ff146b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\evidence\\screenshots\\08-closed.png",
+      "bytes": 481692,
+      "sha256": "9db9a4ac529bf7de6a2ed5b79cc1374551bc36c2edb4fffebc59b9fcc324aaa6"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\launch.json",
+      "bytes": 763956,
+      "sha256": "e3999614116bbd44b399fa0761cc1ab2c4cb2e4d976db1b643f90912112d3a69"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\receipt.json",
+      "bytes": 2917,
+      "sha256": "67c8bfc48b369e677414ae406d87f787149dd6fb8ae87e0ade43e7325a99af0a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\events.jsonl",
+      "bytes": 1020,
+      "sha256": "0dc11faacf83f1363c27b75efa879c704c46ea7e58a1a0bc4c97202c1089e292"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\process.log",
+      "bytes": 10786,
+      "sha256": "32ec7792a3c80d459626aa04f2fa5b98da4e623efd140956b3c3b0e639d5b63b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\source-snapshot.zip",
+      "bytes": 554168,
+      "sha256": "219307b4a33dae0f6688e3117e83fac9d123d215561400d0fece059b037f7c2c"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\class-load.log",
+      "bytes": 2498601,
+      "sha256": "f35a217e1e54f39956db0971fbac2d2299df19c101172a520ebefc4317bce19b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\native-libraries.log",
+      "bytes": 139930,
+      "sha256": "16fa764409ed86f0a40d4c117e4143d7f6cec49c59e5059c9bbf4f4a0bfa440e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\tmp\\jna-110625440\\jna6153499127808065532.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\screenshots\\01-base-menu.png",
+      "bytes": 558694,
+      "sha256": "107552a6ed3ab9801a4a656d1f87920d2a2d0ddf318c1e3a04a1c3019c2052a4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350258,
+      "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-sources.jar",
+      "bytes": 111204,
+      "sha256": "fe0ef8d68ac882640d2b82a28dc38f0ce058af2d2d1a5ca8fc66ca4e099b1ab7"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 235382,
+      "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\libs\\orthlib-core-0.5.0-dev-sources.jar",
+      "bytes": 76037,
+      "sha256": "1e859c8ff8f29602fb7f90e9063cea26acf09dd16b996ea3ce22cd1209cdf99f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-platform-probe-mcp.jar",
+      "bytes": 21937,
+      "sha256": "46e9db39b4039e3d0eb83ce30f4c77001aade342ed73433de53741fc819a4ba4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-native-probe.jar",
+      "bytes": 26151,
+      "sha256": "2c23da0a3f225348d46cf76a10010bba5f6d1120079ee30b04ac6a693de80641"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-program-probe.jar",
+      "bytes": 44434,
+      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-program-probe-mcp.jar",
+      "bytes": 43782,
+      "sha256": "a5ce1cd95e63fc4999a2664b396d97e71f7d59749677bba50d330bfcde73f7d4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-render-probe.jar",
+      "bytes": 44204,
+      "sha256": "bfe601315fab1f716a5d3bb12b0878223498ff2180238f49774bb054c4b8c850"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-render-probe-mcp.jar",
+      "bytes": 43524,
+      "sha256": "52f57213de158bdbf22d368bc9e7523d29e375ae82df1f5dc54d619ea44599ce"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-chunk-probe.jar",
+      "bytes": 29872,
+      "sha256": "fe2c4e195f4f775b87381711f0eb52ca514914df7bb0c6f012a45e96eab5e5d0"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-chunk-probe-mcp.jar",
+      "bytes": 29694,
+      "sha256": "ca2eb8518efcdb7e4f77c86fbc9c2eb74046b46b2dfc899d355f6625dac64254"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mesh-probe.jar",
+      "bytes": 67268,
+      "sha256": "59fd790f85ee1c595925495440419fb44575309b46a6f4e21550a8c1bb509b5e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\libs\\orthlib-0.5.0-dev-mesh-probe-mcp.jar",
+      "bytes": 66726,
+      "sha256": "e67abffdceee67a4009bb2d7d8c82416fd382f4a524dca46f980bd4464ef96ef"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.animation.SampledTrackTest.xml",
+      "bytes": 1041,
+      "sha256": "1d3e53ed12a731a557979a617e14a63784326b3d9c05e8d7febb840a5f7d1fc3"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.change.ChangePlanTest.xml",
+      "bytes": 1402,
+      "sha256": "b245d3040cfce48eda9495596a34d08e468f89d2415a411fab14fc69820be4c2"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.diagnostics.StatusCaptureTest.xml",
+      "bytes": 1231,
+      "sha256": "017d39f9236dbfaed3772907a7850fde37ec369e50f303fefee7006321695d9e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.diagnostics.StatusSnapshotTest.xml",
+      "bytes": 1086,
+      "sha256": "bceb23cf19aac0ccbe3e28bc310eaa3f0d4422595ac394b6e64ae850078f4ed9"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.document.DocumentLoaderTest.xml",
+      "bytes": 2484,
+      "sha256": "e2df2ce3d453e68e996cbea669a2b02ae31989825b4ddb62ef9c54807e58b0d4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.editing.SnapshotEditSessionTest.xml",
+      "bytes": 3047,
+      "sha256": "f224b4a3a5e6b17077157455b84255f2c98378578614eb34230655379d38605e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.geometry.PickingTest.xml",
+      "bytes": 2614,
+      "sha256": "299d6f23f5c59be3aea7b80ba99101bc85a6340f3c0ae199d6ab2a8ee6e02437"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.mesh.MeshContractsTest.xml",
+      "bytes": 2871,
+      "sha256": "307b822d30385c0cccd4824c2e56d1096e33333b64d263b14eaa50f080058786"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.ownership.GuardedOwnerTest.xml",
+      "bytes": 1512,
+      "sha256": "f7dc1a25fd29c9ee77374dac49af037000a3507bf527b15bc7ee507490bc9997"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.ownership.ResourceScopeTest.xml",
+      "bytes": 1855,
+      "sha256": "5962b5c9dd37eabf1f3b878abf89f371e9b6fa2cdb83c0bc91185715dc57efce"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.persistence.AtomicFilesTest.xml",
+      "bytes": 2342,
+      "sha256": "5fd24553d1d49201a3bd24b84740f3f8a99efd131625c42dd951f68393f4fe99"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.FaceAuthorizationTest.xml",
+      "bytes": 1238,
+      "sha256": "7468303461ae7477c6b9c0fe130b7d2a83f50112c07a3a48b34da91679d786f7"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.ManifestDiagnosticsTest.xml",
+      "bytes": 618,
+      "sha256": "b20953e034c2aea21e90bb701b9628ac1c1879a4d4df0b5fa89f82080b439ecd"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.RegistryIsolationTest.xml",
+      "bytes": 784,
+      "sha256": "0b0511743635fe56a6b2a75227cf961dbff11c05e38425ec1888fb519d52c9f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.StyleCatalogTest.xml",
+      "bytes": 952,
+      "sha256": "88e9514c14e595b8d14085b4707878d2cbd185800ec1f71bdaf2bb95c0b15e1a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.VisualCatalogTest.xml",
+      "bytes": 1125,
+      "sha256": "71f9ba6ee2b5e290621d2b150a89bf4a50e49c08782aa6f4facc6549384f83de"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.VisualJsonBudgetTest.xml",
+      "bytes": 1488,
+      "sha256": "3ad985a8ab47ad321de0f30358a816f296f8af232dad6272cdba5a0bafec7390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.quantity.OwnedRemainderTest.xml",
+      "bytes": 1177,
+      "sha256": "c46dffaae9ad2bb2d6581a8bbe69e5c1dc42d3954ab1359b328aef709ba111ed"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.rules.RuleBoundsTest.xml",
+      "bytes": 1100,
+      "sha256": "e36db3891ca977e24c2c913fd558b13205c780039079714c89bff5249e19a970"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.rules.RuleCompositionTest.xml",
+      "bytes": 1541,
+      "sha256": "c65babd7a50341667de32d9ce98635230989faffa4a9e9b694bb432721f5faff"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.scheduling.LatestTaskGateTest.xml",
+      "bytes": 1859,
+      "sha256": "4c01dea4f623dc1ab7c809e3f7d70acdb3ce54654c5f85dc4023eabc6e189603"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.scheduling.WakeGateTest.xml",
+      "bytes": 2101,
+      "sha256": "19042bd2b3832fd34ee1f5814300e4f283d57adb83a70450c8417160c0505bf0"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformAttemptTest.xml",
+      "bytes": 2090,
+      "sha256": "6c2ad9731125ae636d12c4bb1e4da0332d833acf87b6fe0aeed6f05233183e9a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformOwnershipTest.xml",
+      "bytes": 1408,
+      "sha256": "cf8ee447c16d51e6c04ab75860b847694be75647d7536b5a4b6d766b86e6540f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformPipelineTest.xml",
+      "bytes": 1505,
+      "sha256": "d8ffdfb84a3ebfce57388a4ea5f928da38b3041078f8b62fb0f331d648aba646"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.validation.DecodeBudgetTest.xml",
+      "bytes": 1054,
+      "sha256": "c6a88cb6d50373845f24519e8f0816d042ebd23dd81aaf8f46092638e55fd1e2"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.world.VerticalQueryTest.xml",
+      "bytes": 2416,
+      "sha256": "47d71fc403e48c07922458072e10dd509032e3d33df8b23d196bfd3c54c8a9b8"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.world.WorldObservationsTest.xml",
+      "bytes": 2264,
+      "sha256": "51b1a71966b9a77a352effb304613a394a1852a4b585ad827126bb0ee077c254"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.internal.RegistrationHandleTest.xml",
+      "bytes": 585,
+      "sha256": "6ea07228666ad51600b55121d6c81ff72d01010633d180b7bbb8322df3c52105"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\core\\build\\test-results\\test\\TEST-dev.orthlib.internal.ReleaseBatchTest.xml",
+      "bytes": 618,
+      "sha256": "cacb49d91753bd3922f71f4546753b736c82cc87bc4413b1839e2a00a2af8137"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\test-results\\test\\TEST-dev.orthlib.client.mesh.MeshCaptureTest.xml",
+      "bytes": 1123,
+      "sha256": "f14cfed78e989f96d52884ffbc27862bb8f811f803c42a8c323c600450e76b50"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\test-results\\test\\TEST-dev.orthlib.client.mesh.MeshPlanTest.xml",
+      "bytes": 1549,
+      "sha256": "c9648e8413e5a76cefd269fd9f02be2d7cecfd64300608816a0c888545f4e72f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\test-results\\test\\TEST-dev.orthlib.client.presentation.MinecraftImagesTest.xml",
+      "bytes": 1972,
+      "sha256": "49bc8cb36c30f413a7c2849e4dc3f62c30e48ff2319148331e044fa1a1c5ec19"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\test-results\\test\\TEST-dev.orthlib.client.presentation.VisualResourceServiceTest.xml",
+      "bytes": 2790,
+      "sha256": "50f2e5a4a9bb55f200c5d2f45e0250a6977f01a80a9f77796efd8f6365cb8ec5"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\test-results\\test\\TEST-dev.orthlib.client.program.ProgramResourceTest.xml",
+      "bytes": 3529,
+      "sha256": "8b7f25d887754ff5e946c8043747a5c88e8cba22c1d51aa91b8a560152783f28"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\test-results\\test\\TEST-dev.orthlib.minecraft.nbt.NbtDecoderTest.xml",
+      "bytes": 2139,
+      "sha256": "9ffa4e92053e323606686fb038ca537b8af4c95c20f67fa18b092a3c7396ea35"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.AssetAndConservationTest.xml",
+      "bytes": 757,
+      "sha256": "42fcbf291ae05be194748d174521d67e7980e2deb2d841706e67b833929a7f66"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.ParityProbeTest.xml",
+      "bytes": 960,
+      "sha256": "0f58f44d464e94ecaa383f464f5108ada6073b4807aa3fdb69ffd19b30c33934"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.ProcessCheckpointTest.xml",
+      "bytes": 718,
+      "sha256": "80f31abbabccfe47e1de7d803a0c81955ae88b584b5deb8dc1eab19d3e76f3ce"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\build\\test-results\\muiTest\\TEST-dev.orthlib.integration.mui.MuiPresentationTest.xml",
+      "bytes": 1765,
+      "sha256": "f3ca32fb8f1647d18e4051c5dc6b562eea219f44aeb4f7f0c2110c63c66642f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\evidence\\p0\\mesh-costs-build-01\\build.log",
+      "bytes": 5546,
+      "sha256": "773634c11a45dc533ddb482a132e201d9dfaa3efb8866adb9c81ac18857ccf0a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\launch.json",
+      "bytes": 767099,
+      "sha256": "3e5ee9a8e4ce39fe65303227dc710a266cc8f909e4e2d9a51bdd9b3245b16b17"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\receipt.json",
+      "bytes": 58539,
+      "sha256": "0f8bf93c718a8b5a0b2e65075d2e0960de517db0f961df494c8d7facde432bbe"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\process.log",
+      "bytes": 17532,
+      "sha256": "518a77a00526fd953a07bf1ea8e00d10dc14b984769a330e08bddb7fc74cc213"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\source-snapshot.zip",
+      "bytes": 566600,
+      "sha256": "dedeba1d8e8f4b3d2dc7914a8a8dc4ad7e4aa0f3be6608955bf677d31cd27f18"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\client\\mods\\orthlib-0.5.0-dev-mesh-probe.jar",
+      "bytes": 67268,
+      "sha256": "59fd790f85ee1c595925495440419fb44575309b46a6f4e21550a8c1bb509b5e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\docs\\acceptance\\r2-native-costs.md",
+      "bytes": 5274,
+      "sha256": "4396bf14c9cdbe8a99aeda9943a56ec49189a98d1fdc301a369310d35d64336d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\r2-native-costs-registration.md",
+      "bytes": 5274,
+      "sha256": "4396bf14c9cdbe8a99aeda9943a56ec49189a98d1fdc301a369310d35d64336d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\client\\class-load.log",
+      "bytes": 2863317,
+      "sha256": "9afa703957b77c2043eda9595e00a2b916c5ef92ef54da2bb93efd4fbded8e1a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\client\\native-libraries.log",
+      "bytes": 150020,
+      "sha256": "7928eb7fd591de21f2dd33c1c96461ed3a531f7faeafe66ac68801f1b533748c"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\tmp\\jna-110625440\\jna5234369542986948102.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\screenshots\\mesh-world.png",
+      "bytes": 301833,
+      "sha256": "4998ce129888b4cd6d3b4cac1388b3e8ab7c087e54283a834eaef9fbc1cafd90"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\screenshots\\mesh-main-menu.png",
+      "bytes": 365151,
+      "sha256": "042e10962c657becdab24c746a122afa8119f35c6a9b56233b46f2ee3045b1ac"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\client\\saves\\orthlib-mesh-mesh-native-costs-01\\level.dat",
+      "bytes": 13238,
+      "sha256": "2353339a5d332bdea123d87ccd342be3dac713afc854c959dd8e3caf416b884f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\java.args",
+      "bytes": 23855,
+      "sha256": "9c6287324f609796680de70ee045db2e2067cf553edeb4900e1553139897934a"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\source-snapshot.zip",
+      "bytes": 72058,
+      "sha256": "6ee6eb4d93434de750528fc5a384b35cbbf282d31ff72ba727358456e5791a8a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\run\\mesh-native\\mesh-native-costs-01\\evidence\\collection.json",
+      "bytes": 60722,
+      "sha256": "88fe862943c8aa9fe3ace8b9e62c23f30dce2edbe849ffd0c23c99578b03cba5"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-costs-02\\evidence\\p0\\mesh-costs-build-01\\build.json",
+      "bytes": 97860,
+      "sha256": "9a77d0d69571fae706322b22488ba163d73f519364f611c52efa40a52fdff875"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\preparation.json",
+      "bytes": 309309,
+      "sha256": "f73bb1bc9e2625abadbebfcd4dc581b36be77a6e708a8cc2cb334e9c8e55602e"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\oracles.json",
+      "bytes": 100871,
+      "sha256": "c49e346b9c4608cf95b3afa786da5b225ae393c7c5a9bf416f5697e35f482abc"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\calibration\\receipt.json",
+      "bytes": 24293,
+      "sha256": "8f2a4b1bb77cf86df391f22a5729c8f552788d7bfb2ca27754ecc55457d19791"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\packing\\receipt.json",
+      "bytes": 59801,
+      "sha256": "eb7b4c0b9ff4d11b3ec64ed50c4d94f850e2f3da744391d9285a3bc5dc53d73d"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\receipt.json",
+      "bytes": 48959,
+      "sha256": "2e03accbfca4b041acbd24c1d0cacb2f6167c36a7cd37f9bcf81b2d1c7e0b141"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\concurrent\\receipt.json",
+      "bytes": 21758,
+      "sha256": "997e6b3d53904f8653b4ce6d08ecd3b9a4e585688ec3be7a2f9aeb1911e32030"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\calibration\\jmh.json",
+      "bytes": 20109,
+      "sha256": "e9f8d7b7bf1de3d07cc56b199d9e190443e0bfdfbd94b0df61dc223a46f48d59"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\packing\\jmh.json",
+      "bytes": 100656,
+      "sha256": "85f9f0ccc2f5b6d2b2582ae974dbf4da5fa344fb06a51945a362dcd4783ba36d"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\jmh.json",
+      "bytes": 75032,
+      "sha256": "25b4823362b5f9d2e55ce2785a35dc56a9bf7e776381be41a721c7d238bbd512"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\concurrent\\jmh.json",
+      "bytes": 12224,
+      "sha256": "a364376761c710f6333e322b74a9e30afbad425de0871bacef391322e72d0263"
+    },
+    {
+      "path": "<root>\\.local\\master-plan-2-implementation-20261106\\mesh-classpath.json",
+      "bytes": 76200,
+      "sha256": "8da2cc44dccce46702c80806860f1d6acdf621db2653144e305c25b644cf5572"
+    },
+    {
+      "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350258,
+      "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\input-build-receipt.json",
+      "bytes": 97080,
+      "sha256": "fd99ea7f70bf0e32386c2e68522fac724f3ddb9fcfb2ea16c029c07c0172a269"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\000-orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350258,
+      "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar",
+      "bytes": 552986,
+      "sha256": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\001-jmh-core-1.37.jar",
+      "bytes": 552986,
+      "sha256": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+      "bytes": 30881,
+      "sha256": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\002-jmh-generator-annprocess-1.37.jar",
+      "bytes": 30881,
+      "sha256": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar",
+      "bytes": 78146,
+      "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\003-jopt-simple-5.0.4.jar",
+      "bytes": 78146,
+      "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+      "bytes": 2213560,
+      "sha256": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\004-commons-math3-3.6.1.jar",
+      "bytes": 2213560,
+      "sha256": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\005-minecraft-patched.jar",
+      "bytes": 7002985,
+      "sha256": "934fabe632d355de5e9074f01f81e824b7364e771c2ea8946ed227755643e5ec"
+    },
+    {
+      "path": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\cleanroom-userdev.jar",
+      "bytes": 5449964,
+      "sha256": "2f06194ae8ba391cc7b84de48d3412e78fccb055356f0f623d28f0044c224098"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\006-cleanroom-userdev.jar",
+      "bytes": 5449964,
+      "sha256": "2f06194ae8ba391cc7b84de48d3412e78fccb055356f0f623d28f0044c224098"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.junit.jupiter\\junit-jupiter-engine\\6.0.3\\e26f7e17d06cfc85ba7643b5ad00c87d5f2084dd\\junit-jupiter-engine-6.0.3.jar",
+      "bytes": 356052,
+      "sha256": "1e2fab61ad27ea08fc7c70dd9677cf8c6d1ae5434d42dcfdd633b12c7e7c04d0"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\007-junit-jupiter-engine-6.0.3.jar",
+      "bytes": 356052,
+      "sha256": "1e2fab61ad27ea08fc7c70dd9677cf8c6d1ae5434d42dcfdd633b12c7e7c04d0"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.junit.jupiter\\junit-jupiter-params\\6.0.3\\6cd3efadd171a3ddd70413868a9c3af988a45907\\junit-jupiter-params-6.0.3.jar",
+      "bytes": 296557,
+      "sha256": "cf2947e2302b9f8c8a059259a277881c1cadae8fbc2514c16a925cfeb7beb2e5"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\008-junit-jupiter-params-6.0.3.jar",
+      "bytes": 296557,
+      "sha256": "cf2947e2302b9f8c8a059259a277881c1cadae8fbc2514c16a925cfeb7beb2e5"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.junit.jupiter\\junit-jupiter-api\\6.0.3\\2e6cfb62db85350179f0408ed5270f7cdf8cefda\\junit-jupiter-api-6.0.3.jar",
+      "bytes": 250715,
+      "sha256": "d655d7e6f0c7ae07f10a2f3bbaaebb6d30e9b26204a068ad9e9b3950aa28792c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\009-junit-jupiter-api-6.0.3.jar",
+      "bytes": 250715,
+      "sha256": "d655d7e6f0c7ae07f10a2f3bbaaebb6d30e9b26204a068ad9e9b3950aa28792c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.junit.platform\\junit-platform-launcher\\6.0.3\\4a721cdd640ebdaa4c6850f5eee0b0377cf698b0\\junit-platform-launcher-6.0.3.jar",
+      "bytes": 246132,
+      "sha256": "315608372e4dc44bca0ccb3ae8a07ecc206b3367033fa05748a03ccd563f1301"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\010-junit-platform-launcher-6.0.3.jar",
+      "bytes": 246132,
+      "sha256": "315608372e4dc44bca0ccb3ae8a07ecc206b3367033fa05748a03ccd563f1301"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.junit.platform\\junit-platform-engine\\6.0.3\\101305612e7daa4ce978d3ba73fd02dd4a5f22d9\\junit-platform-engine-6.0.3.jar",
+      "bytes": 280233,
+      "sha256": "491e9e4f745f161b8a8e4186a1a7c6a450ea12c70930c9aedae427215301d947"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\011-junit-platform-engine-6.0.3.jar",
+      "bytes": 280233,
+      "sha256": "491e9e4f745f161b8a8e4186a1a7c6a450ea12c70930c9aedae427215301d947"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.junit.platform\\junit-platform-commons\\6.0.3\\1093a7faa2ba47c28aa83f378d9a2083463bb20c\\junit-platform-commons-6.0.3.jar",
+      "bytes": 171256,
+      "sha256": "39f262d09c3d52719fe0b77f080e90a3695e285d779a41b232e17963ae5da200"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\012-junit-platform-commons-6.0.3.jar",
+      "bytes": 171256,
+      "sha256": "39f262d09c3d52719fe0b77f080e90a3695e285d779a41b232e17963ae5da200"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.junit.jupiter\\junit-jupiter\\6.0.3\\da72f4bc0feccbca639b901ace26e3a62512ebec\\junit-jupiter-6.0.3.jar",
+      "bytes": 6378,
+      "sha256": "784b65815f479a0c99a9d3a573b142e2a525efb6025d97f751b19e72f90aeda3"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\013-junit-jupiter-6.0.3.jar",
+      "bytes": 6378,
+      "sha256": "784b65815f479a0c99a9d3a573b142e2a525efb6025d97f751b19e72f90aeda3"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-deprecated\\7.1\\4ad3a41a931f2ef0aa8f8dc5d7c82090d744c1\\asm-deprecated-7.1.jar",
+      "bytes": 9152,
+      "sha256": "774b81f7f282848b5e97e8e367b683fed2114ca8b39de3f56bc179d3e2a18f01"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\014-asm-deprecated-7.1.jar",
+      "bytes": 9152,
+      "sha256": "774b81f7f282848b5e97e8e367b683fed2114ca8b39de3f56bc179d3e2a18f01"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\cleanmix\\0.9.0\\ff362d6091772d816873457336659c8f6f29e70c\\cleanmix-0.9.0.jar",
+      "bytes": 1130554,
+      "sha256": "24e794295bdde79a3371d5d795ae2bf5700aa4bad5c78044efb2fc315c96e41a"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\015-cleanmix-0.9.0.jar",
+      "bytes": 1130554,
+      "sha256": "24e794295bdde79a3371d5d795ae2bf5700aa4bad5c78044efb2fc315c96e41a"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.nashorn\\nashorn-core\\15.7\\f959627b97cb21316906d3634fecf4ec04016bcd\\nashorn-core-15.7.jar",
+      "bytes": 2139093,
+      "sha256": "3f2b62e55b5458ba2e8a0cc4599aa3abe81b1422e31c38bb8294a7096ceee6f2"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\016-nashorn-core-15.7.jar",
+      "bytes": 2139093,
+      "sha256": "3f2b62e55b5458ba2e8a0cc4599aa3abe81b1422e31c38bb8294a7096ceee6f2"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\lwjgly\\2.3.0\\97a74dba3748e4ec81ca6101abf7d55becb873df\\lwjgly-2.3.0.jar",
+      "bytes": 622421,
+      "sha256": "3ce87bda137c33edb6714e59950784fc6253180cc7fc14d0bcaeda3db1e80bfa"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\017-lwjgly-2.3.0.jar",
+      "bytes": 622421,
+      "sha256": "3ce87bda137c33edb6714e59950784fc6253180cc7fc14d0bcaeda3db1e80bfa"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-commons\\9.10.1\\4229e4c55fd8e01c23f9fe9884075cc628aacc50\\asm-commons-9.10.1.jar",
+      "bytes": 74840,
+      "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\018-asm-commons-9.10.1.jar",
+      "bytes": 74840,
+      "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-util\\9.10.1\\7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15\\asm-util-9.10.1.jar",
+      "bytes": 95628,
+      "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\019-asm-util-9.10.1.jar",
+      "bytes": 95628,
+      "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-analysis\\9.10.1\\8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b\\asm-analysis-9.10.1.jar",
+      "bytes": 35140,
+      "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\020-asm-analysis-9.10.1.jar",
+      "bytes": 35140,
+      "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-tree\\9.10.1\\e244332a17564c1d1572449399a842de35881be2\\asm-tree-9.10.1.jar",
+      "bytes": 51958,
+      "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\021-asm-tree-9.10.1.jar",
+      "bytes": 51958,
+      "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\top.outlands\\foundation\\0.22.2\\8a019e945e97d800d9ed23a598034eb3cbf480cc\\foundation-0.22.2.jar",
+      "bytes": 59266,
+      "sha256": "bb4f5d328fdfe2825b07e3112c750f7cf49683dba2ad5b999123226e48207e25"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\022-foundation-0.22.2.jar",
+      "bytes": 59266,
+      "sha256": "bb4f5d328fdfe2825b07e3112c750f7cf49683dba2ad5b999123226e48207e25"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar",
+      "bytes": 126151,
+      "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\023-asm-9.10.1.jar",
+      "bytes": 126151,
+      "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\mixinextras-common\\0.5.6\\c5d1dd37305763cf343a46380ab3ff4b43b5313a\\mixinextras-common-0.5.6.jar",
+      "bytes": 726019,
+      "sha256": "eefe14d28454ed3c11082f6e93b6b03aca60f0eea3f30fcec8e1d7588fc17eb4"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\024-mixinextras-common-0.5.6.jar",
+      "bytes": 726019,
+      "sha256": "eefe14d28454ed3c11082f6e93b6b03aca60f0eea3f30fcec8e1d7588fc17eb4"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\zone.rong\\imaginebreaker\\3.2\\62f6cebd08993947749c86ea30b319b60bc0992c\\imaginebreaker-3.2.jar",
+      "bytes": 35799,
+      "sha256": "8ae2765d78e23ea1dde8693a0a1c974131a73531f295551f81793afdebb062c6"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\025-imaginebreaker-3.2.jar",
+      "bytes": 35799,
+      "sha256": "8ae2765d78e23ea1dde8693a0a1c974131a73531f295551f81793afdebb062c6"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.mojang\\authlib\\1.5.25\\9834cdf236c22e84b946bba989e2f94ef5897c3c\\authlib-1.5.25.jar",
+      "bytes": 65621,
+      "sha256": "c8a095123be93c59d4ac29e4a0616495b3d479ac65913cb719a81ee583e9dfcd"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\026-authlib-1.5.25.jar",
+      "bytes": 65621,
+      "sha256": "c8a095123be93c59d4ac29e4a0616495b3d479ac65913cb719a81ee583e9dfcd"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.mojang\\text2speech\\1.10.3\\48fd510879dff266c3815947de66e3d4809f8668\\text2speech-1.10.3.jar",
+      "bytes": 11055,
+      "sha256": "841d2f407824a4a9c3dd872c51ecd76d50381c569b79c3ea7b06b69eec2bba53"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\027-text2speech-1.10.3.jar",
+      "bytes": 11055,
+      "sha256": "841d2f407824a4a9c3dd872c51ecd76d50381c569b79c3ea7b06b69eec2bba53"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\028-guava-33.6.0-jre.jar",
+      "bytes": 3064793,
+      "sha256": "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\029-jspecify-1.0.0.jar",
+      "bytes": 3819,
+      "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.javassist\\javassist\\3.32.0-GA\\b408b56e952eadb5b30f29b197856b23a35766a0\\javassist-3.32.0-GA.jar",
+      "bytes": 771960,
+      "sha256": "712ef75bc3406782bb4529b0408cce8155b53f2124c6ae03d2c5fbfa13d62c1c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\030-javassist-3.32.0-GA.jar",
+      "bytes": 771960,
+      "sha256": "712ef75bc3406782bb4529b0408cce8155b53f2124c6ae03d2c5fbfa13d62c1c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\lzma\\lzma\\0.0.1\\521616dc7487b42bef0e803bd2fa3faf668101d7\\lzma-0.0.1.jar",
+      "bytes": 5762,
+      "sha256": "0c3085cb93c3ef95d731c274b6f2dd195aa0405fe9328d69cab7f5e899d5e124"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\031-lzma-0.0.1.jar",
+      "bytes": 5762,
+      "sha256": "0c3085cb93c3ef95d731c274b6f2dd195aa0405fe9328d69cab7f5e899d5e124"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\java3d\\vecmath\\1.5.2\\79846ba34cbd89e2422d74d53752f993dcc2ccaf\\vecmath-1.5.2.jar",
+      "bytes": 318956,
+      "sha256": "09adf7955baa6bddf57a4bdbf9a91cf690261314969b59a18085ece1e05eccf9"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\032-vecmath-1.5.2.jar",
+      "bytes": 318956,
+      "sha256": "09adf7955baa6bddf57a4bdbf9a91cf690261314969b59a18085ece1e05eccf9"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.trove4j\\experimental\\3.1.0\\7ae04bc42178c53a30d602d0bbd77571cef4ceac\\experimental-3.1.0.jar",
+      "bytes": 83341,
+      "sha256": "c19c74ec58007292412e038d0911b9cbad424dc21ce325963d6331bd3c90fd99"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\033-experimental-3.1.0.jar",
+      "bytes": 83341,
+      "sha256": "c19c74ec58007292412e038d0911b9cbad424dc21ce325963d6331bd3c90fd99"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.trove4j\\core\\3.1.0\\5fd0207b685536b29dd65c86f4b3bf89befb885c\\core-3.1.0.jar",
+      "bytes": 2560395,
+      "sha256": "e1fed4d718a86d27c5ebb427810550fa5c03260e350e41a85ef2c2db6eac0856"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\034-core-3.1.0.jar",
+      "bytes": 2560395,
+      "sha256": "e1fed4d718a86d27c5ebb427810550fa5c03260e350e41a85ef2c2db6eac0856"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.maven\\maven-artifact\\3.9.16\\1176c6579a8a68508c3479ef72d514e71c98ddca\\maven-artifact-3.9.16.jar",
+      "bytes": 58857,
+      "sha256": "54cc1c1ef932e3d4a903352111b42b4d3c3ed8e7a1d0de73b625309d9c3ad3e8"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\035-maven-artifact-3.9.16.jar",
+      "bytes": 58857,
+      "sha256": "54cc1c1ef932e3d4a903352111b42b4d3c3ed8e7a1d0de73b625309d9c3ad3e8"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-text\\1.15.0\\9899093aa40f0199d6c39b131b8f087cdb37e399\\commons-text-1.15.0.jar",
+      "bytes": 264873,
+      "sha256": "58d2da30f058512a1e7f914e39241deca4dff5c27a085b4ed2faa9e7208067f6"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\036-commons-text-1.15.0.jar",
+      "bytes": 264873,
+      "sha256": "58d2da30f058512a1e7f914e39241deca4dff5c27a085b4ed2faa9e7208067f6"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.tukaani\\xz\\1.12\\bb9703ba3753ab8665f65e6a25b3ddc7b09b1caf\\xz-1.12.jar",
+      "bytes": 168792,
+      "sha256": "3e158a87bd73d8afb4b6e8239c013b7d049c48563f45860ce99cd2e448cf4a6b"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\037-xz-1.12.jar",
+      "bytes": 168792,
+      "sha256": "3e158a87bd73d8afb4b6e8239c013b7d049c48563f45860ce99cd2e448cf4a6b"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.ibm.icu\\icu4j\\78.3\\6a851a53bb1f25689fc418dcc8935b0d93580adf\\icu4j-78.3.jar",
+      "bytes": 15156073,
+      "sha256": "e962c1758d9659ea1e1fbab99c58683f654d304e1126ace19aaabfe39e0edb25"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\038-icu4j-78.3.jar",
+      "bytes": 15156073,
+      "sha256": "e962c1758d9659ea1e1fbab99c58683f654d304e1126ace19aaabfe39e0edb25"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents.client5\\httpclient5\\5.6.1\\b418ba210ace28adf920f1decf64d673953d07cf\\httpclient5-5.6.1.jar",
+      "bytes": 1054142,
+      "sha256": "1e3d8444c3c27772e4b9d42a790f06b3345a8ece4fd16d00981f2f2460e1e772"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\039-httpclient5-5.6.1.jar",
+      "bytes": 1054142,
+      "sha256": "1e3d8444c3c27772e4b9d42a790f06b3345a8ece4fd16d00981f2f2460e1e772"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.github.oshi\\oshi-core-ffm\\7.7.1\\dcd5ff1ad4d87dbcfd1db2de9957b77c52379139\\oshi-core-ffm-7.7.1.jar",
+      "bytes": 719437,
+      "sha256": "71a9e9075a9376c62859364346031472b9cb93645ae792746bc226ae85fa25a9"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\040-oshi-core-ffm-7.7.1.jar",
+      "bytes": 719437,
+      "sha256": "71a9e9075a9376c62859364346031472b9cb93645ae792746bc226ae85fa25a9"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.github.oshi\\oshi-common\\7.7.1\\b0af67079d83f802aa1dccedd41f75b339f1373a\\oshi-common-7.7.1.jar",
+      "bytes": 1080318,
+      "sha256": "bb66b62dd9115aea4a33db40619b5b3c2333abcef775cb4bf9536407f3a408c4"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\041-oshi-common-7.7.1.jar",
+      "bytes": 1080318,
+      "sha256": "bb66b62dd9115aea4a33db40619b5b3c2333abcef775cb4bf9536407f3a408c4"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.logging.log4j\\log4j-slf4j2-impl\\2.26.0\\668c0f0e813d83f00a7182533aa658ec7e7a0a0d\\log4j-slf4j2-impl-2.26.0.jar",
+      "bytes": 30211,
+      "sha256": "cfc1bddbd39e684b698ae968291d8a3b3a55ee0ec2ef3d3ea5c2336a9e151598"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\042-log4j-slf4j2-impl-2.26.0.jar",
+      "bytes": 30211,
+      "sha256": "cfc1bddbd39e684b698ae968291d8a3b3a55ee0ec2ef3d3ea5c2336a9e151598"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.slf4j\\slf4j-api\\2.0.20\\7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6\\slf4j-api-2.0.20.jar",
+      "bytes": 70255,
+      "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\043-slf4j-api-2.0.20.jar",
+      "bytes": 70255,
+      "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents.core5\\httpcore5-h2\\5.4.3\\33bcd37d645539d27c65e17420843fd7f6c0ebf4\\httpcore5-h2-5.4.3.jar",
+      "bytes": 263675,
+      "sha256": "c7db7026b8e2dea39132b04a6069f6671e2858309b20a146ec5c7dd6ed73a0b6"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\044-httpcore5-h2-5.4.3.jar",
+      "bytes": 263675,
+      "sha256": "c7db7026b8e2dea39132b04a6069f6671e2858309b20a146ec5c7dd6ed73a0b6"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents.core5\\httpcore5\\5.4.3\\32a0699fbcb103f5621c00983ee8f5aac080e4a6\\httpcore5-5.4.3.jar",
+      "bytes": 955121,
+      "sha256": "18bfbbabb478dfb67f31aeaf428c387f3c3df654582e1309f708ee1f3086830a"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\045-httpcore5-5.4.3.jar",
+      "bytes": 955121,
+      "sha256": "18bfbbabb478dfb67f31aeaf428c387f3c3df654582e1309f708ee1f3086830a"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.xml.ws\\jakarta.xml.ws-api\\4.0.3\\30b8a7abd7b3958461d8256db31816dd2ae6eb85\\jakarta.xml.ws-api-4.0.3.jar",
+      "bytes": 77638,
+      "sha256": "e2244d1046363f21a1dbb9485d592f6697b219b8086de70de759c7c5d725517f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\046-jakarta.xml.ws-api-4.0.3.jar",
+      "bytes": 77638,
+      "sha256": "e2244d1046363f21a1dbb9485d592f6697b219b8086de70de759c7c5d725517f"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\jaxb-runtime\\4.0.9\\500c199572538675d2819c938fbafe34935d8d6b\\jaxb-runtime-4.0.9.jar",
+      "bytes": 922445,
+      "sha256": "93e09b7316b6af68d6e2083e4c297daf28e8957f45d725077af812c0b12c39ab"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\047-jaxb-runtime-4.0.9.jar",
+      "bytes": 922445,
+      "sha256": "93e09b7316b6af68d6e2083e4c297daf28e8957f45d725077af812c0b12c39ab"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\jaxb-core\\4.0.9\\3f32ec949d109d666fa30994223d1c25a47b105f\\jaxb-core-4.0.9.jar",
+      "bytes": 139417,
+      "sha256": "6b014df25d22c8446cc2df0a378c5b2137747f197a731d99eb24c756b26f7e8d"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\048-jaxb-core-4.0.9.jar",
+      "bytes": 139417,
+      "sha256": "6b014df25d22c8446cc2df0a378c5b2137747f197a731d99eb24c756b26f7e8d"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.xml.bind\\jakarta.xml.bind-api\\4.0.5\\161811f36cad3c65991502e80317f2f6703361df\\jakarta.xml.bind-api-4.0.5.jar",
+      "bytes": 131219,
+      "sha256": "5e489b6c874c4119e003ff1403db523ee3a8959ec499f3de29e77245efccf216"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\049-jakarta.xml.bind-api-4.0.5.jar",
+      "bytes": 131219,
+      "sha256": "5e489b6c874c4119e003ff1403db523ee3a8959ec499f3de29e77245efccf216"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.xml.soap\\jakarta.xml.soap-api\\3.0.2\\445830286faf84fe40a3f47ccd7537d69cd58c4\\jakarta.xml.soap-api-3.0.2.jar",
+      "bytes": 38035,
+      "sha256": "62ecd5c3b5c107779e5ffe84922594c381f7a8e397320a05c3ee3957b5b7863f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\050-jakarta.xml.soap-api-3.0.2.jar",
+      "bytes": 38035,
+      "sha256": "62ecd5c3b5c107779e5ffe84922594c381f7a8e397320a05c3ee3957b5b7863f"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.eclipse.angus\\angus-activation\\2.0.3\\7f80607ea5014fef0b1779e6c33d63a88a45a563\\angus-activation-2.0.3.jar",
+      "bytes": 26729,
+      "sha256": "a6bd35c538cf90fff941ad6258c40c08fca0b5c9c3f536c657114f27ce0527a7"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\051-angus-activation-2.0.3.jar",
+      "bytes": 26729,
+      "sha256": "a6bd35c538cf90fff941ad6258c40c08fca0b5c9c3f536c657114f27ce0527a7"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.activation\\jakarta.activation-api\\2.1.4\\9e5c2a0d75dde71a0bedc4dbdbe47b78a5dc50f8\\jakarta.activation-api-2.1.4.jar",
+      "bytes": 67380,
+      "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\052-jakarta.activation-api-2.1.4.jar",
+      "bytes": 67380,
+      "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.annotation\\jakarta.annotation-api\\3.0.0\\54f928fadec906a99d558536756d171917b9d936\\jakarta.annotation-api-3.0.0.jar",
+      "bytes": 26378,
+      "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\053-jakarta.annotation-api-3.0.0.jar",
+      "bytes": 26378,
+      "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.inject\\jakarta.inject-api\\2.0.1\\4c28afe1991a941d7702fe1362c365f0a8641d1e\\jakarta.inject-api-2.0.1.jar",
+      "bytes": 10681,
+      "sha256": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\054-jakarta.inject-api-2.0.1.jar",
+      "bytes": 10681,
+      "sha256": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.glassfish.corba\\glassfish-corba-omgapi\\5.0.2\\5707c4c83d8ec7cf417ef2708fa539ff9204a1f4\\glassfish-corba-omgapi-5.0.2.jar",
+      "bytes": 1411404,
+      "sha256": "ecaa099572781b288662cc9969fb4eb20dd99b9d75d492d40c5f62de6f54cb51"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\055-glassfish-corba-omgapi-5.0.2.jar",
+      "bytes": 1411404,
+      "sha256": "ecaa099572781b288662cc9969fb4eb20dd99b9d75d492d40c5f62de6f54cb51"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.jline\\jline\\4.1.3\\82988d8680e9f2360c7a876273279026a50b5834\\jline-4.1.3.jar",
+      "bytes": 1635198,
+      "sha256": "2bcf65bb28ee05c17e013624b2cb3af071a6d8e37f5c43faee59d2ac3eab4591"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\056-jline-4.1.3.jar",
+      "bytes": 1635198,
+      "sha256": "2bcf65bb28ee05c17e013624b2cb3af071a6d8e37f5c43faee59d2ac3eab4591"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.java.dev.jna\\jna-platform\\5.19.1\\d1e54d9231da5ca3fa730d52960deaa555475468\\jna-platform-5.19.1.jar",
+      "bytes": 1416385,
+      "sha256": "3b3864f5b449e9c3c24b16861524b622b086563f44e0cd8384c8efc5a6052f82"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\057-jna-platform-5.19.1.jar",
+      "bytes": 1416385,
+      "sha256": "3b3864f5b449e9c3c24b16861524b622b086563f44e0cd8384c8efc5a6052f82"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\ca.weblite\\java-objc-bridge\\1.2\\af8ba4c82a8979d07319f74278312af6c1cd61a5\\java-objc-bridge-1.2.jar",
+      "bytes": 1476301,
+      "sha256": "c8b08b7747d746f04d41c52315399f7d2ea936ece30d3382f122eb756f782cd7"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\058-java-objc-bridge-1.2.jar",
+      "bytes": 1476301,
+      "sha256": "c8b08b7747d746f04d41c52315399f7d2ea936ece30d3382f122eb756f782cd7"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-freetype\\3.4.3\\d2b12961d44f92860fb1ab501f9c69b7a2975236\\lwjgl-freetype-3.4.3.jar",
+      "bytes": 468438,
+      "sha256": "b331b9d2a29c1b330c3887d33c14dab9d7eed3f763bb8f5ca559eec02d73f075"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\059-lwjgl-freetype-3.4.3.jar",
+      "bytes": 468438,
+      "sha256": "b331b9d2a29c1b330c3887d33c14dab9d7eed3f763bb8f5ca559eec02d73f075"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-jemalloc\\3.4.3\\350f317eaf5295b1e53f6664ef5fdeeaaa7dcbf0\\lwjgl-jemalloc-3.4.3.jar",
+      "bytes": 48061,
+      "sha256": "f34062b6489454f7e2c3bf5979e37667e62c7c85cd00f73760f441557cb1978a"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\060-lwjgl-jemalloc-3.4.3.jar",
+      "bytes": 48061,
+      "sha256": "f34062b6489454f7e2c3bf5979e37667e62c7c85cd00f73760f441557cb1978a"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-openal\\3.4.3\\32b52cda5af6937a4e4bd321bdb83082025cb332\\lwjgl-openal-3.4.3.jar",
+      "bytes": 154573,
+      "sha256": "4a0049c8554d6890718fee76507572f2f9f8f3f6144d25d7d2ea76bccc2d9605"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\061-lwjgl-openal-3.4.3.jar",
+      "bytes": 154573,
+      "sha256": "4a0049c8554d6890718fee76507572f2f9f8f3f6144d25d7d2ea76bccc2d9605"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-opengl\\3.4.3\\b81769ee48050f8c71e70839505f350bf9219d90\\lwjgl-opengl-3.4.3.jar",
+      "bytes": 953649,
+      "sha256": "a92cf30f25b6fb6066f3508511f83c5c4fe2a0cff14fc2e7373bc1f6c726374f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\062-lwjgl-opengl-3.4.3.jar",
+      "bytes": 953649,
+      "sha256": "a92cf30f25b6fb6066f3508511f83c5c4fe2a0cff14fc2e7373bc1f6c726374f"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-sdl\\3.4.3\\c02146735d6ff70d070c73532b435e5c893a346b\\lwjgl-sdl-3.4.3.jar",
+      "bytes": 989769,
+      "sha256": "dcb33abcbd946553176bb668be80d7adc60cb9d919ab5c71fb01fc51cacc4c8f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\063-lwjgl-sdl-3.4.3.jar",
+      "bytes": 989769,
+      "sha256": "dcb33abcbd946553176bb668be80d7adc60cb9d919ab5c71fb01fc51cacc4c8f"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-stb\\3.4.3\\cdce54785bd3758e44a81f345d6260774d921c78\\lwjgl-stb-3.4.3.jar",
+      "bytes": 143041,
+      "sha256": "544753f5e49c53580949b9f1fc341f0e434991303c93d5a428fbaafaacc2cd69"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\064-lwjgl-stb-3.4.3.jar",
+      "bytes": 143041,
+      "sha256": "544753f5e49c53580949b9f1fc341f0e434991303c93d5a428fbaafaacc2cd69"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl\\3.4.3\\7ab5265a73d8a959ed62332d546536ae6be2f0d5\\lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\065-lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.joml\\joml\\1.10.9\\438e036486bad66b189bff385dd07dea4f74a146\\joml-1.10.9.jar",
+      "bytes": 814581,
+      "sha256": "feca4db853371704338621c120acc5cc32300d8af635fa42414b6213301e216b"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\066-joml-1.10.9.jar",
+      "bytes": 814581,
+      "sha256": "feca4db853371704338621c120acc5cc32300d8af635fa42414b6213301e216b"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.github.classgraph\\classgraph\\4.8.184\\a4f7ddec0f831dcf7ec3db32ae2c7e628c89f1a6\\classgraph-4.8.184.jar",
+      "bytes": 586966,
+      "sha256": "6e564e29cec95a392268a609f09071d56199383d906ac70e91753a7998d1a3e8"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\067-classgraph-4.8.184.jar",
+      "bytes": 586966,
+      "sha256": "6e564e29cec95a392268a609f09071d56199383d906ac70e91753a7998d1a3e8"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\mcttf\\0.1.0\\107b4dda1298358ccab9f5d44c4cb9538ecfab81\\mcttf-0.1.0.jar",
+      "bytes": 58990,
+      "sha256": "663aa8db9327641b0ca31f55c8094e0be25060b77598d2573f16bbdec5db08c6"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\068-mcttf-0.1.0.jar",
+      "bytes": 58990,
+      "sha256": "663aa8db9327641b0ca31f55c8094e0be25060b77598d2573f16bbdec5db08c6"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.sun.istack\\istack-commons-runtime\\4.2.0\\131351109ff27c4aa0958a988bb273e879687232\\istack-commons-runtime-4.2.0.jar",
+      "bytes": 25789,
+      "sha256": "21025b7a096ef93f74de659c1be5990fa0c24e59a0f98a706e392e7088725ff6"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\069-istack-commons-runtime-4.2.0.jar",
+      "bytes": 25789,
+      "sha256": "21025b7a096ef93f74de659c1be5990fa0c24e59a0f98a706e392e7088725ff6"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.java.dev.jna\\jna\\5.19.1\\ca303052cd617c1af2e2c8d344c98a706fb63143\\jna-5.19.1.jar",
+      "bytes": 1950853,
+      "sha256": "4fb141dd8ef6b0585ffceea4bc49602fbc6312fa977e2c488794ea3e6aafecae"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\070-jna-5.19.1.jar",
+      "bytes": 1950853,
+      "sha256": "4fb141dd8ef6b0585ffceea4bc49602fbc6312fa977e2c488794ea3e6aafecae"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\071-jopt-simple-5.0.4.jar",
+      "bytes": 78146,
+      "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\codecjorbis\\20101023\\c73b5636faf089d9f00e8732a829577de25237ee\\codecjorbis-20101023.jar",
+      "bytes": 103871,
+      "sha256": "6c4b4e50e608763564afa1bde2d25ece9dd715e7c9129540faa1faded4896506"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\072-codecjorbis-20101023.jar",
+      "bytes": 103871,
+      "sha256": "6c4b4e50e608763564afa1bde2d25ece9dd715e7c9129540faa1faded4896506"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\codecwav\\20101023\\12f031cfe88fef5c1dd36c563c0a3a69bd7261da\\codecwav-20101023.jar",
+      "bytes": 5618,
+      "sha256": "bb7d17b340afe6abdfbfdaa03683bce4aef39a64887dbab0636eaff3cf2d59ba"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\073-codecwav-20101023.jar",
+      "bytes": 5618,
+      "sha256": "bb7d17b340afe6abdfbfdaa03683bce4aef39a64887dbab0636eaff3cf2d59ba"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\libraryjavasound\\20101123\\5c5e304366f75f9eaa2e8cca546a1fb6109348b3\\libraryjavasound-20101123.jar",
+      "bytes": 21679,
+      "sha256": "333bbefeff5eb1722dc9b8d2e26c38bc69c1efa07d0ca870480f29d8858aa336"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\074-libraryjavasound-20101123.jar",
+      "bytes": 21679,
+      "sha256": "333bbefeff5eb1722dc9b8d2e26c38bc69c1efa07d0ca870480f29d8858aa336"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\librarylwjglopenal\\20100824\\73e80d0794c39665aec3f62eee88ca91676674ef\\librarylwjglopenal-20100824.jar",
+      "bytes": 18981,
+      "sha256": "107d11509f6af59b8c2ba23df828bc5d3c4e067b58f3d858c7deb90ca5308f84"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\075-librarylwjglopenal-20100824.jar",
+      "bytes": 18981,
+      "sha256": "107d11509f6af59b8c2ba23df828bc5d3c4e067b58f3d858c7deb90ca5308f84"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\soundsystem\\20120107\\419c05fe9be71f792b2d76cfc9b67f1ed0fec7f6\\soundsystem-20120107.jar",
+      "bytes": 65020,
+      "sha256": "2882d64550240dd0c026724da664d9f97ef205c91d6a85273d10790d88608f34"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\076-soundsystem-20120107.jar",
+      "bytes": 65020,
+      "sha256": "2882d64550240dd0c026724da664d9f97ef205c91d6a85273d10790d88608f34"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-all\\4.2.16.Final\\65ecfa91f2e50f156f89ab999c20473d6bbc1052\\netty-all-4.2.16.Final.jar",
+      "bytes": 4924,
+      "sha256": "b27c6ad392d2186c2f29c263dd0fa2d832a3929666d51c2f080286a18acf81e0"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\077-netty-all-4.2.16.Final.jar",
+      "bytes": 4924,
+      "sha256": "b27c6ad392d2186c2f29c263dd0fa2d832a3929666d51c2f080286a18acf81e0"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.mojang\\realms\\1.10.22\\bd0dccebdf3744c75f1ca20063f16e8f7d5e663f\\realms-1.10.22.jar",
+      "bytes": 7135057,
+      "sha256": "dca25458971e72c7b06d381af2dc5e1c3fc0358756f842beac18eafa6895101e"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\078-realms-1.10.22.jar",
+      "bytes": 7135057,
+      "sha256": "dca25458971e72c7b06d381af2dc5e1c3fc0358756f842beac18eafa6895101e"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-compress\\1.28.0\\e482f2c7a88dac3c497e96aa420b6a769f59c8d7\\commons-compress-1.28.0.jar",
+      "bytes": 1117221,
+      "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\079-commons-compress-1.28.0.jar",
+      "bytes": 1117221,
+      "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-lang3\\3.20.0\\65897b3e5731220962e659e001904af3c3cbeba9\\commons-lang3-3.20.0.jar",
+      "bytes": 713862,
+      "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\080-commons-lang3-3.20.0.jar",
+      "bytes": 713862,
+      "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\commons-io\\commons-io\\2.22.0\\5b1e18bc0ad651ed878029d83f88d9c8189fd51e\\commons-io-2.22.0.jar",
+      "bytes": 609182,
+      "sha256": "2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\081-commons-io-2.22.0.jar",
+      "bytes": 609182,
+      "sha256": "2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents\\httpclient\\4.5.14\\1194890e6f56ec29177673f2f12d0b8e627dec98\\httpclient-4.5.14.jar",
+      "bytes": 785639,
+      "sha256": "c8bc7e1c51a6d4ce72f40d2ebbabf1c4b68bfe76e732104b04381b493478e9d6"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\082-httpclient-4.5.14.jar",
+      "bytes": 785639,
+      "sha256": "c8bc7e1c51a6d4ce72f40d2ebbabf1c4b68bfe76e732104b04381b493478e9d6"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\commons-codec\\commons-codec\\1.22.0\\6b3eb4beb7058c2a638f5f17bcb388649fd339dd\\commons-codec-1.22.0.jar",
+      "bytes": 420480,
+      "sha256": "d164fe79f262c32d9b18a0b5b2d317d1c27653d5e98fd2b998c24bf901c72ce4"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\083-commons-codec-1.22.0.jar",
+      "bytes": 420480,
+      "sha256": "d164fe79f262c32d9b18a0b5b2d317d1c27653d5e98fd2b998c24bf901c72ce4"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput\\2.0.10\\d0a9613a26328720f8055d7b9921e1e5fa6db557\\jinput-2.0.10.jar",
+      "bytes": 205492,
+      "sha256": "84386ea57160c17558a162761b4ca651f036933d0aabbc4892b0d3aaf6d92193"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\084-jinput-2.0.10.jar",
+      "bytes": 205492,
+      "sha256": "84386ea57160c17558a162761b4ca651f036933d0aabbc4892b0d3aaf6d92193"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.14.0\\efc0e34ede4e3204eaefb84a00e55e8c86634382\\gson-2.14.0.jar",
+      "bytes": 313604,
+      "sha256": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\085-gson-2.14.0.jar",
+      "bytes": 313604,
+      "sha256": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\commons-logging\\commons-logging\\1.4.0\\e8f6313365dfa0580e49c58837afc8caa9b4ce05\\commons-logging-1.4.0.jar",
+      "bytes": 75828,
+      "sha256": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\086-commons-logging-1.4.0.jar",
+      "bytes": 75828,
+      "sha256": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents\\httpcore\\4.4.16\\51cf043c87253c9f58b539c9f7e44c8894223850\\httpcore-4.4.16.jar",
+      "bytes": 327891,
+      "sha256": "6c9b3dd142a09dc468e23ad39aad6f75a0f2b85125104469f026e52a474e464f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\087-httpcore-4.4.16.jar",
+      "bytes": 327891,
+      "sha256": "6c9b3dd142a09dc468e23ad39aad6f75a0f2b85125104469f026e52a474e464f"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\it.unimi.dsi\\fastutil\\8.5.18\\a6cff377eecc19c2037bf31568a6d7106b50ba1f\\fastutil-8.5.18.jar",
+      "bytes": 23965563,
+      "sha256": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\088-fastutil-8.5.18.jar",
+      "bytes": 23965563,
+      "sha256": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.logging.log4j\\log4j-core\\2.26.1\\1941359537713285d224714f63ca4e5cf004d575\\log4j-core-2.26.1.jar",
+      "bytes": 2015459,
+      "sha256": "2ec8c3bf5a6d7c89be8620116a2fc973f7dda1ad0261ad393c4d4726edfd3dcb"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\089-log4j-core-2.26.1.jar",
+      "bytes": 2015459,
+      "sha256": "2ec8c3bf5a6d7c89be8620116a2fc973f7dda1ad0261ad393c4d4726edfd3dcb"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.logging.log4j\\log4j-api\\2.26.1\\b9864ed8d0c01f65f3b0bf70f1447e5cc1b49c24\\log4j-api-2.26.1.jar",
+      "bytes": 351428,
+      "sha256": "f1810a4704ccce019d02bba029dc02a4f2ac0c997f647b465e7d409c1927f822"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\090-log4j-api-2.26.1.jar",
+      "bytes": 351428,
+      "sha256": "f1810a4704ccce019d02bba029dc02a4f2ac0c997f647b465e7d409c1927f822"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.codehaus.plexus\\plexus-utils\\3.6.1\\9dce1b9c69b197f453223e45a2cb9fa0cd48b424\\plexus-utils-3.6.1.jar",
+      "bytes": 272101,
+      "sha256": "05a63effd67e2d6b9d610cc82e2bd7473289d34802e57a529b28110f28af5679"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\091-plexus-utils-3.6.1.jar",
+      "bytes": 272101,
+      "sha256": "05a63effd67e2d6b9d610cc82e2bd7473289d34802e57a529b28110f28af5679"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\txw2\\4.0.9\\70325ebdebca3e7aae1dfa395fd41fc25d8a6f4e\\txw2-4.0.9.jar",
+      "bytes": 73276,
+      "sha256": "d6343e5945d87266ca4e8974a0a2a876e1bd147a00fb65ed3f2e1a3a00f3a82a"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\092-txw2-4.0.9.jar",
+      "bytes": 73276,
+      "sha256": "d6343e5945d87266ca4e8974a0a2a876e1bd147a00fb65ed3f2e1a3a00f3a82a"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-epoll\\4.2.16.Final\\439c24f5c27c220deb042b42e4048d606edeb78d\\netty-transport-native-epoll-4.2.16.Final-linux-x86_64.jar",
+      "bytes": 42393,
+      "sha256": "2e00548e731948881d0c73ee79d2ead759254e750929406a1d595484758f0267"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\093-netty-transport-native-epoll-4.2.16.Final-linux-x86_64.jar",
+      "bytes": 42393,
+      "sha256": "2e00548e731948881d0c73ee79d2ead759254e750929406a1d595484758f0267"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-epoll\\4.2.16.Final\\eed34f3b37b4c46a0cbb49456ccc4e3bd7195e4c\\netty-transport-native-epoll-4.2.16.Final-linux-aarch_64.jar",
+      "bytes": 43899,
+      "sha256": "212cc7d81390e31b580a1fb91b6c8d963b43e762ed072c555e2b09ad4476e928"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\094-netty-transport-native-epoll-4.2.16.Final-linux-aarch_64.jar",
+      "bytes": 43899,
+      "sha256": "212cc7d81390e31b580a1fb91b6c8d963b43e762ed072c555e2b09ad4476e928"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-epoll\\4.2.16.Final\\3fbb6d9aa97f86b5c2868b7e7149ada325f57daa\\netty-transport-native-epoll-4.2.16.Final-linux-riscv64.jar",
+      "bytes": 38194,
+      "sha256": "453eaeae88b7acf3edb17e0b01897dbc587825b3e8240c68b32f861915d6c0e9"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\095-netty-transport-native-epoll-4.2.16.Final-linux-riscv64.jar",
+      "bytes": 38194,
+      "sha256": "453eaeae88b7acf3edb17e0b01897dbc587825b3e8240c68b32f861915d6c0e9"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-io_uring\\4.2.16.Final\\cd2900ef8eedf232ac9dbc1b6140267d720d4272\\netty-transport-native-io_uring-4.2.16.Final-linux-x86_64.jar",
+      "bytes": 42589,
+      "sha256": "9b6c6a6c50f4940401919b6d074e35da5a8c7239f24bd6fc530b6cac9c87ac49"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\096-netty-transport-native-io_uring-4.2.16.Final-linux-x86_64.jar",
+      "bytes": 42589,
+      "sha256": "9b6c6a6c50f4940401919b6d074e35da5a8c7239f24bd6fc530b6cac9c87ac49"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-io_uring\\4.2.16.Final\\77402a81d80186301463e0be5f2425f1b43cf4c\\netty-transport-native-io_uring-4.2.16.Final-linux-aarch_64.jar",
+      "bytes": 43044,
+      "sha256": "4eca317be67a3799e2e12e17a8bb4144128384217da7b72ed1b75fd8687914e9"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\097-netty-transport-native-io_uring-4.2.16.Final-linux-aarch_64.jar",
+      "bytes": 43044,
+      "sha256": "4eca317be67a3799e2e12e17a8bb4144128384217da7b72ed1b75fd8687914e9"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-io_uring\\4.2.16.Final\\b3fbc3b04eed8e89f284484e45989f718f58a085\\netty-transport-native-io_uring-4.2.16.Final-linux-riscv64.jar",
+      "bytes": 37167,
+      "sha256": "8a3066ea77d2c55d828cc7149903aa711604c72e4f9f0f5cb5df84f8ef1fe631"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\098-netty-transport-native-io_uring-4.2.16.Final-linux-riscv64.jar",
+      "bytes": 37167,
+      "sha256": "8a3066ea77d2c55d828cc7149903aa711604c72e4f9f0f5cb5df84f8ef1fe631"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-kqueue\\4.2.16.Final\\dd9d41b06355a6a1815d902ee087a693aab83755\\netty-transport-native-kqueue-4.2.16.Final-osx-x86_64.jar",
+      "bytes": 26737,
+      "sha256": "05a09a4ab51f488f0c22f42ccce6c06935afbfac51173fae44170465aa072828"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\099-netty-transport-native-kqueue-4.2.16.Final-osx-x86_64.jar",
+      "bytes": 26737,
+      "sha256": "05a09a4ab51f488f0c22f42ccce6c06935afbfac51173fae44170465aa072828"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-kqueue\\4.2.16.Final\\ddb942cad6c0e978caa2215757512b36c5ffacec\\netty-transport-native-kqueue-4.2.16.Final-osx-aarch_64.jar",
+      "bytes": 27482,
+      "sha256": "796c503f7a80217177bd315f6448263134ee0f9042627d5fd698c760bcf99c8c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\100-netty-transport-native-kqueue-4.2.16.Final-osx-aarch_64.jar",
+      "bytes": 27482,
+      "sha256": "796c503f7a80217177bd315f6448263134ee0f9042627d5fd698c760bcf99c8c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-classes-epoll\\4.2.16.Final\\cf90c7b892e284ba9f1545dce170168369b3b9d6\\netty-transport-classes-epoll-4.2.16.Final.jar",
+      "bytes": 159935,
+      "sha256": "9f2b53210db9c8d24e787ed43f3896aaf30d686ed270c7afbb29ab6330c6aa23"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\101-netty-transport-classes-epoll-4.2.16.Final.jar",
+      "bytes": 159935,
+      "sha256": "9f2b53210db9c8d24e787ed43f3896aaf30d686ed270c7afbb29ab6330c6aa23"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-classes-io_uring\\4.2.16.Final\\d4788328f8a2145e26d6e80f2f3ddc2f73bc24a4\\netty-transport-classes-io_uring-4.2.16.Final.jar",
+      "bytes": 195522,
+      "sha256": "2f0b189834aa2c945b2ef965fed301c9883b45a8c54408e2565724f46510a59e"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\102-netty-transport-classes-io_uring-4.2.16.Final.jar",
+      "bytes": 195522,
+      "sha256": "2f0b189834aa2c945b2ef965fed301c9883b45a8c54408e2565724f46510a59e"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-classes-kqueue\\4.2.16.Final\\fa2bcf8c71626510f6fae173f78182117b70f7a\\netty-transport-classes-kqueue-4.2.16.Final.jar",
+      "bytes": 116819,
+      "sha256": "6599b495f69420cb240ab0a1aa60a19a2df3bc72791729170e0993727637a689"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\103-netty-transport-classes-kqueue-4.2.16.Final.jar",
+      "bytes": 116819,
+      "sha256": "6599b495f69420cb240ab0a1aa60a19a2df3bc72791729170e0993727637a689"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver-dns-native-macos\\4.2.16.Final\\398f969a870b666bb6fbc92ed1ce974608dc61c\\netty-resolver-dns-native-macos-4.2.16.Final-osx-x86_64.jar",
+      "bytes": 20433,
+      "sha256": "4b2e3959723db674f18bee8b602c7634e47c0bd9f42041d1069c428df464582c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\104-netty-resolver-dns-native-macos-4.2.16.Final-osx-x86_64.jar",
+      "bytes": 20433,
+      "sha256": "4b2e3959723db674f18bee8b602c7634e47c0bd9f42041d1069c428df464582c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver-dns-native-macos\\4.2.16.Final\\22daeb917287455801fa4a123110bd513514246e\\netty-resolver-dns-native-macos-4.2.16.Final-osx-aarch_64.jar",
+      "bytes": 20781,
+      "sha256": "49aad04e202267fe7ac0a291c2f2fa38bdebf7f1e13955d2afcc4648aa4bd406"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\105-netty-resolver-dns-native-macos-4.2.16.Final-osx-aarch_64.jar",
+      "bytes": 20781,
+      "sha256": "49aad04e202267fe7ac0a291c2f2fa38bdebf7f1e13955d2afcc4648aa4bd406"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver-dns-classes-macos\\4.2.16.Final\\d0acd35178a860b0e1832fdd748137968e44feb6\\netty-resolver-dns-classes-macos-4.2.16.Final.jar",
+      "bytes": 9842,
+      "sha256": "b56f3fb411435ce44c195355cf4e6b64efa4195697327b721809efcf62874371"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\106-netty-resolver-dns-classes-macos-4.2.16.Final.jar",
+      "bytes": 9842,
+      "sha256": "b56f3fb411435ce44c195355cf4e6b64efa4195697327b721809efcf62874371"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\d2508e60272931ae0fa56e4b4db9430f880f34b7\\netty-codec-native-quic-4.2.16.Final-linux-x86_64.jar",
+      "bytes": 2748609,
+      "sha256": "3c29587f8b2953032bd37fc20e3eda5bb7270e5e1e09b496f2c024f8ac8b5dc1"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\107-netty-codec-native-quic-4.2.16.Final-linux-x86_64.jar",
+      "bytes": 2748609,
+      "sha256": "3c29587f8b2953032bd37fc20e3eda5bb7270e5e1e09b496f2c024f8ac8b5dc1"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\19a23720a19f3d37038ad98d9d096e10a269e42d\\netty-codec-native-quic-4.2.16.Final-linux-aarch_64.jar",
+      "bytes": 2602076,
+      "sha256": "b338c76fee30c1b8b655e3e992e88dffa71591fecb35e1fed70089dc3696e0f6"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\108-netty-codec-native-quic-4.2.16.Final-linux-aarch_64.jar",
+      "bytes": 2602076,
+      "sha256": "b338c76fee30c1b8b655e3e992e88dffa71591fecb35e1fed70089dc3696e0f6"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\db28f6e4771837c0d7b14c691a03d73e1ee42f42\\netty-codec-native-quic-4.2.16.Final-osx-x86_64.jar",
+      "bytes": 2494977,
+      "sha256": "15cecee5ab661a650fa5c3513fd0c6d84f27d5dcc0eddcdc1b9619649b08fe12"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\109-netty-codec-native-quic-4.2.16.Final-osx-x86_64.jar",
+      "bytes": 2494977,
+      "sha256": "15cecee5ab661a650fa5c3513fd0c6d84f27d5dcc0eddcdc1b9619649b08fe12"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\4f08dddd953f49291d9a43bcde0f8d96cf8c2dcf\\netty-codec-native-quic-4.2.16.Final-osx-aarch_64.jar",
+      "bytes": 2343939,
+      "sha256": "93c4fcc7a63888cbbc621ff2774632234344518503fca967b77d6cb7f241a8ce"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\110-netty-codec-native-quic-4.2.16.Final-osx-aarch_64.jar",
+      "bytes": 2343939,
+      "sha256": "93c4fcc7a63888cbbc621ff2774632234344518503fca967b77d6cb7f241a8ce"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\6f4fa17b350d63f6e8d7043a0f3e944fc97bc49f\\netty-codec-native-quic-4.2.16.Final-windows-x86_64.jar",
+      "bytes": 1546315,
+      "sha256": "ebe477b5374382f0d34583907b7441dc59c52492c890f946154deff47883041d"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\111-netty-codec-native-quic-4.2.16.Final-windows-x86_64.jar",
+      "bytes": 1546315,
+      "sha256": "ebe477b5374382f0d34583907b7441dc59c52492c890f946154deff47883041d"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-classes-quic\\4.2.16.Final\\29e04d2f81b70c0b9e2646030dddc878786015be\\netty-codec-classes-quic-4.2.16.Final.jar",
+      "bytes": 265344,
+      "sha256": "9b2856532681b109ecc1d15ba81341665fea4ba1aab78788e3d74c1aff38ca00"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\112-netty-codec-classes-quic-4.2.16.Final.jar",
+      "bytes": 265344,
+      "sha256": "9b2856532681b109ecc1d15ba81341665fea4ba1aab78788e3d74c1aff38ca00"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver-dns\\4.2.16.Final\\efbe0a1f5bf910c3d9a4ebef53fd3c982543dde6\\netty-resolver-dns-4.2.16.Final.jar",
+      "bytes": 174347,
+      "sha256": "4e8adad4d30e4344accf74922fc10d9cdbc162d72b2136bdf371bb3864e0b03d"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\113-netty-resolver-dns-4.2.16.Final.jar",
+      "bytes": 174347,
+      "sha256": "4e8adad4d30e4344accf74922fc10d9cdbc162d72b2136bdf371bb3864e0b03d"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-handler\\4.2.16.Final\\cc82873ae4b6d14effe480740ad838de09add70d\\netty-handler-4.2.16.Final.jar",
+      "bytes": 587814,
+      "sha256": "a259ca496da05ac1981f95cd856211f894a328056a6129e9cd70dbbd5df401f7"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\114-netty-handler-4.2.16.Final.jar",
+      "bytes": 587814,
+      "sha256": "a259ca496da05ac1981f95cd856211f894a328056a6129e9cd70dbbd5df401f7"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-unix-common\\4.2.16.Final\\3cf32390f1b80af890ac44aa0698c2ff58c2a4d7\\netty-transport-native-unix-common-4.2.16.Final.jar",
+      "bytes": 46877,
+      "sha256": "41ca8fe192083d17917be7ddcecded4da4fc1db1d1656d03d0bcb14e2f431155"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\115-netty-transport-native-unix-common-4.2.16.Final.jar",
+      "bytes": 46877,
+      "sha256": "41ca8fe192083d17917be7ddcecded4da4fc1db1d1656d03d0bcb14e2f431155"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-dns\\4.2.16.Final\\7533d77b74323f20848e5d8051b1dcec0336bb8\\netty-codec-dns-4.2.16.Final.jar",
+      "bytes": 71406,
+      "sha256": "f06a6f68d81877ab9da7bf29583a333ad1da5daaa2db26e27d344092499d8f19"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\116-netty-codec-dns-4.2.16.Final.jar",
+      "bytes": 71406,
+      "sha256": "f06a6f68d81877ab9da7bf29583a333ad1da5daaa2db26e27d344092499d8f19"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-base\\4.2.16.Final\\1a01d45a9efc228c6d747525848b065e0656b5f\\netty-codec-base-4.2.16.Final.jar",
+      "bytes": 155355,
+      "sha256": "feb410225938d9970de6b624a0c031d079804fa5cc5e1ec6e9298f16db5998a7"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\117-netty-codec-base-4.2.16.Final.jar",
+      "bytes": 155355,
+      "sha256": "feb410225938d9970de6b624a0c031d079804fa5cc5e1ec6e9298f16db5998a7"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport\\4.2.16.Final\\ae87a3bec51d503475a19fbd718bf777f2fc06c6\\netty-transport-4.2.16.Final.jar",
+      "bytes": 549855,
+      "sha256": "cfa3f654caff906653385f4b7ddaa539d795b78f5711a622482b17d2b73484c0"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\118-netty-transport-4.2.16.Final.jar",
+      "bytes": 549855,
+      "sha256": "cfa3f654caff906653385f4b7ddaa539d795b78f5711a622482b17d2b73484c0"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-buffer\\4.2.16.Final\\5397ef65dcb60670e0e0dba4854522873af3070\\netty-buffer-4.2.16.Final.jar",
+      "bytes": 378032,
+      "sha256": "cc36ae9fbd0b03fe755eb4eb4424ca53b59cfd297d7fd47d49e5b1059beded6c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\119-netty-buffer-4.2.16.Final.jar",
+      "bytes": 378032,
+      "sha256": "cc36ae9fbd0b03fe755eb4eb4424ca53b59cfd297d7fd47d49e5b1059beded6c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec\\4.2.16.Final\\5ff5de5c29d6aa51bd4a52dac6abef7a6c2a8aae\\netty-codec-4.2.16.Final.jar",
+      "bytes": 3953,
+      "sha256": "41868bcc428954e707e39a30686ceddc0bd238391d3989d04dfb72d5f0735926"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\120-netty-codec-4.2.16.Final.jar",
+      "bytes": 3953,
+      "sha256": "41868bcc428954e707e39a30686ceddc0bd238391d3989d04dfb72d5f0735926"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-haproxy\\4.2.16.Final\\42afb55a64b8bad73fe2580927724c4068394b39\\netty-codec-haproxy-4.2.16.Final.jar",
+      "bytes": 39193,
+      "sha256": "bada016d30eb0adcb0703bc5f34391482ed044675d111f830263d6f3e300675d"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\121-netty-codec-haproxy-4.2.16.Final.jar",
+      "bytes": 39193,
+      "sha256": "bada016d30eb0adcb0703bc5f34391482ed044675d111f830263d6f3e300675d"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-compression\\4.2.16.Final\\bdbbcfcdbe217b95c14a04df4fc5d31213d5c27c\\netty-codec-compression-4.2.16.Final.jar",
+      "bytes": 183349,
+      "sha256": "13c8565414dd2115281303ef4ad1f7cc69bd7771d8d12c7d2fb31307dff26d11"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\122-netty-codec-compression-4.2.16.Final.jar",
+      "bytes": 183349,
+      "sha256": "13c8565414dd2115281303ef4ad1f7cc69bd7771d8d12c7d2fb31307dff26d11"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-http\\4.2.16.Final\\b5e0715df90047ee5a0138c8f704f43c751009e4\\netty-codec-http-4.2.16.Final.jar",
+      "bytes": 678387,
+      "sha256": "0d16f981de8d0d304a2ab1a81f0a674892089fbaa8a583100aebb4a5b00456ec"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\123-netty-codec-http-4.2.16.Final.jar",
+      "bytes": 678387,
+      "sha256": "0d16f981de8d0d304a2ab1a81f0a674892089fbaa8a583100aebb4a5b00456ec"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-http2\\4.2.16.Final\\7af476eb447afe6e933938f09a5097823cf6c46c\\netty-codec-http2-4.2.16.Final.jar",
+      "bytes": 496150,
+      "sha256": "fe1ffc7ed6bfb40f91c4e265fe76e3be7f9049deef0e8cf5a992420e4f02b542"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\124-netty-codec-http2-4.2.16.Final.jar",
+      "bytes": 496150,
+      "sha256": "fe1ffc7ed6bfb40f91c4e265fe76e3be7f9049deef0e8cf5a992420e4f02b542"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-http3\\4.2.16.Final\\506ab30d26e401aeb52922b9baf000d17f355957\\netty-codec-http3-4.2.16.Final.jar",
+      "bytes": 225991,
+      "sha256": "94a4b22187d0240bc299366a5135d439affd1fafd3b5162764e86d290d2e85a4"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\125-netty-codec-http3-4.2.16.Final.jar",
+      "bytes": 225991,
+      "sha256": "94a4b22187d0240bc299366a5135d439affd1fafd3b5162764e86d290d2e85a4"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.jctools\\jctools-core\\4.0.6\\2467452e7631e485b062d5d507ff73cdb04e3f11\\jctools-core-4.0.6.jar",
+      "bytes": 499875,
+      "sha256": "374fb4660436a70ba131e15ca7bab8423424c737898a894fb276841c94bdd962"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\126-jctools-core-4.0.6.jar",
+      "bytes": 499875,
+      "sha256": "374fb4660436a70ba131e15ca7bab8423424c737898a894fb276841c94bdd962"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-memcache\\4.2.16.Final\\4be33e7be80222dbbb00f3fbd6f1b2d7f956b14d\\netty-codec-memcache-4.2.16.Final.jar",
+      "bytes": 48502,
+      "sha256": "f5fe075b58e60e9346cccdaf92b993981d35750e9b8649f37b9800e7b2cabbf8"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\127-netty-codec-memcache-4.2.16.Final.jar",
+      "bytes": 48502,
+      "sha256": "f5fe075b58e60e9346cccdaf92b993981d35750e9b8649f37b9800e7b2cabbf8"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-mqtt\\4.2.16.Final\\fca239eea71abeede7a27a851045ba407ddff21f\\netty-codec-mqtt-4.2.16.Final.jar",
+      "bytes": 113435,
+      "sha256": "010329fabd6dd0913a64bd2464c8cc8ea3e4fbbce1f9b74744ddf3e2b1a5c63f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\128-netty-codec-mqtt-4.2.16.Final.jar",
+      "bytes": 113435,
+      "sha256": "010329fabd6dd0913a64bd2464c8cc8ea3e4fbbce1f9b74744ddf3e2b1a5c63f"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-redis\\4.2.16.Final\\4d27efa32f8631baa97f1ed3e63c9febd400c3f5\\netty-codec-redis-4.2.16.Final.jar",
+      "bytes": 48727,
+      "sha256": "c0a444400f77cdd84e2ae2c038989251e0cc5c18eb424c66ef6b2ee04594a7ed"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\129-netty-codec-redis-4.2.16.Final.jar",
+      "bytes": 48727,
+      "sha256": "c0a444400f77cdd84e2ae2c038989251e0cc5c18eb424c66ef6b2ee04594a7ed"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-smtp\\4.2.16.Final\\d25fa1d1f6d6735ded9d1160e66643307b8b274e\\netty-codec-smtp-4.2.16.Final.jar",
+      "bytes": 23729,
+      "sha256": "4ab037af210ba24ac08dee8ef94bec506c1be1992fdf0862a464bcb5f32537cf"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\130-netty-codec-smtp-4.2.16.Final.jar",
+      "bytes": 23729,
+      "sha256": "4ab037af210ba24ac08dee8ef94bec506c1be1992fdf0862a464bcb5f32537cf"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-socks\\4.2.16.Final\\d227dd8807b28382ade355eaae4678d4a7cd13c\\netty-codec-socks-4.2.16.Final.jar",
+      "bytes": 132178,
+      "sha256": "e5230b4c467755bb570c846c8e3c0ffadcb1b568c1cd9a3a4ee946734baae54d"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\131-netty-codec-socks-4.2.16.Final.jar",
+      "bytes": 132178,
+      "sha256": "e5230b4c467755bb570c846c8e3c0ffadcb1b568c1cd9a3a4ee946734baae54d"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-stomp\\4.2.16.Final\\e3678d58509546d54c1cb2fcac566115727ddc0\\netty-codec-stomp-4.2.16.Final.jar",
+      "bytes": 37284,
+      "sha256": "b150e456535d05311657e14b6ac21c86c2cc6d3412788af51b56e37a7705fd17"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\132-netty-codec-stomp-4.2.16.Final.jar",
+      "bytes": 37284,
+      "sha256": "b150e456535d05311657e14b6ac21c86c2cc6d3412788af51b56e37a7705fd17"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-xml\\4.2.16.Final\\2975be7e9fc48ec00dba7b01638dd0f8f34ba9be\\netty-codec-xml-4.2.16.Final.jar",
+      "bytes": 23526,
+      "sha256": "7c565870856fcdcaf44db041b58adcdfe4ae795d5a193d1b303d913e28821766"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\133-netty-codec-xml-4.2.16.Final.jar",
+      "bytes": 23526,
+      "sha256": "7c565870856fcdcaf44db041b58adcdfe4ae795d5a193d1b303d913e28821766"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-protobuf\\4.2.16.Final\\bbd61e19ebbad9a3da1856da418316b2a3fbdbde\\netty-codec-protobuf-4.2.16.Final.jar",
+      "bytes": 15108,
+      "sha256": "bb66f23ccb543dd842ddda91b6c8e97e222220d2efa5459f6a46a22ade3b2170"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\134-netty-codec-protobuf-4.2.16.Final.jar",
+      "bytes": 15108,
+      "sha256": "bb66f23ccb543dd842ddda91b6c8e97e222220d2efa5459f6a46a22ade3b2170"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-marshalling\\4.2.16.Final\\8fa72501beb27e474e339a4259f4de8e2f628dad\\netty-codec-marshalling-4.2.16.Final.jar",
+      "bytes": 20377,
+      "sha256": "9691818c6e59a97e454f8381c86dfe840302168d985098a278dca07781efc75e"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\135-netty-codec-marshalling-4.2.16.Final.jar",
+      "bytes": 20377,
+      "sha256": "9691818c6e59a97e454f8381c86dfe840302168d985098a278dca07781efc75e"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver\\4.2.16.Final\\fcea6d64273b59ab9127b68c16ae98af34642139\\netty-resolver-4.2.16.Final.jar",
+      "bytes": 32975,
+      "sha256": "c9eca6a99036485cf1d186b4a6a595b0a54c53808319ee03924270eae04c32bb"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\136-netty-resolver-4.2.16.Final.jar",
+      "bytes": 32975,
+      "sha256": "c9eca6a99036485cf1d186b4a6a595b0a54c53808319ee03924270eae04c32bb"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-common\\4.2.16.Final\\c2bc7fa5acfa2afc777e944d84f0aa65559cc81e\\netty-common-4.2.16.Final.jar",
+      "bytes": 819965,
+      "sha256": "9825ee68a0dc4cd2b53e2f532502401b2211bad9b77e8b04882d9e64487283ff"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\137-netty-common-4.2.16.Final.jar",
+      "bytes": 819965,
+      "sha256": "9825ee68a0dc4cd2b53e2f532502401b2211bad9b77e8b04882d9e64487283ff"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-handler-proxy\\4.2.16.Final\\df9f359db740a1dd2d3a02608cb8b43daf63c9d2\\netty-handler-proxy-4.2.16.Final.jar",
+      "bytes": 26791,
+      "sha256": "c53706ebaffd2fcef17b5f675b81eab4be13a714886cb4b2a7d0b73275cd39fe"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\138-netty-handler-proxy-4.2.16.Final.jar",
+      "bytes": 26791,
+      "sha256": "c53706ebaffd2fcef17b5f675b81eab4be13a714886cb4b2a7d0b73275cd39fe"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-handler-ssl-ocsp\\4.2.16.Final\\eac493d90d4213f271585c607f2f4aa2045d2c22\\netty-handler-ssl-ocsp-4.2.16.Final.jar",
+      "bytes": 29486,
+      "sha256": "d914fcf20ef940a9788680460bd95bd1b4086cd9fb68393b3824064946d8c22c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\139-netty-handler-ssl-ocsp-4.2.16.Final.jar",
+      "bytes": 29486,
+      "sha256": "d914fcf20ef940a9788680460bd95bd1b4086cd9fb68393b3824064946d8c22c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-rxtx\\4.2.16.Final\\9c2a92b1a066a73f958f4584972a142bd4e54dbc\\netty-transport-rxtx-4.2.16.Final.jar",
+      "bytes": 18607,
+      "sha256": "01942a72d716db20ef24bec17eb313d9736b61ded7d1c4647cd1096df6bdae60"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\140-netty-transport-rxtx-4.2.16.Final.jar",
+      "bytes": 18607,
+      "sha256": "01942a72d716db20ef24bec17eb313d9736b61ded7d1c4647cd1096df6bdae60"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-sctp\\4.2.16.Final\\72bb9808fddd75854c23d7b165bec6b6e2fa3010\\netty-transport-sctp-4.2.16.Final.jar",
+      "bytes": 53103,
+      "sha256": "908271a2e1e4940a2ae9615e80bfb967394692f5dda005a332c545ed5b7dde2c"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\141-netty-transport-sctp-4.2.16.Final.jar",
+      "bytes": 53103,
+      "sha256": "908271a2e1e4940a2ae9615e80bfb967394692f5dda005a332c545ed5b7dde2c"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-udt\\4.2.16.Final\\dfa9958dd9fdbfee45622475b017835122457e37\\netty-transport-udt-4.2.16.Final.jar",
+      "bytes": 33074,
+      "sha256": "0f072ebf51b5642adbc2129cf5d06f96d6a94b0912d7cae2cbb8287df73deaef"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\142-netty-transport-udt-4.2.16.Final.jar",
+      "bytes": 33074,
+      "sha256": "0f072ebf51b5642adbc2129cf5d06f96d6a94b0912d7cae2cbb8287df73deaef"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\failureaccess\\1.0.3\\aeaffd00d57023a2c947393ed251f0354f0985fc\\failureaccess-1.0.3.jar",
+      "bytes": 10763,
+      "sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\143-failureaccess-1.0.3.jar",
+      "bytes": 10763,
+      "sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\listenablefuture\\9999.0-empty-to-avoid-conflict-with-guava\\b421526c5f297295adef1c886e5246c39d4ac629\\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+      "bytes": 2199,
+      "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\144-listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+      "bytes": 2199,
+      "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.errorprone\\error_prone_annotations\\2.48.0\\bbe30942a31d1778c74cb272321267eca82dc708\\error_prone_annotations-2.48.0.jar",
+      "bytes": 20255,
+      "sha256": "b49c5c958316ed67a09c699dda9aa749caf434d51d863dea599ef36a49b9c855"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\145-error_prone_annotations-2.48.0.jar",
+      "bytes": 20255,
+      "sha256": "b49c5c958316ed67a09c699dda9aa749caf434d51d863dea599ef36a49b9c855"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.j2objc\\j2objc-annotations\\3.1\\a892ca9507839bbdb900d64310ac98256cab992f\\j2objc-annotations-3.1.jar",
+      "bytes": 16762,
+      "sha256": "84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\146-j2objc-annotations-3.1.jar",
+      "bytes": 16762,
+      "sha256": "84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.code.findbugs\\jsr305\\2.0.1\\516c03b21d50a644d538de0f0369c620989cd8f0\\jsr305-2.0.1.jar",
+      "bytes": 31866,
+      "sha256": "1e7f53fa5b8b5c807e986ba335665da03f18d660802d8bf061823089d1bee468"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\147-jsr305-2.0.1.jar",
+      "bytes": 31866,
+      "sha256": "1e7f53fa5b8b5c807e986ba335665da03f18d660802d8bf061823089d1bee468"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.opentest4j\\opentest4j\\1.3.0\\152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e\\opentest4j-1.3.0.jar",
+      "bytes": 14304,
+      "sha256": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\148-opentest4j-1.3.0.jar",
+      "bytes": 14304,
+      "sha256": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl\\3.4.3\\27e3d2f08b2bcf4fb56a58b836d9437419b980d7\\lwjgl-3.4.3-natives-windows.jar",
+      "bytes": 178848,
+      "sha256": "19949bca7b780f55e5d2db12ac061a7657a4c1b7c860c30607f5406e7017aa2b"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\149-lwjgl-3.4.3-natives-windows.jar",
+      "bytes": 178848,
+      "sha256": "19949bca7b780f55e5d2db12ac061a7657a4c1b7c860c30607f5406e7017aa2b"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-jemalloc\\3.4.3\\d329f1d23bdb18e504f2f5900a93d24b2454bd05\\lwjgl-jemalloc-3.4.3-natives-windows.jar",
+      "bytes": 184467,
+      "sha256": "612eb52b8780c9307908fb535a581cc49914c3cdc328e49002857a2962bd7501"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\150-lwjgl-jemalloc-3.4.3-natives-windows.jar",
+      "bytes": 184467,
+      "sha256": "612eb52b8780c9307908fb535a581cc49914c3cdc328e49002857a2962bd7501"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-opengl\\3.4.3\\8f46f873190aa1d89f0f59818afcf125bd88adde\\lwjgl-opengl-3.4.3-natives-windows.jar",
+      "bytes": 98282,
+      "sha256": "0e082b9203ca4112c740735789cc4dd9dcaf2032212b64ba9089ac7dca035a40"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\151-lwjgl-opengl-3.4.3-natives-windows.jar",
+      "bytes": 98282,
+      "sha256": "0e082b9203ca4112c740735789cc4dd9dcaf2032212b64ba9089ac7dca035a40"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-openal\\3.4.3\\97c14cc0c264d64e4200fc319d86f559f8a6931\\lwjgl-openal-3.4.3-natives-windows.jar",
+      "bytes": 992735,
+      "sha256": "2d48d9ab49badd70a2af9a5299f7b337f4813def20d4216f456a8b49dbe00824"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\152-lwjgl-openal-3.4.3-natives-windows.jar",
+      "bytes": 992735,
+      "sha256": "2d48d9ab49badd70a2af9a5299f7b337f4813def20d4216f456a8b49dbe00824"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-stb\\3.4.3\\ada47b3ce6917bd113759f5caad20f2cca06d4c\\lwjgl-stb-3.4.3-natives-windows.jar",
+      "bytes": 293076,
+      "sha256": "28dc585f78f577c9773078bd7545d3e97700dfaa2f440c2e31f286321e26063d"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\153-lwjgl-stb-3.4.3-natives-windows.jar",
+      "bytes": 293076,
+      "sha256": "28dc585f78f577c9773078bd7545d3e97700dfaa2f440c2e31f286321e26063d"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-sdl\\3.4.3\\b91110fdb7a3c09feaac07ee06e0757a8ac33d03\\lwjgl-sdl-3.4.3-natives-windows.jar",
+      "bytes": 1241055,
+      "sha256": "0c76c67fb12c8ab1c88bc89bf9f87fabb313d2b4d735b274f1267f71df3613ad"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\154-lwjgl-sdl-3.4.3-natives-windows.jar",
+      "bytes": 1241055,
+      "sha256": "0c76c67fb12c8ab1c88bc89bf9f87fabb313d2b4d735b274f1267f71df3613ad"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-freetype\\3.4.3\\c01f319d5eeebaa143feb143cc746687c88075a\\lwjgl-freetype-3.4.3-natives-windows.jar",
+      "bytes": 1152710,
+      "sha256": "48d4dc7d932d0d6f975b8538fdd21961c6de19190c8060fb997211c400d14676"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\155-lwjgl-freetype-3.4.3-natives-windows.jar",
+      "bytes": 1152710,
+      "sha256": "48d4dc7d932d0d6f975b8538fdd21961c6de19190c8060fb997211c400d14676"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput-platform\\2.0.5\\385ee093e01f587f30ee1c8a2ee7d408fd732e16\\jinput-platform-2.0.5-natives-windows.jar",
+      "bytes": 155179,
+      "sha256": "24afbd5e1fab17da57d16a4d3f19d53f36155ef46a9976484201a4bb9722287f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\156-jinput-platform-2.0.5-natives-windows.jar",
+      "bytes": 155179,
+      "sha256": "24afbd5e1fab17da57d16a4d3f19d53f36155ef46a9976484201a4bb9722287f"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.mojang\\text2speech\\1.10.3\\84a4b856389cc4f485275b1f63497a95a857a443\\text2speech-1.10.3-natives-windows.jar",
+      "bytes": 81217,
+      "sha256": "9b63bf0912199d89b0acc8ecd2e1469201056028f3aceeb58a891fc159158c68"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\classpath\\157-text2speech-1.10.3-natives-windows.jar",
+      "bytes": 81217,
+      "sha256": "9b63bf0912199d89b0acc8ecd2e1469201056028f3aceeb58a891fc159158c68"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+      "bytes": 7578,
+      "sha256": "a5b05cd3b9d3d73489a4cfa40fe1632cac7368137739281aa52ae593e19cc848"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\heap-agent.jar",
+      "bytes": 1140,
+      "sha256": "ee276d1581e6aad694425b48e795e7d28ee4bcbac337ef1f4015869ff408f7b7"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\compile.log.args",
+      "bytes": 16660,
+      "sha256": "c01b4db25d3e20f5e0365297293d324db166d1910d1b48da9f9e1d950bce47f3"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\oracles.log.args",
+      "bytes": 374,
+      "sha256": "54a5487af27ba8cd424c0e47903719bba930c6a7c61dd9a31881c0a49f1bc77e"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\oracles.log",
+      "bytes": 72287,
+      "sha256": "3a3d49fcfea468373770d50554712b5da93cd3f4dcea05ee719e6cfead2258e6"
+    }
+  ],
+  "summary": {
+    "path": "<root>\\evidence\\mesh\\qualification-20261106\\summary.json",
+    "bytes": 57502,
+    "sha256": "49a5369cc1ab4fdeddcf9d49103d0a6c4c4121fd0a70c4d6d7f04811a94cdbc5"
+  }
+}

@@ -243,8 +243,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\receipt.json",
-        "bytes": 10444,
-        "sha256": "35ae7b2644b16ed276e7aafb1bbbce7f43cd8dddaa8d1a5b84ec9551814272cb"
+        "bytes": 10400,
+        "sha256": "e86f2b3eb190dc00d8c1d1acfac701ab426be8a84f5e41ea4b2570a53cc14c56"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\source-snapshot.zip",
@@ -283,8 +283,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-lifetime-02\\run\\coverage-native\\coverage-lifetime-01\\evidence\\receipt.json",
-        "bytes": 14400,
-        "sha256": "1213306e5e615dcc395ab71a88629d59a77236341ce37b9fe0a21e2a0a47b9de"
+        "bytes": 14356,
+        "sha256": "64caa27b9254813dcf8c39b8c81b0c4b297dd34ad85519c9e6382af81b0b8f83"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-lifetime-02\\run\\coverage-native\\coverage-lifetime-01\\evidence\\source-snapshot.zip",
@@ -323,8 +323,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-02\\run\\coverage-native\\coverage-geometry-02\\evidence\\receipt.json",
-        "bytes": 24176,
-        "sha256": "a1cad31f1184b43e4229839f78f0b9e9cf00517f778efa7890839731fb5fb0ba"
+        "bytes": 24132,
+        "sha256": "b84d8b75a5316343718d9dcccde1898a8c93b6a7cb7a7702c9b06613bd14770b"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-02\\run\\coverage-native\\coverage-geometry-02\\evidence\\source-snapshot.zip",
@@ -363,8 +363,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\receipt.json",
-        "bytes": 23177,
-        "sha256": "26f2fcb241c3f7603f517dcaa3869ef65d3b3b7ab5034b6c47d5ac9ed14c9923"
+        "bytes": 23133,
+        "sha256": "506b80964dea26e4de813e44ae21915f725d5adfaa2a7a36278356eba616125d"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\mesh-native\\mesh-native-01\\evidence\\source-snapshot.zip",
@@ -403,8 +403,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\receipt.json",
-        "bytes": 13331,
-        "sha256": "57401006c794fbf656146c1f8c6b12a1e64f1c63099e09ffe5e0c7174844dfbc"
+        "bytes": 13292,
+        "sha256": "303dd07177472cb4f1067039bdf8f7c08309b4d9e4dfe7ac3a929a2bdeff00d1"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-programs-01\\evidence\\source-snapshot.zip",
@@ -450,8 +450,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-surfaces-03\\evidence\\receipt.json",
-        "bytes": 23383,
-        "sha256": "9ed53cd391e8b47ccc6068706d614d786cac6e8adb975f6a6b7c12a1dffa1217"
+        "bytes": 23339,
+        "sha256": "b33c2e63f71b6562ad5673c3f6b7cee3e76785b3bf6ab1d514c5c66b279990c7"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-surfaces-03\\evidence\\source-snapshot.zip",
@@ -490,8 +490,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\receipt.json",
-        "bytes": 199004,
-        "sha256": "edf71911f23a6e3d585e1f46d99f4c2f4e3f94c053c6165da0cadbc35e2fe324"
+        "bytes": 198960,
+        "sha256": "abf2056b500749235e9f2a76485a10c9395783765a60b8043057d52ce9e15714"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-04\\run\\coverage-native\\coverage-support-04\\evidence\\source-snapshot.zip",
@@ -530,8 +530,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-06\\run\\coverage-native\\coverage-nested-items-02\\evidence\\receipt.json",
-        "bytes": 9889,
-        "sha256": "eb7f95fbb254c1353c5d5b970223ad761445ce46d85cbf62923bfab74f9de0a8"
+        "bytes": 9845,
+        "sha256": "d727515b4341f547966fbfde7fc4c9434baed185021fd21f442821c91c9d98c5"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-06\\run\\coverage-native\\coverage-nested-items-02\\evidence\\source-snapshot.zip",
@@ -570,8 +570,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\receipt.json",
-        "bytes": 12119,
-        "sha256": "21dd6f8f30e529673fb3599985ff6da387a66a61f8de7683db96a83d27e41164"
+        "bytes": 12075,
+        "sha256": "adbb07960ac5ea5c2c971ec29e9e5536555126d64bfc341090c0162b168cf147"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\source-snapshot.zip",
@@ -610,8 +610,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
-        "bytes": 8366,
-        "sha256": "aa2439cc5b4e975481ec650928479b6e4fa92d73254c28d506421f1393925c3e"
+        "bytes": 8322,
+        "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
@@ -650,8 +650,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\receipt.json",
-        "bytes": 580245,
-        "sha256": "8ce11c0bb271c3ad88755c60de6548568b88d1897a64dce6b7d2d3e66e2b1f58"
+        "bytes": 580201,
+        "sha256": "b321edb8ca039d22486ae983f24e4b83e3a2eff1aa334a57ce704b23c7f851ea"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\source-snapshot.zip",
@@ -690,8 +690,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\receipt.json",
-        "bytes": 11875,
-        "sha256": "44bf3bfd5d412aa3d68691cd09b1e1e4a3baa89a06dd481434ba85254eee3290"
+        "bytes": 11831,
+        "sha256": "d9f106babea05e309fbea9bc63e82aa6aa169c2a59319877e260159ff83aebb6"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\source-snapshot.zip",
@@ -730,8 +730,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-tile-failures-01\\evidence\\receipt.json",
-        "bytes": 606684,
-        "sha256": "f5c5b54d8ee65ff4a79cc2908a79d3239830cf27049b5d56d0ac5ff190c64f2b"
+        "bytes": 606640,
+        "sha256": "afc930e668c5f81d878f8bdbcef2c06c79eaf278f3129cd2a2ccb2168d038116"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-tile-failures-01\\evidence\\source-snapshot.zip",
@@ -770,8 +770,8 @@
       ],
       "receipt": {
         "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\receipt.json",
-        "bytes": 9151,
-        "sha256": "b3fb8b8624c75b9da8357ba43ea1350db1061dcf32007be2eae5365a3d7cef9a"
+        "bytes": 9107,
+        "sha256": "33942223a77512b410571e66ea8abb7502526f74bef22420aeb56929e01201c4"
       },
       "sourceArchive": {
         "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\source-snapshot.zip",
@@ -819,8 +819,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
-            "bytes": 8366,
-            "sha256": "aa2439cc5b4e975481ec650928479b6e4fa92d73254c28d506421f1393925c3e"
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
@@ -868,8 +868,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
-            "bytes": 8366,
-            "sha256": "aa2439cc5b4e975481ec650928479b6e4fa92d73254c28d506421f1393925c3e"
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
@@ -917,8 +917,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
-            "bytes": 8366,
-            "sha256": "aa2439cc5b4e975481ec650928479b6e4fa92d73254c28d506421f1393925c3e"
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
@@ -966,8 +966,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\receipt.json",
-            "bytes": 11875,
-            "sha256": "44bf3bfd5d412aa3d68691cd09b1e1e4a3baa89a06dd481434ba85254eee3290"
+            "bytes": 11831,
+            "sha256": "d9f106babea05e309fbea9bc63e82aa6aa169c2a59319877e260159ff83aebb6"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\source-snapshot.zip",
@@ -1015,8 +1015,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
-            "bytes": 8366,
-            "sha256": "aa2439cc5b4e975481ec650928479b6e4fa92d73254c28d506421f1393925c3e"
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
@@ -1064,8 +1064,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\receipt.json",
-            "bytes": 8366,
-            "sha256": "aa2439cc5b4e975481ec650928479b6e4fa92d73254c28d506421f1393925c3e"
+            "bytes": 8322,
+            "sha256": "d48961995a0a50d678115b12d2d474ba6f8c0e1f95c962aecd9f664656b138dd"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-08\\run\\coverage-native\\coverage-composition-01\\evidence\\source-snapshot.zip",
@@ -1113,8 +1113,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-tile-failures-01\\evidence\\receipt.json",
-            "bytes": 606684,
-            "sha256": "f5c5b54d8ee65ff4a79cc2908a79d3239830cf27049b5d56d0ac5ff190c64f2b"
+            "bytes": 606640,
+            "sha256": "afc930e668c5f81d878f8bdbcef2c06c79eaf278f3129cd2a2ccb2168d038116"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-tile-failures-01\\evidence\\source-snapshot.zip",
@@ -1162,8 +1162,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-06\\run\\coverage-native\\coverage-nested-items-02\\evidence\\receipt.json",
-            "bytes": 9889,
-            "sha256": "eb7f95fbb254c1353c5d5b970223ad761445ce46d85cbf62923bfab74f9de0a8"
+            "bytes": 9845,
+            "sha256": "d727515b4341f547966fbfde7fc4c9434baed185021fd21f442821c91c9d98c5"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-06\\run\\coverage-native\\coverage-nested-items-02\\evidence\\source-snapshot.zip",
@@ -1211,8 +1211,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\receipt.json",
-            "bytes": 9151,
-            "sha256": "b3fb8b8624c75b9da8357ba43ea1350db1061dcf32007be2eae5365a3d7cef9a"
+            "bytes": 9107,
+            "sha256": "33942223a77512b410571e66ea8abb7502526f74bef22420aeb56929e01201c4"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\source-snapshot.zip",
@@ -1260,8 +1260,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\receipt.json",
-            "bytes": 9151,
-            "sha256": "b3fb8b8624c75b9da8357ba43ea1350db1061dcf32007be2eae5365a3d7cef9a"
+            "bytes": 9107,
+            "sha256": "33942223a77512b410571e66ea8abb7502526f74bef22420aeb56929e01201c4"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\source-snapshot.zip",
@@ -1309,8 +1309,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\receipt.json",
-            "bytes": 11875,
-            "sha256": "44bf3bfd5d412aa3d68691cd09b1e1e4a3baa89a06dd481434ba85254eee3290"
+            "bytes": 11831,
+            "sha256": "d9f106babea05e309fbea9bc63e82aa6aa169c2a59319877e260159ff83aebb6"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-13\\run\\coverage-native\\coverage-world-lighting-02\\evidence\\source-snapshot.zip",
@@ -1358,8 +1358,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\receipt.json",
-            "bytes": 9151,
-            "sha256": "b3fb8b8624c75b9da8357ba43ea1350db1061dcf32007be2eae5365a3d7cef9a"
+            "bytes": 9107,
+            "sha256": "33942223a77512b410571e66ea8abb7502526f74bef22420aeb56929e01201c4"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\evidence\\source-snapshot.zip",
@@ -1407,8 +1407,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\receipt.json",
-            "bytes": 12119,
-            "sha256": "21dd6f8f30e529673fb3599985ff6da387a66a61f8de7683db96a83d27e41164"
+            "bytes": 12075,
+            "sha256": "adbb07960ac5ea5c2c971ec29e9e5536555126d64bfc341090c0162b168cf147"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\evidence\\source-snapshot.zip",
@@ -1456,8 +1456,8 @@
           ],
           "receipt": {
             "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\receipt.json",
-            "bytes": 580245,
-            "sha256": "8ce11c0bb271c3ad88755c60de6548568b88d1897a64dce6b7d2d3e66e2b1f58"
+            "bytes": 580201,
+            "sha256": "b321edb8ca039d22486ae983f24e4b83e3a2eff1aa334a57ce704b23c7f851ea"
           },
           "sourceArchive": {
             "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\source-snapshot.zip",

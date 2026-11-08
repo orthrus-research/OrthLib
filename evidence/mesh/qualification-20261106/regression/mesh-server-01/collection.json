@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "runId": "mesh-server-01",
+  "scenario": "server",
+  "profile": "platform",
+  "status": "passed",
+  "collectedAtUtc": "2026-11-06T23:00:29.579153+00:00",
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "0311a28e0341acba8c69318f7ab9380517bcbc4266a4d61054f7ed35478fb505",
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\launch.json",
+    "bytes": 180209,
+    "sha256": "cf107f84dc8a27e6901fef9e529181ca62de11159f3b2094da1241cdc3785489"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\evidence\\receipt.json",
+    "bytes": 4064,
+    "sha256": "d12432144bb9ece18f59b5311d2dd9a47fa3afd097283f67abc5018d07e984bd"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\process.log",
+    "bytes": 9449,
+    "sha256": "a4c1c5450551395623f8f35c1fa64fcba51fc9410f047962badee99f9c042ae2",
+    "fatalFailureMarkers": 0
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\evidence\\source-snapshot.zip",
+    "bytes": 554168,
+    "sha256": "9d9e76108e12920bd9ea913dda6f2655fb5262b55dc2e643c51f96968e553453"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "runtimeInputCount": 148,
+  "observedRuntimeSources": {
+    "cleanroom": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    "minecraftServer": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\minecraft-server-1.12.2.jar",
+      "bytes": 30222121,
+      "sha256": "fe1f9274e6dad9191bf6e6e8e36ee6ebc737f373603df0946aafcded0d53167e"
+    }
+  },
+  "classLoads": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\class-load.log",
+    "bytes": 1852190,
+    "sha256": "c9e06ed24f2c661dc9225841b8fa18dc555dec71e4eddd7700c33465d5d47de7",
+    "loadedClassCount": 9328,
+    "serverClientIsolation": true
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\native-libraries.log",
+      "bytes": 81374,
+      "sha256": "08b7ae7f3ac54bca7e3c36045b2a529cf2494df675c0e82da99b436d6f67f393"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      }
+    ],
+    "unresolvedNames": [],
+    "lwjglNativeCount": 0,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "assertions": 15,
+  "screenshots": [],
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "installableArtifactRuntimeQualified": true,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

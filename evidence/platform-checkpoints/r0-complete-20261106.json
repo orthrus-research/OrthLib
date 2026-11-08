@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "checkpoint": "R0 native feasibility completion",
+  "checkedAt": "2026-11-06 22:31:33 UTC",
+  "source": "Official repositories through read-only GitHub release API",
+  "releases": [
+    {
+      "name": "Cleanroom",
+      "api": "https://api.github.com/repos/CleanroomMC/Cleanroom/releases/latest",
+      "releaseUrl": "https://github.com/CleanroomMC/Cleanroom/releases/tag/0.7.14-alpha",
+      "tag": "0.7.14-alpha",
+      "releaseId": 427220383,
+      "draft": false,
+      "prerelease": false,
+      "publishedAt": "2026-10-28T21:40:59Z",
+      "assets": [
+        {
+          "name": "cleanroom-0.7.14-alpha-installer.jar",
+          "bytes": 15327470,
+          "digest": "sha256:03e0e55217271c90792762ab4acf94f123a0a20b60a3d13932e035d40ed4daca",
+          "url": "https://github.com/CleanroomMC/Cleanroom/releases/download/0.7.14-alpha/cleanroom-0.7.14-alpha-installer.jar"
+        },
+        {
+          "name": "cleanroom-0.7.14-alpha-universal.jar",
+          "bytes": 12795007,
+          "digest": "sha256:501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d",
+          "url": "https://github.com/CleanroomMC/Cleanroom/releases/download/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar"
+        },
+        {
+          "name": "cleanroom-0.7.14-alpha.zip",
+          "bytes": 13788,
+          "digest": "sha256:117705e59789c9a173c73787adbdc50ff8a16c579f13a95e5cceba4f67525f04",
+          "url": "https://github.com/CleanroomMC/Cleanroom/releases/download/0.7.14-alpha/cleanroom-0.7.14-alpha.zip"
+        }
+      ]
+    },
+    {
+      "name": "CleanroomGradle",
+      "api": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/releases/latest",
+      "releaseUrl": "https://github.com/CleanroomMC/CleanroomGradle/releases/tag/0.23.0",
+      "tag": "0.23.0",
+      "releaseId": 427128395,
+      "draft": false,
+      "prerelease": false,
+      "publishedAt": "2026-10-28T19:58:00Z",
+      "assets": [
+        {
+          "name": "CleanroomGradle-0.23.0-javadoc.jar",
+          "bytes": 4883532,
+          "digest": "sha256:2357596d3afb1d9cd928db9ed57c9ae6525575f273e2bfa0a35746167a8493e7",
+          "url": "https://github.com/CleanroomMC/CleanroomGradle/releases/download/0.23.0/CleanroomGradle-0.23.0-javadoc.jar"
+        },
+        {
+          "name": "CleanroomGradle-0.23.0-sources.jar",
+          "bytes": 222668,
+          "digest": "sha256:2dbfd38f6b97d3d1dbdeccac24956e2a9d6dcca8fa4269dfc926b3c406dc5fa9",
+          "url": "https://github.com/CleanroomMC/CleanroomGradle/releases/download/0.23.0/CleanroomGradle-0.23.0-sources.jar"
+        },
+        {
+          "name": "CleanroomGradle-0.23.0.jar",
+          "bytes": 513939,
+          "digest": "sha256:0a7d4662e96fb6c0a3476896775692f01626db65b6094311bd621e27f94e7b27",
+          "url": "https://github.com/CleanroomMC/CleanroomGradle/releases/download/0.23.0/CleanroomGradle-0.23.0.jar"
+        }
+      ]
+    },
+    {
+      "name": "ModularUI",
+      "api": "https://api.github.com/repos/CleanroomMC/ModularUI/releases/latest",
+      "releaseUrl": "https://github.com/CleanroomMC/ModularUI/releases/tag/v3.1.6",
+      "tag": "v3.1.6",
+      "releaseId": 309203455,
+      "draft": false,
+      "prerelease": false,
+      "publishedAt": "2026-04-15T07:36:22Z",
+      "assets": [
+        {
+          "name": "modularui-3.1.6-dev.jar",
+          "bytes": 2326347,
+          "digest": "sha256:d9cb400fa2e57ae527adbb91180549f756cc3bcf3d23dcc51064cb1d8d3c5398",
+          "url": "https://github.com/CleanroomMC/ModularUI/releases/download/v3.1.6/modularui-3.1.6-dev.jar"
+        },
+        {
+          "name": "modularui-3.1.6-sources.jar",
+          "bytes": 1621277,
+          "digest": "sha256:4c50780e8933a6ef3dd2946fe2b6986debb91221408e94b1af4b3722ee96e36c",
+          "url": "https://github.com/CleanroomMC/ModularUI/releases/download/v3.1.6/modularui-3.1.6-sources.jar"
+        },
+        {
+          "name": "modularui-3.1.6.jar",
+          "bytes": 2338491,
+          "digest": "sha256:4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54",
+          "url": "https://github.com/CleanroomMC/ModularUI/releases/download/v3.1.6/modularui-3.1.6.jar"
+        }
+      ]
+    },
+    {
+      "name": "Temurin26",
+      "api": "https://api.github.com/repos/adoptium/temurin26-binaries/releases/latest",
+      "releaseUrl": "https://github.com/adoptium/temurin26-binaries/releases/tag/jdk-26.0.2.1%2B1",
+      "tag": "jdk-26.0.2.1+1",
+      "releaseId": 376242376,
+      "draft": false,
+      "prerelease": false,
+      "publishedAt": "2026-08-25T08:11:37Z",
+      "assets": [
+        {
+          "name": "OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi",
+          "bytes": 118657024,
+          "digest": "sha256:7983e6655af9fd546d1f5d9f9aa9ef83d2b5b32b32c51c77c2d44266826f3f95",
+          "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi"
+        }
+      ]
+    }
+  ]
+}

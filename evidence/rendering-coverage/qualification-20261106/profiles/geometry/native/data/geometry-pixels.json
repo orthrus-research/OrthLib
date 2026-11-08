@@ -1,0 +1,557 @@
+{
+  "checkerColors": [
+    -2086079,
+    -13186697,
+    -13082655,
+    -998607
+  ],
+  "blend": [
+    {
+      "actualArgb": -14330987,
+      "backgroundRgb": 2446229,
+      "foregroundRgb": 13847441,
+      "x": 64,
+      "y": 64,
+      "alpha": 0,
+      "expectedArgb": -14330987
+    },
+    {
+      "actualArgb": -14265451,
+      "backgroundRgb": 2446229,
+      "foregroundRgb": 13847441,
+      "x": 64,
+      "y": 64,
+      "alpha": 1,
+      "expectedArgb": -14265451
+    },
+    {
+      "actualArgb": -8630381,
+      "backgroundRgb": 2446229,
+      "foregroundRgb": 13847441,
+      "x": 64,
+      "y": 64,
+      "alpha": 127,
+      "expectedArgb": -8630381
+    },
+    {
+      "actualArgb": -8630381,
+      "backgroundRgb": 2446229,
+      "foregroundRgb": 13847441,
+      "x": 64,
+      "y": 64,
+      "alpha": 128,
+      "expectedArgb": -8630381
+    },
+    {
+      "actualArgb": -2995311,
+      "backgroundRgb": 2446229,
+      "foregroundRgb": 13847441,
+      "x": 64,
+      "y": 64,
+      "alpha": 254,
+      "expectedArgb": -2995311
+    },
+    {
+      "actualArgb": -2929775,
+      "backgroundRgb": 2446229,
+      "foregroundRgb": 13847441,
+      "x": 64,
+      "y": 64,
+      "alpha": 255,
+      "expectedArgb": -2929775
+    }
+  ],
+  "schema": 1,
+  "scope": "finite-native-ITEM-framebuffer",
+  "width": 128,
+  "channelTolerance": 1,
+  "spriteBounds": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+  ],
+  "height": 128,
+  "checker": [
+    {
+      "face": "MIN_X",
+      "uFlippedInView": false,
+      "nativeWords": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1065353216,
+        129,
+        0,
+        0,
+        1065353216,
+        -1,
+        1065353216,
+        1065353216,
+        129,
+        0,
+        1065353216,
+        1065353216,
+        -1,
+        1065353216,
+        0,
+        129,
+        0,
+        1065353216,
+        0,
+        -1,
+        0,
+        0,
+        129
+      ],
+      "id": "checker_min_x",
+      "probes": [
+        {
+          "x": 32,
+          "y": 32,
+          "actualArgb": -2086079,
+          "expectedArgb": -2086079
+        },
+        {
+          "x": 96,
+          "y": 32,
+          "actualArgb": -13186697,
+          "expectedArgb": -13186697
+        },
+        {
+          "x": 32,
+          "y": 96,
+          "actualArgb": -13082655,
+          "expectedArgb": -13082655
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "actualArgb": -998607,
+          "expectedArgb": -998607
+        }
+      ]
+    },
+    {
+      "face": "MAX_X",
+      "uFlippedInView": true,
+      "nativeWords": [
+        1065353216,
+        0,
+        0,
+        -1,
+        0,
+        1065353216,
+        127,
+        1065353216,
+        1065353216,
+        0,
+        -1,
+        0,
+        0,
+        127,
+        1065353216,
+        1065353216,
+        1065353216,
+        -1,
+        1065353216,
+        0,
+        127,
+        1065353216,
+        0,
+        1065353216,
+        -1,
+        1065353216,
+        1065353216,
+        127
+      ],
+      "id": "checker_max_x",
+      "probes": [
+        {
+          "x": 32,
+          "y": 32,
+          "actualArgb": -13186697,
+          "expectedArgb": -13186697
+        },
+        {
+          "x": 96,
+          "y": 32,
+          "actualArgb": -2086079,
+          "expectedArgb": -2086079
+        },
+        {
+          "x": 32,
+          "y": 96,
+          "actualArgb": -998607,
+          "expectedArgb": -998607
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "actualArgb": -13082655,
+          "expectedArgb": -13082655
+        }
+      ]
+    },
+    {
+      "face": "MIN_Y",
+      "uFlippedInView": false,
+      "nativeWords": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1065353216,
+        33024,
+        1065353216,
+        0,
+        0,
+        -1,
+        1065353216,
+        1065353216,
+        33024,
+        1065353216,
+        0,
+        1065353216,
+        -1,
+        1065353216,
+        0,
+        33024,
+        0,
+        0,
+        1065353216,
+        -1,
+        0,
+        0,
+        33024
+      ],
+      "id": "checker_min_y",
+      "probes": [
+        {
+          "x": 32,
+          "y": 32,
+          "actualArgb": -2086079,
+          "expectedArgb": -2086079
+        },
+        {
+          "x": 96,
+          "y": 32,
+          "actualArgb": -13186697,
+          "expectedArgb": -13186697
+        },
+        {
+          "x": 32,
+          "y": 96,
+          "actualArgb": -13082655,
+          "expectedArgb": -13082655
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "actualArgb": -998607,
+          "expectedArgb": -998607
+        }
+      ]
+    },
+    {
+      "face": "MAX_Y",
+      "uFlippedInView": false,
+      "nativeWords": [
+        0,
+        1065353216,
+        0,
+        -1,
+        0,
+        0,
+        32512,
+        0,
+        1065353216,
+        1065353216,
+        -1,
+        0,
+        1065353216,
+        32512,
+        1065353216,
+        1065353216,
+        1065353216,
+        -1,
+        1065353216,
+        1065353216,
+        32512,
+        1065353216,
+        1065353216,
+        0,
+        -1,
+        1065353216,
+        0,
+        32512
+      ],
+      "id": "checker_max_y",
+      "probes": [
+        {
+          "x": 32,
+          "y": 32,
+          "actualArgb": -2086079,
+          "expectedArgb": -2086079
+        },
+        {
+          "x": 96,
+          "y": 32,
+          "actualArgb": -13186697,
+          "expectedArgb": -13186697
+        },
+        {
+          "x": 32,
+          "y": 96,
+          "actualArgb": -13082655,
+          "expectedArgb": -13082655
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "actualArgb": -998607,
+          "expectedArgb": -998607
+        }
+      ]
+    },
+    {
+      "face": "MIN_Z",
+      "uFlippedInView": true,
+      "nativeWords": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1065353216,
+        8454144,
+        0,
+        1065353216,
+        0,
+        -1,
+        0,
+        0,
+        8454144,
+        1065353216,
+        1065353216,
+        0,
+        -1,
+        1065353216,
+        0,
+        8454144,
+        1065353216,
+        0,
+        0,
+        -1,
+        1065353216,
+        1065353216,
+        8454144
+      ],
+      "id": "checker_min_z",
+      "probes": [
+        {
+          "x": 32,
+          "y": 32,
+          "actualArgb": -13186697,
+          "expectedArgb": -13186697
+        },
+        {
+          "x": 96,
+          "y": 32,
+          "actualArgb": -2086079,
+          "expectedArgb": -2086079
+        },
+        {
+          "x": 32,
+          "y": 96,
+          "actualArgb": -998607,
+          "expectedArgb": -998607
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "actualArgb": -13082655,
+          "expectedArgb": -13082655
+        }
+      ]
+    },
+    {
+      "face": "MAX_Z",
+      "uFlippedInView": false,
+      "nativeWords": [
+        0,
+        0,
+        1065353216,
+        -1,
+        0,
+        1065353216,
+        8323072,
+        1065353216,
+        0,
+        1065353216,
+        -1,
+        1065353216,
+        1065353216,
+        8323072,
+        1065353216,
+        1065353216,
+        1065353216,
+        -1,
+        1065353216,
+        0,
+        8323072,
+        0,
+        1065353216,
+        1065353216,
+        -1,
+        0,
+        0,
+        8323072
+      ],
+      "id": "checker_max_z",
+      "probes": [
+        {
+          "x": 32,
+          "y": 32,
+          "actualArgb": -2086079,
+          "expectedArgb": -2086079
+        },
+        {
+          "x": 96,
+          "y": 32,
+          "actualArgb": -13186697,
+          "expectedArgb": -13186697
+        },
+        {
+          "x": 32,
+          "y": 96,
+          "actualArgb": -13082655,
+          "expectedArgb": -13082655
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "actualArgb": -998607,
+          "expectedArgb": -998607
+        }
+      ]
+    }
+  ],
+  "state": {
+    "before": {
+      "modelView": "[1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, -2000.0, 1.0]",
+      "2979": 2,
+      "projection": "[0.004166667, 0.0, 0.0, 0.0, 0.0, -0.0074074073, 0.0, 0.0, 0.0, 0.0, -0.001, 0.0, -1.0, 1.0, -2.0, 1.0]",
+      "enabled:2896": false,
+      "32970": 0,
+      "32971": 1,
+      "3009": 516,
+      "36006": 1,
+      "36007": 3,
+      "color": "[1.0, 1.0, 1.0, 1.0]",
+      "2980": 1,
+      "34016": 33984,
+      "enabled:3042": true,
+      "enabled:32826": false,
+      "2900": 7424,
+      "alphaReference": 0.1,
+      "clearColor": "[0.018187838, 0.021338765, 0.026815346, 0.0]",
+      "textureEnabled:33984": true,
+      "textureEnabled:33985": false,
+      "35725": 0,
+      "enabled:36281": false,
+      "2932": 515,
+      "3333": 4,
+      "enabled:2912": false,
+      "36010": 1,
+      "clearDepth": 1.0,
+      "enabled:2884": true,
+      "texture:33984": 31,
+      "texture:33985": 14,
+      "depthWrite": true,
+      "3317": 4,
+      "32968": 771,
+      "32969": 770,
+      "enabled:3089": false,
+      "colorMask": "[true, true, true, true]",
+      "enabled:3008": true,
+      "2885": 1029,
+      "viewport": "[0, 0, 960, 540]",
+      "lightmapX": 0.0,
+      "enabled:2929": true,
+      "lightmapY": 240.0,
+      "2976": 5888
+    },
+    "after": {
+      "modelView": "[1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, -2000.0, 1.0]",
+      "2979": 2,
+      "projection": "[0.004166667, 0.0, 0.0, 0.0, 0.0, -0.0074074073, 0.0, 0.0, 0.0, 0.0, -0.001, 0.0, -1.0, 1.0, -2.0, 1.0]",
+      "enabled:2896": false,
+      "32970": 0,
+      "32971": 1,
+      "3009": 516,
+      "36006": 1,
+      "36007": 3,
+      "color": "[1.0, 1.0, 1.0, 1.0]",
+      "2980": 1,
+      "34016": 33984,
+      "enabled:3042": true,
+      "enabled:32826": false,
+      "2900": 7424,
+      "alphaReference": 0.1,
+      "clearColor": "[0.018187838, 0.021338765, 0.026815346, 0.0]",
+      "textureEnabled:33984": true,
+      "textureEnabled:33985": false,
+      "35725": 0,
+      "enabled:36281": false,
+      "2932": 515,
+      "3333": 4,
+      "enabled:2912": false,
+      "36010": 1,
+      "clearDepth": 1.0,
+      "enabled:2884": true,
+      "texture:33984": 31,
+      "texture:33985": 14,
+      "depthWrite": true,
+      "3317": 4,
+      "32968": 771,
+      "32969": 770,
+      "enabled:3089": false,
+      "colorMask": "[true, true, true, true]",
+      "enabled:3008": true,
+      "2885": 1029,
+      "viewport": "[0, 0, 960, 540]",
+      "lightmapX": 0.0,
+      "enabled:2929": true,
+      "lightmapY": 240.0,
+      "2976": 5888
+    },
+    "arrayBindingBefore": 0,
+    "arrayBindingAfter": 0,
+    "frontFaceBefore": 2305,
+    "frontFaceAfter": 2305,
+    "attributeDepthBefore": 0,
+    "attributeDepthAfter": 0,
+    "clientDepthBefore": 0,
+    "clientDepthAfter": 0
+  },
+  "ownedResources": {
+    "depthBufferId": 4,
+    "liveDepthBuffer": false,
+    "framebufferId": 7,
+    "textureIds": [
+      33,
+      34,
+      32
+    ],
+    "liveTextures": [
+      false,
+      false,
+      false
+    ],
+    "liveFramebuffer": false
+  }
+}

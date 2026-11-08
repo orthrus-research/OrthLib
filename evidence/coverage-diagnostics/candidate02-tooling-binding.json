@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "kind": "coverage-collector-test-candidate-binding",
+  "candidate": "<root>\\.worktrees\\qualification-coverage-02",
+  "testReceipt": {
+    "path": "<root>\\evidence\\coverage-diagnostics\\candidate02-tooling.json",
+    "bytes": 6444,
+    "sha256": "c4b54a6d277a86ab419f556f0dc252ee36150cc2d4b83d5f0a6e982088db7639"
+  },
+  "collectorFilesMatch": true,
+  "collectorFiles": {
+    "verification/coverage_native/coverextra.py": "d0e5b6fa733a49fd6747d6cc18ac69ccdf80b98a50ea61cf7a67217b84dc5b49",
+    "verification/coverage_native/geometry.py": "c5aca23eb93e2adcdff96fb621eb3c17b3fe6c83aef1fa6117f3408dd086f6d9",
+    "verification/coverage_native/items.py": "314cd97e211c25fd08042430bf1e39bfddd88f003f6fa5aa16ec9536a6c2cae6",
+    "verification/coverage_native/lifetime.py": "e2b911cf3c025571d63d27ce3b3b6a6b7a0be5a16347fedcd5dab9a3a26abc5e",
+    "verification/coverage_native/png.py": "a388bb41656fe542f4d61375d34285a0fd72d5d870b7f243351abeb8bd87c068",
+    "verification/coverage_native/profiles/geometry.json": "7d72432cd5382da475bd0d52fa3ff752bb5c6de0e752f770501b82a21bd34181",
+    "verification/coverage_native/profiles/items.json": "3cf2c0a1018ae2ba1da43cd4fed1927866e4de325e7d49a3ef952f6a7cbfcf35",
+    "verification/coverage_native/profiles/lifetime.json": "a23882abbc3e35a28a7bc748072c08691edd2b0aa5ab1ba3a5699294c4272de0",
+    "verification/coverage_native/profiles/support.json": "b18cf44bb2befd65086fa5922408deb69b931e6aa774444032965e58170a72ab",
+    "verification/coverage_native/profiles/surfaces.json": "0defb6a454fba4d19a1f09315e7fa5462facec986fd12e7fce302870cd4647de",
+    "verification/coverage_native/README.md": "68b2bc2f5204a021d0992137564dc85e11b62b78d7f57b13e33aee63847c92f3",
+    "verification/coverage_native/runtime.py": "0426a1702ea4a92cdaa4c988924f1f7a19241c4e772bf3dc777a264bfc5b13ed",
+    "verification/coverage_native/support.py": "c5a6db9f76c17e8a52e6bd94ed2e3e5a920fbb30081d8adc67b01ae5ec69736f",
+    "verification/coverage_native/surfaces.py": "8d7b6089ec0fa58211acf644cabf94c852ad67b25aa66ec9d03491f5c4424763",
+    "verification/coverage_native/test_coverextra.py": "6f8c4862001be5e839db7d14b4d15298459cc87e6ab22c36676ddd859abbe61d",
+    "verification/coverage_native/test_geometry.py": "9f0c8133d4e2da059db02de2f71511251315f3aa6d18af4bfbc1a637ccf3e5eb",
+    "verification/coverage_native/test_items.py": "2e9f0c2ed65035e0e29be22eff41c1dc4ec299a7f917967331200d1ce925eb06",
+    "verification/coverage_native/test_lifetime.py": "d0b3c7ce1e9a9eb5c02e59c6e5155d438744bae456925bcbb48cbb22b2ea82f1",
+    "verification/coverage_native/test_png.py": "098cde26cd496f4d051acca1eb27918d249dbff84af3349b8776095de26c9f77",
+    "verification/coverage_native/test_runtime.py": "69e7276defc48a87ba422f913df49985c17db6db24f109c7228438b61df6deb0",
+    "verification/coverage_native/test_support.py": "9c01ce5aee885767f55f34429fa3a779721a06138aa6d55ae8008af0d5dc53b8",
+    "verification/coverage_native/test_surfaces.py": "fd50cfbc4d280ac9247d2dcc1e389829a80baf5500bca22c6cf45313095b7c8e",
+    "verification/coverage_native/test_tile_dispatch.py": "b29114f34379f79ada9b21fa47ea6bc65a561153434f41c199fb9c3e07d89569",
+    "verification/coverage_native/tile_dispatch.py": "c5e1e318a8ce3bfef8d46f197b5c1079ac5bc9a728e749057739082f7e26171f"
+  },
+  "nativeQualification": false
+}

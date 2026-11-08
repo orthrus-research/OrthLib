@@ -1,0 +1,6 @@
+{"time":"2026-11-06T23:02:14.883834100Z","tick":0,"type":"installed","gameDirectory":"<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client","java":"26.0.2.1","scenario":"base"}
+{"time":"2026-11-06T23:02:16.021398400Z","tick":30,"type":"check","passed":true,"name":"orthlib_loaded","detail":"The packaged OrthLib mod completed native startup"}
+{"time":"2026-11-06T23:02:16.022406900Z","tick":30,"type":"check","passed":true,"name":"mui_absent","detail":"Optional ModularUI is absent in the base profile"}
+{"time":"2026-11-06T23:02:16.022910300Z","tick":30,"type":"check","passed":true,"name":"adapter_absent","detail":"No optional adapter classes are available in the base profile"}
+{"time":"2026-11-06T23:02:16.024933300Z","tick":30,"type":"check","passed":true,"name":"core_contract_usable","detail":"Core contracts work without optional MUI classes"}
+{"time":"2026-11-06T23:02:16.099787600Z","tick":30,"type":"screenshot","path":"screenshots/01-base-menu.png","width":1280,"height":720}

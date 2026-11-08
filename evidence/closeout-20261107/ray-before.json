@@ -1,0 +1,39 @@
+{
+  "kind": "orthlib-ray-underflow-original-reproduction",
+  "status": "defect-reproduced",
+  "recording": "Post-run evidence binding of commands executed earlier in this session; not a new execution.",
+  "source": {
+    "path": "<root>\\evidence\\closeout-20261107\\RayUnderflowBefore.java",
+    "bytes": 1029,
+    "sha256": "28b8d36f2dc2e9a5b5edc858dc57759bd1425ff2c3caeab834c3eee19efb126e"
+  },
+  "originalSource": {
+    "path": "<root>\\.local\\closeout-20261107\\RayUnderflowBefore.java",
+    "bytes": 1029,
+    "sha256": "28b8d36f2dc2e9a5b5edc858dc57759bd1425ff2c3caeab834c3eee19efb126e"
+  },
+  "compiledClass": {
+    "path": "<root>\\.local\\closeout-20261107\\before-classes\\RayUnderflowBefore.class",
+    "bytes": 2573,
+    "sha256": "66c46605d5dcfbadeb0f17c896256cd08a2989ea2e24f4a82584d6c67721f5e0"
+  },
+  "artifact": {
+    "path": "<root>\\.worktrees\\qualification-coverage-14\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+    "bytes": 235382,
+    "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+  },
+  "stdout": {
+    "path": "<root>\\evidence\\closeout-20261107\\ray-before.log",
+    "bytes": 102,
+    "sha256": "101b758ee4b219f8fad9756a04aae0689a2223466d4989f31d9b7afec9b97577"
+  },
+  "observed": {
+    "bugConfirmed": true,
+    "rayFalseMiss": true,
+    "explicitSegmentHit": 0.5,
+    "javaRuntimeVersion": "26.0.2.1+1"
+  },
+  "compilationRelease": 26,
+  "runtimeVersion": "26.0.2.1+1",
+  "nativeExecuted": false
+}

@@ -1,0 +1,491 @@
+{
+  "schema": 1,
+  "runId": "coverage-surfaces-03",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "3008005d0f24068acbdc90ba5fed601b0ac27c4ded0d968b1858dafb89ec198a",
+  "status": "passed",
+  "finishedAtUtc": "2026-11-07T00:27:24.844269900Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "bootstrap": "official-cleanroom-foundation-client",
+    "mapping": "SRG"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-surfaces-03\\client",
+    "pid": 46228,
+    "profile": "coverage-native",
+    "group": "surfaces",
+    "scenario": {},
+    "deobfuscatedEnvironment": false,
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "codeSources": {
+      "probe": "jar:file:/<root>/.worktrees/qualification-coverage-03/run/coverage-native/coverage-surfaces-03/client/mods/orthlib-0.5.0-dev-coverage-probe.jar!/dev/orthlib/verification/coverage/CoverageProbeMod.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-coverage-03/run/coverage-native/coverage-surfaces-03/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class"
+    },
+    "modSources": {
+      "probe": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-surfaces-03\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "orthlib": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-surfaces-03\\client\\mods\\orthlib-0.5.0-dev.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "clientThreadId": 3,
+    "worldDirectory": "<root>\\.worktrees\\qualification-coverage-03\\run\\coverage-native\\coverage-surfaces-03\\client\\saves\\orthlib-coverage-coverage-surfaces-03",
+    "worldLoaded": true,
+    "worldRetired": true,
+    "returnedToMainMenu": true,
+    "framebuffer": {
+      "height": 540,
+      "width": 960
+    },
+    "lastPhase": "RETURNED",
+    "renderedFrames": 617,
+    "clientTicks": 275
+  },
+  "checks": {
+    "coverage_root_loaded": {
+      "passed": true,
+      "detail": "Root mod loaded in isolated native client"
+    },
+    "coverage_exact_java": {
+      "passed": true,
+      "detail": "Exact pinned JDK runtime"
+    },
+    "coverage_exact_cleanroom": {
+      "passed": true,
+      "detail": "Exact selected loader"
+    },
+    "coverage_mapping_srg": {
+      "passed": true,
+      "detail": "Installed SRG scenario"
+    },
+    "coverage_optional_absent": {
+      "passed": true,
+      "detail": "Optional MUI adapter absent"
+    },
+    "coverage_context": {
+      "passed": true,
+      "detail": "Borrowed current native context on owner thread"
+    },
+    "coverage_lwjgl": {
+      "passed": true,
+      "detail": "Pinned supplied LWJGL label"
+    },
+    "coverage_integrated_world": {
+      "passed": true,
+      "detail": "Actual fresh integrated server"
+    },
+    "coverage_real_client_world": {
+      "passed": true,
+      "detail": "Actual connected client world"
+    },
+    "coverage_surfaces_cover_native_inventory": {
+      "passed": true,
+      "detail": "2304 finite policy inputs; 576 drawable native cases, 2304 plates/576 fronts/48 backs, 768 collision bounds"
+    },
+    "coverage_surfaces_cover_native_packing": {
+      "passed": true,
+      "detail": "ITEM quad format, native face, tint and diffuse fields retained"
+    },
+    "coverage_surfaces_cover_native_extents": {
+      "passed": true,
+      "detail": "All six planes and all positive plate thicknesses checked against independent extent tables"
+    },
+    "coverage_surfaces_cover_native_colors": {
+      "passed": true,
+      "detail": "Native ABGR words distinguish plate paint and unpainted front/back"
+    },
+    "coverage_surfaces_cover_native_emission": {
+      "passed": true,
+      "detail": "Every drawable policy case emitted to native BLOCK buffer and read back from its framebuffer tile"
+    },
+    "coverage_surfaces_cover_request_admission": {
+      "passed": true,
+      "detail": "Every direct owner request rejected after identity replacement before any renderer or buffer access"
+    },
+    "coverage_surfaces_cover_layer_state_restored": {
+      "passed": true,
+      "detail": "Native layer restored in finally; each owned capture restored touched GL state and deleted owned attachments"
+    },
+    "coverage_surfaces_cover_exception_exit": {
+      "passed": true,
+      "detail": "A native cover model callback failure propagates while the caller restores its layer, buffer, framebuffer and touched GL state"
+    },
+    "coverage_surfaces_cover_collision_tolerance": {
+      "passed": true,
+      "detail": "Explicit consumer epsilon overlap rejects contact and penetration at/below 1e-5; native strict AABB intersection is separately recorded"
+    },
+    "coverage_surfaces_cover_composition_adjacency_inventory": {
+      "passed": true,
+      "detail": "Six attachment faces x64 adjacency masks; attachment-axis pair always retained; only covered lateral faces suppressed"
+    },
+    "coverage_surfaces_cover_composition_digital_inventory": {
+      "passed": true,
+      "detail": "Six attachment faces x4 spins x6 mode/sprite selections; FLUID has separate glass; horizontal attachments ignore spin"
+    },
+    "coverage_surfaces_cover_composition_native_packing": {
+      "passed": true,
+      "detail": "All composition quads pass MeshPlan packing with exact material color and native face"
+    },
+    "coverage_surfaces_cover_composition_native_emission": {
+      "passed": true,
+      "detail": "Every composition case reaches native BLOCK emission and a named 64px framebuffer tile"
+    },
+    "coverage_surfaces_cover_composition_fluid_glass_offset": {
+      "passed": true,
+      "detail": "Separate glass face has 0.0015 outward displacement after spin; total front displacement 0.0025"
+    },
+    "coverage_surfaces_cover_composition_fluid_glass_pixels": {
+      "passed": true,
+      "detail": "Each FLUID composition differs from its paired native base-only control image"
+    },
+    "coverage_surfaces_cover_composition_layer_state_restored": {
+      "passed": true,
+      "detail": "CUTOUT_MIPPED owner layer and native capture GL/resources restored after every case"
+    },
+    "coverage_surfaces_facade_projection_vectors": {
+      "passed": true,
+      "detail": "48 six-axis position/UV/tint vectors; absolute tolerance 2.0E-7"
+    },
+    "coverage_surfaces_facade_packed_attribute_preservation": {
+      "passed": true,
+      "detail": "Exact per-vertex RGBA, packed light, normal/padding bytes, face/sprite/diffuse metadata"
+    },
+    "coverage_surfaces_facade_source_immutable": {
+      "passed": true,
+      "detail": "Every borrowed packed source remains byte-identical and result storage is distinct"
+    },
+    "coverage_surfaces_facade_planarity_boundary": {
+      "passed": true,
+      "detail": "Planar vectors admitted; two independently specified sloped failures per axis remain native and reject MeshQuad"
+    },
+    "coverage_surfaces_facade_tint_resolution": {
+      "passed": true,
+      "detail": "Native item tint 0x004080c0 multiplies RGB, keeps source alpha; remapped wall -1 skips lookup"
+    },
+    "coverage_surfaces_facade_general_and_face_quads": {
+      "passed": true,
+      "detail": "General then DOWN/UP/NORTH/SOUTH/WEST/EAST; projected snapshot emits all through general bucket"
+    },
+    "coverage_surfaces_facade_visual_inputs_no_cache": {
+      "passed": true,
+      "detail": "Same block/state/seed with new override, tint, AO and sprite identity creates fresh projected data; old snapshot stable"
+    },
+    "coverage_surfaces_facade_model_callback_bounds": {
+      "passed": true,
+      "detail": "Reentrant model lookup and \u003e1024 native quads reject; collector recovers after callback exception"
+    },
+    "coverage_surfaces_facade_bounded_view": {
+      "passed": true,
+      "detail": "Coordinate-equal base override, radius-one footprint before delegate calls, 128-call budget; no GTCEu appearance policy inferred"
+    },
+    "coverage_surfaces_facade_light_view_six_axes": {
+      "passed": true,
+      "detail": "Inward sample redirects to base; outward/base samples and minimum-light argument preserved on all six sides at negative X/Z"
+    },
+    "coverage_surfaces_facade_view_reentrant_callback": {
+      "passed": true,
+      "detail": "Nested delegate read rejects precisely; finally restores view for a subsequent independent read"
+    },
+    "coverage_surfaces_facade_native_pipeline": {
+      "passed": true,
+      "detail": "Selected supplied Forge native lighter accepts per-vertex native formats; disabled vanilla-stride fallback is outside this fixture profile"
+    },
+    "coverage_surfaces_facade_native_inventory": {
+      "passed": true,
+      "detail": "54 projected native models, flat/smooth renderer paths, six cardinal views; each tile is an actual framebuffer readback"
+    },
+    "coverage_surfaces_facade_native_emission": {
+      "passed": true,
+      "detail": "Exact native emission and per-model visibility; emission failures\u003d0, first\u003d[]; invisible\u003d[]"
+    },
+    "coverage_surfaces_facade_native_state_restored": {
+      "passed": true,
+      "detail": "All 648 native upload/capture scopes restore touched state and delete their owned attachments"
+    },
+    "coverage_surfaces_surface_world_dispatch": {
+      "passed": true,
+      "detail": "Ordinary native world model callbacks consumed all twelve cover variants and both facade models; native immediate/worker choices recorded separately"
+    },
+    "coverage_surfaces_tile_dispatch_native_tiles": {
+      "passed": true,
+      "detail": "Real client-world tiles resolve only their own public ordinary/FastTESR registry bindings"
+    },
+    "coverage_surfaces_tile_dispatch_normal_callback": {
+      "passed": true,
+      "detail": "Exactly one real ordinary world TESR callback per recorded frame, stage -1/pass 0 on the native owner"
+    },
+    "coverage_surfaces_tile_dispatch_fast_callback": {
+      "passed": true,
+      "detail": "Exactly one genuine native batch FastTESR callback, using dispatcher-private rather than singleton immediate buffer"
+    },
+    "coverage_surfaces_tile_dispatch_body_cover": {
+      "passed": true,
+      "detail": "Each renderer composes distinct exported six-face body and six-face neighbor-lit cover plans into 48 BLOCK vertices"
+    },
+    "coverage_surfaces_tile_dispatch_borrowed_append": {
+      "passed": true,
+      "detail": "FastTESR appended exact native staging words without changing existing prefix, format, translation or batch ownership"
+    },
+    "coverage_surfaces_tile_dispatch_batch_consumed": {
+      "passed": true,
+      "detail": "RenderWorldLast observes native drawBatch consumption/reset of the same dispatcher-private buffer; actual world pixels checked separately"
+    },
+    "coverage_surfaces_tile_dispatch_native_light": {
+      "passed": true,
+      "detail": "Native block renderer produced BLOCK lightmap words at the actual body position and independent north-neighbor cover position"
+    },
+    "coverage_surfaces_tile_dispatch_owner_state": {
+      "passed": true,
+      "detail": "Ordinary callback restored its explicit GL/client-array state; fast CPU emission left the native draw owner\u0027s state unchanged"
+    },
+    "coverage_surfaces_tile_dispatch_world_pixels": {
+      "passed": true,
+      "detail": "Independent projected interior patches in actual world captures show both bodies and both covers"
+    },
+    "coverage_surfaces_tile_dispatch_repeat": {
+      "passed": true,
+      "detail": "A subsequent native frame reuses the native batch safely and renders the same four independent parts"
+    },
+    "coverage_surfaces_damage_collision_selection": {
+      "passed": true,
+      "detail": "Machine antenna and non-actual pipe arms are absent from the native damage model"
+    },
+    "coverage_surfaces_damage_stage_projection": {
+      "passed": true,
+      "detail": "All ten native destroy sprites preserve selected positions and independently calculated sprite UVs"
+    },
+    "coverage_surfaces_damage_source_immutable": {
+      "passed": true,
+      "detail": "Native destroy retexturing leaves every borrowed source quad intact"
+    },
+    "coverage_surfaces_damage_exception_exit": {
+      "passed": true,
+      "detail": "Empty mesh and invalid stage fail before rendering; expected native model failure releases caller buffer and scoped state"
+    },
+    "coverage_surfaces_damage_native_dispatch": {
+      "passed": true,
+      "detail": "All three collision selections, six camera views and ten stages reached the actual RenderGlobal breaking-progress TESR callback"
+    },
+    "coverage_surfaces_damage_native_vertices": {
+      "passed": true,
+      "detail": "Actual callback and native framebuffer overlays emitted exact selected collision vertices"
+    },
+    "coverage_surfaces_damage_negative_world_views": {
+      "passed": true,
+      "detail": "All 180 native cases used negative world X/Z positions"
+    },
+    "coverage_surfaces_damage_state_restored": {
+      "passed": true,
+      "detail": "Native damage callbacks and offscreen projections restored scoped GL and client array state"
+    },
+    "coverage_surfaces_damage_next_unrelated_draw": {
+      "passed": true,
+      "detail": "Unrelated native stone draw has identical RGBA pixels before and after the damage matrix"
+    },
+    "coverage_surfaces_transparency_world_worker": {
+      "passed": true,
+      "detail": "Actual integrated-world cache captured on owner, native rebuild and nonempty publication on worker/context owners"
+    },
+    "coverage_surfaces_transparency_sorted_north": {
+      "passed": true,
+      "detail": "Native rebuild\u0027s eight cube/plate quad centroids are far-to-near for the actual north camera"
+    },
+    "coverage_surfaces_transparency_pixels_north": {
+      "passed": true,
+      "detail": "Uploaded native layers produce red-over-blue-over-green, yellow cutout occlusion and unchanged clear exterior"
+    },
+    "coverage_surfaces_transparency_resort_worker": {
+      "passed": true,
+      "detail": "Shipped native resort reused the actual compiled layer state on an owned worker and uploaded on the context thread"
+    },
+    "coverage_surfaces_transparency_sorted_south": {
+      "passed": true,
+      "detail": "Native resort\u0027s eight cube/plate centroids are far-to-near for the opposite actual camera"
+    },
+    "coverage_surfaces_transparency_sort_reversed": {
+      "passed": true,
+      "detail": "Camera reversal changed the native translucent buffer order without rebaking the mesh"
+    },
+    "coverage_surfaces_transparency_pixels_south": {
+      "passed": true,
+      "detail": "Actual resorted VBO produces blue-over-red-over-green with the same opaque/cutout depth behavior"
+    },
+    "coverage_surfaces_transparency_supersession": {
+      "passed": true,
+      "detail": "Real server edit superseded completed held native work; native task cancellation prevented its publication"
+    },
+    "coverage_surfaces_transparency_reload": {
+      "passed": true,
+      "detail": "Actual resource reload cancelled old work before atlas replacement; new generation published while old CPU plans remain retained"
+    },
+    "coverage_surfaces_transparency_pixels_reload": {
+      "passed": true,
+      "detail": "Reloaded native sorted output preserves the opposite-view blend and depth oracle"
+    },
+    "coverage_surfaces_transparency_gpu_matches_cpu": {
+      "passed": true,
+      "detail": "All three actual uploaded translucent VBOs match the corresponding native CompiledChunk state word-for-word"
+    },
+    "coverage_surfaces_transparency_fractional_alpha": {
+      "passed": true,
+      "detail": "Every native cube/plate vertex preserves exact material RGB and 128/255 alpha in final BLOCK output"
+    },
+    "coverage_surfaces_transparency_layer_composition": {
+      "passed": true,
+      "detail": "Three native layers coexist; yellow cutout occludes fractional geometry and green opaque backing contributes to center blend"
+    },
+    "coverage_surfaces_transparency_state_restored": {
+      "passed": true,
+      "detail": "Each native VBO capture restores GL, matrix, client-array, binding and face state, then deletes only its FBO attachments"
+    },
+    "coverage_surfaces_facade_native_reload": {
+      "passed": true,
+      "detail": "Actual resource reload replaces generation/model/sprites; six borrowed source quads remain byte-identical; both 96px native captures match and restore state"
+    },
+    "coverage_surfaces_surface_next_unrelated_draw": {
+      "passed": true,
+      "detail": "An unrelated native stone model produces identical RGBA pixels before surfaces work and after native reload/sorting/damage"
+    },
+    "coverage_scene_completed": {
+      "passed": true,
+      "detail": "Selected scene completed its registered state machine"
+    },
+    "coverage_surfaces_transparency_workers_closed": {
+      "passed": true,
+      "detail": "Only the two fixture-owned native chunk workers were stopped and joined after releasing every bounded hold"
+    },
+    "coverage_surfaces_transparency_vbos_deleted": {
+      "passed": true,
+      "detail": "All four fixture-owned native layer VBO names were deleted"
+    },
+    "coverage_surfaces_damage_plans_retired": {
+      "passed": true,
+      "detail": "All damage and visual CPU plans retired after global native world workers stopped"
+    },
+    "coverage_surfaces_damage_atlas_borrowed": {
+      "passed": true,
+      "detail": "Damage fixture did not delete the borrowed native block atlas"
+    },
+    "coverage_surfaces_transparency_plans_retired": {
+      "passed": true,
+      "detail": "Every retained mesh plan generation retired only after global native world workers stopped"
+    },
+    "coverage_surfaces_transparency_atlas_borrowed": {
+      "passed": true,
+      "detail": "Closing fixture mesh plans preserved the live Minecraft-owned atlas texture"
+    },
+    "coverage_surfaces_tile_dispatch_plans_retired": {
+      "passed": true,
+      "detail": "All body/cover generations retired after global native world teardown; the two owned staging buffers contain no remaining vertices"
+    },
+    "coverage_surfaces_tile_dispatch_atlas_borrowed": {
+      "passed": true,
+      "detail": "Tile renderer plans preserve the atlas texture owned by Minecraft"
+    },
+    "coverage_surfaces_surface_plans_retired": {
+      "passed": true,
+      "detail": "All world-model generations retired after native world workers stopped"
+    },
+    "coverage_surfaces_surface_atlas_borrowed": {
+      "passed": true,
+      "detail": "Retirement preserves the current atlas owned by Minecraft"
+    },
+    "coverage_world_retired": {
+      "passed": true,
+      "detail": "Native world teardown completed before final capture"
+    },
+    "coverage_main_menu_return": {
+      "passed": true,
+      "detail": "Disconnected main menu after native server/world shutdown"
+    },
+    "coverage_native_capture": {
+      "passed": true,
+      "detail": "Selected native scene output and returned main-menu pixels retained"
+    },
+    "coverage_no_gl_error": {
+      "passed": true,
+      "detail": "No GL error after native scene output and cleanup"
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "screenshots/surfaces-unrelated_before.png",
+    "screenshots/surfaces-covers.png",
+    "screenshots/surfaces-cover_composition_adjacency_down.png",
+    "screenshots/surfaces-cover_composition_digital_down.png",
+    "screenshots/surfaces-cover_composition_fluid_base_down.png",
+    "screenshots/surfaces-cover_composition_adjacency_up.png",
+    "screenshots/surfaces-cover_composition_digital_up.png",
+    "screenshots/surfaces-cover_composition_fluid_base_up.png",
+    "screenshots/surfaces-cover_composition_adjacency_north.png",
+    "screenshots/surfaces-cover_composition_digital_north.png",
+    "screenshots/surfaces-cover_composition_fluid_base_north.png",
+    "screenshots/surfaces-cover_composition_adjacency_south.png",
+    "screenshots/surfaces-cover_composition_digital_south.png",
+    "screenshots/surfaces-cover_composition_fluid_base_south.png",
+    "screenshots/surfaces-cover_composition_adjacency_west.png",
+    "screenshots/surfaces-cover_composition_digital_west.png",
+    "screenshots/surfaces-cover_composition_fluid_base_west.png",
+    "screenshots/surfaces-cover_composition_adjacency_east.png",
+    "screenshots/surfaces-cover_composition_digital_east.png",
+    "screenshots/surfaces-cover_composition_fluid_base_east.png",
+    "screenshots/surfaces-facades.png",
+    "screenshots/surfaces-facade_reload_before.png",
+    "screenshots/surfaces-world_samples.png",
+    "screenshots/surfaces-tile_dispatch_front.png",
+    "screenshots/surfaces-tile_dispatch_repeat.png",
+    "screenshots/surfaces-damage_world.png",
+    "screenshots/surfaces-damage_machine.png",
+    "screenshots/surfaces-damage_cover.png",
+    "screenshots/surfaces-damage_pipe.png",
+    "screenshots/surfaces-transparency_north.png",
+    "screenshots/surfaces-transparency_south.png",
+    "screenshots/surfaces-transparency_reload.png",
+    "screenshots/surfaces-transparency_world.png",
+    "screenshots/surfaces-facade_reload_after.png",
+    "screenshots/surfaces-unrelated_after.png",
+    "screenshots/main-menu.png"
+  ],
+  "artifacts": [
+    "data/surfaces-covers_native.json",
+    "data/surfaces-cover_collision.json",
+    "data/surfaces-cover_composition_native.json",
+    "data/surfaces-facades_numeric.json",
+    "data/surfaces-facades_native.json",
+    "data/surfaces-facades_reload.json",
+    "data/surfaces-damage.json",
+    "data/surfaces-transparency.json",
+    "data/surfaces-tile_dispatch.json",
+    "data/surfaces-surface_world.json"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

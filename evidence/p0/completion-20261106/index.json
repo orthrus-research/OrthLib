@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "capturedAtUtc": "2026-11-06T18:59:36.071507+00:00",
+  "historicalEvidenceFilesUnchanged": 39,
+  "sourceAndArtifactIdentityRechecked": true,
+  "files": [
+    {
+      "file": "client-collection.json",
+      "bytes": 8463,
+      "sha256": "a0181e82bc25e2ec746fc792b1605654269258fbf4f3298613317a4a3745a9f3"
+    },
+    {
+      "file": "client-receipt.json",
+      "bytes": 5282,
+      "sha256": "660dea352460783d09a2f0b64b8cc3f25e87b7907287819941d38a64b1d08480"
+    },
+    {
+      "file": "distribution-research.json",
+      "bytes": 4714,
+      "sha256": "69caf9c542c1963fd1ca71aa1561a7e01d2383a7a612db88554063ba04781c7e"
+    },
+    {
+      "file": "installed-tools-tests.log",
+      "bytes": 3600,
+      "sha256": "f79f0b69103b1c77397108abeeefbda8dbe58bc532ac650a406895c0fe83385d"
+    },
+    {
+      "file": "main-menu.png",
+      "bytes": 339379,
+      "sha256": "bc82e05b0437eff71cbde9ac1c5af3bfca226f8f9445bde1c9c7991fdbc162a4"
+    },
+    {
+      "file": "native-client.zip",
+      "bytes": 903276,
+      "sha256": "ca49bb7c5731e4509c2d2b72d38324a6a0979808718394e6e427f8e691e462bc"
+    },
+    {
+      "file": "native-server.zip",
+      "bytes": 422581,
+      "sha256": "2a2ec640000563741c7b089cc97f4b82b0dc0e8c79d9ed6b388fcce39a6e86ef"
+    },
+    {
+      "file": "native-tools-tests.log",
+      "bytes": 2018,
+      "sha256": "3e9a6a07cfc3dc308a34c32daa23886842123154dc11889a68fce33d494c93b9"
+    },
+    {
+      "file": "server-authorization.json",
+      "bytes": 226,
+      "sha256": "6caef173b2a0ba47b785ae7d17fc7184bfb9f67000dab559af334b6bfc431a0c"
+    },
+    {
+      "file": "server-collection.json",
+      "bytes": 6521,
+      "sha256": "ad2ee148ab423acf224c3e16998e8270b8d728ddf729fe8076e74469eadf3edf"
+    },
+    {
+      "file": "server-receipt.json",
+      "bytes": 3887,
+      "sha256": "a3320fa27d140ea7424aef7f271ce90dca843cc1454334859b2c19a4f074370b"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 9409,
+      "sha256": "b3c7149ed45606a8a2b0746898c316538b0f1e95d9431b0309965999b66d60b7"
+    },
+    {
+      "file": "upstream-refresh.json",
+      "bytes": 690,
+      "sha256": "58eddc22b84207515424f4e5a8efaec7a2c33ca2fa67eb3dd46f5df913fa33f6"
+    }
+  ]
+}

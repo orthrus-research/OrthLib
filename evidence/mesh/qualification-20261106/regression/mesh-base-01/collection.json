@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "profile": "A1-installed",
+  "status": "passed",
+  "runId": "mesh-base-01",
+  "scenario": "base",
+  "collectedAtUtc": "2026-11-06T23:02:24.760830+00:00",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "e63bb80b00dc6cc0477ba2b91b7ea11284059c785b721a0166654350993d00b7",
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\launch.json",
+    "bytes": 763956,
+    "sha256": "e3999614116bbd44b399fa0761cc1ab2c4cb2e4d976db1b643f90912112d3a69"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\receipt.json",
+    "bytes": 2917,
+    "sha256": "67c8bfc48b369e677414ae406d87f787149dd6fb8ae87e0ade43e7325a99af0a"
+  },
+  "events": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\events.jsonl",
+    "bytes": 1020,
+    "sha256": "0dc11faacf83f1363c27b75efa879c704c46ea7e58a1a0bc4c97202c1089e292"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\process.log",
+    "bytes": 10786,
+    "sha256": "32ec7792a3c80d459626aa04f2fa5b98da4e623efd140956b3c3b0e639d5b63b",
+    "fatalFailureMarkers": 0
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\source-snapshot.zip",
+    "bytes": 554168,
+    "sha256": "219307b4a33dae0f6688e3117e83fac9d123d215561400d0fece059b037f7c2c"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "role": "probe",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "classLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\class-load.log",
+      "bytes": 2498601,
+      "sha256": "f35a217e1e54f39956db0971fbac2d2299df19c101172a520ebefc4317bce19b"
+    },
+    "loadedClassCount": 12414,
+    "actualSources": {
+      "orthlib": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+        "bytes": 354562,
+        "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+      },
+      "probe": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+        "bytes": 26340,
+        "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+      },
+      "minecraftClient": {
+        "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+        "bytes": 10180113,
+        "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+      },
+      "cleanroom": {
+        "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+        "bytes": 12795007,
+        "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+      },
+      "lwjgl": {
+        "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+        "bytes": 1255440,
+        "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+      }
+    },
+    "optionalClassesAbsent": true
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\client\\native-libraries.log",
+      "bytes": 139930,
+      "sha256": "16fa764409ed86f0a40d4c117e4143d7f6cec49c59e5059c9bbf4f4a0bfa440e"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\awt.dll",
+        "bytes": 1428096,
+        "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+      },
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\tmp\\jna-110625440\\jna6153499127808065532.dll",
+        "bytes": 273408,
+        "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+        "bytes": 531456,
+        "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+        "bytes": 364032,
+        "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+      }
+    ],
+    "unresolvedNames": [
+      "Advapi32",
+      "Kernel32",
+      "Ole32.dll",
+      "OleAut32.dll",
+      "PowrProf"
+    ],
+    "lwjglNativeCount": 2,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "assertions": 5,
+  "screenshots": [
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-base-01\\evidence\\screenshots\\01-base-menu.png",
+      "bytes": 558694,
+      "sha256": "107552a6ed3ab9801a4a656d1f87920d2a2d0ddf318c1e3a04a1c3019c2052a4",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "installableArtifactRuntimeQualified": true,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

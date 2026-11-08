@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "capturedAtUtc": "2026-10-29T15:58:35.539655+00:00",
+  "kind": "exact-native standalone data-structure probe",
+  "nativeArtifact": {
+    "path": "<gradle-home>\\caches\\9.8.1\\transforms\\d11d1141acfe040a756af3ec9f8c8014\\transformed\\minecraft-patched.jar",
+    "bytes": 7002796,
+    "sha256": "9af97174609a856c93f98edb3dbeba481d2442c9ecb37fe2f6b05503c659e206"
+  },
+  "probeSource": {
+    "path": "<root>\\.local\\world-candidates\\NativeAssumptionProbe.java",
+    "sha256": "3579bd7b3baf213635b72617c7db16c4040155154e044940be2589b94e0d9021",
+    "text": "import net.minecraft.util.math.BlockPos;\nimport net.minecraft.pathfinding.NodeProcessor;\nimport net.minecraft.pathfinding.PathPoint;\nimport net.minecraft.pathfinding.WalkNodeProcessor;\n\n/** Standalone exact-native data-structure checks; never starts Minecraft or applies Mixins. */\npublic final class NativeAssumptionProbe {\n    public static void main(String[] args) throws Exception {\n        boolean packedAlias = new BlockPos(7, 0, 11).toLong() == new BlockPos(7, 4096, 11).toLong();\n        int positiveWrap = BlockPos.fromLong(new BlockPos(7, 2048, 11).toLong()).getY();\n        int negativeWrap = BlockPos.fromLong(new BlockPos(7, -2049, 11).toLong()).getY();\n        boolean nodeHashAlias = PathPoint.makeHash(7, 64, 11) == PathPoint.makeHash(7, 320, 11);\n        NodeProcessor processor = new WalkNodeProcessor();\n        var open = NodeProcessor.class.getDeclaredMethod(\"openPoint\", int.class, int.class, int.class);\n        open.setAccessible(true);\n        PathPoint first = (PathPoint) open.invoke(processor, 7, 64, 11);\n        PathPoint second = (PathPoint) open.invoke(processor, 7, 320, 11);\n        boolean nodeIdentityAlias = first == second && second.y == 64;\n        if (!packedAlias || positiveWrap != -2048 || negativeWrap != 2047 || !nodeHashAlias || !nodeIdentityAlias) {\n            throw new AssertionError(\"Expected exact-native coordinate assumptions were not reproduced\");\n        }\n        System.out.println(\"{\\\"packedY0EqualsY4096\\\":\" + packedAlias +\n            \",\\\"decodedY2048\\\":\" + positiveWrap + \",\\\"decodedYMinus2049\\\":\" + negativeWrap +\n            \",\\\"nodeHashY64EqualsY320\\\":\" + nodeHashAlias +\n            \",\\\"nodeProcessorReturnsSameNode\\\":\" + nodeIdentityAlias +\n            \",\\\"secondRequestedY\\\":320,\\\"secondReturnedY\\\":\" + second.y +\n            \",\\\"assertions\\\":5,\\\"minecraftLaunched\\\":false,\\\"cubatureMixinsApplied\\\":false}\");\n    }\n}\n"
+  },
+  "javaHome": "<jdk>",
+  "compilerRelease": 25,
+  "classpathReceipt": {
+    "path": "<root>\\evidence\\presentation-native\\presentation-base-01\\prelaunch.json",
+    "sha256": "d4b390f24e6943eb36550d72debbb0b793bcc3cf706604b116ae53c82d0bfe1a"
+  },
+  "results": {
+    "packedY0EqualsY4096": true,
+    "decodedY2048": -2048,
+    "decodedYMinus2049": 2047,
+    "nodeHashY64EqualsY320": true,
+    "nodeProcessorReturnsSameNode": true,
+    "secondRequestedY": 320,
+    "secondReturnedY": 64,
+    "assertions": 5,
+    "minecraftLaunched": false,
+    "cubatureMixinsApplied": false
+  },
+  "compilerDiagnostics": "",
+  "runtimeDiagnostics": "",
+  "scope": "No Minecraft bootstrap/world/client/server. No Cubature Mixins. Baseline key alias is demonstrated; actual modded-world impact remains untested."
+}

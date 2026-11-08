@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "runId": "coverage-surfaces-01",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+  },
+  "inputFingerprint": "6c303d6b46fdc945e3605c59cdfdc9e7f3f9d00693563ffb58cb25d5e23aef91",
+  "status": "failed",
+  "finishedAtUtc": "2026-11-06T23:56:18.208086200Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "bootstrap": "official-cleanroom-foundation-client",
+    "mapping": "SRG"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-surfaces-01\\client",
+    "pid": 45376,
+    "profile": "coverage-native",
+    "group": "surfaces",
+    "scenario": {},
+    "deobfuscatedEnvironment": false,
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "codeSources": {
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-coverage-01/run/coverage-native/coverage-surfaces-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-coverage-01/run/coverage-native/coverage-surfaces-01/client/mods/orthlib-0.5.0-dev-coverage-probe.jar!/dev/orthlib/verification/coverage/CoverageProbeMod.class"
+    },
+    "modSources": {
+      "probe": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-surfaces-01\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "orthlib": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-surfaces-01\\client\\mods\\orthlib-0.5.0-dev.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "clientThreadId": 3,
+    "worldDirectory": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-surfaces-01\\client\\saves\\orthlib-coverage-coverage-surfaces-01",
+    "worldLoaded": true,
+    "lastPhase": "PREPARED",
+    "renderedFrames": 10,
+    "clientTicks": 41
+  },
+  "checks": {
+    "coverage_root_loaded": {
+      "detail": "Root mod loaded in isolated native client",
+      "passed": true
+    },
+    "coverage_exact_java": {
+      "detail": "Exact pinned JDK runtime",
+      "passed": true
+    },
+    "coverage_exact_cleanroom": {
+      "detail": "Exact selected loader",
+      "passed": true
+    },
+    "coverage_mapping_srg": {
+      "detail": "Installed SRG scenario",
+      "passed": true
+    },
+    "coverage_optional_absent": {
+      "detail": "Optional MUI adapter absent",
+      "passed": true
+    },
+    "coverage_context": {
+      "detail": "Borrowed current native context on owner thread",
+      "passed": true
+    },
+    "coverage_lwjgl": {
+      "detail": "Pinned supplied LWJGL label",
+      "passed": true
+    },
+    "coverage_integrated_world": {
+      "detail": "Actual fresh integrated server",
+      "passed": true
+    },
+    "coverage_real_client_world": {
+      "detail": "Actual connected client world",
+      "passed": true
+    },
+    "coverage_surfaces_cover_native_inventory": {
+      "detail": "2304 finite policy inputs; 576 drawable native cases, 2304 plates/576 fronts/48 backs, 768 collision bounds",
+      "passed": true
+    },
+    "coverage_surfaces_cover_native_packing": {
+      "detail": "ITEM quad format, native face, tint and diffuse fields retained",
+      "passed": true
+    },
+    "coverage_surfaces_cover_native_extents": {
+      "detail": "All six planes and all positive plate thicknesses checked against independent extent tables",
+      "passed": true
+    },
+    "coverage_surfaces_cover_native_colors": {
+      "detail": "Native ABGR words distinguish plate paint and unpainted front/back",
+      "passed": true
+    },
+    "coverage_surfaces_cover_native_emission": {
+      "detail": "Every drawable policy case emitted to native BLOCK buffer and read back from its framebuffer tile",
+      "passed": true
+    },
+    "coverage_surfaces_cover_request_admission": {
+      "detail": "Every direct owner request rejected after identity replacement before any renderer or buffer access",
+      "passed": true
+    },
+    "coverage_surfaces_cover_layer_state_restored": {
+      "detail": "Native layer restored in finally; each owned capture restored touched GL state and deleted owned attachments",
+      "passed": true
+    },
+    "coverage_surfaces_cover_exception_exit": {
+      "detail": "A native cover model callback failure propagates while the caller restores its layer, buffer, framebuffer and touched GL state",
+      "passed": true
+    },
+    "coverage_surfaces_cover_collision_tolerance": {
+      "detail": "Explicit consumer epsilon overlap rejects contact and penetration at/below 1e-5; native strict AABB intersection is separately recorded",
+      "passed": true
+    },
+    "coverage_surfaces_cover_composition_adjacency_inventory": {
+      "detail": "Six attachment faces x64 adjacency masks; attachment-axis pair always retained; only covered lateral faces suppressed",
+      "passed": true
+    },
+    "coverage_surfaces_cover_composition_digital_inventory": {
+      "detail": "Six attachment faces x4 spins x6 mode/sprite selections; FLUID has separate glass; horizontal attachments ignore spin",
+      "passed": true
+    },
+    "coverage_surfaces_cover_composition_native_packing": {
+      "detail": "All composition quads pass MeshPlan packing with exact material color and native face",
+      "passed": true
+    },
+    "coverage_surfaces_cover_composition_native_emission": {
+      "detail": "Every composition case reaches native BLOCK emission and a named 64px framebuffer tile",
+      "passed": true
+    },
+    "coverage_surfaces_cover_composition_fluid_glass_offset": {
+      "detail": "Separate glass face has 0.0015 outward displacement after spin; total front displacement 0.0025",
+      "passed": true
+    },
+    "coverage_surfaces_cover_composition_fluid_glass_pixels": {
+      "detail": "Each FLUID composition differs from its paired native base-only control image",
+      "passed": true
+    },
+    "coverage_surfaces_cover_composition_layer_state_restored": {
+      "detail": "CUTOUT_MIPPED owner layer and native capture GL/resources restored after every case",
+      "passed": true
+    },
+    "coverage_surfaces_facade_projection_vectors": {
+      "detail": "48 six-axis position/UV/tint vectors; absolute tolerance 2.0E-7",
+      "passed": true
+    },
+    "coverage_surfaces_facade_packed_attribute_preservation": {
+      "detail": "Exact per-vertex RGBA, packed light, normal/padding bytes, face/sprite/diffuse metadata",
+      "passed": true
+    },
+    "coverage_surfaces_facade_source_immutable": {
+      "detail": "Every borrowed packed source remains byte-identical and result storage is distinct",
+      "passed": true
+    },
+    "coverage_surfaces_facade_planarity_boundary": {
+      "detail": "Planar vectors admitted; two independently specified sloped failures per axis remain native and reject MeshQuad",
+      "passed": true
+    },
+    "coverage_surfaces_facade_tint_resolution": {
+      "detail": "Native item tint 0x004080c0 multiplies RGB, keeps source alpha; remapped wall -1 skips lookup",
+      "passed": true
+    },
+    "coverage_surfaces_facade_general_and_face_quads": {
+      "detail": "General then DOWN/UP/NORTH/SOUTH/WEST/EAST; projected snapshot emits all through general bucket",
+      "passed": true
+    },
+    "coverage_surfaces_facade_visual_inputs_no_cache": {
+      "detail": "Same block/state/seed with new override, tint, AO and sprite identity creates fresh projected data; old snapshot stable",
+      "passed": true
+    },
+    "coverage_surfaces_facade_model_callback_bounds": {
+      "detail": "Reentrant model lookup and \u003e1024 native quads reject; collector recovers after callback exception",
+      "passed": true
+    },
+    "coverage_surfaces_facade_bounded_view": {
+      "detail": "Coordinate-equal base override, radius-one footprint before delegate calls, 128-call budget; no GTCEu appearance policy inferred",
+      "passed": true
+    },
+    "coverage_surfaces_facade_light_view_six_axes": {
+      "detail": "Inward sample redirects to base; outward/base samples and minimum-light argument preserved on all six sides at negative X/Z",
+      "passed": true
+    },
+    "coverage_surfaces_facade_view_reentrant_callback": {
+      "detail": "Nested delegate read rejects precisely; finally restores view for a subsequent independent read",
+      "passed": true
+    },
+    "coverage_surfaces_facade_native_pipeline": {
+      "detail": "Selected supplied Forge native lighter accepts per-vertex native formats; disabled vanilla-stride fallback is outside this fixture profile",
+      "passed": true
+    },
+    "coverage_surfaces_facade_native_inventory": {
+      "detail": "54 projected native models, flat/smooth renderer paths, six cardinal views; each tile is an actual framebuffer readback",
+      "passed": true
+    },
+    "coverage_surfaces_facade_native_emission": {
+      "detail": "Native renderer consumed each arbitrary-format/nonplanar quad; every model visible in at least one cardinal view",
+      "passed": false
+    }
+  },
+  "errors": [
+    "java.lang.IllegalStateException: coverage_surfaces_facade_native_emission: Native renderer consumed each arbitrary-format/nonplanar quad; every model visible in at least one cardinal view"
+  ],
+  "screenshots": [
+    "screenshots/surfaces-unrelated_before.png",
+    "screenshots/surfaces-covers.png",
+    "screenshots/surfaces-cover_composition_adjacency_down.png",
+    "screenshots/surfaces-cover_composition_digital_down.png",
+    "screenshots/surfaces-cover_composition_fluid_base_down.png",
+    "screenshots/surfaces-cover_composition_adjacency_up.png",
+    "screenshots/surfaces-cover_composition_digital_up.png",
+    "screenshots/surfaces-cover_composition_fluid_base_up.png",
+    "screenshots/surfaces-cover_composition_adjacency_north.png",
+    "screenshots/surfaces-cover_composition_digital_north.png",
+    "screenshots/surfaces-cover_composition_fluid_base_north.png",
+    "screenshots/surfaces-cover_composition_adjacency_south.png",
+    "screenshots/surfaces-cover_composition_digital_south.png",
+    "screenshots/surfaces-cover_composition_fluid_base_south.png",
+    "screenshots/surfaces-cover_composition_adjacency_west.png",
+    "screenshots/surfaces-cover_composition_digital_west.png",
+    "screenshots/surfaces-cover_composition_fluid_base_west.png",
+    "screenshots/surfaces-cover_composition_adjacency_east.png",
+    "screenshots/surfaces-cover_composition_digital_east.png",
+    "screenshots/surfaces-cover_composition_fluid_base_east.png",
+    "screenshots/surfaces-facades.png"
+  ],
+  "artifacts": [
+    "data/surfaces-covers_native.json",
+    "data/surfaces-cover_collision.json",
+    "data/surfaces-cover_composition_native.json",
+    "data/surfaces-facades_numeric.json"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

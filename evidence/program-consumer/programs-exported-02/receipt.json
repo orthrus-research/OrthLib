@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "kind": "program-exported-consumer",
+  "runId": "programs-exported-02",
+  "capturedAtUtc": "2026-11-06T22:13:35.707927+00:00",
+  "status": "passed",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "jdk": {
+    "home": "<jdk>",
+    "properties": {
+      "java.runtime.version": "26.0.2.1+1",
+      "java.vendor": "Eclipse Adoptium",
+      "java.version": "26.0.2.1"
+    },
+    "compiler": "javac 26.0.2.1",
+    "javaExecutableSha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+    "javacExecutableSha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7"
+  },
+  "inputs": {
+    "artifact": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 320109,
+      "sha256": "6f6a51417cfaa5a18aa5c2dfb4889b7289fdefc0da34cf06e5c3d37734f9fc3f"
+    },
+    "consumer": {
+      "path": "<root>\\verification\\ProgramConsumerProbe.java",
+      "bytes": 8185,
+      "sha256": "868cd5249d7647f523d70a3cc8bef92de4391cf849b6cacce89d7f7e171b958f"
+    },
+    "runner": {
+      "path": "<root>\\verification\\inspect_program_consumer.py",
+      "bytes": 8397,
+      "sha256": "3011abea220d0596125e2fe733890fd9dd245b361e21ae3c2d6f5a8b421af117"
+    },
+    "platform": {
+      "path": "<root>\\verification\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    "build": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\p0\\capabilities-build-02\\build.json",
+      "bytes": 78105,
+      "sha256": "42871e43b31f70d11a7342e1484a1da363c46f3cf8802a68b759cc5741710ddc"
+    }
+  },
+  "buildReceipt": {
+    "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\p0\\capabilities-build-02\\build.json",
+    "bytes": 78105,
+    "sha256": "42871e43b31f70d11a7342e1484a1da363c46f3cf8802a68b759cc5741710ddc"
+  },
+  "compileArgv": [
+    "<jdk>\\bin\\javac.exe",
+    "--release",
+    "26",
+    "-proc:none",
+    "-classpath",
+    "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+    "-sourcepath",
+    "<root>\\build\\verification\\program-consumer\\programs-exported-02\\empty-sourcepath",
+    "-d",
+    "<root>\\build\\verification\\program-consumer\\programs-exported-02\\classes",
+    "<root>\\verification\\ProgramConsumerProbe.java"
+  ],
+  "runtimeArgv": [
+    "<jdk>\\bin\\java.exe",
+    "--illegal-final-field-mutation=deny",
+    "-Xlog:class+load=info:file=class-load.log:time,level,tags:filecount=0",
+    "-classpath",
+    "<root>\\build\\verification\\program-consumer\\programs-exported-02\\classes;<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+    "ProgramConsumerProbe"
+  ],
+  "compileOnlyDependency": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+  "productionSourceOutputDirectoriesOnClasspath": false,
+  "nativeExecuted": false,
+  "fullPackQualified": false,
+  "compiledWorkflows": [
+    "GUI source replacement, typed draw and explicit disposal",
+    "Full-image program binding with caller-owned framebuffer and texture"
+  ],
+  "executionScope": "Public immutable definitions, validation, and absent-context/thread admission only",
+  "compileExitCode": 0,
+  "consumerClasses": [
+    {
+      "path": "<root>\\build\\verification\\program-consumer\\programs-exported-02\\classes\\ProgramConsumerProbe.class",
+      "bytes": 11608,
+      "sha256": "d9c6b286ebb027ea0e395745aaeeec3130c4e5bf6200a769558af2b3b8bae9bd"
+    }
+  ],
+  "runtimeExitCode": 0,
+  "checks": {
+    "checks": 24,
+    "pid": 51008,
+    "javaRuntimeVersion": "26.0.2.1+1",
+    "nativeExecuted": false
+  },
+  "classLoadLog": {
+    "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\class-load.log",
+    "bytes": 113311,
+    "sha256": "4117dc2b6e22dfbdb7cba54992027add0ced70c278962e3b12983e9f280ea5b0"
+  },
+  "nativeOrLoaderClassesLoaded": [],
+  "logs": [
+    {
+      "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\class-load.log",
+      "bytes": 113311,
+      "sha256": "4117dc2b6e22dfbdb7cba54992027add0ced70c278962e3b12983e9f280ea5b0"
+    },
+    {
+      "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\execution.log",
+      "bytes": 84,
+      "sha256": "65ceea0ad8d1fac9320c1ab3098af3a2f60f3952bda576b31f1eaa3f10108b8f"
+    }
+  ]
+}

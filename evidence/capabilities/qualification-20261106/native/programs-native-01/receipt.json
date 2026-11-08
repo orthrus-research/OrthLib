@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "runId": "programs-native-01",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "405b97c76b7a7342c52919bf864dd0557fd782f29270bf5add499cd4087ce3d0",
+  "status": "passed",
+  "finishedAtUtc": "2026-11-06T22:02:40.672532700Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "mapping": "SRG",
+    "bootstrap": "official-cleanroom-foundation-client"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\client",
+    "pid": 63544,
+    "deobfuscatedEnvironment": false,
+    "modSources": {
+      "orthlib": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "probe": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\client\\mods\\orthlib-0.5.0-dev-program-probe.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "extension_program": {
+      "lifecycle": {
+        "closed": true,
+        "contextLost": false,
+        "resources": 0,
+        "nativeObjects": 0,
+        "pendingRetirements": 0,
+        "activeBindings": 0,
+        "createdPrograms": 7,
+        "deletedPrograms": 7,
+        "createdShaders": 16,
+        "deletedShaders": 16,
+        "abandonedObjects": 0,
+        "deletionAttempts": 23,
+        "deletionFailures": 0,
+        "diagnostics": [
+          {
+            "operation": "replace-fragment",
+            "message": "fixture-malformed: java.lang.IllegalStateException: 0(2) : error C0000: syntax error, unexpected \u0027;\u0027, expecting \"::\" at token \";\"\n"
+          },
+          {
+            "operation": "replace-link",
+            "message": "fixture-link-mismatch: java.lang.IllegalStateException: Vertex info\n-----------\n0(2) : error C5108: unknown semantics \"ATTR0.xyz\" specified for \"bridge\"\n"
+          },
+          {
+            "operation": "replace-uniforms",
+            "message": "fixture-undeclared-uniform: java.lang.IllegalStateException: Undeclared, unsupported or mismatched active uniform: gain"
+          }
+        ]
+      },
+      "abandonment": {
+        "closed": true,
+        "contextLost": true,
+        "resources": 0,
+        "nativeObjects": 0,
+        "pendingRetirements": 0,
+        "activeBindings": 0,
+        "createdPrograms": 1,
+        "deletedPrograms": 0,
+        "createdShaders": 2,
+        "deletedShaders": 2,
+        "abandonedObjects": 1,
+        "deletionAttempts": 2,
+        "deletionFailures": 0,
+        "diagnostics": [
+          {
+            "operation": "context-loss",
+            "message": "Owned native handles abandoned without issuing GL calls"
+          }
+        ]
+      },
+      "contextLossScope": "Explicit host lifetime notification with separate fixture cleanup; no actual Minecraft context destruction/recreation"
+    },
+    "extensions": [
+      "program"
+    ],
+    "framebuffer": {
+      "width": 960,
+      "height": 540
+    },
+    "codeSources": {
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-0.5-01/run/installed/programs-native-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-0.5-01/run/installed/programs-native-01/client/mods/orthlib-0.5.0-dev-program-probe.jar!/dev/orthlib/verification/platform/PlatformProbeMod.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class"
+    }
+  },
+  "checks": {
+    "orthlib_loaded": {
+      "detail": "The root OrthLib mod completed native loading",
+      "passed": true
+    },
+    "cleanroom_version": {
+      "detail": "Exact selected loader version",
+      "passed": true
+    },
+    "java_major": {
+      "detail": "Selected Java major",
+      "passed": true
+    },
+    "java_runtime": {
+      "detail": "Exact JDK runtime identity",
+      "passed": true
+    },
+    "java_vendor": {
+      "detail": "Exact JDK vendor identity",
+      "passed": true
+    },
+    "target_identity": {
+      "detail": "Target and input identity supplied by the launcher; collector verifies them against retained inputs",
+      "passed": true
+    },
+    "mapping_environment": {
+      "detail": "Actual FML environment agrees with declared mapping",
+      "passed": true
+    },
+    "mui_absent": {
+      "detail": "Optional ModularUI is absent from the root profile",
+      "passed": true
+    },
+    "adapter_absent": {
+      "detail": "Optional OrthLib MUI adapter is absent",
+      "passed": true
+    },
+    "core_contract_usable": {
+      "detail": "Exported immutable core contracts execute natively",
+      "passed": true
+    },
+    "resource_scope_cleanup": {
+      "detail": "Native host uses identity-safe one-shot core cleanup",
+      "passed": true
+    },
+    "main_menu_only": {
+      "detail": "No world, player or connection was observed during the main-menu fixture",
+      "passed": true
+    },
+    "client_thread": {
+      "detail": "Probe executes on the owning client thread",
+      "passed": true
+    },
+    "lwjgl_version": {
+      "detail": "Recognized runtime LWJGL label agrees with the selected artifact version",
+      "passed": true
+    },
+    "gl_context_current": {
+      "detail": "The loader\u0027s current GL context is usable",
+      "passed": true
+    },
+    "root_png_valid": {
+      "detail": "Production root image backend validates the fixture PNG through the native resource manager",
+      "passed": true
+    },
+    "root_png_dimension_rejection": {
+      "detail": "Production root backend rejects a mismatched size with bounded typed diagnostics",
+      "passed": true
+    },
+    "root_image_cache_invalidation": {
+      "detail": "Root backend invalidates its own validation cache without owning native textures",
+      "passed": true
+    },
+    "program_context_available": {
+      "detail": "Program operations and the fixture\u0027s consumer-owned framebuffer are available",
+      "passed": true
+    },
+    "program_initial_publish": {
+      "detail": "Two independently owned programs are created from the same immutable definition",
+      "passed": true
+    },
+    "program_gui_pixels": {
+      "detail": "GUI-style draw uses the exported program binding and produces the expected interior pixels",
+      "passed": true
+    },
+    "program_optional_uniform_absent": {
+      "detail": "Optional presence permits an inactive declaration without requiring a draw value",
+      "passed": true
+    },
+    "program_uniform_defaults": {
+      "detail": "Omitted active gain receives its declared default instead of retaining the previous draw\u0027s value",
+      "passed": true
+    },
+    "program_required_uniform_rejected": {
+      "detail": "Missing required active input rejects before binding or pin acquisition",
+      "passed": true
+    },
+    "program_uniform_type_rejected": {
+      "detail": "A mismatched uniform value type rejects without changing the prior program",
+      "passed": true
+    },
+    "program_callback_exception_restores": {
+      "detail": "Exceptional consumer draw exit restores the prior program and releases the pin",
+      "passed": true
+    },
+    "program_compile_failure_retains": {
+      "detail": "Actual shader compiler failure leaves the prior successfully applied program available",
+      "passed": true
+    },
+    "program_link_failure_retains": {
+      "detail": "A consumed varying-type mismatch reaches native link failure without replacing the applied generation",
+      "passed": true
+    },
+    "program_uniform_layout_failure_retains": {
+      "detail": "An undeclared active uniform rejects a linked replacement and retains the current generation",
+      "passed": true
+    },
+    "program_requested_applied_generations": {
+      "detail": "Failed requested revisions remain distinct from the successfully applied revision and generation",
+      "passed": true
+    },
+    "program_failure_intermediates_released": {
+      "detail": "Compilation/link/layout failures leave only the two applied programs and no retained shader intermediates",
+      "passed": true
+    },
+    "program_nested_reload_restores_pin": {
+      "detail": "Exiting nested B restores still-pinned retiring A, including its old uniform inputs",
+      "passed": true
+    },
+    "program_stale_borrow_rejected": {
+      "detail": "Retired A is deleted after its last scope and cannot be reacquired through an unpinned old borrower",
+      "passed": true
+    },
+    "program_replacement_pixels": {
+      "detail": "Published raw-source replacement changes output while preserving the caller\u0027s uniform contract",
+      "passed": true
+    },
+    "program_nested_close_restores_pin": {
+      "detail": "Nested exit may restore closed A while its outer scope retains the generation pin",
+      "passed": true
+    },
+    "program_closed_acquisition_rejected": {
+      "detail": "Logical close rejects new acquisitions; drain deletes the program after the active scope exits",
+      "passed": true
+    },
+    "program_nested_uniform_restore": {
+      "detail": "Nested use of the same linked program restores outer uniform values, not only its numeric binding",
+      "passed": true
+    },
+    "program_borrowed_prior_binding": {
+      "detail": "Binding restores a separate host-owned prior program whose lifetime the host keeps valid",
+      "passed": true
+    },
+    "program_wrong_thread_rejected": {
+      "detail": "A foreign thread is rejected before GL access, allocation or resource ownership changes",
+      "passed": true
+    },
+    "program_wrong_context_rejected": {
+      "detail": "A changed host lifetime token rejects mutation before allocation; the real Minecraft context is untouched",
+      "passed": true
+    },
+    "program_full_image_pixels": {
+      "detail": "A second exported workflow samples a caller-owned texture into a borrowed framebuffer",
+      "passed": true
+    },
+    "program_borrowed_framebuffer_preserved": {
+      "detail": "Closing program resources leaves the borrowed framebuffer, textures and other documented host state intact",
+      "passed": true
+    },
+    "program_uniform_types": {
+      "detail": "Boolean, integer, vec2, vec3 and column-major matrix uploads reach real GLSL uniforms with defined output",
+      "passed": true
+    },
+    "program_bounded_admission": {
+      "detail": "Resource and retained-object budgets reject before additional native allocation",
+      "passed": true
+    },
+    "program_retirement_drain": {
+      "detail": "All normally retired program and shader objects have terminal deletion attempts after scope exit and drain",
+      "passed": true
+    },
+    "program_repeat_close_idempotent": {
+      "detail": "Repeated close and empty drains neither reacquire ownership nor repeat deletion",
+      "passed": true
+    },
+    "program_context_loss_abandons": {
+      "detail": "Explicit host loss notification abandons ownership without native deletion; the simulated live driver object remains host-cleanable",
+      "passed": true
+    },
+    "program_context_loss_rejects": {
+      "detail": "An abandoned service cannot bind old objects or open resources for another context lifetime",
+      "passed": true
+    },
+    "program_native_state_restored": {
+      "detail": "The verification host restores all GL state it changed, including independent read/draw framebuffers",
+      "passed": true
+    },
+    "program_no_gl_error": {
+      "detail": "Successful and failed shader workflows leave no OpenGL error in the fixture\u0027s final state",
+      "passed": true
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "screenshots/program-gui.png",
+    "screenshots/program-replacement.png",
+    "screenshots/program-full-image.png",
+    "screenshots/main-menu.png"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false
+}

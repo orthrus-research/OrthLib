@@ -1,0 +1,1518 @@
+{
+    "schema": 1,
+    "runId": "presentation-mui-02",
+    "scenario": "mui",
+    "checkedAtUtc": "2026-10-29T15:16:41.406512300Z",
+    "testedArtifactMapping": "MCP development JARs on Cleanroom userdev",
+    "sourceInputs": [
+        {
+            "path": "<root>\\build.gradle",
+            "bytes": 7009,
+            "sha256": "b2097b7050b107a7f982f53f7beb5f1de79e4121d8d06bc859c238ee5e59b58e"
+        },
+        {
+            "path": "<root>\\core\\build.gradle",
+            "bytes": 1201,
+            "sha256": "cf5b04ab68e53e842cfdacbb21125fd5ec25f5526f792b2da5965ddb2f65c077"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\animation\\package-info.java",
+            "bytes": 187,
+            "sha256": "95a094726da5778c46cd939306ee82c4797a1e90b05789adb6162ae8254c548c"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\animation\\SampledTrack.java",
+            "bytes": 3398,
+            "sha256": "97e9996555b52d9564b381be4230bc6322c28bc3f37aa39be01ce8eda8d63a70"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\change\\ChangePlan.java",
+            "bytes": 3604,
+            "sha256": "9514cac51255a8a49b6a7787bdddd79e83200509e4ec06d2e3614ea6d28c0741"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\change\\PreparedChange.java",
+            "bytes": 388,
+            "sha256": "df0203513e84e082650d3e91cd400ab6e4b6ae024d9acc7e42f0dd7b5422f930"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\diagnostics\\package-info.java",
+            "bytes": 169,
+            "sha256": "1bef184e2e1819fe2a0e5a276ce93085dad41493b3e33bc1592623c60f7ef646"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\diagnostics\\StatusCapture.java",
+            "bytes": 2188,
+            "sha256": "7ecce0bc5d788e7985434d2ec4cc545141463759823b93c93d2d9d3fe3b07087"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\diagnostics\\StatusSnapshot.java",
+            "bytes": 3655,
+            "sha256": "fc8cf8ce13df6d6b70815c36e9c4c8556ae34cd76cb7c85039eb8a5d56a0c071"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\document\\DocumentLoader.java",
+            "bytes": 11044,
+            "sha256": "ba04fe4200b1fcddd9230c5c02c6aea312611f36d28914d5e2de0d95c609e10b"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\document\\package-info.java",
+            "bytes": 193,
+            "sha256": "72934d91a1b501000a8a82aaa398924909b8ce6d73071442967a5e165ba56ae1"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\editing\\EditFailureException.java",
+            "bytes": 1387,
+            "sha256": "f7f46f4299d5359a8cded704f962e2c5b7f8d4c2ee4414ea9f69e1a24ec41b7e"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\editing\\package-info.java",
+            "bytes": 161,
+            "sha256": "b706e2586a083ab67069e5ce63590394d53d525f829bffbd622dab51265e9a01"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\editing\\SnapshotEditSession.java",
+            "bytes": 13010,
+            "sha256": "e0e975c70fc095c7b170577eb17d6a605dacf6eab92d798c98bfc1fcaf63ad85"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\ownership\\GuardedOwner.java",
+            "bytes": 4094,
+            "sha256": "2a8243ebcf4cb7b57371e6ec25c085577d93f628b8d92c3385618ac780d4822f"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\ownership\\ObservedHandle.java",
+            "bytes": 424,
+            "sha256": "a3a001f4eb4c08252765b563c82e82e4d8bfc7046101860e569dec2a70daee4e"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\ownership\\OwnerIdentity.java",
+            "bytes": 603,
+            "sha256": "5e4bd735d5333b2995025e68af0711716c3aab8e16e0db3c5333373d6cbd8e20"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\ownership\\package-info.java",
+            "bytes": 166,
+            "sha256": "660df84422ae18bd1ef83fadb8cd7b8387315727209bd5fb50a418166b2698a7"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\ownership\\ResourceScope.java",
+            "bytes": 6032,
+            "sha256": "0e1afe3f3f915760d3e6842f6620ef9d49bb2e3445f6d1a25218aca4f8ae0290"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\persistence\\AtomicFiles.java",
+            "bytes": 7209,
+            "sha256": "e8207b22dc87c21662dd0e54b08af3f937e026c4b7036883c896dcbdc2a022e0"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\persistence\\package-info.java",
+            "bytes": 182,
+            "sha256": "00ba815fb0d88f6114c38a281ce9920da45583a805957b86671a234b7cd32414"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\JsonBudgetReader.java",
+            "bytes": 2436,
+            "sha256": "562df663cca802cc3fc44c652145febb1ef86c6ca360c1f9e2033ec9a261a5a3"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\ManifestException.java",
+            "bytes": 1428,
+            "sha256": "7a89fb71584e57259ce6cb3afa9fbf9426e8450b2b40a335e87614d853dd48a4"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\ManifestNode.java",
+            "bytes": 2013,
+            "sha256": "d60b0d0960013374911defb672374605bc5c32bdad07f58d4eddbe8a3f4aec7e"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\package-info.java",
+            "bytes": 176,
+            "sha256": "d53120c552511220ba2d11e602d3c2cfb38f9983cd6098eba48b29afe6b8f4c4"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\StyleToken.java",
+            "bytes": 1985,
+            "sha256": "40d6c5716cd3f2eb27dacc528eaf3d6972fe16be383528756dec20829d220260"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\VisualJson.java",
+            "bytes": 11654,
+            "sha256": "a4b69e0ceccc37dbb1827d45096d22fc0feacbc27117b694c2ada5c7f65dc2f7"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\VisualModule.java",
+            "bytes": 1101,
+            "sha256": "9050fd607192cbf0139a2634e0b253cfc87a0e4f216f7473a7ae3491c8a2ea48"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\VisualRegistry.java",
+            "bytes": 6572,
+            "sha256": "b35b5d6737cd8dd70fc85963ab4a46d93a216c612cc8ec2e89fb6735cba2b019"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\presentation\\VisualSlot.java",
+            "bytes": 3291,
+            "sha256": "b0f91ab2d7e4293b63f25b6770199b76e8e2550f2ee6523c57bc776588b72b57"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\quantity\\OwnedRemainder.java",
+            "bytes": 3298,
+            "sha256": "5345a5d89f9d4d5110e2f76a0bb34712ad5aa4d6c9b9d5c9dfb7a97895d2ad86"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\quantity\\Quantity.java",
+            "bytes": 565,
+            "sha256": "89b992d941d1b703393a80ff5da0a03bf85d0b4ff5e8e5b14de92915b5115599"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\rules\\package-info.java",
+            "bytes": 163,
+            "sha256": "0ad75ab2ce778ef60d78904616b4937f86b1f8af8a10d5e51fa01a6974bac89c"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\rules\\Rule.java",
+            "bytes": 2249,
+            "sha256": "bb1edf63a8a74528f99ea1da36744d1cbcbf7fff56cddd9bef3c620c560ad91d"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\rules\\RuleEvaluation.java",
+            "bytes": 921,
+            "sha256": "6edca8b0a9e28a62c4daf9a0106bf98cccb55992cf01df49f1fe038ce7d6e3d5"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\rules\\RuleEvaluationException.java",
+            "bytes": 463,
+            "sha256": "ec9f26748f6ebf25d37d4baf1f90b49338c2ba81f891dd2152ca1c19bd8b4ef3"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\rules\\RulePlan.java",
+            "bytes": 4093,
+            "sha256": "50366ba652b1743efca20de92cdc743d562ec47724c40c2c2508db707dd3fbf8"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\rules\\RuleState.java",
+            "bytes": 82,
+            "sha256": "146e15342ad4e2d2cd3283de79251639176eb37990ed803a4d2ab5348eb5288c"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\scheduling\\LatestTaskGate.java",
+            "bytes": 3955,
+            "sha256": "d79eeffba2a7434f7af80b17cd9b05de3772ec10841544d095e79442e41f90bd"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\scheduling\\package-info.java",
+            "bytes": 170,
+            "sha256": "ac0aa7f0434ac8ff4866b40f17dc9eff34a0717df25f9d368f62750a2fa19da6"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\scheduling\\WakeGate.java",
+            "bytes": 3040,
+            "sha256": "e0a6cd4b0cd93c79c142123c5b338ee1920bdecb10e885cff78ad661242ef3a3"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\transform\\OwnedValuePolicy.java",
+            "bytes": 375,
+            "sha256": "99300602d3aadc07ba723b4c1ee645b244aa8b0cdd201d3b87ce0e83a7442c3c"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\transform\\package-info.java",
+            "bytes": 179,
+            "sha256": "4a55d66c33eab8aa44200300da77772a552c0886fa1fbb61cb42b801ea03b2cf"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\transform\\TransformAttempt.java",
+            "bytes": 6829,
+            "sha256": "98010dbb37f186c8f587ad95ccf5d44b673277b8cd840afe606384b9e767e5f8"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\transform\\TransformDecision.java",
+            "bytes": 724,
+            "sha256": "c11eefc68f0ee2f2679055eb7d79d19c030757039214d205ab4bd6ea583a296a"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\transform\\TransformPipeline.java",
+            "bytes": 1599,
+            "sha256": "4c48531bff4a97fc81e4d254a236247eb38617f7c59fef30012b75107e998b6b"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\transform\\TransformResult.java",
+            "bytes": 1406,
+            "sha256": "093872d7c04160decfb3316def5289ab5a3041b1ef785f173cefb8b698021ac3"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\transform\\TransformStep.java",
+            "bytes": 961,
+            "sha256": "95580f2122405dfd348766017f87d7f2ea2aa062db455171bf0b090bdc801c4a"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\BoundedReader.java",
+            "bytes": 2498,
+            "sha256": "9740086f52b7e8fb9fdcadac29e7437f70f0009388c2f8d2c170ced470721d6d"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\DecodeBudget.java",
+            "bytes": 2024,
+            "sha256": "77ae60d700c5aafb54799c8ea664ef3b05e534e877cde3bbc7a1d1dd32d2833b"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\DecodeException.java",
+            "bytes": 536,
+            "sha256": "80756575247cab0a0f4e68420232eb70ec3e70fbc6d425d79ce9ee93c2614c57"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\DecodeLimits.java",
+            "bytes": 790,
+            "sha256": "b005592239db126a106dce30fb036abf56c3d38e675da9cc722850b3d97753cc"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\DecodePath.java",
+            "bytes": 1954,
+            "sha256": "a9d2e1035fdb97b088cc69d95acb56408cc6cca1e6a2f1df3688765eccf476d8"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\DecodeProblem.java",
+            "bytes": 1246,
+            "sha256": "db70f3cc0b5a6dd8dc6f2ccb91f45bdd310f8d2c86d98f6a8f7040202015024d"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\DecodeResult.java",
+            "bytes": 696,
+            "sha256": "8b0181fc78d97efa77b637a02a9abaae7ac776085172d7e9e159b4326fed4932"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\package-info.java",
+            "bytes": 180,
+            "sha256": "40c25e0d9df923e38ed8175b5922a65543fadcabb3e00ce3124daa590eee7c43"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\api\\validation\\RejectedData.java",
+            "bytes": 1320,
+            "sha256": "cb8b4195846c6fe9a12702cf2ac5aea47d14a346c7165c32045cc0dd38f87074"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\internal\\RegistrationHandle.java",
+            "bytes": 733,
+            "sha256": "a37a566c774b63e2bf33210501fa112355a2b9c2636fadf832def17d2dc0a671"
+        },
+        {
+            "path": "<root>\\core\\src\\main\\java\\dev\\orthlib\\internal\\ReleaseBatch.java",
+            "bytes": 1152,
+            "sha256": "1e1ff4247a53a73d1f90cf54e195aee0d3e5aff9d9388ee08dc718cfaffdf4a2"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\animation\\SampledTrackTest.java",
+            "bytes": 3676,
+            "sha256": "920c511cf1d1540b4369c3998855da45bc1718f11ca8007c119e8709caeaed51"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\change\\ChangePlanTest.java",
+            "bytes": 5319,
+            "sha256": "1a09a528242479f26d0a2de5f5caf8218469383b05fcde93d9f815a113f45581"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\diagnostics\\StatusCaptureTest.java",
+            "bytes": 4956,
+            "sha256": "e74024d4e97a4ef84de0547cdeca8b19da357872ca2ffa22a9c24ede65b7261b"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\diagnostics\\StatusSnapshotTest.java",
+            "bytes": 5506,
+            "sha256": "833281753bd76335cb7c0c159582d1a0bac45a2b14d9f9a2f9a647482e91321b"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\document\\DocumentLoaderTest.java",
+            "bytes": 18488,
+            "sha256": "d2f6ee1687831bdbf6a1ab5dcf5d3c2ae9a45952fe85cbe81387e53db2a3a74a"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\editing\\SnapshotEditSessionTest.java",
+            "bytes": 22141,
+            "sha256": "f6b2cd91715ff07c886d27683b5cc40fad53aaaeb0f84a2f7740f1da8a2a6f8b"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\ownership\\GuardedOwnerTest.java",
+            "bytes": 7013,
+            "sha256": "ec9f409c20f6b35edce5ecd155cb8bc803c5a7c518fb809a4cc2e6559da96471"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\ownership\\ResourceScopeTest.java",
+            "bytes": 8802,
+            "sha256": "d981972b0fd9cf965e87d2306f941f3529f479fba19b6947276185cbe16402bf"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\persistence\\AtomicFilesTest.java",
+            "bytes": 14541,
+            "sha256": "be8582817f8edb215f3b08f712716617bed42be84a8b6552b6ed28c8c33e72a5"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\FaceAuthorizationTest.java",
+            "bytes": 5608,
+            "sha256": "e97fe928e253296cd61ca2100709d388836f04588523eaab289c30c8c2a5e977"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\ManifestDiagnosticsTest.java",
+            "bytes": 1622,
+            "sha256": "3670e24f7a896bd7cb1a85cece86f9f9620ea423c0aa64b71c876224b673ac0b"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\RegistryIsolationTest.java",
+            "bytes": 3667,
+            "sha256": "77027ee14a00f936f14d5ea80d9b31b8a01c32e8bac9b5d41b25fffa34752682"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\StyleCatalogTest.java",
+            "bytes": 4538,
+            "sha256": "0dd0805bf3bf9477bd01791d1f3ec9a00a9523276c07919d2cadc2dd14a144c9"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\VisualCatalogTest.java",
+            "bytes": 6200,
+            "sha256": "5b7bc8a18f974629fff696650b2055147e6e995c230d55eeea9f7fb7823cf8ed"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\presentation\\VisualJsonBudgetTest.java",
+            "bytes": 7860,
+            "sha256": "4fc89544604cbc87f668806e5eafefb1ac15a7204bc1b06135a48bab9536ec06"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\quantity\\OwnedRemainderTest.java",
+            "bytes": 3474,
+            "sha256": "6986af0c115526279482028745d1bfae2e30a924ff4fb3399f32223a588de9fa"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\rules\\RuleBoundsTest.java",
+            "bytes": 2891,
+            "sha256": "60ce7e6980a8bd740dbfb084f677f03e559031fb53b6c38a4a99ec2d3d020300"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\rules\\RuleCompositionTest.java",
+            "bytes": 4894,
+            "sha256": "086c2a48c07aca9d595383e8144612c3c4cd1c69dab60ab8a77cb844068ff60a"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\scheduling\\LatestTaskGateTest.java",
+            "bytes": 9791,
+            "sha256": "734e13f79cb76b8cc5dbba848f4ad4b0ff219f15af8712fe6970e0b26c654cac"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\scheduling\\WakeGateTest.java",
+            "bytes": 6117,
+            "sha256": "604aa41005e1b17b7a1d70cc1719df69d500db68d3fd4d63d4a65983292f92e9"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\transform\\TransformAttemptTest.java",
+            "bytes": 11102,
+            "sha256": "5a5314dc3aa7f2292f599c8ce9f9bcf8ad01e18bc842e21e3b8896e2d320e317"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\transform\\TransformOwnershipTest.java",
+            "bytes": 9813,
+            "sha256": "7fa9a8a3d06ac27ed1b087a5e5519d4368693cdfd7ffe786f8b47cb84f15f484"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\transform\\TransformPipelineTest.java",
+            "bytes": 7550,
+            "sha256": "24a8299683d689f1e1d2f99e4e611daf50588d6e2c14e049d8d617f9ab3382ad"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\transform\\TransformTestSupport.java",
+            "bytes": 1126,
+            "sha256": "b35d2ec9ccafe9045a54e7ad053fb03361b3e41a8a92b7f7cc68ead12dbc523e"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\api\\validation\\DecodeBudgetTest.java",
+            "bytes": 5713,
+            "sha256": "e0bae97c6dc4ed1361d3d67c3ef8079f656dddabbcb444b8a96125e861152250"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\internal\\RegistrationHandleTest.java",
+            "bytes": 1286,
+            "sha256": "188e475709b4c9c1c5ad9285b7c4b82754ee4df1ff3657eb3aa22b472d5846b6"
+        },
+        {
+            "path": "<root>\\core\\src\\test\\java\\dev\\orthlib\\internal\\ReleaseBatchTest.java",
+            "bytes": 1713,
+            "sha256": "5e7db8f7dbeb3da0f77df04275e53338ba9f9ac280c5d0a8aa3a44d12e41d36d"
+        },
+        {
+            "path": "<root>\\gradle\\wrapper\\gradle-wrapper.jar",
+            "bytes": 48749,
+            "sha256": "3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98"
+        },
+        {
+            "path": "<root>\\gradle\\wrapper\\gradle-wrapper.properties",
+            "bytes": 368,
+            "sha256": "db7a6b948fb1e4fd362a4bd6ee3ef9cdb90967be4c403e45d75891f052d00965"
+        },
+        {
+            "path": "<root>\\gradle.properties",
+            "bytes": 150,
+            "sha256": "4afad7a28719b4dcbd9fb11e8a4e7b4d70e46da98e360090a4915d9270b40f09"
+        },
+        {
+            "path": "<root>\\gradlew",
+            "bytes": 8656,
+            "sha256": "a5a5c199ba02189ae8c46a334223371a20599d9c298ef65e7540ede4a3f72d59"
+        },
+        {
+            "path": "<root>\\gradlew.bat",
+            "bytes": 4888,
+            "sha256": "f17917f8dbe61182b149273ee78090fec1197442c3f38276af907bfa5190db16"
+        },
+        {
+            "path": "<root>\\settings.gradle",
+            "bytes": 274,
+            "sha256": "a2b54a1ae05da43ef16a90e2ad8d50352bed42cdffd458e1ac98018ca1944f04"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\client\\presentation\\MinecraftImages.java",
+            "bytes": 9335,
+            "sha256": "7e2b36d76da27f56134534d6c578159c9587573c259075e118d9f6b183173e71"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\client\\presentation\\ResourceFailures.java",
+            "bytes": 3370,
+            "sha256": "7575ba63a5ae805b9b1f64ac78a73ba4335e5b9b2e3e0783d90ead216ed15447"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\client\\presentation\\VisualResourceService.java",
+            "bytes": 11935,
+            "sha256": "329d60599298911fbf9e385a6873b2732397b486f778b8bbb985e9509bb46b33"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\minecraft\\nbt\\NbtDecoder.java",
+            "bytes": 4578,
+            "sha256": "9ea5a39c1217910a7f60910259e1f12e314fbe43ab726db8d1b8755bd86fabff"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\minecraft\\nbt\\NbtLimits.java",
+            "bytes": 909,
+            "sha256": "af7526a24b33988c68941364c194ae999d0feddde63bb98a91264952e198d3db"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\minecraft\\nbt\\NbtNode.java",
+            "bytes": 4758,
+            "sha256": "b26783a6b33a9aa812812f75cac792e566ee99ca0f5a898df5595b4ece02929f"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\minecraft\\nbt\\NbtSchema.java",
+            "bytes": 304,
+            "sha256": "c7dcff85ab411635e7123e94947104b568daffe38cd7473e1f805671abd5ce60"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\minecraft\\nbt\\NbtType.java",
+            "bytes": 1692,
+            "sha256": "cfc7e6e4f2e9d2c1c06b98cbef5341045093c52f69c3518e8e4aedc582823e9c"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\minecraft\\nbt\\NbtValidation.java",
+            "bytes": 5186,
+            "sha256": "3125b8ca410571681c69e78677e35822a1093ef9b3a30edfcab17a2a3e9cf45b"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\minecraft\\nbt\\package-info.java",
+            "bytes": 182,
+            "sha256": "e2dae7dbc8331e4f3c66ab949ec5b98822c0fccd07d9adfec1ea947d8195d570"
+        },
+        {
+            "path": "<root>\\src\\main\\java\\dev\\orthlib\\OrthLib.java",
+            "bytes": 484,
+            "sha256": "48d92909be3a015c1be80c9ff3299f24837dcc53a99b03bd538673bc15b2da3c"
+        },
+        {
+            "path": "<root>\\src\\main\\resources\\mcmod.info",
+            "bytes": 398,
+            "sha256": "4d0db7a2b41a02884b1eb2dad9bba69ecbb1dd2902704c61d853a89d9d923afd"
+        },
+        {
+            "path": "<root>\\src\\mui\\java\\dev\\orthlib\\integration\\mui\\MuiPresentation.java",
+            "bytes": 11053,
+            "sha256": "c9c25f0bc85f686d8aa95ed3717bf5a55b6142f5f72f2258072513d21466a1e1"
+        },
+        {
+            "path": "<root>\\src\\mui\\java\\dev\\orthlib\\integration\\mui\\package-info.java",
+            "bytes": 172,
+            "sha256": "f04e47831174915121be6dc5135517ba668f927b82dd7646fa33319b9a481bd3"
+        },
+        {
+            "path": "<root>\\src\\muiTest\\java\\dev\\orthlib\\integration\\mui\\MuiPresentationTest.java",
+            "bytes": 15370,
+            "sha256": "54fda035614702381f552fda338b4d9aabfb8caff9214a6409330eea9216d875"
+        },
+        {
+            "path": "<root>\\src\\nativeProbe\\java\\dev\\orthlib\\verification\\BaseClientProbe.java",
+            "bytes": 1552,
+            "sha256": "898ee2ff11fd70c4963d2cacf0b422f6cb75dfc6ddd47f92daa7d8f2eb37ee63"
+        },
+        {
+            "path": "<root>\\src\\nativeProbe\\java\\dev\\orthlib\\verification\\ClientProbe.java",
+            "bytes": 8049,
+            "sha256": "acbc58cce0afc7722756d0a2bf7e02c75d5aff6c569969204fc67aa25ab716a9"
+        },
+        {
+            "path": "<root>\\src\\nativeProbe\\java\\dev\\orthlib\\verification\\MuiClientProbe.java",
+            "bytes": 21607,
+            "sha256": "fa22e0dd89b1d1a85ad32e3f1917c2e9894c4785eaa6eb8abe39281199e38ccc"
+        },
+        {
+            "path": "<root>\\src\\nativeProbe\\java\\dev\\orthlib\\verification\\NativeProbeClient.java",
+            "bytes": 1031,
+            "sha256": "2de1af00e084d9ddf3b2aabd3d2ec440fc1fefd40fff29ab9dbcaecb6ab39289"
+        },
+        {
+            "path": "<root>\\src\\nativeProbe\\java\\dev\\orthlib\\verification\\NativeProbeCommon.java",
+            "bytes": 187,
+            "sha256": "f44490bb63dcab0b99c8fe4b8f2777563c5f7862df2a52619ea02cb4bae31a08"
+        },
+        {
+            "path": "<root>\\src\\nativeProbe\\java\\dev\\orthlib\\verification\\NativeProbeMod.java",
+            "bytes": 836,
+            "sha256": "a2bcc69be60c4010034577af05c99537522774a32ec8e82e4f7c955b382c6e94"
+        },
+        {
+            "path": "<root>\\src\\nativeProbe\\resources\\mcmod.info",
+            "bytes": 267,
+            "sha256": "81632ccac21aab749b04ea8d64866f97cfeb614b9b94fb5c095e54fa7dd26ee1"
+        },
+        {
+            "path": "<root>\\src\\test\\java\\dev\\orthlib\\client\\presentation\\MinecraftImagesTest.java",
+            "bytes": 12917,
+            "sha256": "d2af225785f607858802a54ba5947e7a989b883957549a5fd0eb8b657ba6ff3f"
+        },
+        {
+            "path": "<root>\\src\\test\\java\\dev\\orthlib\\client\\presentation\\VisualResourceServiceTest.java",
+            "bytes": 18838,
+            "sha256": "a15c9dd0e8cd15d82f2511c879fcc9bfceea36c033b2aebd1d004b722387e46f"
+        },
+        {
+            "path": "<root>\\src\\test\\java\\dev\\orthlib\\minecraft\\nbt\\NbtDecoderTest.java",
+            "bytes": 17772,
+            "sha256": "62cfe2883d74d861a86f4d0f58b03e8680acc0eb39c09c33ec7152353372b93a"
+        },
+        {
+            "path": "<root>\\testkit\\build.gradle",
+            "bytes": 869,
+            "sha256": "23ccabcfea925652f2463356b077e06dae8a9665c231cac4270e8cb82eec8f0a"
+        },
+        {
+            "path": "<root>\\testkit\\src\\main\\java\\dev\\orthlib\\testkit\\Conservation.java",
+            "bytes": 896,
+            "sha256": "46fd6ae8938c6a9711109cf2b9614fe2a9460e6606077564ddfeffc5e491e7af"
+        },
+        {
+            "path": "<root>\\testkit\\src\\main\\java\\dev\\orthlib\\testkit\\EvidenceHash.java",
+            "bytes": 1445,
+            "sha256": "fb733e045837d65d3660adfd52e54c362667fb43ae19ef051ba9167c342d1e2e"
+        },
+        {
+            "path": "<root>\\testkit\\src\\main\\java\\dev\\orthlib\\testkit\\ParityProbe.java",
+            "bytes": 6772,
+            "sha256": "695d869c6b8d449e999d77b121dab3a8766516351f665c5c5cea30e582dfaffa"
+        },
+        {
+            "path": "<root>\\testkit\\src\\main\\java\\dev\\orthlib\\testkit\\ProcessCheckpoint.java",
+            "bytes": 4327,
+            "sha256": "6192a12a9099d114fa9db3ef7dda3e5b0e6992eba4b35a0d4d6eac12d015b5df"
+        },
+        {
+            "path": "<root>\\testkit\\src\\main\\java\\dev\\orthlib\\testkit\\RegionVisibility.java",
+            "bytes": 1528,
+            "sha256": "8c6809c5007d1b6b525b5a4360cd305ee71ab09cd758629f982f8e9dc3363d2b"
+        },
+        {
+            "path": "<root>\\testkit\\src\\test\\java\\dev\\orthlib\\testkit\\AssetAndConservationTest.java",
+            "bytes": 2216,
+            "sha256": "cc942535e83018221368cc8c49ebe7b188889ec775ca01a44a9ec4d0f8c67dd8"
+        },
+        {
+            "path": "<root>\\testkit\\src\\test\\java\\dev\\orthlib\\testkit\\CheckpointChild.java",
+            "bytes": 715,
+            "sha256": "96292ed04670b70b24590a178d0fb06e8dfe184516fc63439b78bf6b66d7acc4"
+        },
+        {
+            "path": "<root>\\testkit\\src\\test\\java\\dev\\orthlib\\testkit\\ParityProbeTest.java",
+            "bytes": 3939,
+            "sha256": "13ad49f1808f4722c18ed90b319d0d7dd985abce45af4cb10e078df401bf89be"
+        },
+        {
+            "path": "<root>\\testkit\\src\\test\\java\\dev\\orthlib\\testkit\\ProcessCheckpointTest.java",
+            "bytes": 3291,
+            "sha256": "f4253663250988fc452e988f821ca5cbb3d982e3faaf9b4eddf16fe342e56dc0"
+        },
+        {
+            "path": "<root>\\verification\\ContractConsumerProbe.java",
+            "bytes": 6328,
+            "sha256": "d9e4db4ec2e14ca70bb6ea5408ba8afd176ee85d59bf28b2be8d93c61df01aa3"
+        },
+        {
+            "path": "<root>\\verification\\contracts.init.gradle",
+            "bytes": 975,
+            "sha256": "aa4be63ef6154b55320ec0b85352621c3cb01e50c483e50800593ff172fb4b61"
+        },
+        {
+            "path": "<root>\\verification\\evidence_inputs.py",
+            "bytes": 723,
+            "sha256": "6ab6a659a33c1abbf93177b4629b6e1f7de37292142441e9f6d8029b3c12fb22"
+        },
+        {
+            "path": "<root>\\verification\\InfrastructureConsumerProbe.java",
+            "bytes": 5059,
+            "sha256": "7944e2b3f5acbd19aed08ed3e704a8de982c3b2446ed30c488716e167c25fc99"
+        },
+        {
+            "path": "<root>\\verification\\inspect_artifacts.py",
+            "bytes": 5962,
+            "sha256": "6815d5afbd80fdd98a41265f6423afe8365d8f0182432c18535c95a873a2afd6"
+        },
+        {
+            "path": "<root>\\verification\\inspect_infrastructure.py",
+            "bytes": 6786,
+            "sha256": "684be379806fb865274b1f5d424960a76ec04a5f953c99820b60122146ae3a57"
+        },
+        {
+            "path": "<root>\\verification\\mui-baseline.init.gradle",
+            "bytes": 3231,
+            "sha256": "9621e7929cbb8acdadf63d63487dd38c20f331a8f909877125fc9decd0b83526"
+        },
+        {
+            "path": "<root>\\verification\\mui-baseline.properties",
+            "bytes": 108,
+            "sha256": "94ce6da0b58f8b59bed34d3f95008c587b520e189b4e12b4dfba9fc6a29467c1"
+        },
+        {
+            "path": "<root>\\verification\\MuiBaselineProbe.java",
+            "bytes": 2116,
+            "sha256": "d54e710cb558256f996314d68bbb8f17a61e5c708902204360817495dd06d54f"
+        },
+        {
+            "path": "<root>\\verification\\native\\collect.py",
+            "bytes": 9776,
+            "sha256": "922d49c453095c9cdc1c5facabe7288c6c347ac79a953c56bfd55e451078cad3"
+        },
+        {
+            "path": "<root>\\verification\\native\\launch.py",
+            "bytes": 7396,
+            "sha256": "a275dceb65e475060a7aaf79f5c77f33f8ffab8750fab59c2ec0880c3363de8f"
+        },
+        {
+            "path": "<root>\\verification\\native\\native-run.init.gradle",
+            "bytes": 4994,
+            "sha256": "d3c44aa374c9633f53a49b706bb54e9975f4cbe05b375237a8520870f8d6cb29"
+        },
+        {
+            "path": "<root>\\verification\\native\\README.md",
+            "bytes": 3443,
+            "sha256": "7b5ac669eb85e2c3ba7dae6e65659fa4fe59f96bb64c2cdb97b7292d5e414c6e"
+        },
+        {
+            "path": "<root>\\verification\\native\\test_native_tools.py",
+            "bytes": 2756,
+            "sha256": "b70326920691efd2bb86319e65e469eb005771fe36af4096b912c7036ab96f10"
+        },
+        {
+            "path": "<root>\\verification\\README.md",
+            "bytes": 2245,
+            "sha256": "c8a7657390fc1ba21dd5dab418eddc25c078abd0f606d7fbc06187bd410a03de"
+        },
+        {
+            "path": "<root>\\verification\\run_contract_probe.py",
+            "bytes": 5940,
+            "sha256": "8ccebecb23be2baa3b23fa1ef10934bd21f67992202c7c007cb89ed1eedd733b"
+        },
+        {
+            "path": "<root>\\verification\\RuntimeCoreProbe.java",
+            "bytes": 3578,
+            "sha256": "4e9926af47a28e1c626f03d84ac317743c07065a41788dd75bd09a95afb37eb3"
+        },
+        {
+            "path": "<root>\\verification\\SignalCatalogProbe.java",
+            "bytes": 14861,
+            "sha256": "6862c0980dd827f186a094ed9613816879e5374aed6dc57a409e6ec6ff0f2bc2"
+        }
+    ],
+    "candidateArtifacts": [
+        {
+            "role": "main-development",
+            "path": "<root>\\build\\libs\\orthlib-0.3.0-dev-mcp.jar",
+            "bytes": 207969,
+            "sha256": "9bbbbe2a1fba6e94687e3e2fe4e3033a4a9c79eeb9908836cec0f25488b21aa2"
+        },
+        {
+            "role": "main-installable",
+            "path": "<root>\\build\\libs\\orthlib-0.3.0-dev.jar",
+            "bytes": 211008,
+            "sha256": "5630deba2b8b9b512d9f930bd0c9264a68bb2ae10079d4c0c882b5b452c5fa5d"
+        },
+        {
+            "role": "native-probe",
+            "path": "<root>\\build\\libs\\orthlib-0.3.0-dev-native-probe.jar",
+            "bytes": 24519,
+            "sha256": "d449ca8aea46762b09977e1e99b64fefcf4b3895f6220968d333d1a1d49736b9"
+        },
+        {
+            "role": "mui-development",
+            "path": "<root>\\build\\libs\\orthlib-0.3.0-dev-mui-mcp.jar",
+            "bytes": 8806,
+            "sha256": "194c4c4355c9e2a4f8f91f6e7a5ded061e97ff296063b71211d41e83fa851f70"
+        },
+        {
+            "role": "mui-installable",
+            "path": "<root>\\build\\libs\\orthlib-0.3.0-dev-mui.jar",
+            "bytes": 9034,
+            "sha256": "aa90f93b46033743e90a1e9cb75af1c0ef57425c677200df8932aa420eefcede"
+        }
+    ],
+    "resolvedRuntime": [
+        {
+            "path": "<gradle-home>\\caches\\9.8.1\\transforms\\d11d1141acfe040a756af3ec9f8c8014\\transformed\\minecraft-patched.jar",
+            "bytes": 7002796,
+            "sha256": "9af97174609a856c93f98edb3dbeba481d2442c9ecb37fe2f6b05503c659e206"
+        },
+        {
+            "path": "<gradle-home>\\caches\\9.8.1\\transforms\\d11d1141acfe040a756af3ec9f8c8014\\transformed\\cleanroom-userdev.jar",
+            "bytes": 5387776,
+            "sha256": "1bcf7d2b1add469b4be4e83196fa8fbfbd111d4ee73690b99c5c3ffb5bc6c498"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-deprecated\\7.1\\4ad3a41a931f2ef0aa8f8dc5d7c82090d744c1\\asm-deprecated-7.1.jar",
+            "bytes": 9152,
+            "sha256": "774b81f7f282848b5e97e8e367b683fed2114ca8b39de3f56bc179d3e2a18f01"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\cleanmix\\0.7.4\\318ac267f23330780e1fe866460688cc5c846e97\\cleanmix-0.7.4.jar",
+            "bytes": 1097715,
+            "sha256": "bbbe4b6c4d92ca65e867b5ec127870849df4500555fe55cbace6c90bfb18ab1f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.openjdk.nashorn\\nashorn-core\\15.7\\f959627b97cb21316906d3634fecf4ec04016bcd\\nashorn-core-15.7.jar",
+            "bytes": 2139093,
+            "sha256": "3f2b62e55b5458ba2e8a0cc4599aa3abe81b1422e31c38bb8294a7096ceee6f2"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\lwjgly\\2.3.0\\97a74dba3748e4ec81ca6101abf7d55becb873df\\lwjgly-2.3.0.jar",
+            "bytes": 622421,
+            "sha256": "3ce87bda137c33edb6714e59950784fc6253180cc7fc14d0bcaeda3db1e80bfa"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-commons\\9.10.1\\4229e4c55fd8e01c23f9fe9884075cc628aacc50\\asm-commons-9.10.1.jar",
+            "bytes": 74840,
+            "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-util\\9.10.1\\7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15\\asm-util-9.10.1.jar",
+            "bytes": 95628,
+            "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-analysis\\9.10.1\\8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b\\asm-analysis-9.10.1.jar",
+            "bytes": 35140,
+            "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm-tree\\9.10.1\\e244332a17564c1d1572449399a842de35881be2\\asm-tree-9.10.1.jar",
+            "bytes": 51958,
+            "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\top.outlands\\foundation\\0.22.2\\8a019e945e97d800d9ed23a598034eb3cbf480cc\\foundation-0.22.2.jar",
+            "bytes": 59266,
+            "sha256": "bb4f5d328fdfe2825b07e3112c750f7cf49683dba2ad5b999123226e48207e25"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.10.1\\ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236\\asm-9.10.1.jar",
+            "bytes": 126151,
+            "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\mixinextras-common\\0.5.5\\5a822b77f347f39bd821c2c4759a22686800e05\\mixinextras-common-0.5.5.jar",
+            "bytes": 725959,
+            "sha256": "6aa293132763b356fe6de570c18535acb93ab5509e0dd2e50fec8747373765e6"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\zone.rong\\imaginebreaker\\3.2\\62f6cebd08993947749c86ea30b319b60bc0992c\\imaginebreaker-3.2.jar",
+            "bytes": 35799,
+            "sha256": "8ae2765d78e23ea1dde8693a0a1c974131a73531f295551f81793afdebb062c6"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.mojang\\authlib\\1.5.25\\9834cdf236c22e84b946bba989e2f94ef5897c3c\\authlib-1.5.25.jar",
+            "bytes": 65621,
+            "sha256": "c8a095123be93c59d4ac29e4a0616495b3d479ac65913cb719a81ee583e9dfcd"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.mojang\\text2speech\\1.10.3\\48fd510879dff266c3815947de66e3d4809f8668\\text2speech-1.10.3.jar",
+            "bytes": 11055,
+            "sha256": "841d2f407824a4a9c3dd872c51ecd76d50381c569b79c3ea7b06b69eec2bba53"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\guava\\33.6.0-jre\\c376b13067cc99a5774403530953f7b05a91e218\\guava-33.6.0-jre.jar",
+            "bytes": 3064793,
+            "sha256": "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.jspecify\\jspecify\\1.0.0\\7425a601c1c7ec76645a78d22b8c6a627edee507\\jspecify-1.0.0.jar",
+            "bytes": 3819,
+            "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.javassist\\javassist\\3.32.0-GA\\b408b56e952eadb5b30f29b197856b23a35766a0\\javassist-3.32.0-GA.jar",
+            "bytes": 771960,
+            "sha256": "712ef75bc3406782bb4529b0408cce8155b53f2124c6ae03d2c5fbfa13d62c1c"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\lzma\\lzma\\0.0.1\\521616dc7487b42bef0e803bd2fa3faf668101d7\\lzma-0.0.1.jar",
+            "bytes": 5762,
+            "sha256": "0c3085cb93c3ef95d731c274b6f2dd195aa0405fe9328d69cab7f5e899d5e124"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\java3d\\vecmath\\1.5.2\\79846ba34cbd89e2422d74d53752f993dcc2ccaf\\vecmath-1.5.2.jar",
+            "bytes": 318956,
+            "sha256": "09adf7955baa6bddf57a4bdbf9a91cf690261314969b59a18085ece1e05eccf9"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.trove4j\\experimental\\3.1.0\\7ae04bc42178c53a30d602d0bbd77571cef4ceac\\experimental-3.1.0.jar",
+            "bytes": 83341,
+            "sha256": "c19c74ec58007292412e038d0911b9cbad424dc21ce325963d6331bd3c90fd99"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.trove4j\\core\\3.1.0\\5fd0207b685536b29dd65c86f4b3bf89befb885c\\core-3.1.0.jar",
+            "bytes": 2560395,
+            "sha256": "e1fed4d718a86d27c5ebb427810550fa5c03260e350e41a85ef2c2db6eac0856"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.maven\\maven-artifact\\3.9.16\\1176c6579a8a68508c3479ef72d514e71c98ddca\\maven-artifact-3.9.16.jar",
+            "bytes": 58857,
+            "sha256": "54cc1c1ef932e3d4a903352111b42b4d3c3ed8e7a1d0de73b625309d9c3ad3e8"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-text\\1.15.0\\9899093aa40f0199d6c39b131b8f087cdb37e399\\commons-text-1.15.0.jar",
+            "bytes": 264873,
+            "sha256": "58d2da30f058512a1e7f914e39241deca4dff5c27a085b4ed2faa9e7208067f6"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.tukaani\\xz\\1.12\\bb9703ba3753ab8665f65e6a25b3ddc7b09b1caf\\xz-1.12.jar",
+            "bytes": 168792,
+            "sha256": "3e158a87bd73d8afb4b6e8239c013b7d049c48563f45860ce99cd2e448cf4a6b"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.ibm.icu\\icu4j\\78.3\\6a851a53bb1f25689fc418dcc8935b0d93580adf\\icu4j-78.3.jar",
+            "bytes": 15156073,
+            "sha256": "e962c1758d9659ea1e1fbab99c58683f654d304e1126ace19aaabfe39e0edb25"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents.client5\\httpclient5\\5.6.1\\b418ba210ace28adf920f1decf64d673953d07cf\\httpclient5-5.6.1.jar",
+            "bytes": 1054142,
+            "sha256": "1e3d8444c3c27772e4b9d42a790f06b3345a8ece4fd16d00981f2f2460e1e772"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.github.oshi\\oshi-core-ffm\\7.7.1\\dcd5ff1ad4d87dbcfd1db2de9957b77c52379139\\oshi-core-ffm-7.7.1.jar",
+            "bytes": 719437,
+            "sha256": "71a9e9075a9376c62859364346031472b9cb93645ae792746bc226ae85fa25a9"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.github.oshi\\oshi-common\\7.7.1\\b0af67079d83f802aa1dccedd41f75b339f1373a\\oshi-common-7.7.1.jar",
+            "bytes": 1080318,
+            "sha256": "bb66b62dd9115aea4a33db40619b5b3c2333abcef775cb4bf9536407f3a408c4"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.logging.log4j\\log4j-slf4j2-impl\\2.26.0\\668c0f0e813d83f00a7182533aa658ec7e7a0a0d\\log4j-slf4j2-impl-2.26.0.jar",
+            "bytes": 30211,
+            "sha256": "cfc1bddbd39e684b698ae968291d8a3b3a55ee0ec2ef3d3ea5c2336a9e151598"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.slf4j\\slf4j-api\\2.0.20\\7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6\\slf4j-api-2.0.20.jar",
+            "bytes": 70255,
+            "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents.core5\\httpcore5-h2\\5.4.3\\33bcd37d645539d27c65e17420843fd7f6c0ebf4\\httpcore5-h2-5.4.3.jar",
+            "bytes": 263675,
+            "sha256": "c7db7026b8e2dea39132b04a6069f6671e2858309b20a146ec5c7dd6ed73a0b6"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents.core5\\httpcore5\\5.4.3\\32a0699fbcb103f5621c00983ee8f5aac080e4a6\\httpcore5-5.4.3.jar",
+            "bytes": 955121,
+            "sha256": "18bfbbabb478dfb67f31aeaf428c387f3c3df654582e1309f708ee1f3086830a"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.xml.ws\\jakarta.xml.ws-api\\4.0.3\\30b8a7abd7b3958461d8256db31816dd2ae6eb85\\jakarta.xml.ws-api-4.0.3.jar",
+            "bytes": 77638,
+            "sha256": "e2244d1046363f21a1dbb9485d592f6697b219b8086de70de759c7c5d725517f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\jaxb-runtime\\4.0.9\\500c199572538675d2819c938fbafe34935d8d6b\\jaxb-runtime-4.0.9.jar",
+            "bytes": 922445,
+            "sha256": "93e09b7316b6af68d6e2083e4c297daf28e8957f45d725077af812c0b12c39ab"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\jaxb-core\\4.0.9\\3f32ec949d109d666fa30994223d1c25a47b105f\\jaxb-core-4.0.9.jar",
+            "bytes": 139417,
+            "sha256": "6b014df25d22c8446cc2df0a378c5b2137747f197a731d99eb24c756b26f7e8d"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.xml.bind\\jakarta.xml.bind-api\\4.0.5\\161811f36cad3c65991502e80317f2f6703361df\\jakarta.xml.bind-api-4.0.5.jar",
+            "bytes": 131219,
+            "sha256": "5e489b6c874c4119e003ff1403db523ee3a8959ec499f3de29e77245efccf216"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.xml.soap\\jakarta.xml.soap-api\\3.0.2\\445830286faf84fe40a3f47ccd7537d69cd58c4\\jakarta.xml.soap-api-3.0.2.jar",
+            "bytes": 38035,
+            "sha256": "62ecd5c3b5c107779e5ffe84922594c381f7a8e397320a05c3ee3957b5b7863f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.eclipse.angus\\angus-activation\\2.0.3\\7f80607ea5014fef0b1779e6c33d63a88a45a563\\angus-activation-2.0.3.jar",
+            "bytes": 26729,
+            "sha256": "a6bd35c538cf90fff941ad6258c40c08fca0b5c9c3f536c657114f27ce0527a7"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.activation\\jakarta.activation-api\\2.1.4\\9e5c2a0d75dde71a0bedc4dbdbe47b78a5dc50f8\\jakarta.activation-api-2.1.4.jar",
+            "bytes": 67380,
+            "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.annotation\\jakarta.annotation-api\\3.0.0\\54f928fadec906a99d558536756d171917b9d936\\jakarta.annotation-api-3.0.0.jar",
+            "bytes": 26378,
+            "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\jakarta.inject\\jakarta.inject-api\\2.0.1\\4c28afe1991a941d7702fe1362c365f0a8641d1e\\jakarta.inject-api-2.0.1.jar",
+            "bytes": 10681,
+            "sha256": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.glassfish.corba\\glassfish-corba-omgapi\\5.0.2\\5707c4c83d8ec7cf417ef2708fa539ff9204a1f4\\glassfish-corba-omgapi-5.0.2.jar",
+            "bytes": 1411404,
+            "sha256": "ecaa099572781b288662cc9969fb4eb20dd99b9d75d492d40c5f62de6f54cb51"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.jline\\jline\\4.1.3\\82988d8680e9f2360c7a876273279026a50b5834\\jline-4.1.3.jar",
+            "bytes": 1635198,
+            "sha256": "2bcf65bb28ee05c17e013624b2cb3af071a6d8e37f5c43faee59d2ac3eab4591"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.java.dev.jna\\jna-platform\\5.19.1\\d1e54d9231da5ca3fa730d52960deaa555475468\\jna-platform-5.19.1.jar",
+            "bytes": 1416385,
+            "sha256": "3b3864f5b449e9c3c24b16861524b622b086563f44e0cd8384c8efc5a6052f82"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\ca.weblite\\java-objc-bridge\\1.2\\af8ba4c82a8979d07319f74278312af6c1cd61a5\\java-objc-bridge-1.2.jar",
+            "bytes": 1476301,
+            "sha256": "c8b08b7747d746f04d41c52315399f7d2ea936ece30d3382f122eb756f782cd7"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-freetype\\3.4.3\\d2b12961d44f92860fb1ab501f9c69b7a2975236\\lwjgl-freetype-3.4.3.jar",
+            "bytes": 468438,
+            "sha256": "b331b9d2a29c1b330c3887d33c14dab9d7eed3f763bb8f5ca559eec02d73f075"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-jemalloc\\3.4.3\\350f317eaf5295b1e53f6664ef5fdeeaaa7dcbf0\\lwjgl-jemalloc-3.4.3.jar",
+            "bytes": 48061,
+            "sha256": "f34062b6489454f7e2c3bf5979e37667e62c7c85cd00f73760f441557cb1978a"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-openal\\3.4.3\\32b52cda5af6937a4e4bd321bdb83082025cb332\\lwjgl-openal-3.4.3.jar",
+            "bytes": 154573,
+            "sha256": "4a0049c8554d6890718fee76507572f2f9f8f3f6144d25d7d2ea76bccc2d9605"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-opengl\\3.4.3\\b81769ee48050f8c71e70839505f350bf9219d90\\lwjgl-opengl-3.4.3.jar",
+            "bytes": 953649,
+            "sha256": "a92cf30f25b6fb6066f3508511f83c5c4fe2a0cff14fc2e7373bc1f6c726374f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-sdl\\3.4.3\\c02146735d6ff70d070c73532b435e5c893a346b\\lwjgl-sdl-3.4.3.jar",
+            "bytes": 989769,
+            "sha256": "dcb33abcbd946553176bb668be80d7adc60cb9d919ab5c71fb01fc51cacc4c8f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-stb\\3.4.3\\cdce54785bd3758e44a81f345d6260774d921c78\\lwjgl-stb-3.4.3.jar",
+            "bytes": 143041,
+            "sha256": "544753f5e49c53580949b9f1fc341f0e434991303c93d5a428fbaafaacc2cd69"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl\\3.4.3\\7ab5265a73d8a959ed62332d546536ae6be2f0d5\\lwjgl-3.4.3.jar",
+            "bytes": 1255440,
+            "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.joml\\joml\\1.10.9\\438e036486bad66b189bff385dd07dea4f74a146\\joml-1.10.9.jar",
+            "bytes": 814581,
+            "sha256": "feca4db853371704338621c120acc5cc32300d8af635fa42414b6213301e216b"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.github.classgraph\\classgraph\\4.8.184\\a4f7ddec0f831dcf7ec3db32ae2c7e628c89f1a6\\classgraph-4.8.184.jar",
+            "bytes": 586966,
+            "sha256": "6e564e29cec95a392268a609f09071d56199383d906ac70e91753a7998d1a3e8"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\mcttf\\0.1.0\\107b4dda1298358ccab9f5d44c4cb9538ecfab81\\mcttf-0.1.0.jar",
+            "bytes": 58990,
+            "sha256": "663aa8db9327641b0ca31f55c8094e0be25060b77598d2573f16bbdec5db08c6"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.sun.istack\\istack-commons-runtime\\4.2.0\\131351109ff27c4aa0958a988bb273e879687232\\istack-commons-runtime-4.2.0.jar",
+            "bytes": 25789,
+            "sha256": "21025b7a096ef93f74de659c1be5990fa0c24e59a0f98a706e392e7088725ff6"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.java.dev.jna\\jna\\5.19.1\\ca303052cd617c1af2e2c8d344c98a706fb63143\\jna-5.19.1.jar",
+            "bytes": 1950853,
+            "sha256": "4fb141dd8ef6b0585ffceea4bc49602fbc6312fa977e2c488794ea3e6aafecae"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar",
+            "bytes": 78146,
+            "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\codecjorbis\\20101023\\c73b5636faf089d9f00e8732a829577de25237ee\\codecjorbis-20101023.jar",
+            "bytes": 103871,
+            "sha256": "6c4b4e50e608763564afa1bde2d25ece9dd715e7c9129540faa1faded4896506"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\codecwav\\20101023\\12f031cfe88fef5c1dd36c563c0a3a69bd7261da\\codecwav-20101023.jar",
+            "bytes": 5618,
+            "sha256": "bb7d17b340afe6abdfbfdaa03683bce4aef39a64887dbab0636eaff3cf2d59ba"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\libraryjavasound\\20101123\\5c5e304366f75f9eaa2e8cca546a1fb6109348b3\\libraryjavasound-20101123.jar",
+            "bytes": 21679,
+            "sha256": "333bbefeff5eb1722dc9b8d2e26c38bc69c1efa07d0ca870480f29d8858aa336"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\librarylwjglopenal\\20100824\\73e80d0794c39665aec3f62eee88ca91676674ef\\librarylwjglopenal-20100824.jar",
+            "bytes": 18981,
+            "sha256": "107d11509f6af59b8c2ba23df828bc5d3c4e067b58f3d858c7deb90ca5308f84"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.paulscode\\soundsystem\\20120107\\419c05fe9be71f792b2d76cfc9b67f1ed0fec7f6\\soundsystem-20120107.jar",
+            "bytes": 65020,
+            "sha256": "2882d64550240dd0c026724da664d9f97ef205c91d6a85273d10790d88608f34"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-all\\4.2.16.Final\\65ecfa91f2e50f156f89ab999c20473d6bbc1052\\netty-all-4.2.16.Final.jar",
+            "bytes": 4924,
+            "sha256": "b27c6ad392d2186c2f29c263dd0fa2d832a3929666d51c2f080286a18acf81e0"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.mojang\\realms\\1.10.22\\bd0dccebdf3744c75f1ca20063f16e8f7d5e663f\\realms-1.10.22.jar",
+            "bytes": 7135057,
+            "sha256": "dca25458971e72c7b06d381af2dc5e1c3fc0358756f842beac18eafa6895101e"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-compress\\1.28.0\\e482f2c7a88dac3c497e96aa420b6a769f59c8d7\\commons-compress-1.28.0.jar",
+            "bytes": 1117221,
+            "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-lang3\\3.20.0\\65897b3e5731220962e659e001904af3c3cbeba9\\commons-lang3-3.20.0.jar",
+            "bytes": 713862,
+            "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\commons-io\\commons-io\\2.22.0\\5b1e18bc0ad651ed878029d83f88d9c8189fd51e\\commons-io-2.22.0.jar",
+            "bytes": 609182,
+            "sha256": "2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents\\httpclient\\4.5.14\\1194890e6f56ec29177673f2f12d0b8e627dec98\\httpclient-4.5.14.jar",
+            "bytes": 785639,
+            "sha256": "c8bc7e1c51a6d4ce72f40d2ebbabf1c4b68bfe76e732104b04381b493478e9d6"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\commons-codec\\commons-codec\\1.22.0\\6b3eb4beb7058c2a638f5f17bcb388649fd339dd\\commons-codec-1.22.0.jar",
+            "bytes": 420480,
+            "sha256": "d164fe79f262c32d9b18a0b5b2d317d1c27653d5e98fd2b998c24bf901c72ce4"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput\\2.0.10\\d0a9613a26328720f8055d7b9921e1e5fa6db557\\jinput-2.0.10.jar",
+            "bytes": 205492,
+            "sha256": "84386ea57160c17558a162761b4ca651f036933d0aabbc4892b0d3aaf6d92193"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.14.0\\efc0e34ede4e3204eaefb84a00e55e8c86634382\\gson-2.14.0.jar",
+            "bytes": 313604,
+            "sha256": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\commons-logging\\commons-logging\\1.4.0\\e8f6313365dfa0580e49c58837afc8caa9b4ce05\\commons-logging-1.4.0.jar",
+            "bytes": 75828,
+            "sha256": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.httpcomponents\\httpcore\\4.4.16\\51cf043c87253c9f58b539c9f7e44c8894223850\\httpcore-4.4.16.jar",
+            "bytes": 327891,
+            "sha256": "6c9b3dd142a09dc468e23ad39aad6f75a0f2b85125104469f026e52a474e464f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\it.unimi.dsi\\fastutil\\8.5.18\\a6cff377eecc19c2037bf31568a6d7106b50ba1f\\fastutil-8.5.18.jar",
+            "bytes": 23965563,
+            "sha256": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.logging.log4j\\log4j-core\\2.26.1\\1941359537713285d224714f63ca4e5cf004d575\\log4j-core-2.26.1.jar",
+            "bytes": 2015459,
+            "sha256": "2ec8c3bf5a6d7c89be8620116a2fc973f7dda1ad0261ad393c4d4726edfd3dcb"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.apache.logging.log4j\\log4j-api\\2.26.1\\b9864ed8d0c01f65f3b0bf70f1447e5cc1b49c24\\log4j-api-2.26.1.jar",
+            "bytes": 351428,
+            "sha256": "f1810a4704ccce019d02bba029dc02a4f2ac0c997f647b465e7d409c1927f822"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.codehaus.plexus\\plexus-utils\\3.6.1\\9dce1b9c69b197f453223e45a2cb9fa0cd48b424\\plexus-utils-3.6.1.jar",
+            "bytes": 272101,
+            "sha256": "05a63effd67e2d6b9d610cc82e2bd7473289d34802e57a529b28110f28af5679"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\txw2\\4.0.9\\70325ebdebca3e7aae1dfa395fd41fc25d8a6f4e\\txw2-4.0.9.jar",
+            "bytes": 73276,
+            "sha256": "d6343e5945d87266ca4e8974a0a2a876e1bd147a00fb65ed3f2e1a3a00f3a82a"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-epoll\\4.2.16.Final\\439c24f5c27c220deb042b42e4048d606edeb78d\\netty-transport-native-epoll-4.2.16.Final-linux-x86_64.jar",
+            "bytes": 42393,
+            "sha256": "2e00548e731948881d0c73ee79d2ead759254e750929406a1d595484758f0267"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-epoll\\4.2.16.Final\\eed34f3b37b4c46a0cbb49456ccc4e3bd7195e4c\\netty-transport-native-epoll-4.2.16.Final-linux-aarch_64.jar",
+            "bytes": 43899,
+            "sha256": "212cc7d81390e31b580a1fb91b6c8d963b43e762ed072c555e2b09ad4476e928"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-epoll\\4.2.16.Final\\3fbb6d9aa97f86b5c2868b7e7149ada325f57daa\\netty-transport-native-epoll-4.2.16.Final-linux-riscv64.jar",
+            "bytes": 38194,
+            "sha256": "453eaeae88b7acf3edb17e0b01897dbc587825b3e8240c68b32f861915d6c0e9"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-io_uring\\4.2.16.Final\\cd2900ef8eedf232ac9dbc1b6140267d720d4272\\netty-transport-native-io_uring-4.2.16.Final-linux-x86_64.jar",
+            "bytes": 42589,
+            "sha256": "9b6c6a6c50f4940401919b6d074e35da5a8c7239f24bd6fc530b6cac9c87ac49"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-io_uring\\4.2.16.Final\\77402a81d80186301463e0be5f2425f1b43cf4c\\netty-transport-native-io_uring-4.2.16.Final-linux-aarch_64.jar",
+            "bytes": 43044,
+            "sha256": "4eca317be67a3799e2e12e17a8bb4144128384217da7b72ed1b75fd8687914e9"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-io_uring\\4.2.16.Final\\b3fbc3b04eed8e89f284484e45989f718f58a085\\netty-transport-native-io_uring-4.2.16.Final-linux-riscv64.jar",
+            "bytes": 37167,
+            "sha256": "8a3066ea77d2c55d828cc7149903aa711604c72e4f9f0f5cb5df84f8ef1fe631"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-kqueue\\4.2.16.Final\\dd9d41b06355a6a1815d902ee087a693aab83755\\netty-transport-native-kqueue-4.2.16.Final-osx-x86_64.jar",
+            "bytes": 26737,
+            "sha256": "05a09a4ab51f488f0c22f42ccce6c06935afbfac51173fae44170465aa072828"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-kqueue\\4.2.16.Final\\ddb942cad6c0e978caa2215757512b36c5ffacec\\netty-transport-native-kqueue-4.2.16.Final-osx-aarch_64.jar",
+            "bytes": 27482,
+            "sha256": "796c503f7a80217177bd315f6448263134ee0f9042627d5fd698c760bcf99c8c"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-classes-epoll\\4.2.16.Final\\cf90c7b892e284ba9f1545dce170168369b3b9d6\\netty-transport-classes-epoll-4.2.16.Final.jar",
+            "bytes": 159935,
+            "sha256": "9f2b53210db9c8d24e787ed43f3896aaf30d686ed270c7afbb29ab6330c6aa23"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-classes-io_uring\\4.2.16.Final\\d4788328f8a2145e26d6e80f2f3ddc2f73bc24a4\\netty-transport-classes-io_uring-4.2.16.Final.jar",
+            "bytes": 195522,
+            "sha256": "2f0b189834aa2c945b2ef965fed301c9883b45a8c54408e2565724f46510a59e"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-classes-kqueue\\4.2.16.Final\\fa2bcf8c71626510f6fae173f78182117b70f7a\\netty-transport-classes-kqueue-4.2.16.Final.jar",
+            "bytes": 116819,
+            "sha256": "6599b495f69420cb240ab0a1aa60a19a2df3bc72791729170e0993727637a689"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver-dns-native-macos\\4.2.16.Final\\398f969a870b666bb6fbc92ed1ce974608dc61c\\netty-resolver-dns-native-macos-4.2.16.Final-osx-x86_64.jar",
+            "bytes": 20433,
+            "sha256": "4b2e3959723db674f18bee8b602c7634e47c0bd9f42041d1069c428df464582c"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver-dns-native-macos\\4.2.16.Final\\22daeb917287455801fa4a123110bd513514246e\\netty-resolver-dns-native-macos-4.2.16.Final-osx-aarch_64.jar",
+            "bytes": 20781,
+            "sha256": "49aad04e202267fe7ac0a291c2f2fa38bdebf7f1e13955d2afcc4648aa4bd406"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver-dns-classes-macos\\4.2.16.Final\\d0acd35178a860b0e1832fdd748137968e44feb6\\netty-resolver-dns-classes-macos-4.2.16.Final.jar",
+            "bytes": 9842,
+            "sha256": "b56f3fb411435ce44c195355cf4e6b64efa4195697327b721809efcf62874371"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\d2508e60272931ae0fa56e4b4db9430f880f34b7\\netty-codec-native-quic-4.2.16.Final-linux-x86_64.jar",
+            "bytes": 2748609,
+            "sha256": "3c29587f8b2953032bd37fc20e3eda5bb7270e5e1e09b496f2c024f8ac8b5dc1"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\19a23720a19f3d37038ad98d9d096e10a269e42d\\netty-codec-native-quic-4.2.16.Final-linux-aarch_64.jar",
+            "bytes": 2602076,
+            "sha256": "b338c76fee30c1b8b655e3e992e88dffa71591fecb35e1fed70089dc3696e0f6"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\db28f6e4771837c0d7b14c691a03d73e1ee42f42\\netty-codec-native-quic-4.2.16.Final-osx-x86_64.jar",
+            "bytes": 2494977,
+            "sha256": "15cecee5ab661a650fa5c3513fd0c6d84f27d5dcc0eddcdc1b9619649b08fe12"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\4f08dddd953f49291d9a43bcde0f8d96cf8c2dcf\\netty-codec-native-quic-4.2.16.Final-osx-aarch_64.jar",
+            "bytes": 2343939,
+            "sha256": "93c4fcc7a63888cbbc621ff2774632234344518503fca967b77d6cb7f241a8ce"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-native-quic\\4.2.16.Final\\6f4fa17b350d63f6e8d7043a0f3e944fc97bc49f\\netty-codec-native-quic-4.2.16.Final-windows-x86_64.jar",
+            "bytes": 1546315,
+            "sha256": "ebe477b5374382f0d34583907b7441dc59c52492c890f946154deff47883041d"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-classes-quic\\4.2.16.Final\\29e04d2f81b70c0b9e2646030dddc878786015be\\netty-codec-classes-quic-4.2.16.Final.jar",
+            "bytes": 265344,
+            "sha256": "9b2856532681b109ecc1d15ba81341665fea4ba1aab78788e3d74c1aff38ca00"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver-dns\\4.2.16.Final\\efbe0a1f5bf910c3d9a4ebef53fd3c982543dde6\\netty-resolver-dns-4.2.16.Final.jar",
+            "bytes": 174347,
+            "sha256": "4e8adad4d30e4344accf74922fc10d9cdbc162d72b2136bdf371bb3864e0b03d"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-handler\\4.2.16.Final\\cc82873ae4b6d14effe480740ad838de09add70d\\netty-handler-4.2.16.Final.jar",
+            "bytes": 587814,
+            "sha256": "a259ca496da05ac1981f95cd856211f894a328056a6129e9cd70dbbd5df401f7"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-native-unix-common\\4.2.16.Final\\3cf32390f1b80af890ac44aa0698c2ff58c2a4d7\\netty-transport-native-unix-common-4.2.16.Final.jar",
+            "bytes": 46877,
+            "sha256": "41ca8fe192083d17917be7ddcecded4da4fc1db1d1656d03d0bcb14e2f431155"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-dns\\4.2.16.Final\\7533d77b74323f20848e5d8051b1dcec0336bb8\\netty-codec-dns-4.2.16.Final.jar",
+            "bytes": 71406,
+            "sha256": "f06a6f68d81877ab9da7bf29583a333ad1da5daaa2db26e27d344092499d8f19"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-base\\4.2.16.Final\\1a01d45a9efc228c6d747525848b065e0656b5f\\netty-codec-base-4.2.16.Final.jar",
+            "bytes": 155355,
+            "sha256": "feb410225938d9970de6b624a0c031d079804fa5cc5e1ec6e9298f16db5998a7"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport\\4.2.16.Final\\ae87a3bec51d503475a19fbd718bf777f2fc06c6\\netty-transport-4.2.16.Final.jar",
+            "bytes": 549855,
+            "sha256": "cfa3f654caff906653385f4b7ddaa539d795b78f5711a622482b17d2b73484c0"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-buffer\\4.2.16.Final\\5397ef65dcb60670e0e0dba4854522873af3070\\netty-buffer-4.2.16.Final.jar",
+            "bytes": 378032,
+            "sha256": "cc36ae9fbd0b03fe755eb4eb4424ca53b59cfd297d7fd47d49e5b1059beded6c"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec\\4.2.16.Final\\5ff5de5c29d6aa51bd4a52dac6abef7a6c2a8aae\\netty-codec-4.2.16.Final.jar",
+            "bytes": 3953,
+            "sha256": "41868bcc428954e707e39a30686ceddc0bd238391d3989d04dfb72d5f0735926"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-haproxy\\4.2.16.Final\\42afb55a64b8bad73fe2580927724c4068394b39\\netty-codec-haproxy-4.2.16.Final.jar",
+            "bytes": 39193,
+            "sha256": "bada016d30eb0adcb0703bc5f34391482ed044675d111f830263d6f3e300675d"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-compression\\4.2.16.Final\\bdbbcfcdbe217b95c14a04df4fc5d31213d5c27c\\netty-codec-compression-4.2.16.Final.jar",
+            "bytes": 183349,
+            "sha256": "13c8565414dd2115281303ef4ad1f7cc69bd7771d8d12c7d2fb31307dff26d11"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-http\\4.2.16.Final\\b5e0715df90047ee5a0138c8f704f43c751009e4\\netty-codec-http-4.2.16.Final.jar",
+            "bytes": 678387,
+            "sha256": "0d16f981de8d0d304a2ab1a81f0a674892089fbaa8a583100aebb4a5b00456ec"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-http2\\4.2.16.Final\\7af476eb447afe6e933938f09a5097823cf6c46c\\netty-codec-http2-4.2.16.Final.jar",
+            "bytes": 496150,
+            "sha256": "fe1ffc7ed6bfb40f91c4e265fe76e3be7f9049deef0e8cf5a992420e4f02b542"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-http3\\4.2.16.Final\\506ab30d26e401aeb52922b9baf000d17f355957\\netty-codec-http3-4.2.16.Final.jar",
+            "bytes": 225991,
+            "sha256": "94a4b22187d0240bc299366a5135d439affd1fafd3b5162764e86d290d2e85a4"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.jctools\\jctools-core\\4.0.6\\2467452e7631e485b062d5d507ff73cdb04e3f11\\jctools-core-4.0.6.jar",
+            "bytes": 499875,
+            "sha256": "374fb4660436a70ba131e15ca7bab8423424c737898a894fb276841c94bdd962"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-memcache\\4.2.16.Final\\4be33e7be80222dbbb00f3fbd6f1b2d7f956b14d\\netty-codec-memcache-4.2.16.Final.jar",
+            "bytes": 48502,
+            "sha256": "f5fe075b58e60e9346cccdaf92b993981d35750e9b8649f37b9800e7b2cabbf8"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-mqtt\\4.2.16.Final\\fca239eea71abeede7a27a851045ba407ddff21f\\netty-codec-mqtt-4.2.16.Final.jar",
+            "bytes": 113435,
+            "sha256": "010329fabd6dd0913a64bd2464c8cc8ea3e4fbbce1f9b74744ddf3e2b1a5c63f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-redis\\4.2.16.Final\\4d27efa32f8631baa97f1ed3e63c9febd400c3f5\\netty-codec-redis-4.2.16.Final.jar",
+            "bytes": 48727,
+            "sha256": "c0a444400f77cdd84e2ae2c038989251e0cc5c18eb424c66ef6b2ee04594a7ed"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-smtp\\4.2.16.Final\\d25fa1d1f6d6735ded9d1160e66643307b8b274e\\netty-codec-smtp-4.2.16.Final.jar",
+            "bytes": 23729,
+            "sha256": "4ab037af210ba24ac08dee8ef94bec506c1be1992fdf0862a464bcb5f32537cf"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-socks\\4.2.16.Final\\d227dd8807b28382ade355eaae4678d4a7cd13c\\netty-codec-socks-4.2.16.Final.jar",
+            "bytes": 132178,
+            "sha256": "e5230b4c467755bb570c846c8e3c0ffadcb1b568c1cd9a3a4ee946734baae54d"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-stomp\\4.2.16.Final\\e3678d58509546d54c1cb2fcac566115727ddc0\\netty-codec-stomp-4.2.16.Final.jar",
+            "bytes": 37284,
+            "sha256": "b150e456535d05311657e14b6ac21c86c2cc6d3412788af51b56e37a7705fd17"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-xml\\4.2.16.Final\\2975be7e9fc48ec00dba7b01638dd0f8f34ba9be\\netty-codec-xml-4.2.16.Final.jar",
+            "bytes": 23526,
+            "sha256": "7c565870856fcdcaf44db041b58adcdfe4ae795d5a193d1b303d913e28821766"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-protobuf\\4.2.16.Final\\bbd61e19ebbad9a3da1856da418316b2a3fbdbde\\netty-codec-protobuf-4.2.16.Final.jar",
+            "bytes": 15108,
+            "sha256": "bb66f23ccb543dd842ddda91b6c8e97e222220d2efa5459f6a46a22ade3b2170"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-codec-marshalling\\4.2.16.Final\\8fa72501beb27e474e339a4259f4de8e2f628dad\\netty-codec-marshalling-4.2.16.Final.jar",
+            "bytes": 20377,
+            "sha256": "9691818c6e59a97e454f8381c86dfe840302168d985098a278dca07781efc75e"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-resolver\\4.2.16.Final\\fcea6d64273b59ab9127b68c16ae98af34642139\\netty-resolver-4.2.16.Final.jar",
+            "bytes": 32975,
+            "sha256": "c9eca6a99036485cf1d186b4a6a595b0a54c53808319ee03924270eae04c32bb"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-common\\4.2.16.Final\\c2bc7fa5acfa2afc777e944d84f0aa65559cc81e\\netty-common-4.2.16.Final.jar",
+            "bytes": 819965,
+            "sha256": "9825ee68a0dc4cd2b53e2f532502401b2211bad9b77e8b04882d9e64487283ff"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-handler-proxy\\4.2.16.Final\\df9f359db740a1dd2d3a02608cb8b43daf63c9d2\\netty-handler-proxy-4.2.16.Final.jar",
+            "bytes": 26791,
+            "sha256": "c53706ebaffd2fcef17b5f675b81eab4be13a714886cb4b2a7d0b73275cd39fe"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-handler-ssl-ocsp\\4.2.16.Final\\eac493d90d4213f271585c607f2f4aa2045d2c22\\netty-handler-ssl-ocsp-4.2.16.Final.jar",
+            "bytes": 29486,
+            "sha256": "d914fcf20ef940a9788680460bd95bd1b4086cd9fb68393b3824064946d8c22c"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-rxtx\\4.2.16.Final\\9c2a92b1a066a73f958f4584972a142bd4e54dbc\\netty-transport-rxtx-4.2.16.Final.jar",
+            "bytes": 18607,
+            "sha256": "01942a72d716db20ef24bec17eb313d9736b61ded7d1c4647cd1096df6bdae60"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-sctp\\4.2.16.Final\\72bb9808fddd75854c23d7b165bec6b6e2fa3010\\netty-transport-sctp-4.2.16.Final.jar",
+            "bytes": 53103,
+            "sha256": "908271a2e1e4940a2ae9615e80bfb967394692f5dda005a332c545ed5b7dde2c"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\io.netty\\netty-transport-udt\\4.2.16.Final\\dfa9958dd9fdbfee45622475b017835122457e37\\netty-transport-udt-4.2.16.Final.jar",
+            "bytes": 33074,
+            "sha256": "0f072ebf51b5642adbc2129cf5d06f96d6a94b0912d7cae2cbb8287df73deaef"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\failureaccess\\1.0.3\\aeaffd00d57023a2c947393ed251f0354f0985fc\\failureaccess-1.0.3.jar",
+            "bytes": 10763,
+            "sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\listenablefuture\\9999.0-empty-to-avoid-conflict-with-guava\\b421526c5f297295adef1c886e5246c39d4ac629\\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+            "bytes": 2199,
+            "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.errorprone\\error_prone_annotations\\2.48.0\\bbe30942a31d1778c74cb272321267eca82dc708\\error_prone_annotations-2.48.0.jar",
+            "bytes": 20255,
+            "sha256": "b49c5c958316ed67a09c699dda9aa749caf434d51d863dea599ef36a49b9c855"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.j2objc\\j2objc-annotations\\3.1\\a892ca9507839bbdb900d64310ac98256cab992f\\j2objc-annotations-3.1.jar",
+            "bytes": 16762,
+            "sha256": "84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.code.findbugs\\jsr305\\2.0.1\\516c03b21d50a644d538de0f0369c620989cd8f0\\jsr305-2.0.1.jar",
+            "bytes": 31866,
+            "sha256": "1e7f53fa5b8b5c807e986ba335665da03f18d660802d8bf061823089d1bee468"
+        },
+        {
+            "path": "<gradle-home>\\caches\\9.8.1\\transforms\\d20374ee8f31a528cda78bf271c7b067\\transformed\\client-extra.jar",
+            "bytes": 5317162,
+            "sha256": "3c1f8b5b8528376d575e334a01c521297f2a47be7b639dddac8ca859f9187b35"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl\\3.4.3\\27e3d2f08b2bcf4fb56a58b836d9437419b980d7\\lwjgl-3.4.3-natives-windows.jar",
+            "bytes": 178848,
+            "sha256": "19949bca7b780f55e5d2db12ac061a7657a4c1b7c860c30607f5406e7017aa2b"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-jemalloc\\3.4.3\\d329f1d23bdb18e504f2f5900a93d24b2454bd05\\lwjgl-jemalloc-3.4.3-natives-windows.jar",
+            "bytes": 184467,
+            "sha256": "612eb52b8780c9307908fb535a581cc49914c3cdc328e49002857a2962bd7501"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-opengl\\3.4.3\\8f46f873190aa1d89f0f59818afcf125bd88adde\\lwjgl-opengl-3.4.3-natives-windows.jar",
+            "bytes": 98282,
+            "sha256": "0e082b9203ca4112c740735789cc4dd9dcaf2032212b64ba9089ac7dca035a40"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-openal\\3.4.3\\97c14cc0c264d64e4200fc319d86f559f8a6931\\lwjgl-openal-3.4.3-natives-windows.jar",
+            "bytes": 992735,
+            "sha256": "2d48d9ab49badd70a2af9a5299f7b337f4813def20d4216f456a8b49dbe00824"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-stb\\3.4.3\\ada47b3ce6917bd113759f5caad20f2cca06d4c\\lwjgl-stb-3.4.3-natives-windows.jar",
+            "bytes": 293076,
+            "sha256": "28dc585f78f577c9773078bd7545d3e97700dfaa2f440c2e31f286321e26063d"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-sdl\\3.4.3\\b91110fdb7a3c09feaac07ee06e0757a8ac33d03\\lwjgl-sdl-3.4.3-natives-windows.jar",
+            "bytes": 1241055,
+            "sha256": "0c76c67fb12c8ab1c88bc89bf9f87fabb313d2b4d735b274f1267f71df3613ad"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.lwjgl\\lwjgl-freetype\\3.4.3\\c01f319d5eeebaa143feb143cc746687c88075a\\lwjgl-freetype-3.4.3-natives-windows.jar",
+            "bytes": 1152710,
+            "sha256": "48d4dc7d932d0d6f975b8538fdd21961c6de19190c8060fb997211c400d14676"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput-platform\\2.0.5\\385ee093e01f587f30ee1c8a2ee7d408fd732e16\\jinput-platform-2.0.5-natives-windows.jar",
+            "bytes": 155179,
+            "sha256": "24afbd5e1fab17da57d16a4d3f19d53f36155ef46a9976484201a4bb9722287f"
+        },
+        {
+            "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.mojang\\text2speech\\1.10.3\\84a4b856389cc4f485275b1f63497a95a857a443\\text2speech-1.10.3-natives-windows.jar",
+            "bytes": 81217,
+            "sha256": "9b63bf0912199d89b0acc8ecd2e1469201056028f3aceeb58a891fc159158c68"
+        },
+        {
+            "path": "<root>\\build\\libs\\orthlib-0.3.0-dev-mcp.jar",
+            "bytes": 207969,
+            "sha256": "9bbbbe2a1fba6e94687e3e2fe4e3033a4a9c79eeb9908836cec0f25488b21aa2"
+        },
+        {
+            "path": "<root>\\build\\libs\\orthlib-0.3.0-dev-native-probe.jar",
+            "bytes": 24519,
+            "sha256": "d449ca8aea46762b09977e1e99b64fefcf4b3895f6220968d333d1a1d49736b9"
+        },
+        {
+            "path": "<root>\\build\\libs\\orthlib-0.3.0-dev-mui-mcp.jar",
+            "bytes": 8806,
+            "sha256": "194c4c4355c9e2a4f8f91f6e7a5ded061e97ff296063b71211d41e83fa851f70"
+        },
+        {
+            "path": "<gradle-home>\\caches\\9.8.1\\transforms\\f2463b2c9872ae30e038aac41a5c5dc2\\transformed\\modularui-3.1.6-dev-deobf.jar",
+            "bytes": 2355518,
+            "sha256": "fb44ddd59e65541416d7f25d93430ec472044e6a34cea6455a3638fc29867602"
+        }
+    ]
+}

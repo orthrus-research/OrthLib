@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-11-06T18:01:52.191261+00:00",
+  "purpose": "Master-plan target research; no build or native qualification performed",
+  "policy": {
+    "java_minimum": 25,
+    "loader": "latest released CleanroomMC only",
+    "graphics": "Cleanroom-supplied LWJGL 3.x",
+    "legacy_support": false
+  },
+  "selected_target": {
+    "cleanroom": "0.7.14-alpha",
+    "cleanroomgradle": "0.23.0",
+    "lwjgl_from_tagged_source": "3.4.3",
+    "qualification": "pending P0"
+  },
+  "current_build": {
+    "cleanroom": "0.7.12-alpha",
+    "cleanroomgradle": "0.22.1",
+    "java_release": 25,
+    "changed_by_this_record": false
+  },
+  "upstream_sources": {
+    "cleanroom_release": {
+      "url": "https://api.github.com/repos/CleanroomMC/Cleanroom/releases/latest",
+      "sha256": "cb595a6715870da5e395222f2d093c12c19a346ce290c189e339639350c04a4e",
+      "bytes": 7804,
+      "observed": {
+        "tag_name": "0.7.14-alpha",
+        "published_at": "2026-10-28T21:40:59Z",
+        "prerelease": false,
+        "html_url": "https://github.com/CleanroomMC/Cleanroom/releases/tag/0.7.14-alpha"
+      }
+    },
+    "cleanroomgradle_release": {
+      "url": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/releases/latest",
+      "sha256": "eba7367b73e003270639b616ec7b01ad8fb61c6e8363a81ae91b6052badda091",
+      "bytes": 7224,
+      "observed": {
+        "tag_name": "0.23.0",
+        "published_at": "2026-10-28T19:58:00Z",
+        "prerelease": false,
+        "html_url": "https://github.com/CleanroomMC/CleanroomGradle/releases/tag/0.23.0"
+      }
+    },
+    "cleanroom_tag": {
+      "url": "https://api.github.com/repos/CleanroomMC/Cleanroom/git/ref/tags/0.7.14-alpha",
+      "sha256": "52698e933be07af7da365b6c88cdc2345b53854fbeb22bd5e9c454cc811f1a51",
+      "bytes": 363,
+      "observed": {
+        "sha": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2",
+        "type": "commit",
+        "url": "https://api.github.com/repos/CleanroomMC/Cleanroom/git/commits/a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+      }
+    },
+    "cleanroomgradle_tag": {
+      "url": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/git/ref/tags/0.23.0",
+      "sha256": "f6b5807b8e6a0962aade19a0a8083c7a71bd5694c3d983ec589b588344d1f322",
+      "bytes": 355,
+      "observed": {
+        "sha": "02fa296bd5efe96139f0dc0ff30e092348b7dabb",
+        "type": "commit",
+        "url": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/git/commits/02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+      }
+    },
+    "cleanroom_maven": {
+      "url": "https://maven.cleanroommc.com/com/cleanroommc/cleanroom/maven-metadata.xml",
+      "sha256": "f68f98e2059796d5822cbc30bf7b33de1c3d32b672405d964ca208de00498480",
+      "bytes": 3046,
+      "observed": {
+        "latest": "0.7.14-alpha",
+        "release": "0.7.14-alpha"
+      }
+    },
+    "cleanroom_build": {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/Cleanroom/a2d896c13355371b8f7c9b6ed807166cc4b1b3a2/build.gradle",
+      "sha256": "27f5cb0a18e5a7b31aa7530a2a80a8ba694d02a69f021d80580d7b3b457a8b4c",
+      "bytes": 10723,
+      "observed": {
+        "lwjgl": "3.4.3",
+        "joml": "1.10.9",
+        "lwjgly": "2.3.0"
+      }
+    },
+    "cleanroom_settings": {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/Cleanroom/a2d896c13355371b8f7c9b6ed807166cc4b1b3a2/settings.gradle",
+      "sha256": "cd4511768e750c62dffbb1d46d12d43c7950825b4abb335eeb4079ae6fedc23e",
+      "bytes": 296,
+      "observed": {
+        "cleanroomgradle_settings": "0.23.0"
+      }
+    },
+    "template_head": {
+      "url": "https://api.github.com/repos/CleanroomMC/CleanroomModTemplate/commits/main",
+      "sha256": "7b6fcfc64b26fd5d173d8f85a025871ca382b0ad4b80d06122fe28a49eecd897",
+      "bytes": 4877,
+      "observed": {
+        "sha": "1863fbb4267f2318ee5b3c8e137605c8b8c92c37"
+      }
+    },
+    "template_properties": {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/CleanroomModTemplate/1863fbb4267f2318ee5b3c8e137605c8b8c92c37/gradle.properties",
+      "sha256": "1588da40aa2eb3b1e616f19f1f5d6e8cd0a46cef855be785c17566ffeee49643",
+      "bytes": 2822,
+      "content": "org.gradle.configuration-cache = true\n\n# Cleanroom\n# This template only works with Cleanroom 0.7.0 and above\ncleanroom_version = 0.7.14-alpha\n\n# Mod Information\n# The version is computed from git tags by Versioning, run `gradlew -q printVersion` to see it\n# Tag `1.0.0` to release it. A suffix on the tag picks the release type:\n#   1.0.0-alpha    = alpha\n#   1.0.0-beta     = beta\n#   1.0.0-rc       = release candidate, uploaded to CurseForge and Modrinth as beta\n#   1.0.0-release  = release, same as the bare `1.0.0`\n# Untagged builds inherit the type of the highest staged tag in the same major version,\n# else beta below 1.0.0 and release from there on\nroot_package = com.example\nmod_id = modid\nmod_name = Mod Name\n\n# Mod Metadata (Optional)\n# Every property in the two sections above and below is a Token Envoy token, see tokens.properties\nmod_description =\nmod_url =\nmod_update_json =\n# Delimit authors with commas. When set, they also become the copyright holder in LICENSE and HEADER\nmod_authors =\nmod_credits =\nmod_logo_path =\n\n# Run Configurations\n# Delimit multiple JVM arguments with spaces\nminecraft_username = Developer\nextra_jvm_args =\n\n# Dependencies\n# true: HEI is on the runtime classpath and a required dependency on CurseForge and Modrinth\n# false: HEI is compile-only and an optional dependency on CurseForge and Modrinth\ndepend_on_hei = false\n\n# Access Transformers (Optional)\n# File names under src/main/resources/META-INF, delimited with spaces, e.g. modid_at.cfg\naccess_transformers =\n\n# Coremod (Optional)\n# Fully-qualified name of the class implementing IFMLLoadingPlugin\ncoremod_plugin_class =\n# Set to false when the coremod jar has no @Mod class\ncoremod_includes_mod = true\n\n# Mixin (Optional)\n# Name of the refmap the Mixin config points at, e.g. mixins.modid.refmap.json\n# Setting it adds the Mixin annotation processors and puts the refmap in both jars\ncg.userdev.refmap =\n\n# Publishing (Optional), ran by the release workflow through `publishMods`\n# Provide secrets: CURSEFORGE_TOKEN, MODRINTH_TOKEN\n# The CurseForge project ID is the numerical ID and not the slug\ncurseforge_project_id =\nmodrinth_project_id =\n\n# Conventions (https://github.com/CleanroomMC/Conventions#configuration)\n# One of: free (MIT), open (LGPLv3), visible (CleanroomMC License), none\n# Run `gradlew extractConventions applyLicenseHeader` after changing it\nconventions.license = open\nconventions.javaMajor = 25\n# Code Style\n# When true, `gradlew build` fails on a violation. The `Apply` tasks work either way\n# Checkstyle, with the rules in checkstyle.xml. It also requires the license header on every Java file\nenable_checkstyle = false\n# FormatJ and ClearSkies, fix with `gradlew clearSkiesApply formatJavaApply`\nenable_formatting = false\n\n# The branch release tags are cut from\nversioning.releaseBranch = main\n"
+    },
+    "template_settings": {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/CleanroomModTemplate/1863fbb4267f2318ee5b3c8e137605c8b8c92c37/settings.gradle",
+      "sha256": "8c26f0a1ba25d520d9ecaedc634f228932917de8a2cc8553dc7c270b785b36c6",
+      "bytes": 231,
+      "content": "pluginManagement {\n    repositories {\n        maven {\n            url = 'https://maven.cleanroommc.com'\n        }\n        gradlePluginPortal()\n    }\n}\n\nplugins {\n    id 'com.cleanroommc.cleanroomgradle.settings' version '0.22.0'\n}\n"
+    },
+    "template_wrapper": {
+      "url": "https://raw.githubusercontent.com/CleanroomMC/CleanroomModTemplate/1863fbb4267f2318ee5b3c8e137605c8b8c92c37/gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "3cbe35d0020d8393c73f4cc2572838d1db338dd27885dd4d88c46b4d28f762e0",
+      "bytes": 281,
+      "content": "distributionBase=GRADLE_USER_HOME\ndistributionPath=wrapper/dists\ndistributionUrl=https\\://services.gradle.org/distributions/gradle-9.8.1-bin.zip\nnetworkTimeout=10000\nretries=0\nretryBackOffMs=500\nvalidateDistributionUrl=true\nzipStoreBase=GRADLE_USER_HOME\nzipStorePath=wrapper/dists\n"
+    }
+  },
+  "handoff_integrity": [
+    {
+      "path": ".local/handoffs/ccl-replacement-20261106/design.json",
+      "sha256": "a41024300d3c5ce5fe12ef4d138af3c139fd2a578cf4b95f4e9f4709a4e451bf",
+      "matches_transfer": true
+    },
+    {
+      "path": ".local/handoffs/ccl-replacement-20261106/HANDOFF.txt",
+      "sha256": "f1f309aa8c8e1bde2ce1e2083e77a1ccb0c7c15527fcf963360601449b733044",
+      "matches_transfer": true
+    },
+    {
+      "path": ".local/handoffs/ccl-replacement-20261106/inspect.py",
+      "sha256": "33cf5fdb60f1e53edd91455e50f754b8ea760ab528a1281fd0a06c7becd0d209",
+      "matches_transfer": true
+    },
+    {
+      "path": ".local/handoffs/ccl-replacement-20261106/inventory.json",
+      "sha256": "0b210a46ebd01dc840472213d6dcfa93bb3db62483aa4dc0439e415f7283f262",
+      "matches_transfer": true
+    }
+  ],
+  "limits": [
+    "Release metadata and tagged dependency declarations are not resolved artifact or runtime receipts.",
+    "Future releases require a fresh exact target selection and qualification.",
+    "Historical Java25 MCP/userdev receipts do not qualify latest-target installed SRG artifacts."
+  ]
+}

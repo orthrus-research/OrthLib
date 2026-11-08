@@ -1,0 +1,246 @@
+{
+  "schema": 2,
+  "runId": "mesh-mui-01",
+  "scenario": "mui",
+  "finishedAtUtc": "2026-11-06T23:01:59.698592300Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "6ea97bed3f024b8ec32ffdae7fc7239eaf603c2c8f8d8ae025509528c5f8a5df",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "observed": {
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "pid": 46944,
+    "workingDirectory": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client",
+    "deobfuscatedEnvironment": false,
+    "codeSources": {
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-mesh-01/run/installed-mui/mesh-mui-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-mesh-01/run/installed-mui/mesh-mui-01/client/mods/orthlib-0.5.0-dev-native-probe-srg.jar!/dev/orthlib/verification/NativeProbeMod.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "adapter": "jar:file:/<root>/.worktrees/qualification-mesh-01/run/installed-mui/mesh-mui-01/client/mods/orthlib-0.5.0-dev-mui.jar!/dev/orthlib/integration/mui/MuiPresentation.class",
+      "modularui": "jar:file:/<root>/.worktrees/qualification-mesh-01/run/installed-mui/mesh-mui-01/client/mods/modularui-3.1.6.jar!/com/cleanroommc/modularui/api/IThemeApi.class"
+    },
+    "modSources": {
+      "orthlib": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "orthlib_native_probe": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "modularui": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed-mui\\mesh-mui-01\\client\\mods\\modularui-3.1.6.jar"
+    }
+  },
+  "modularuiLoaded": true,
+  "checks": {
+    "orthlib_loaded": {
+      "passed": true,
+      "detail": "The packaged OrthLib mod completed native startup"
+    },
+    "exact_mui_version": {
+      "passed": true,
+      "detail": "The selected official MUI 3.1.6 baseline completed native startup"
+    },
+    "initial_binding": {
+      "passed": true,
+      "detail": "The native PNG passed validation and one validation result is cached"
+    },
+    "named_region": {
+      "passed": true,
+      "detail": "The approved named image region resolves through the measured slot contract"
+    },
+    "initial_style": {
+      "passed": true,
+      "detail": "Native text uses the registered style value"
+    },
+    "pixels_01-initial": {
+      "passed": true,
+      "detail": "Framebuffer background\u003dffb43828, style\u003dff55c3f0"
+    },
+    "region_pixels_01-initial": {
+      "passed": true,
+      "detail": "Framebuffer named region\u003dffe4bd40"
+    },
+    "manifest_reload_invalidates_cache": {
+      "passed": true,
+      "detail": "A targeted manifest reload advances the epoch and invalidates image validation before drawing"
+    },
+    "open_panel_retained": {
+      "passed": true,
+      "detail": "Reload updates the existing consumer panel"
+    },
+    "reloaded_binding": {
+      "passed": true,
+      "detail": "The retained drawable resolves the new image"
+    },
+    "reloaded_style": {
+      "passed": true,
+      "detail": "The retained color supplier resolves the new style"
+    },
+    "pixels_02-manifest-reload": {
+      "passed": true,
+      "detail": "Framebuffer background\u003dff2476b4, style\u003dff80e0a0"
+    },
+    "region_pixels_02-manifest-reload": {
+      "passed": true,
+      "detail": "Framebuffer named region\u003dffe4bd40"
+    },
+    "pixels_03-texture-reload": {
+      "passed": true,
+      "detail": "Framebuffer background\u003dff406c38, style\u003dff80e0a0"
+    },
+    "region_pixels_03-texture-reload": {
+      "passed": true,
+      "detail": "Framebuffer named region\u003dffe4bd40"
+    },
+    "native_texture_reload": {
+      "passed": true,
+      "detail": "Actual native texture reload replaces changed PNG bytes while the panel stays open"
+    },
+    "missing_image_fallback": {
+      "passed": true,
+      "detail": "A missing image selects the supplied native fallback with an absent-resource diagnostic"
+    },
+    "pixels_04-missing-fallback": {
+      "passed": true,
+      "detail": "Framebuffer background\u003dff432658, style\u003dff80e0a0"
+    },
+    "malformed_manifest_fallback": {
+      "passed": true,
+      "detail": "Malformed image bindings are rejected with a bounded invalid-format diagnostic"
+    },
+    "independent_style_fallback": {
+      "passed": true,
+      "detail": "A rejected image manifest preserves the independently valid style manifest"
+    },
+    "pixels_05-malformed-fallback": {
+      "passed": true,
+      "detail": "Framebuffer background\u003dff432658, style\u003dff80e0a0"
+    },
+    "invalid_png_fallback": {
+      "passed": true,
+      "detail": "Corrupt PNG bytes never become an admitted native texture binding"
+    },
+    "wrong_dimensions_fallback": {
+      "passed": true,
+      "detail": "A decodable PNG with the wrong measured dimensions selects native fallback"
+    },
+    "explicit_null_native_fallback": {
+      "passed": true,
+      "detail": "Explicit null bindings select the consumer\u0027s native fallback"
+    },
+    "pixels_06-explicit-null": {
+      "passed": true,
+      "detail": "Framebuffer background\u003dff432658, style\u003dff80e0a0"
+    },
+    "style_null_restores_default": {
+      "passed": true,
+      "detail": "An explicit null style restores the consumer\u0027s registered default"
+    },
+    "native_resize": {
+      "passed": true,
+      "detail": "The consumer panel remains within the resized native viewport"
+    },
+    "pixels_07-resized": {
+      "passed": true,
+      "detail": "Framebuffer background\u003dffb43828, style\u003dff55c3f0"
+    },
+    "region_pixels_07-resized": {
+      "passed": true,
+      "detail": "Framebuffer named region\u003dffe4bd40"
+    },
+    "unknown_theme_preserves_native": {
+      "passed": true,
+      "detail": "Unknown theme selection is rejected through the public MUI adapter"
+    },
+    "existing_native_theme": {
+      "passed": true,
+      "detail": "A registered native MUI theme can be assigned to the consumer\u0027s own panel"
+    },
+    "native_close_1": {
+      "passed": true,
+      "detail": "Native panel close releases the consumer binding exactly once"
+    },
+    "closed_color_fallback_1": {
+      "passed": true,
+      "detail": "Retained color suppliers use native fallback after consumer disposal"
+    },
+    "mui_stack_released_1": {
+      "passed": true,
+      "detail": "Native MUI wrappers are released after the panel closes"
+    },
+    "repeated_close_harmless_1": {
+      "passed": true,
+      "detail": "Repeated adapter close does not repeat the consumer\u0027s panel lifecycle"
+    },
+    "fresh_reopen_1": {
+      "passed": true,
+      "detail": "Reopening creates one fresh live consumer binding and one native wrapper"
+    },
+    "native_close_2": {
+      "passed": true,
+      "detail": "Native panel close releases the consumer binding exactly once"
+    },
+    "closed_color_fallback_2": {
+      "passed": true,
+      "detail": "Retained color suppliers use native fallback after consumer disposal"
+    },
+    "mui_stack_released_2": {
+      "passed": true,
+      "detail": "Native MUI wrappers are released after the panel closes"
+    },
+    "repeated_close_harmless_2": {
+      "passed": true,
+      "detail": "Repeated adapter close does not repeat the consumer\u0027s panel lifecycle"
+    },
+    "fresh_reopen_2": {
+      "passed": true,
+      "detail": "Reopening creates one fresh live consumer binding and one native wrapper"
+    },
+    "native_close_3": {
+      "passed": true,
+      "detail": "Native panel close releases the consumer binding exactly once"
+    },
+    "closed_color_fallback_3": {
+      "passed": true,
+      "detail": "Retained color suppliers use native fallback after consumer disposal"
+    },
+    "mui_stack_released_3": {
+      "passed": true,
+      "detail": "Native MUI wrappers are released after the panel closes"
+    },
+    "repeated_close_harmless_3": {
+      "passed": true,
+      "detail": "Repeated adapter close does not repeat the consumer\u0027s panel lifecycle"
+    },
+    "lease_releases_provider": {
+      "passed": true,
+      "detail": "The host closes its provider lease and clears the owned validation cache"
+    },
+    "borrowed_texture_preserved": {
+      "passed": true,
+      "detail": "Closing the provider and bridge never deletes Minecraft\u0027s borrowed native texture"
+    },
+    "no_world_or_connection": {
+      "passed": true,
+      "detail": "No world, player or connection at any observed client tick"
+    }
+  },
+  "screenshots": [
+    "screenshots/01-initial.png",
+    "screenshots/02-manifest-reload.png",
+    "screenshots/03-texture-reload.png",
+    "screenshots/04-missing-fallback.png",
+    "screenshots/05-malformed-fallback.png",
+    "screenshots/06-explicit-null.png",
+    "screenshots/07-resized.png",
+    "screenshots/08-closed.png"
+  ],
+  "errors": [],
+  "humanVisualAcceptance": false,
+  "physicalInput": false,
+  "fullPackQualified": false,
+  "status": "passed"
+}

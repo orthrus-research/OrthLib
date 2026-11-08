@@ -1,0 +1,2742 @@
+{
+  "schema": 1,
+  "kind": "orthlib-world-bounded-artifact-inheritance",
+  "status": "passed-bounded-identity-review",
+  "reviewedAtUtc": "2026-11-07T02:07:54.600970+00:00",
+  "method": "Python file and ZIP-entry reads only; SHA-256, exact byte equality, source inventory and existing receipt checks. No Java, Gradle, native client or server was launched by this review.",
+  "platform": {
+    "lock": {
+      "path": "<root>/verification/platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    "target": {
+      "schema": 1,
+      "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+      "java": {
+        "major": 26,
+        "classfileMajor": 70,
+        "classfileMinor": 0,
+        "runtimeVersion": "26.0.2.1+1",
+        "vendor": "Eclipse Adoptium",
+        "defaultHome": "<jdk>"
+      },
+      "cleanroom": {
+        "version": "0.7.14-alpha",
+        "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+      },
+      "cleanroomGradle": {
+        "version": "0.23.0",
+        "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+      },
+      "lwjgl": {
+        "version": "3.4.3"
+      },
+      "preview": false
+    },
+    "historicalLock": {
+      "path": "<root>/.worktrees/qualification-world-01/verification/platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    "currentCandidateLock": {
+      "path": "<root>/.worktrees/qualification-coverage-14/verification/platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    }
+  },
+  "historicalBuild": {
+    "receipt": {
+      "path": "<root>/evidence/world-owner/qualification-20261106/world-build-02.json",
+      "bytes": 81648,
+      "sha256": "989b69218ce9570c188fb56016d4d2b789a351b6cb6058b60bb5209d75c6321b"
+    },
+    "runId": "world-build-02",
+    "sourceDigest": "be7661813d2f1792f2062b53f9d8f6557e3b0fc76d87d6c0f1027f88ef421d14",
+    "testCount": 318
+  },
+  "currentBuild": {
+    "receipt": {
+      "path": "<root>/.worktrees/qualification-coverage-14/evidence/p0/coverage-build-14/build.json",
+      "bytes": 155168,
+      "sha256": "5926c701df41b29d2ecf45071e34054a59405f5cf40a9e905b49b3f23cb477a2"
+    },
+    "runId": "coverage-build-14",
+    "sourceDigest": "6ca1acbc1d5b15015c8db3c2c96ff438e94fb4dd9e8bdd3057e537e0a681ecd3",
+    "testCount": 349
+  },
+  "historicalRoot": {
+    "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev.jar",
+    "bytes": 324219,
+    "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+  },
+  "currentRoot": {
+    "path": "<root>/.worktrees/qualification-coverage-14/build/libs/orthlib-0.5.0-dev.jar",
+    "bytes": 354562,
+    "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+  },
+  "qualifiedOptionalAdapter": {
+    "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev-cubature.jar",
+    "bytes": 4126,
+    "sha256": "8be029a42063b118bfe16fda4cb61b6a63c061597775eab72c78a68832deb8cb"
+  },
+  "entryComparison": {
+    "historicalEntries": 277,
+    "historicalClassEntries": 248,
+    "currentEntries": 299,
+    "unchangedEntries": 277,
+    "removedEntries": 0,
+    "changedEntries": 0,
+    "addedEntries": 22,
+    "addedClassEntries": 20,
+    "addedPackages": [
+      "dev.orthlib.api.mesh",
+      "dev.orthlib.client.mesh"
+    ],
+    "preservedEntries": [
+      {
+        "entry": "META-INF/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "META-INF/MANIFEST.MF",
+        "bytes": 191,
+        "oldSha256": "074b344f87eadebf932c7753f8f94b39a0d7bc63a7c90bbbbc514ece936b08a7",
+        "currentSha256": "074b344f87eadebf932c7753f8f94b39a0d7bc63a7c90bbbbc514ece936b08a7",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "META-INF/NOTICE",
+        "bytes": 1070,
+        "oldSha256": "62c39c1c825765610e7b8ad8ee03663043e0b55f7a18fe11f665654da6f1fe69",
+        "currentSha256": "62c39c1c825765610e7b8ad8ee03663043e0b55f7a18fe11f665654da6f1fe69",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/OrthLib.class",
+        "bytes": 627,
+        "oldSha256": "f8180c29a4f222b17401a90a7636c9bf5ab6c8313a0221ec3385dc423defdf8d",
+        "currentSha256": "f8180c29a4f222b17401a90a7636c9bf5ab6c8313a0221ec3385dc423defdf8d",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/OrthLibBuild.class",
+        "bytes": 409,
+        "oldSha256": "f644a736e311d0eba258b47865b0cfd7906f32c61659850fd01adef86300df55",
+        "currentSha256": "f644a736e311d0eba258b47865b0cfd7906f32c61659850fd01adef86300df55",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/animation/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/animation/SampledTrack$Interpolator.class",
+        "bytes": 495,
+        "oldSha256": "294d0db3f367a0f53fae89ef71d27d4a4d613e796570b74241cccdcfec05afed",
+        "currentSha256": "294d0db3f367a0f53fae89ef71d27d4a4d613e796570b74241cccdcfec05afed",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/animation/SampledTrack$Key.class",
+        "bytes": 2913,
+        "oldSha256": "c4d4e8dd64189b8ad2418fc3d0e789ba297cd6af3640f8051471162b8c015be9",
+        "currentSha256": "c4d4e8dd64189b8ad2418fc3d0e789ba297cd6af3640f8051471162b8c015be9",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/animation/SampledTrack.class",
+        "bytes": 3831,
+        "oldSha256": "933bc52bf6b015f2333a0bd5361202fe42b4bf1bf5a6d7dcb2b4b3b2d9c5e0f7",
+        "currentSha256": "933bc52bf6b015f2333a0bd5361202fe42b4bf1bf5a6d7dcb2b4b3b2d9c5e0f7",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/animation/package-info.class",
+        "bytes": 211,
+        "oldSha256": "f4cf5c266d4fbc0000d619bbf63c5ca6749c3b164dcd417a237bc76cf51d69f2",
+        "currentSha256": "f4cf5c266d4fbc0000d619bbf63c5ca6749c3b164dcd417a237bc76cf51d69f2",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/change/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/change/ChangePlan$Failure.class",
+        "bytes": 2127,
+        "oldSha256": "9b7643956c01494c21029ff3c57c370de5d5c3c611216322163790975217bf6f",
+        "currentSha256": "9b7643956c01494c21029ff3c57c370de5d5c3c611216322163790975217bf6f",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/change/ChangePlan$Outcome.class",
+        "bytes": 1380,
+        "oldSha256": "4602166501764e10b9c8ab879fc1aa19ec2039d5ac6e73f7d7f88d74764ef3a1",
+        "currentSha256": "4602166501764e10b9c8ab879fc1aa19ec2039d5ac6e73f7d7f88d74764ef3a1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/change/ChangePlan$Phase.class",
+        "bytes": 1348,
+        "oldSha256": "0f0b49d17993fe6d7b4598bd5a42dddfd295750c5e32205aa80e6250e6d790cd",
+        "currentSha256": "0f0b49d17993fe6d7b4598bd5a42dddfd295750c5e32205aa80e6250e6d790cd",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/change/ChangePlan$Result.class",
+        "bytes": 2721,
+        "oldSha256": "627f7aa1da6522f1d2e012a0eebab2a58473c2a0536cb55c5038b0a81b751976",
+        "currentSha256": "627f7aa1da6522f1d2e012a0eebab2a58473c2a0536cb55c5038b0a81b751976",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/change/ChangePlan.class",
+        "bytes": 4544,
+        "oldSha256": "c39b1cf191f68c006057e07f4483555c63da1a1b04da6368145db1f6a8f7fc78",
+        "currentSha256": "c39b1cf191f68c006057e07f4483555c63da1a1b04da6368145db1f6a8f7fc78",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/change/PreparedChange.class",
+        "bytes": 199,
+        "oldSha256": "2a2de9bc8a2fbdc05d9bd8ce8880240e1c4a09961cb8af51ada09e9284a29cf6",
+        "currentSha256": "2a2de9bc8a2fbdc05d9bd8ce8880240e1c4a09961cb8af51ada09e9284a29cf6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusCapture$Frame.class",
+        "bytes": 588,
+        "oldSha256": "ec751c4c31c1c7d55340056579a016d19e0aebc3a6b30074f274fe435906ba9c",
+        "currentSha256": "ec751c4c31c1c7d55340056579a016d19e0aebc3a6b30074f274fe435906ba9c",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusCapture.class",
+        "bytes": 2390,
+        "oldSha256": "8ac0c6ca198d0e91a3ad6334b533f7b757c1f778a861fb9d86dc3bb4b052e1ef",
+        "currentSha256": "8ac0c6ca198d0e91a3ad6334b533f7b757c1f778a861fb9d86dc3bb4b052e1ef",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusSnapshot$BooleanValue.class",
+        "bytes": 1654,
+        "oldSha256": "9ad863bbd7e12c90c4f989b397229824640b0d11f79848aa3cecb480f01367ef",
+        "currentSha256": "9ad863bbd7e12c90c4f989b397229824640b0d11f79848aa3cecb480f01367ef",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusSnapshot$DecimalValue.class",
+        "bytes": 1881,
+        "oldSha256": "ed1b5fdda3285f95960442148e9b495469576fbd4144dc6b5e81a73d988c6eec",
+        "currentSha256": "ed1b5fdda3285f95960442148e9b495469576fbd4144dc6b5e81a73d988c6eec",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusSnapshot$Detail.class",
+        "bytes": 2300,
+        "oldSha256": "f53855757160363802f99375b7d7a54dece288a4940d30a9b1a627fcac8a42fd",
+        "currentSha256": "f53855757160363802f99375b7d7a54dece288a4940d30a9b1a627fcac8a42fd",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusSnapshot$IntegerValue.class",
+        "bytes": 1654,
+        "oldSha256": "5bf0b50c3ae9803318636917c9a03500218d5ef1b084332998a403d44a526640",
+        "currentSha256": "5bf0b50c3ae9803318636917c9a03500218d5ef1b084332998a403d44a526640",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusSnapshot$Scalar.class",
+        "bytes": 609,
+        "oldSha256": "f2995254cfb06350fd9812f2dd32a2f2be41efcec85801c000e24b84c9b8331b",
+        "currentSha256": "f2995254cfb06350fd9812f2dd32a2f2be41efcec85801c000e24b84c9b8331b",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusSnapshot$Text.class",
+        "bytes": 1933,
+        "oldSha256": "18c18937d42553e889757ce28367243bd8b1e5a38ce9d2c721b306a2a39a3cd4",
+        "currentSha256": "18c18937d42553e889757ce28367243bd8b1e5a38ce9d2c721b306a2a39a3cd4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/StatusSnapshot.class",
+        "bytes": 5473,
+        "oldSha256": "e5bae6bd09fc5a6e2bbf0ec4e0f9e4a4868955c05d09fd889731a096a0dde370",
+        "currentSha256": "e5bae6bd09fc5a6e2bbf0ec4e0f9e4a4868955c05d09fd889731a096a0dde370",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/diagnostics/package-info.class",
+        "bytes": 213,
+        "oldSha256": "de47158dd0a9136ee089def76aabde7a3dd9e46d0710ba3708c446c70f869929",
+        "currentSha256": "de47158dd0a9136ee089def76aabde7a3dd9e46d0710ba3708c446c70f869929",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/document/DocumentLoader$Decoder.class",
+        "bytes": 691,
+        "oldSha256": "1339abac48a0804d238433be2bca6aae87c7bc42e5fdeaf1daff0409a9fc0555",
+        "currentSha256": "1339abac48a0804d238433be2bca6aae87c7bc42e5fdeaf1daff0409a9fc0555",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/DocumentLoader$Limits.class",
+        "bytes": 2134,
+        "oldSha256": "8124e0f59fb572a03feab1065d1787a94f952afedf82d8c5a8c79c091125d6b1",
+        "currentSha256": "8124e0f59fb572a03feab1065d1787a94f952afedf82d8c5a8c79c091125d6b1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/DocumentLoader$Loaded.class",
+        "bytes": 3393,
+        "oldSha256": "f5dec7ffaecd70a7070bd7965688c3a915bc8cf2b01d88a31db2b4dce888983e",
+        "currentSha256": "f5dec7ffaecd70a7070bd7965688c3a915bc8cf2b01d88a31db2b4dce888983e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/DocumentLoader$Migration.class",
+        "bytes": 535,
+        "oldSha256": "30732f3501dbf33db388e6ed4c1a78a1304571ce0d89ce1e4c0d4f737efeeb6c",
+        "currentSha256": "30732f3501dbf33db388e6ed4c1a78a1304571ce0d89ce1e4c0d4f737efeeb6c",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/DocumentLoader$Step.class",
+        "bytes": 2822,
+        "oldSha256": "c759ec81cf894b7d77c85458e54aa9fc432130ab9dd756e2a139de0fc79d2747",
+        "currentSha256": "c759ec81cf894b7d77c85458e54aa9fc432130ab9dd756e2a139de0fc79d2747",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/DocumentLoader$Utf8Reader.class",
+        "bytes": 2075,
+        "oldSha256": "6bb39bbbfee1b03ed9f4d6e7a50ffda9e028f702147ebc9a9db50d5fd3cae0c2",
+        "currentSha256": "6bb39bbbfee1b03ed9f4d6e7a50ffda9e028f702147ebc9a9db50d5fd3cae0c2",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/DocumentLoader$Versioned.class",
+        "bytes": 2327,
+        "oldSha256": "75cf164ff1bee4852ffd1b81c9f7c7b4214d59a0bc67d51fb768e5184f276099",
+        "currentSha256": "75cf164ff1bee4852ffd1b81c9f7c7b4214d59a0bc67d51fb768e5184f276099",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/DocumentLoader.class",
+        "bytes": 9989,
+        "oldSha256": "cbaf1affd6e54eba502eb0af73f302712889b755ce7994827bcefd75cbaf52bb",
+        "currentSha256": "cbaf1affd6e54eba502eb0af73f302712889b755ce7994827bcefd75cbaf52bb",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/document/package-info.class",
+        "bytes": 210,
+        "oldSha256": "726f803623a7e2cffd9f520ad807dcda441e700eb815446203d3c974d3cc4103",
+        "currentSha256": "726f803623a7e2cffd9f520ad807dcda441e700eb815446203d3c974d3cc4103",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/editing/EditFailureException$Phase.class",
+        "bytes": 1608,
+        "oldSha256": "40b7cb875b87ab4a96b530492d5853a113c897137128511a384da2d64f6eb207",
+        "currentSha256": "40b7cb875b87ab4a96b530492d5853a113c897137128511a384da2d64f6eb207",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/EditFailureException$StateEffect.class",
+        "bytes": 1431,
+        "oldSha256": "695e024154395014c87ed36e7e322725fba05344ac65983579455422854c3bfc",
+        "currentSha256": "695e024154395014c87ed36e7e322725fba05344ac65983579455422854c3bfc",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/EditFailureException.class",
+        "bytes": 2278,
+        "oldSha256": "91e799a9f4cce34ceda9224e5061e983464f76abe87a9fe8cbb3b02e3261254e",
+        "currentSha256": "91e799a9f4cce34ceda9224e5061e983464f76abe87a9fe8cbb3b02e3261254e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession$1.class",
+        "bytes": 957,
+        "oldSha256": "fe425d98e831ab544dccf380ea8518627f61b274e36cc7d90ad4b7a388226131",
+        "currentSha256": "fe425d98e831ab544dccf380ea8518627f61b274e36cc7d90ad4b7a388226131",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession$Disposition.class",
+        "bytes": 1372,
+        "oldSha256": "1a626d8e2b500d479b59dee6803682092fec0256614bba69993c84435f1c272d",
+        "currentSha256": "1a626d8e2b500d479b59dee6803682092fec0256614bba69993c84435f1c272d",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession$EditResult.class",
+        "bytes": 2869,
+        "oldSha256": "70d133363b6cee4e696c35d8804892af54071e2711baf5c0476c3fee7fc67c57",
+        "currentSha256": "70d133363b6cee4e696c35d8804892af54071e2711baf5c0476c3fee7fc67c57",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession$SnapshotPolicy.class",
+        "bytes": 534,
+        "oldSha256": "c444cb96e6f70bc6e9d59b6c02b306052da745e926ae9e83f6ad7bb365b25146",
+        "currentSha256": "c444cb96e6f70bc6e9d59b6c02b306052da745e926ae9e83f6ad7bb365b25146",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession$Stager.class",
+        "bytes": 554,
+        "oldSha256": "faa5ad221b0a2ce669de002321da4157db622f7f91f292bc3ecdbe5f8c7e1c1e",
+        "currentSha256": "faa5ad221b0a2ce669de002321da4157db622f7f91f292bc3ecdbe5f8c7e1c1e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession$State.class",
+        "bytes": 2262,
+        "oldSha256": "9bb6722ef201b7f347e5d11188fd3b858436c1a2cf817ab14e61698b4daef9f9",
+        "currentSha256": "9bb6722ef201b7f347e5d11188fd3b858436c1a2cf817ab14e61698b4daef9f9",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession$Validation.class",
+        "bytes": 2564,
+        "oldSha256": "9254196c2dbb3132120996d3710fefea5c53a29f7d3dbc04bdf87bbdac6d9f13",
+        "currentSha256": "9254196c2dbb3132120996d3710fefea5c53a29f7d3dbc04bdf87bbdac6d9f13",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession$Validator.class",
+        "bytes": 756,
+        "oldSha256": "3bb4a6961bd279d07a975cce773cd2977d68312f6b646757a2565e4a1d1aef54",
+        "currentSha256": "3bb4a6961bd279d07a975cce773cd2977d68312f6b646757a2565e4a1d1aef54",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/SnapshotEditSession.class",
+        "bytes": 14778,
+        "oldSha256": "720fa0ab1ed07b5c1ae19f7cd34c66d1c1cfd7466e5dca3fceea74bf932e3700",
+        "currentSha256": "720fa0ab1ed07b5c1ae19f7cd34c66d1c1cfd7466e5dca3fceea74bf932e3700",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/editing/package-info.class",
+        "bytes": 209,
+        "oldSha256": "d3d1b0e8165a73050bd68670b121fac7a8646729259c2a5c56c2d1f501180907",
+        "currentSha256": "d3d1b0e8165a73050bd68670b121fac7a8646729259c2a5c56c2d1f501180907",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/Affine3.class",
+        "bytes": 5166,
+        "oldSha256": "981e0220ed8cf162043e3cb4772630864b3168cadd2d4e45fcba4251822455a0",
+        "currentSha256": "981e0220ed8cf162043e3cb4772630864b3168cadd2d4e45fcba4251822455a0",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/Bounds3.class",
+        "bytes": 2780,
+        "oldSha256": "b1edd99bf152923ec91c9787cbc275d008c600fbde9a2c6880627b01e4e972e3",
+        "currentSha256": "b1edd99bf152923ec91c9787cbc275d008c600fbde9a2c6880627b01e4e972e3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/BoxFace.class",
+        "bytes": 2011,
+        "oldSha256": "3fabee65c3cc62f991696651520982d09dbb3247ca6b8e84877ca20cbcc8e4a2",
+        "currentSha256": "3fabee65c3cc62f991696651520982d09dbb3247ca6b8e84877ca20cbcc8e4a2",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/IndexedShape.class",
+        "bytes": 2732,
+        "oldSha256": "f9bb2bb01901c1bf4068abfa6f4192dc9637dc347cec4595f382ee87c41aa81c",
+        "currentSha256": "f9bb2bb01901c1bf4068abfa6f4192dc9637dc347cec4595f382ee87c41aa81c",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/PickResult$Hit.class",
+        "bytes": 2123,
+        "oldSha256": "da0a63a53b26302372d6b24d44b2762f84e9a788109eaee78fc4aefeb853bd68",
+        "currentSha256": "da0a63a53b26302372d6b24d44b2762f84e9a788109eaee78fc4aefeb853bd68",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/PickResult$Miss.class",
+        "bytes": 1582,
+        "oldSha256": "74e3ba12a80d586554bae75236f725d2d5a2920489b3119fd63ccac4121bbf3f",
+        "currentSha256": "74e3ba12a80d586554bae75236f725d2d5a2920489b3119fd63ccac4121bbf3f",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/PickResult.class",
+        "bytes": 392,
+        "oldSha256": "5cf9c217b9f6e4806944400b4d41431a2df19fc6a978cac211e8d15c0db78c62",
+        "currentSha256": "5cf9c217b9f6e4806944400b4d41431a2df19fc6a978cac211e8d15c0db78c62",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/Point3.class",
+        "bytes": 2087,
+        "oldSha256": "143c26822423e55787d18a7d552c5b64a705eadcea784512d3677fc9f5360343",
+        "currentSha256": "143c26822423e55787d18a7d552c5b64a705eadcea784512d3677fc9f5360343",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/Segment3.class",
+        "bytes": 3527,
+        "oldSha256": "099d1bb98b8c60ce0ff588288d6c0ab1781e6d4f0c3e8b98f4a923a012443b7b",
+        "currentSha256": "099d1bb98b8c60ce0ff588288d6c0ab1781e6d4f0c3e8b98f4a923a012443b7b",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/ShapeHit.class",
+        "bytes": 3548,
+        "oldSha256": "e6078d89ed156f4cdfb24055af4bb777eae7f0f0c0d9d5700a55e828bf30278b",
+        "currentSha256": "e6078d89ed156f4cdfb24055af4bb777eae7f0f0c0d9d5700a55e828bf30278b",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/ShapeSet$Crossing.class",
+        "bytes": 1742,
+        "oldSha256": "9bc6f5f6805059e11ba09bc78f439a2f34898eb7f58e912471fbc89d4a52b90e",
+        "currentSha256": "9bc6f5f6805059e11ba09bc78f439a2f34898eb7f58e912471fbc89d4a52b90e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/ShapeSet.class",
+        "bytes": 6747,
+        "oldSha256": "b05ee91740a38c1a2fb8e993d1537d1e0ac06660bb5b4f734423322732f76d00",
+        "currentSha256": "b05ee91740a38c1a2fb8e993d1537d1e0ac06660bb5b4f734423322732f76d00",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/geometry/package-info.class",
+        "bytes": 210,
+        "oldSha256": "f1f11d1534b2ce584732f9fca0d7a6725739f0e8335e5277518e2cf6e8d13128",
+        "currentSha256": "f1f11d1534b2ce584732f9fca0d7a6725739f0e8335e5277518e2cf6e8d13128",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/GuardedOwner$ActionOutcome.class",
+        "bytes": 1501,
+        "oldSha256": "23984e08a60043fc160f3e312bd2efb6944f41a22bf67adade377c8509dccedd",
+        "currentSha256": "23984e08a60043fc160f3e312bd2efb6944f41a22bf67adade377c8509dccedd",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/GuardedOwner$Match.class",
+        "bytes": 1396,
+        "oldSha256": "d207f79f69f0d37a4897007c3efb5276ab8469f3ead8d9a2b69a29357aec60b8",
+        "currentSha256": "d207f79f69f0d37a4897007c3efb5276ab8469f3ead8d9a2b69a29357aec60b8",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/GuardedOwner.class",
+        "bytes": 4373,
+        "oldSha256": "ac2e3bd3e9f934b656c650906cb4b439433bfa2257f42f5ec1a9827770248dcf",
+        "currentSha256": "ac2e3bd3e9f934b656c650906cb4b439433bfa2257f42f5ec1a9827770248dcf",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/ObservedHandle.class",
+        "bytes": 2008,
+        "oldSha256": "2f41c8e25db9abd56d164c306000c6b7fc1b39e7ab10e79e2477785ab1048710",
+        "currentSha256": "2f41c8e25db9abd56d164c306000c6b7fc1b39e7ab10e79e2477785ab1048710",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/OwnerIdentity.class",
+        "bytes": 2142,
+        "oldSha256": "1301c71bef99814a68191a92d4b1b801e49bb8add62f9587fdbd1677b44ca8a6",
+        "currentSha256": "1301c71bef99814a68191a92d4b1b801e49bb8add62f9587fdbd1677b44ca8a6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/ResourceScope$CleanupException.class",
+        "bytes": 974,
+        "oldSha256": "530067a8fc65e04bdf90bb078c89d86dd6de4f56c8d47297b50c466934d28357",
+        "currentSha256": "530067a8fc65e04bdf90bb078c89d86dd6de4f56c8d47297b50c466934d28357",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/ResourceScope$Entry.class",
+        "bytes": 649,
+        "oldSha256": "d76e203babb27129d6f3f2c681878ff833a1df10aac9d50b8c1cb610fc7efea6",
+        "currentSha256": "d76e203babb27129d6f3f2c681878ff833a1df10aac9d50b8c1cb610fc7efea6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/ResourceScope$Lease.class",
+        "bytes": 1393,
+        "oldSha256": "0345163d4b53767160a29620373033351bf268d07ca3a36380263f5e75b23d11",
+        "currentSha256": "0345163d4b53767160a29620373033351bf268d07ca3a36380263f5e75b23d11",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/ResourceScope$Snapshot.class",
+        "bytes": 1880,
+        "oldSha256": "ea6d2bf503d69068a9d2f8365abbc2321d112dc0f33fe73fdb75774ce7c3e035",
+        "currentSha256": "ea6d2bf503d69068a9d2f8365abbc2321d112dc0f33fe73fdb75774ce7c3e035",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/ResourceScope.class",
+        "bytes": 4852,
+        "oldSha256": "f71c68370fe3753b673c61b53c93309aaab08c969a85bc8fc9f2ede4aded2dd3",
+        "currentSha256": "f71c68370fe3753b673c61b53c93309aaab08c969a85bc8fc9f2ede4aded2dd3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/ownership/package-info.class",
+        "bytes": 211,
+        "oldSha256": "6980e7b8d0f6be357c069cef8d69517fcd5cfcdee7d0bb00fe2811da82bf2386",
+        "currentSha256": "6980e7b8d0f6be357c069cef8d69517fcd5cfcdee7d0bb00fe2811da82bf2386",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles$Effect.class",
+        "bytes": 1354,
+        "oldSha256": "7e041e86531902106fefc900b0c3dfa08dbfd50a0692de1a0d3f03e09956ff03",
+        "currentSha256": "7e041e86531902106fefc900b0c3dfa08dbfd50a0692de1a0d3f03e09956ff03",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles$NativeOperations$1.class",
+        "bytes": 1822,
+        "oldSha256": "c339f5f4d49a12e81800b4254330b82623ead93b2d0751e0723923e8b0eaed6d",
+        "currentSha256": "c339f5f4d49a12e81800b4254330b82623ead93b2d0751e0723923e8b0eaed6d",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles$NativeOperations.class",
+        "bytes": 3314,
+        "oldSha256": "18c60120db870e1a20bc43ba362bc22222b55f87a30743f03c023cea56d136bd",
+        "currentSha256": "18c60120db870e1a20bc43ba362bc22222b55f87a30743f03c023cea56d136bd",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles$Operations.class",
+        "bytes": 655,
+        "oldSha256": "937db64e636b3d60266034c28bab0224fde947ecda63fe5524214630b39c8976",
+        "currentSha256": "937db64e636b3d60266034c28bab0224fde947ecda63fe5524214630b39c8976",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles$Output.class",
+        "bytes": 403,
+        "oldSha256": "bb1f84f4be9ed0b4b1fb72fa743b6aaf7aaaea4fa5b6e26cc6dd625333eb01af",
+        "currentSha256": "bb1f84f4be9ed0b4b1fb72fa743b6aaf7aaaea4fa5b6e26cc6dd625333eb01af",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles$Phase.class",
+        "bytes": 1542,
+        "oldSha256": "a9ac8015dcd4b77dbdfccba257df2d43d078285d83f24d0b0c4096c125eca8e6",
+        "currentSha256": "a9ac8015dcd4b77dbdfccba257df2d43d078285d83f24d0b0c4096c125eca8e6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles$Replacement.class",
+        "bytes": 1717,
+        "oldSha256": "0acf2646b06850463fdb88ba8fa6dd8b40ac8b624ab2fa4ccf3b2b23cd5eb976",
+        "currentSha256": "0acf2646b06850463fdb88ba8fa6dd8b40ac8b624ab2fa4ccf3b2b23cd5eb976",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles$ReplacementException.class",
+        "bytes": 1820,
+        "oldSha256": "e394a14fb0e3a2880394415a8f06aaabf19f161f7dd4474db48acc9c3883390e",
+        "currentSha256": "e394a14fb0e3a2880394415a8f06aaabf19f161f7dd4474db48acc9c3883390e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/AtomicFiles.class",
+        "bytes": 4711,
+        "oldSha256": "9ac9d91b0d9ef60feea203965d206bef9e432fdd756530dc43adc5826bde0fa9",
+        "currentSha256": "9ac9d91b0d9ef60feea203965d206bef9e432fdd756530dc43adc5826bde0fa9",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/persistence/package-info.class",
+        "bytes": 213,
+        "oldSha256": "bd3b1ba00c65e78cdb75988c8eaed62303e4c33f2a5da3934e54fd8b9b4af19f",
+        "currentSha256": "bd3b1ba00c65e78cdb75988c8eaed62303e4c33f2a5da3934e54fd8b9b4af19f",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/JsonBudgetReader.class",
+        "bytes": 2359,
+        "oldSha256": "d9925b92597b4ec5a4bf0af04f0ce3ae90cbcf4db345c15373536e43f88ad803",
+        "currentSha256": "d9925b92597b4ec5a4bf0af04f0ce3ae90cbcf4db345c15373536e43f88ad803",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/ManifestException.class",
+        "bytes": 2060,
+        "oldSha256": "18b98c3596107d2708c4e80d1d20edc6d2937c71502033b983af62cb7d757b2d",
+        "currentSha256": "18b98c3596107d2708c4e80d1d20edc6d2937c71502033b983af62cb7d757b2d",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/ManifestNode.class",
+        "bytes": 4838,
+        "oldSha256": "1fd69551b0c98cbfd8667d9d7e487b3f4ebc86a7b0b764c7453f4995420cfbf6",
+        "currentSha256": "1fd69551b0c98cbfd8667d9d7e487b3f4ebc86a7b0b764c7453f4995420cfbf6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/StyleToken$Kind.class",
+        "bytes": 1287,
+        "oldSha256": "88edb7810e4077af42b6d6840455f18d02d33c2627b80ece93d3ea9f37e3d1f1",
+        "currentSha256": "88edb7810e4077af42b6d6840455f18d02d33c2627b80ece93d3ea9f37e3d1f1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/StyleToken.class",
+        "bytes": 4304,
+        "oldSha256": "b9abc4c0057815c28f8a01b754f1c984e9fb7ae447b7f459dd31c91924ca7a78",
+        "currentSha256": "b9abc4c0057815c28f8a01b754f1c984e9fb7ae447b7f459dd31c91924ca7a78",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualJson$1.class",
+        "bytes": 923,
+        "oldSha256": "27a744c815d119cf3fcd50b3688bbca0d07e9fae319654a9ba85f2467721f235",
+        "currentSha256": "27a744c815d119cf3fcd50b3688bbca0d07e9fae319654a9ba85f2467721f235",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualJson$Bindings.class",
+        "bytes": 4296,
+        "oldSha256": "14e2038760659c7cb8d75eda6ef626107a491403aa4ee0e198be8668039cc1b6",
+        "currentSha256": "14e2038760659c7cb8d75eda6ef626107a491403aa4ee0e198be8668039cc1b6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualJson$StyleBindings.class",
+        "bytes": 4383,
+        "oldSha256": "a44a6553c5d8c5dd3f973754b9cfbcc3476f870a2c1b7043e953515ac6cd7be0",
+        "currentSha256": "a44a6553c5d8c5dd3f973754b9cfbcc3476f870a2c1b7043e953515ac6cd7be0",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualJson.class",
+        "bytes": 12249,
+        "oldSha256": "b7791f371e21ba856ab48c21fc1c56a2780cc95c412c2f3d610ed2c3e2ea1e3a",
+        "currentSha256": "b7791f371e21ba856ab48c21fc1c56a2780cc95c412c2f3d610ed2c3e2ea1e3a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualModule.class",
+        "bytes": 3924,
+        "oldSha256": "05c8f679fb81ec1fcdc389cd9b218e43bd2e7c4ac4f7206c86b96bc9e38ef6f9",
+        "currentSha256": "05c8f679fb81ec1fcdc389cd9b218e43bd2e7c4ac4f7206c86b96bc9e38ef6f9",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualRegistry$Entry.class",
+        "bytes": 2271,
+        "oldSha256": "5ed45039cc608d0b03513e736664b2102d0f0f187f3b324be980fc8d5d3b5c45",
+        "currentSha256": "5ed45039cc608d0b03513e736664b2102d0f0f187f3b324be980fc8d5d3b5c45",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualRegistry$Snapshot.class",
+        "bytes": 7263,
+        "oldSha256": "e74c8fef1449fbf3e6ac0aff00a1a588a08dc498bd0927f08be17aecc350cf6a",
+        "currentSha256": "e74c8fef1449fbf3e6ac0aff00a1a588a08dc498bd0927f08be17aecc350cf6a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualRegistry.class",
+        "bytes": 8798,
+        "oldSha256": "480b50f874bc98f4f00f36faa25dcfa99afbc5fef942cc10fd386ea77c9e03cf",
+        "currentSha256": "480b50f874bc98f4f00f36faa25dcfa99afbc5fef942cc10fd386ea77c9e03cf",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualSlot$Region.class",
+        "bytes": 2690,
+        "oldSha256": "466c3ad0d8b922c8c402877d81f241c1e285d62277cf0437b43b4a051e708abf",
+        "currentSha256": "466c3ad0d8b922c8c402877d81f241c1e285d62277cf0437b43b4a051e708abf",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/VisualSlot.class",
+        "bytes": 6391,
+        "oldSha256": "8fbe096c38fe2a8e97128376f8456cd8f102909deb87155dfd434faa47dc7f86",
+        "currentSha256": "8fbe096c38fe2a8e97128376f8456cd8f102909deb87155dfd434faa47dc7f86",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/presentation/package-info.class",
+        "bytes": 214,
+        "oldSha256": "e1faf8dbfdec0afcd99d99cd31635d33f1742cc853e02106d51fce08ab0ffe9d",
+        "currentSha256": "e1faf8dbfdec0afcd99d99cd31635d33f1742cc853e02106d51fce08ab0ffe9d",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/quantity/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/quantity/OwnedRemainder$Cause.class",
+        "bytes": 1466,
+        "oldSha256": "9a71a6df2e740ca817bf4feb6493fe91500b7e07e1ca2f082b87696b4136f7bf",
+        "currentSha256": "9a71a6df2e740ca817bf4feb6493fe91500b7e07e1ca2f082b87696b4136f7bf",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/quantity/OwnedRemainder$Snapshot.class",
+        "bytes": 2878,
+        "oldSha256": "156652d3ed7d2f8082ecfb79cddc498272ff7b3bec105d0e120143b21a51138f",
+        "currentSha256": "156652d3ed7d2f8082ecfb79cddc498272ff7b3bec105d0e120143b21a51138f",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/quantity/OwnedRemainder$State.class",
+        "bytes": 1346,
+        "oldSha256": "3843167ec5ed88b62740bef88f6925dff2fae9e33f0bd74445a93a3406597506",
+        "currentSha256": "3843167ec5ed88b62740bef88f6925dff2fae9e33f0bd74445a93a3406597506",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/quantity/OwnedRemainder.class",
+        "bytes": 4480,
+        "oldSha256": "7231c347dc8fff18ea8d6e10b3e9e15eeee9bee7e3ca51f71bdba0196309fb36",
+        "currentSha256": "7231c347dc8fff18ea8d6e10b3e9e15eeee9bee7e3ca51f71bdba0196309fb36",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/quantity/Quantity.class",
+        "bytes": 2431,
+        "oldSha256": "e2e8c10deed08cc27673f35588cf1d663386c6f0b0d2dffa32670995590ac893",
+        "currentSha256": "e2e8c10deed08cc27673f35588cf1d663386c6f0b0d2dffa32670995590ac893",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/rules/Rule$Constant.class",
+        "bytes": 702,
+        "oldSha256": "379e114dff0b77225d148fb2271bba0f8d67cc484cf1a506fb3607c9cfb90407",
+        "currentSha256": "379e114dff0b77225d148fb2271bba0f8d67cc484cf1a506fb3607c9cfb90407",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/Rule$Junction.class",
+        "bytes": 1305,
+        "oldSha256": "4d7cd4d6181859fa7a718b8c06b72f0066c972e1fb80f6619f0df90d0a6f31d9",
+        "currentSha256": "4d7cd4d6181859fa7a718b8c06b72f0066c972e1fb80f6619f0df90d0a6f31d9",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/Rule$Leaf.class",
+        "bytes": 948,
+        "oldSha256": "d1f2b2d2fdfd9a75fb6c6d780e7056cc59dbf7d56fea935db433e96ece9d557e",
+        "currentSha256": "d1f2b2d2fdfd9a75fb6c6d780e7056cc59dbf7d56fea935db433e96ece9d557e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/Rule$Negation.class",
+        "bytes": 793,
+        "oldSha256": "f7d6704681134d8b1cdd04f9770ebe7da47a77b34b3c6636539a4bf451a6ebe3",
+        "currentSha256": "f7d6704681134d8b1cdd04f9770ebe7da47a77b34b3c6636539a4bf451a6ebe3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/Rule.class",
+        "bytes": 3469,
+        "oldSha256": "1130046f009c49379bf4e4288ec5071692176fe31d00f88f278683c9dfaf4eee",
+        "currentSha256": "1130046f009c49379bf4e4288ec5071692176fe31d00f88f278683c9dfaf4eee",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/RuleEvaluation$Observation.class",
+        "bytes": 2780,
+        "oldSha256": "0ccbcdbb9cc67ce1c025505a3d56fdc31975f32794e9188a9fa0196ec9988c1a",
+        "currentSha256": "0ccbcdbb9cc67ce1c025505a3d56fdc31975f32794e9188a9fa0196ec9988c1a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/RuleEvaluation.class",
+        "bytes": 2588,
+        "oldSha256": "ae96f0b26d65636b2bd21ee7a174cb4c0a7682e91756ef4a5cb65f193f3ae8f4",
+        "currentSha256": "ae96f0b26d65636b2bd21ee7a174cb4c0a7682e91756ef4a5cb65f193f3ae8f4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/RuleEvaluationException.class",
+        "bytes": 1119,
+        "oldSha256": "f37f61313395b2cde38aa00bf4ef7a3593e168abee2d3b4b5d72519f6d1a953c",
+        "currentSha256": "f37f61313395b2cde38aa00bf4ef7a3593e168abee2d3b4b5d72519f6d1a953c",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/RulePlan$1.class",
+        "bytes": 748,
+        "oldSha256": "8edb96d63a4d3691e1adfe8f289e52d925c1f0d4ce88e793c2ac878acb87f8e7",
+        "currentSha256": "8edb96d63a4d3691e1adfe8f289e52d925c1f0d4ce88e793c2ac878acb87f8e7",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/RulePlan$NodeDepth.class",
+        "bytes": 2102,
+        "oldSha256": "64c9e74ef8ac79abede6f84909a1f9741e54bfd5601df9ece2891cffbf93791e",
+        "currentSha256": "64c9e74ef8ac79abede6f84909a1f9741e54bfd5601df9ece2891cffbf93791e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/RulePlan.class",
+        "bytes": 7272,
+        "oldSha256": "1334c2e8e4855667abafb72dd06c6373d2c4610959bbfd426c8bcf8390531cb4",
+        "currentSha256": "1334c2e8e4855667abafb72dd06c6373d2c4610959bbfd426c8bcf8390531cb4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/RuleState.class",
+        "bytes": 1151,
+        "oldSha256": "b5b97b1cf57bb69ffb2a40aef898f64e303f08fef3cf46ae22730913fe8cebe1",
+        "currentSha256": "b5b97b1cf57bb69ffb2a40aef898f64e303f08fef3cf46ae22730913fe8cebe1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/rules/package-info.class",
+        "bytes": 207,
+        "oldSha256": "8f8f34259a24c360030ffbda2b9a07caf2723f3c968b01a58c91f023dd68c3a9",
+        "currentSha256": "8f8f34259a24c360030ffbda2b9a07caf2723f3c968b01a58c91f023dd68c3a9",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/scheduling/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/scheduling/LatestTaskGate$Snapshot.class",
+        "bytes": 1869,
+        "oldSha256": "d7345e8edfba94ddd7fe0c0be7e9968601df48f3fa71fe40f0ffad2266657769",
+        "currentSha256": "d7345e8edfba94ddd7fe0c0be7e9968601df48f3fa71fe40f0ffad2266657769",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/scheduling/LatestTaskGate$Ticket.class",
+        "bytes": 845,
+        "oldSha256": "931062b6936243a526ca58d41a54aa45494910058324e199cbd45f3783a3e6c4",
+        "currentSha256": "931062b6936243a526ca58d41a54aa45494910058324e199cbd45f3783a3e6c4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/scheduling/LatestTaskGate.class",
+        "bytes": 3970,
+        "oldSha256": "6dac56b0e7d6ee533ec1a199ca3ebfffb783203c5b67d9fb7470ef57c9a536f5",
+        "currentSha256": "6dac56b0e7d6ee533ec1a199ca3ebfffb783203c5b67d9fb7470ef57c9a536f5",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/scheduling/WakeGate$Attempt.class",
+        "bytes": 1815,
+        "oldSha256": "961f74ad1fe52cc0e5cdf85d82da4174c69b5b987a102826e41f0010779347b3",
+        "currentSha256": "961f74ad1fe52cc0e5cdf85d82da4174c69b5b987a102826e41f0010779347b3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/scheduling/WakeGate$Outcome.class",
+        "bytes": 1333,
+        "oldSha256": "e305e3433a1109a305818269c1dd5c9b1e861432329a48121e21a29711fdae54",
+        "currentSha256": "e305e3433a1109a305818269c1dd5c9b1e861432329a48121e21a29711fdae54",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/scheduling/WakeGate.class",
+        "bytes": 2005,
+        "oldSha256": "9fa344b907f62ee7800f2fab35c640a6081f2a570f85cc9e6d60a681588ff168",
+        "currentSha256": "9fa344b907f62ee7800f2fab35c640a6081f2a570f85cc9e6d60a681588ff168",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/scheduling/package-info.class",
+        "bytes": 212,
+        "oldSha256": "5e5e75fd1f477fd6506d5209802296563887f650bf626c5c7f5187102ef60b44",
+        "currentSha256": "5e5e75fd1f477fd6506d5209802296563887f650bf626c5c7f5187102ef60b44",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/transform/OwnedValuePolicy.class",
+        "bytes": 336,
+        "oldSha256": "e2d23e8b2c1992a460535e0a1ba80f8585d6e40fc41137996ada78e8cd54a697",
+        "currentSha256": "e2d23e8b2c1992a460535e0a1ba80f8585d6e40fc41137996ada78e8cd54a697",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformAttempt$Abort.class",
+        "bytes": 1193,
+        "oldSha256": "58d91e7bb11ebe7dfb8bb124e19d576a6fd918226348f8b26b9cd102372d13b9",
+        "currentSha256": "58d91e7bb11ebe7dfb8bb124e19d576a6fd918226348f8b26b9cd102372d13b9",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformAttempt.class",
+        "bytes": 11591,
+        "oldSha256": "d03dbea39efb52bd87667f0547df630861348dcd80a10c2fba02c4dd2207d5f3",
+        "currentSha256": "d03dbea39efb52bd87667f0547df630861348dcd80a10c2fba02c4dd2207d5f3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformDecision$Cancel.class",
+        "bytes": 1961,
+        "oldSha256": "2cebd501189c8a5ee322b4279131c4d636fe659a0c82fb1ca4e4e1eaf623c17a",
+        "currentSha256": "2cebd501189c8a5ee322b4279131c4d636fe659a0c82fb1ca4e4e1eaf623c17a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformDecision$Continue.class",
+        "bytes": 2079,
+        "oldSha256": "972038d915b702fef6673bd3979af6ede5dcbaa7a7ce999543d2d386854cfde1",
+        "currentSha256": "972038d915b702fef6673bd3979af6ede5dcbaa7a7ce999543d2d386854cfde1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformDecision.class",
+        "bytes": 1153,
+        "oldSha256": "9b66b4b7459cbe3ad7d2e38deba40c91331d8cbc3daf201c5429653ff9efa305",
+        "currentSha256": "9b66b4b7459cbe3ad7d2e38deba40c91331d8cbc3daf201c5429653ff9efa305",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformPipeline.class",
+        "bytes": 3681,
+        "oldSha256": "0b38324be74fb698313b0abc78caf9b926a85b4715e5752199f5d4aa33bad4a4",
+        "currentSha256": "0b38324be74fb698313b0abc78caf9b926a85b4715e5752199f5d4aa33bad4a4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformResult$Failure.class",
+        "bytes": 3442,
+        "oldSha256": "51bf7038762d1601b837985253f011d10495d23e64b6a020eae4d2433f3781ee",
+        "currentSha256": "51bf7038762d1601b837985253f011d10495d23e64b6a020eae4d2433f3781ee",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformResult$Phase.class",
+        "bytes": 1656,
+        "oldSha256": "6ed58aae7357d4d573a240c8f30f163522886684e6b56ecac17f4114c0b460ae",
+        "currentSha256": "6ed58aae7357d4d573a240c8f30f163522886684e6b56ecac17f4114c0b460ae",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformResult$Status.class",
+        "bytes": 1523,
+        "oldSha256": "03455db7d2d73306829248f76accb20f63ae839ccc8dcd457993dfee6b413935",
+        "currentSha256": "03455db7d2d73306829248f76accb20f63ae839ccc8dcd457993dfee6b413935",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformResult$Success.class",
+        "bytes": 2055,
+        "oldSha256": "85ef13dc09be7ca6f8c408b0dab48bee00457dca03c2a1c85acbffe148275ba0",
+        "currentSha256": "85ef13dc09be7ca6f8c408b0dab48bee00457dca03c2a1c85acbffe148275ba0",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformResult.class",
+        "bytes": 573,
+        "oldSha256": "41f3bb31d9d06944d7a9b98373972a17e95b1efec54b11a5e75fc2690941b938",
+        "currentSha256": "41f3bb31d9d06944d7a9b98373972a17e95b1efec54b11a5e75fc2690941b938",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/TransformStep.class",
+        "bytes": 3767,
+        "oldSha256": "5c1eeca7b754a1939f2d8257a045b939d1632e242ffff0c7d11384fef3ed2e4a",
+        "currentSha256": "5c1eeca7b754a1939f2d8257a045b939d1632e242ffff0c7d11384fef3ed2e4a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/transform/package-info.class",
+        "bytes": 211,
+        "oldSha256": "d998455b792605492166ba8fa1beb8e81ae52ff1d1208746b666d7be598019c3",
+        "currentSha256": "d998455b792605492166ba8fa1beb8e81ae52ff1d1208746b666d7be598019c3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/validation/BoundedReader.class",
+        "bytes": 2369,
+        "oldSha256": "d2c2e98a606ef3ca421f722fa01d07721bd77e468027c1ae7f2f42a63666b34f",
+        "currentSha256": "d2c2e98a606ef3ca421f722fa01d07721bd77e468027c1ae7f2f42a63666b34f",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodeBudget.class",
+        "bytes": 2857,
+        "oldSha256": "ddff3d435b581ab2547a7fc302510dd1c738107bb5ddb077fb8e4b96690fe7b6",
+        "currentSha256": "ddff3d435b581ab2547a7fc302510dd1c738107bb5ddb077fb8e4b96690fe7b6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodeException.class",
+        "bytes": 1411,
+        "oldSha256": "d3513fdd8f135d34d58f6784a24fbfbb8f0b23e1ce26203f1dd7758fa1e8d4cf",
+        "currentSha256": "d3513fdd8f135d34d58f6784a24fbfbb8f0b23e1ce26203f1dd7758fa1e8d4cf",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodeLimits.class",
+        "bytes": 2249,
+        "oldSha256": "42c1c709aabd34aa4e5a2dd349b75c5e37c3dda72fa7e5ac55a491392a0d9d72",
+        "currentSha256": "42c1c709aabd34aa4e5a2dd349b75c5e37c3dda72fa7e5ac55a491392a0d9d72",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodePath.class",
+        "bytes": 2529,
+        "oldSha256": "277d2b05fc330c5ce3a0dcd90d38af4b05592653ca45547eb793a7645c9b1757",
+        "currentSha256": "277d2b05fc330c5ce3a0dcd90d38af4b05592653ca45547eb793a7645c9b1757",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodeProblem$Code.class",
+        "bytes": 1517,
+        "oldSha256": "2e440320717f825dd4e2eda337d35d1cf85110f3de2aea9e56910b1d53c88166",
+        "currentSha256": "2e440320717f825dd4e2eda337d35d1cf85110f3de2aea9e56910b1d53c88166",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodeProblem.class",
+        "bytes": 3173,
+        "oldSha256": "679f7906145e2b4cf2bba63993ca98584974f301f0a35127997a295c8295dec1",
+        "currentSha256": "679f7906145e2b4cf2bba63993ca98584974f301f0a35127997a295c8295dec1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodeResult$Rejected.class",
+        "bytes": 2351,
+        "oldSha256": "9eb8ef213ee6824ddc4a0ac9266c1b37df97c5c07a3548d182558d90356b11a0",
+        "currentSha256": "9eb8ef213ee6824ddc4a0ac9266c1b37df97c5c07a3548d182558d90356b11a0",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodeResult$Success.class",
+        "bytes": 2004,
+        "oldSha256": "4bc3ce3bcaf949b6c0c3ff77f3c196af9b645bf1a0d452f80a62af6a495b7711",
+        "currentSha256": "4bc3ce3bcaf949b6c0c3ff77f3c196af9b645bf1a0d452f80a62af6a495b7711",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/DecodeResult.class",
+        "bytes": 422,
+        "oldSha256": "d85790af5501e7d3f2110acd89d04d7c2f8084b46471da40f344450cc1b2b6c1",
+        "currentSha256": "d85790af5501e7d3f2110acd89d04d7c2f8084b46471da40f344450cc1b2b6c1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/RejectedData$Complete.class",
+        "bytes": 1301,
+        "oldSha256": "5d75c54cb6d2257a474619341e287e52c4192eefcde05368d18ab7dfd5d69a4a",
+        "currentSha256": "5d75c54cb6d2257a474619341e287e52c4192eefcde05368d18ab7dfd5d69a4a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/RejectedData$None.class",
+        "bytes": 1356,
+        "oldSha256": "42f5f9fac36efafdea499a005c3b27a1312455b3065c41a1d8754ef5c97b12b4",
+        "currentSha256": "42f5f9fac36efafdea499a005c3b27a1312455b3065c41a1d8754ef5c97b12b4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/RejectedData$Omitted.class",
+        "bytes": 1839,
+        "oldSha256": "53124a484c32c12278d66bef031b5fba7f71dc01ceadf1cf9360229d51b18ce3",
+        "currentSha256": "53124a484c32c12278d66bef031b5fba7f71dc01ceadf1cf9360229d51b18ce3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/RejectedData$Reason.class",
+        "bytes": 1366,
+        "oldSha256": "a6666a8e7f5527649c04d11a2f7fef4a68932223a698c31b4f032b8e041c2bf6",
+        "currentSha256": "a6666a8e7f5527649c04d11a2f7fef4a68932223a698c31b4f032b8e041c2bf6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/RejectedData.class",
+        "bytes": 499,
+        "oldSha256": "c7e83231891c4e7a0ed3d783350fdb1b91f6255065c23ada5e97db633a605e7f",
+        "currentSha256": "c7e83231891c4e7a0ed3d783350fdb1b91f6255065c23ada5e97db633a605e7f",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/validation/package-info.class",
+        "bytes": 212,
+        "oldSha256": "7fcb99d3be6d7ceb0ba72344e857874038d5afeffae11c42fcd2c5e8be65111a",
+        "currentSha256": "7fcb99d3be6d7ceb0ba72344e857874038d5afeffae11c42fcd2c5e8be65111a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/world/BlockPosition.class",
+        "bytes": 1617,
+        "oldSha256": "302af090b4da185803d2e72e2d94654bbb785bde8c2f64be555cfc89fe2abbeb",
+        "currentSha256": "302af090b4da185803d2e72e2d94654bbb785bde8c2f64be555cfc89fe2abbeb",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/BlockVolume.class",
+        "bytes": 3637,
+        "oldSha256": "3ce103a55e016059a1110034f82a0ad0936413112b93d5a74e130b68a8466be4",
+        "currentSha256": "3ce103a55e016059a1110034f82a0ad0936413112b93d5a74e130b68a8466be4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Cancelled.class",
+        "bytes": 2669,
+        "oldSha256": "c79498f0a44693715564bf2733bb605044b329c0dda703eeeb84d33de4d16088",
+        "currentSha256": "c79498f0a44693715564bf2733bb605044b329c0dda703eeeb84d33de4d16088",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$CompleteMiss.class",
+        "bytes": 2688,
+        "oldSha256": "edcf6a3fcb29fd89ee5318fa980bd311beba29e3243d4f497c3fc7ba35bd6bc4",
+        "currentSha256": "edcf6a3fcb29fd89ee5318fa980bd311beba29e3243d4f497c3fc7ba35bd6bc4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Direction.class",
+        "bytes": 1445,
+        "oldSha256": "09def66293c689a413fac00c0443280a02856ca68ceb31f83274cc780e992f04",
+        "currentSha256": "09def66293c689a413fac00c0443280a02856ca68ceb31f83274cc780e992f04",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Exhausted.class",
+        "bytes": 3018,
+        "oldSha256": "e624d6ae376c793adc0dfc292900b8de7203d32bf976089a7c2ddb1d82ad8dc8",
+        "currentSha256": "e624d6ae376c793adc0dfc292900b8de7203d32bf976089a7c2ddb1d82ad8dc8",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Limit.class",
+        "bytes": 1329,
+        "oldSha256": "9496feabb45e3edc3d690ca8ca842948bcaec72183f8aa64a63e3ac55324f3a5",
+        "currentSha256": "9496feabb45e3edc3d690ca8ca842948bcaec72183f8aa64a63e3ac55324f3a5",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Limits.class",
+        "bytes": 2121,
+        "oldSha256": "22a8afa2f4ef0799fc6536ccbd7ea16e457acd959b049599451a8878e33932fd",
+        "currentSha256": "22a8afa2f4ef0799fc6536ccbd7ea16e457acd959b049599451a8878e33932fd",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Match.class",
+        "bytes": 3584,
+        "oldSha256": "e98c89d8d89214b2ba995a5e86765c239d4eaf4ca6c82581d660e8a704c58804",
+        "currentSha256": "e98c89d8d89214b2ba995a5e86765c239d4eaf4ca6c82581d660e8a704c58804",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Outside.class",
+        "bytes": 3292,
+        "oldSha256": "938cc722b7f371bc88d6ca1342d79d881c860c1d852655f6353bd8e44f494340",
+        "currentSha256": "938cc722b7f371bc88d6ca1342d79d881c860c1d852655f6353bd8e44f494340",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$OutsideReason.class",
+        "bytes": 1337,
+        "oldSha256": "903c8febeb914b02c3cd46b7ef89ec708155a7438ecf393fb9baf9993649440a",
+        "currentSha256": "903c8febeb914b02c3cd46b7ef89ec708155a7438ecf393fb9baf9993649440a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Request.class",
+        "bytes": 2668,
+        "oldSha256": "2c3341677841e946e47d83bb50f169f56dea66ad45959e94549c86df68beeb2b",
+        "currentSha256": "2c3341677841e946e47d83bb50f169f56dea66ad45959e94549c86df68beeb2b",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Result.class",
+        "bytes": 984,
+        "oldSha256": "caa4778385806e0835ea299da4eed231052cf898ed444ee81a464fcdadf2dfa6",
+        "currentSha256": "caa4778385806e0835ea299da4eed231052cf898ed444ee81a464fcdadf2dfa6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Stale.class",
+        "bytes": 2655,
+        "oldSha256": "681aa5e5ec5dcf3eceab31e1b73925339b3d38914439c9fa94be268979af9cd5",
+        "currentSha256": "681aa5e5ec5dcf3eceab31e1b73925339b3d38914439c9fa94be268979af9cd5",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Unavailable.class",
+        "bytes": 3127,
+        "oldSha256": "5e59cb6dc63f8c84cd6d03718308ec86f2e9a3d7742e4ed2a8ab49e3f695dc08",
+        "currentSha256": "5e59cb6dc63f8c84cd6d03718308ec86f2e9a3d7742e4ed2a8ab49e3f695dc08",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery$Work.class",
+        "bytes": 2120,
+        "oldSha256": "13cca9ace9f17a7d7ac8bbd588fb12a196c24a681a316159da2700487c576948",
+        "currentSha256": "13cca9ace9f17a7d7ac8bbd588fb12a196c24a681a316159da2700487c576948",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/VerticalQuery.class",
+        "bytes": 1900,
+        "oldSha256": "63ffd06b744555dc1011d364a7143c65ef4d0a401d5a23a6ce1fa8a3c3df4161",
+        "currentSha256": "63ffd06b744555dc1011d364a7143c65ef4d0a401d5a23a6ce1fa8a3c3df4161",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Cell.class",
+        "bytes": 483,
+        "oldSha256": "6e378aa91f6d8cba4e6c8fe77e74947d82a72c6b75469125e5c1cd5464479d90",
+        "currentSha256": "6e378aa91f6d8cba4e6c8fe77e74947d82a72c6b75469125e5c1cd5464479d90",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Exhausted.class",
+        "bytes": 2573,
+        "oldSha256": "036f373b40ce518a449028f91343f4e4b82d32e2078fe98ffad59a12573073d5",
+        "currentSha256": "036f373b40ce518a449028f91343f4e4b82d32e2078fe98ffad59a12573073d5",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Known.class",
+        "bytes": 2833,
+        "oldSha256": "6c23e78674b30cd11a44a3db1450c8c4e07cc2d4c16ac899457237ce64eae313",
+        "currentSha256": "6c23e78674b30cd11a44a3db1450c8c4e07cc2d4c16ac899457237ce64eae313",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Limit.class",
+        "bytes": 1418,
+        "oldSha256": "c8de56ab9cbcbc019273f041c6474e42b1d9e6166fd03a8fd25ce8ef54c93312",
+        "currentSha256": "c8de56ab9cbcbc019273f041c6474e42b1d9e6166fd03a8fd25ce8ef54c93312",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Limits.class",
+        "bytes": 2153,
+        "oldSha256": "32bbef812a205de59e5275bcc0d156bb564d5bfa59b9e26b4115c3e4467b7a9d",
+        "currentSha256": "32bbef812a205de59e5275bcc0d156bb564d5bfa59b9e26b4115c3e4467b7a9d",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Missing.class",
+        "bytes": 2230,
+        "oldSha256": "ff4933e47c4afd79af96944948562e08a8258ffab5ebce91adb534457a1f203a",
+        "currentSha256": "ff4933e47c4afd79af96944948562e08a8258ffab5ebce91adb534457a1f203a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$MissingReason.class",
+        "bytes": 1409,
+        "oldSha256": "d1c5b3399aee414930d754cb6d4c8c5f40223f603bbf86ee63724281e911ccb3",
+        "currentSha256": "d1c5b3399aee414930d754cb6d4c8c5f40223f603bbf86ee63724281e911ccb3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Outside.class",
+        "bytes": 2648,
+        "oldSha256": "8c0793d8b7f39a7a379dd50da470a3f3e75fa65c827c4d98759677f184b82927",
+        "currentSha256": "8c0793d8b7f39a7a379dd50da470a3f3e75fa65c827c4d98759677f184b82927",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Present.class",
+        "bytes": 2079,
+        "oldSha256": "d57296b118439f9bdd8e57b669cd6f298d678081e62a73de51d4068a75d6269c",
+        "currentSha256": "d57296b118439f9bdd8e57b669cd6f298d678081e62a73de51d4068a75d6269c",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Reader.class",
+        "bytes": 654,
+        "oldSha256": "d3a18ebebea11a72649b954d12ff08b4217a88d339ea6ef6b5d4ae41c712635a",
+        "currentSha256": "d3a18ebebea11a72649b954d12ff08b4217a88d339ea6ef6b5d4ae41c712635a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Result.class",
+        "bytes": 841,
+        "oldSha256": "16a6465e3fb189ae4195db5a9ce9c697f35952a5dff42a90851dff678124079d",
+        "currentSha256": "16a6465e3fb189ae4195db5a9ce9c697f35952a5dff42a90851dff678124079d",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Snapshot.class",
+        "bytes": 2567,
+        "oldSha256": "87117f7785cd19814bd10253e97cb99f282fa0de67fcad647b930f14517a580c",
+        "currentSha256": "87117f7785cd19814bd10253e97cb99f282fa0de67fcad647b930f14517a580c",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Stale.class",
+        "bytes": 2476,
+        "oldSha256": "0d5679a13fe1ae66b0e67d93dc1dfa61b13628be42c783d2141b07e3fe04fd05",
+        "currentSha256": "0d5679a13fe1ae66b0e67d93dc1dfa61b13628be42c783d2141b07e3fe04fd05",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Unavailable.class",
+        "bytes": 2901,
+        "oldSha256": "22db2f046aa2b2d8ebf238667bcc487f326a1f02078592122b2779bb57c38e80",
+        "currentSha256": "22db2f046aa2b2d8ebf238667bcc487f326a1f02078592122b2779bb57c38e80",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations$Work.class",
+        "bytes": 1838,
+        "oldSha256": "23c126c605f4fca817d1aae9193929e51c2717b29110d725798a99ac0ef9082f",
+        "currentSha256": "23c126c605f4fca817d1aae9193929e51c2717b29110d725798a99ac0ef9082f",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/world/WorldObservations.class",
+        "bytes": 12556,
+        "oldSha256": "d52846dccef14733dda97597cd5a7a523be908f171c4e4555363ca0dc176f8fd",
+        "currentSha256": "d52846dccef14733dda97597cd5a7a523be908f171c4e4555363ca0dc176f8fd",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/MinecraftImages$Dimensions.class",
+        "bytes": 1807,
+        "oldSha256": "42cb5b9fbe0fb2a0e12dcf942befca00bd33e5dc305258c89ad84557daf7a070",
+        "currentSha256": "42cb5b9fbe0fb2a0e12dcf942befca00bd33e5dc305258c89ad84557daf7a070",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/MinecraftImages$Limits.class",
+        "bytes": 2233,
+        "oldSha256": "41acc37b12df9b3427327e98adb9e1646fa82b916083f26755eee7789e83431b",
+        "currentSha256": "41acc37b12df9b3427327e98adb9e1646fa82b916083f26755eee7789e83431b",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/MinecraftImages$Rejected.class",
+        "bytes": 2157,
+        "oldSha256": "aef894c416136dadd81fab9f503c53d25f629c0f45eb84f73528c08426d84d91",
+        "currentSha256": "aef894c416136dadd81fab9f503c53d25f629c0f45eb84f73528c08426d84d91",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/MinecraftImages$Result.class",
+        "bytes": 462,
+        "oldSha256": "17ab193e3eba041c80743625f4f626120025b9c6308396a9631d66f7f6431531",
+        "currentSha256": "17ab193e3eba041c80743625f4f626120025b9c6308396a9631d66f7f6431531",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/MinecraftImages.class",
+        "bytes": 10617,
+        "oldSha256": "fea4eea259a2ee9c562657a12080e1fb0d52c299e0b9916ad53b26198548ccbb",
+        "currentSha256": "fea4eea259a2ee9c562657a12080e1fb0d52c299e0b9916ad53b26198548ccbb",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/ResourceFailures$Failure.class",
+        "bytes": 2478,
+        "oldSha256": "412dd74c48db9a2e5a19b4e7976b737e3cab89a87ff26934e26b47b6bbdb8ac0",
+        "currentSha256": "412dd74c48db9a2e5a19b4e7976b737e3cab89a87ff26934e26b47b6bbdb8ac0",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/ResourceFailures$InvalidResource.class",
+        "bytes": 934,
+        "oldSha256": "9ccead0d33e76eac0b4a5b990814b323f574ecfc8e67123bb14418dc7ab27053",
+        "currentSha256": "9ccead0d33e76eac0b4a5b990814b323f574ecfc8e67123bb14418dc7ab27053",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/ResourceFailures$Key.class",
+        "bytes": 2258,
+        "oldSha256": "19895b489c0c9fddc1dfb50623063b2493f600a59002a9a997241d4ee725bcd5",
+        "currentSha256": "19895b489c0c9fddc1dfb50623063b2493f600a59002a9a997241d4ee725bcd5",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/ResourceFailures$Kind.class",
+        "bytes": 1583,
+        "oldSha256": "06b947e38bfb1e27395a98a20f6cc0661be38c30650b9cc4267b190ae575c760",
+        "currentSha256": "06b947e38bfb1e27395a98a20f6cc0661be38c30650b9cc4267b190ae575c760",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/ResourceFailures.class",
+        "bytes": 5520,
+        "oldSha256": "3ca414e39a154a8d9606ee30e97017c7aafae9c7a6784cb55d5a5c3d73fae7b2",
+        "currentSha256": "3ca414e39a154a8d9606ee30e97017c7aafae9c7a6784cb55d5a5c3d73fae7b2",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/VisualResourceService$1.class",
+        "bytes": 1816,
+        "oldSha256": "ba403a8ee57ac460283beed51a8dc7f1a0bac44a8271e0c3718caf737dd76cdf",
+        "currentSha256": "ba403a8ee57ac460283beed51a8dc7f1a0bac44a8271e0c3718caf737dd76cdf",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/VisualResourceService$Images.class",
+        "bytes": 434,
+        "oldSha256": "b1e0c537facd1c2fd4a16bf7eee1d316e628b937a8697530362bb819d9d67352",
+        "currentSha256": "b1e0c537facd1c2fd4a16bf7eee1d316e628b937a8697530362bb819d9d67352",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/VisualResourceService$ResourceType.class",
+        "bytes": 1511,
+        "oldSha256": "f4e95e6f0840e4733b74e845c970e32ca992693b725877eeeb3967e4bf794548",
+        "currentSha256": "f4e95e6f0840e4733b74e845c970e32ca992693b725877eeeb3967e4bf794548",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/presentation/VisualResourceService.class",
+        "bytes": 16281,
+        "oldSha256": "a770343014fc0063e48d5f382a37f2aa581170d79e0fff86f582310ab11a9b9b",
+        "currentSha256": "a770343014fc0063e48d5f382a37f2aa581170d79e0fff86f582310ab11a9b9b",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/client/program/LwjglProgramBackend$1.class",
+        "bytes": 872,
+        "oldSha256": "346073e0d4266a0e6f0a1e53b8b4ab55fb8912058d03d0cb20e09f9c0a2d5d45",
+        "currentSha256": "346073e0d4266a0e6f0a1e53b8b4ab55fb8912058d03d0cb20e09f9c0a2d5d45",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/LwjglProgramBackend.class",
+        "bytes": 10607,
+        "oldSha256": "f2e564cc9f6017141ca4a09ff73f1760167755901dd7ffc91d6fbda4b3c90c59",
+        "currentSha256": "f2e564cc9f6017141ca4a09ff73f1760167755901dd7ffc91d6fbda4b3c90c59",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramBackend$ActiveUniform.class",
+        "bytes": 2119,
+        "oldSha256": "e1bcbe0afb2e223ae696f5cb5a84b42d791c543de0c33a495ae1d7ef266c5665",
+        "currentSha256": "e1bcbe0afb2e223ae696f5cb5a84b42d791c543de0c33a495ae1d7ef266c5665",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramBackend$Stage.class",
+        "bytes": 1309,
+        "oldSha256": "35f89b867e749d9e927925403485456fcf5f13ce051ea1bc0313e292f8fa0190",
+        "currentSha256": "35f89b867e749d9e927925403485456fcf5f13ce051ea1bc0313e292f8fa0190",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramBackend.class",
+        "bytes": 1349,
+        "oldSha256": "aab695d5a6272fe1de480b77f0b1eaabf9ba87af60f08bf174590616043e5927",
+        "currentSha256": "aab695d5a6272fe1de480b77f0b1eaabf9ba87af60f08bf174590616043e5927",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$Binding.class",
+        "bytes": 2337,
+        "oldSha256": "5676bf2bb9a44702535085cff24282a561809632a4f7968a1f31946bcaf61878",
+        "currentSha256": "5676bf2bb9a44702535085cff24282a561809632a4f7968a1f31946bcaf61878",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$Diagnostic.class",
+        "bytes": 1752,
+        "oldSha256": "7f6f1775f2e0516ddf2d2c5f7b45b73625213713456aebcc073b8b9f19eab9f3",
+        "currentSha256": "7f6f1775f2e0516ddf2d2c5f7b45b73625213713456aebcc073b8b9f19eab9f3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$DrainResult.class",
+        "bytes": 1836,
+        "oldSha256": "6eb68b6481a69607000c40b2e17fa778dd78e58a99acf2aa918f86881e0ee80b",
+        "currentSha256": "6eb68b6481a69607000c40b2e17fa778dd78e58a99acf2aa918f86881e0ee80b",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$Limits.class",
+        "bytes": 2794,
+        "oldSha256": "f132d8d676e8ba74614837bc0a91dac1763edb53336258f4ba52a26ae666d240",
+        "currentSha256": "f132d8d676e8ba74614837bc0a91dac1763edb53336258f4ba52a26ae666d240",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$NativeObject.class",
+        "bytes": 935,
+        "oldSha256": "e94b569a96f4c96a7924de6d484c2fd897e88a8e73b662217eceac147c03b2b4",
+        "currentSha256": "e94b569a96f4c96a7924de6d484c2fd897e88a8e73b662217eceac147c03b2b4",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$ObjectKind.class",
+        "bytes": 1343,
+        "oldSha256": "31dff2a488c48667b3324e2feb567b36c7b611aee65414384d53d59dcf037ec0",
+        "currentSha256": "31dff2a488c48667b3324e2feb567b36c7b611aee65414384d53d59dcf037ec0",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$ObjectState.class",
+        "bytes": 1451,
+        "oldSha256": "ac0dbed60c9e58c4f6c8cbd61ad34c2cd971ea64a7a17c63989a796d14a03af7",
+        "currentSha256": "ac0dbed60c9e58c4f6c8cbd61ad34c2cd971ea64a7a17c63989a796d14a03af7",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$Opened.class",
+        "bytes": 1741,
+        "oldSha256": "d972029148716cc82ff772c40231be90b15abde5c460816c30215d03284874a1",
+        "currentSha256": "d972029148716cc82ff772c40231be90b15abde5c460816c30215d03284874a1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$Opening.class",
+        "bytes": 437,
+        "oldSha256": "5253fd1af30292651de86757066e62a8d8903e806a286128e8add81f5e7cfaea",
+        "currentSha256": "5253fd1af30292651de86757066e62a8d8903e806a286128e8add81f5e7cfaea",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$Snapshot.class",
+        "bytes": 3908,
+        "oldSha256": "e9449679cfb51a699f3df8710e9aa36049c3d122749029df78c3e97d29c9d36a",
+        "currentSha256": "e9449679cfb51a699f3df8710e9aa36049c3d122749029df78c3e97d29c9d36a",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext$Unavailable.class",
+        "bytes": 1672,
+        "oldSha256": "e0f9b71a2773b9923d4579cdcfdc59e2aec14d328005c32d3548922a82fc5373",
+        "currentSha256": "e0f9b71a2773b9923d4579cdcfdc59e2aec14d328005c32d3548922a82fc5373",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramContext.class",
+        "bytes": 14994,
+        "oldSha256": "3b6ac60acab309abade789202ff0cf73376889970aba97d668e73c991ca4f1bc",
+        "currentSha256": "3b6ac60acab309abade789202ff0cf73376889970aba97d668e73c991ca4f1bc",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramDefinition.class",
+        "bytes": 4841,
+        "oldSha256": "f7e28ac7f13cb8a88512c6f3da863d563e7268b93debc0459ce7390e5c6e4844",
+        "currentSha256": "f7e28ac7f13cb8a88512c6f3da863d563e7268b93debc0459ce7390e5c6e4844",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$1.class",
+        "bytes": 986,
+        "oldSha256": "6d5af7811fd239724a5c4baa3a2572632beb589ae6cf122bb9ed27ebe6181798",
+        "currentSha256": "6d5af7811fd239724a5c4baa3a2572632beb589ae6cf122bb9ed27ebe6181798",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$Applied.class",
+        "bytes": 1784,
+        "oldSha256": "a4b52f0e98962a2265c523bf0b3db5b71161dc223958771b58f73bf6235012e6",
+        "currentSha256": "a4b52f0e98962a2265c523bf0b3db5b71161dc223958771b58f73bf6235012e6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$Borrow.class",
+        "bytes": 2126,
+        "oldSha256": "4b06864f326099a467e0f4e4f532b00b767a9524e7534f1a903d67b8040d91cb",
+        "currentSha256": "4b06864f326099a467e0f4e4f532b00b767a9524e7534f1a903d67b8040d91cb",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$Failed.class",
+        "bytes": 2163,
+        "oldSha256": "cf672a41ea6e44e953f8dedf1236900d222d1191b5560129eed33859df0c8966",
+        "currentSha256": "cf672a41ea6e44e953f8dedf1236900d222d1191b5560129eed33859df0c8966",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$Generation.class",
+        "bytes": 6287,
+        "oldSha256": "350a0955e5d04ba59e35ee5f1250b203fd064418364ea22f69219223e63874d0",
+        "currentSha256": "350a0955e5d04ba59e35ee5f1250b203fd064418364ea22f69219223e63874d0",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$GenerationState.class",
+        "bytes": 1490,
+        "oldSha256": "5b4c0bdedf031f4e6b8816fcd226fccda35dcad4413b875fa71b0bfdaef371a6",
+        "currentSha256": "5b4c0bdedf031f4e6b8816fcd226fccda35dcad4413b875fa71b0bfdaef371a6",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$Replacement.class",
+        "bytes": 442,
+        "oldSha256": "cfc3f1f077f662a45b950b8f52bd9c8d692f34d74069d8222a0e73065c5d32d3",
+        "currentSha256": "cfc3f1f077f662a45b950b8f52bd9c8d692f34d74069d8222a0e73065c5d32d3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$Snapshot.class",
+        "bytes": 2653,
+        "oldSha256": "267fd603c7e352143fce17f7d122fa9fc4a6a955b368a555675e704cb7084abb",
+        "currentSha256": "267fd603c7e352143fce17f7d122fa9fc4a6a955b368a555675e704cb7084abb",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource$Stage.class",
+        "bytes": 1518,
+        "oldSha256": "5faf9305d2f1791481bf56d76b70468b7a2336b7dd688107048818d499ae4a11",
+        "currentSha256": "5faf9305d2f1791481bf56d76b70468b7a2336b7dd688107048818d499ae4a11",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/ProgramResource.class",
+        "bytes": 11600,
+        "oldSha256": "aabec34b19881e801deae3a45db48b9b1c54648270545efb61cd7ede746e448c",
+        "currentSha256": "aabec34b19881e801deae3a45db48b9b1c54648270545efb61cd7ede746e448c",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformSpec.class",
+        "bytes": 2847,
+        "oldSha256": "73ff117cb821709ce393d77e07bf4537bef2fc85ac6b8c80f4bcf3b60cf33e32",
+        "currentSha256": "73ff117cb821709ce393d77e07bf4537bef2fc85ac6b8c80f4bcf3b60cf33e32",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Bool.class",
+        "bytes": 1763,
+        "oldSha256": "637a553a7330c882293bc5a77ab2bcbb8a720ed2c78a1fbd4e68e4a3bf4a21b3",
+        "currentSha256": "637a553a7330c882293bc5a77ab2bcbb8a720ed2c78a1fbd4e68e4a3bf4a21b3",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Float1.class",
+        "bytes": 1809,
+        "oldSha256": "9f0c9160f966215ec0ea44c2f7af8c499f5ee6f0f54fdb56f40a5aaa39c84f29",
+        "currentSha256": "9f0c9160f966215ec0ea44c2f7af8c499f5ee6f0f54fdb56f40a5aaa39c84f29",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Float2.class",
+        "bytes": 1933,
+        "oldSha256": "fd8fd873dcc9e86e14e6314d3ef54d624aa7ed7aaadd518890d2abb5aed44027",
+        "currentSha256": "fd8fd873dcc9e86e14e6314d3ef54d624aa7ed7aaadd518890d2abb5aed44027",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Float3.class",
+        "bytes": 2054,
+        "oldSha256": "7e00f5010ade38187ec741a2dd91d37538e9a7968a8775a1098b41ce2c7946c0",
+        "currentSha256": "7e00f5010ade38187ec741a2dd91d37538e9a7968a8775a1098b41ce2c7946c0",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Float4.class",
+        "bytes": 2177,
+        "oldSha256": "cd6b47316a27c003b1d2ffbb0ae72860a14574ae1fcb377c84db111d728e224e",
+        "currentSha256": "cd6b47316a27c003b1d2ffbb0ae72860a14574ae1fcb377c84db111d728e224e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Int1.class",
+        "bytes": 1756,
+        "oldSha256": "9c9ec006cd43be29356b9839e0679a023826be89954916bd655750850d771ca5",
+        "currentSha256": "9c9ec006cd43be29356b9839e0679a023826be89954916bd655750850d771ca5",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Matrix4.class",
+        "bytes": 2612,
+        "oldSha256": "9ac67e81b7a89d8b38347456a2e53cb4ef33b8fb09b100f82d07932cf36bff16",
+        "currentSha256": "9ac67e81b7a89d8b38347456a2e53cb4ef33b8fb09b100f82d07932cf36bff16",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Sampler2D.class",
+        "bytes": 1942,
+        "oldSha256": "8ae7bd1aedb8e1fe4a8e9c7e1751413f793a62f6d0fcfea882c31312d5916815",
+        "currentSha256": "8ae7bd1aedb8e1fe4a8e9c7e1751413f793a62f6d0fcfea882c31312d5916815",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue$Type.class",
+        "bytes": 1573,
+        "oldSha256": "1d8cb24ef838ddd374e80550d67b23d3b2ae81bb9e39c1dec2c102b64da75c52",
+        "currentSha256": "1d8cb24ef838ddd374e80550d67b23d3b2ae81bb9e39c1dec2c102b64da75c52",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/program/UniformValue.class",
+        "bytes": 1319,
+        "oldSha256": "d89bcdb9f87a68c07adc74eab04b59c2efe315580c859d5cc01a73dbcf927270",
+        "currentSha256": "d89bcdb9f87a68c07adc74eab04b59c2efe315580c859d5cc01a73dbcf927270",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/internal/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/internal/RegistrationHandle$1.class",
+        "bytes": 1025,
+        "oldSha256": "0e2f9ba7f6ccd3ff81b8e54f0be9cfdccdcbf1359f67d3eba85fd84e3540f49b",
+        "currentSha256": "0e2f9ba7f6ccd3ff81b8e54f0be9cfdccdcbf1359f67d3eba85fd84e3540f49b",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/internal/RegistrationHandle.class",
+        "bytes": 798,
+        "oldSha256": "5a32269ee6f96af4c9d092f8482d95bcbfc4b89a1490be5c30dec94596c3c7df",
+        "currentSha256": "5a32269ee6f96af4c9d092f8482d95bcbfc4b89a1490be5c30dec94596c3c7df",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/internal/ReleaseBatch$Release.class",
+        "bytes": 375,
+        "oldSha256": "a6fc8c9514cb79eae3cd453cd8a74a3886f163d30386a0b6512634611d8fc1e1",
+        "currentSha256": "a6fc8c9514cb79eae3cd453cd8a74a3886f163d30386a0b6512634611d8fc1e1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/internal/ReleaseBatch.class",
+        "bytes": 1504,
+        "oldSha256": "13f8482d814c28205d64b8fa50b265d55cc7bd725ceb97e30f67593a32ae5008",
+        "currentSha256": "13f8482d814c28205d64b8fa50b265d55cc7bd725ceb97e30f67593a32ae5008",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/",
+        "bytes": 0,
+        "oldSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/NbtDecoder$RetentionOutput.class",
+        "bytes": 1492,
+        "oldSha256": "beb8b5e0b5318c0394f0ccab591f9150318a43bd4fd8de195bcd8f59657a8441",
+        "currentSha256": "beb8b5e0b5318c0394f0ccab591f9150318a43bd4fd8de195bcd8f59657a8441",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/NbtDecoder.class",
+        "bytes": 6923,
+        "oldSha256": "ce3187394834d48464c1152b3ddac474d0b559969360fd1c49ccf2e576ef6520",
+        "currentSha256": "ce3187394834d48464c1152b3ddac474d0b559969360fd1c49ccf2e576ef6520",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/NbtLimits.class",
+        "bytes": 2466,
+        "oldSha256": "12c28d31f3a84ffa7ca1ba3134b17a00476113b92f4b59b1d72c7afdac1a6bd1",
+        "currentSha256": "12c28d31f3a84ffa7ca1ba3134b17a00476113b92f4b59b1d72c7afdac1a6bd1",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/NbtNode.class",
+        "bytes": 7009,
+        "oldSha256": "d7dbf379d2fbe0bd2582ae44c34b6206c7f36da2e3e98909b8bf6c536ea0d302",
+        "currentSha256": "d7dbf379d2fbe0bd2582ae44c34b6206c7f36da2e3e98909b8bf6c536ea0d302",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/NbtSchema.class",
+        "bytes": 459,
+        "oldSha256": "6825073f21f5fc9d592031df8a298f5285a5150099c099c40389e96855eccc49",
+        "currentSha256": "6825073f21f5fc9d592031df8a298f5285a5150099c099c40389e96855eccc49",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/NbtType.class",
+        "bytes": 3504,
+        "oldSha256": "985fa18f89325285ce0cbd9d912a7b8b0bf2ef9e221099c20b5b6cf9affdbb0e",
+        "currentSha256": "985fa18f89325285ce0cbd9d912a7b8b0bf2ef9e221099c20b5b6cf9affdbb0e",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/NbtValidation$1.class",
+        "bytes": 1210,
+        "oldSha256": "d377fa7cd561e3601ec28527f3b026d4613f83e37bc8762b2942bbeb4797bb93",
+        "currentSha256": "d377fa7cd561e3601ec28527f3b026d4613f83e37bc8762b2942bbeb4797bb93",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/NbtValidation.class",
+        "bytes": 6285,
+        "oldSha256": "1736404902214a36e153a507f48b913e8cddffa3a0698ccbe9f3f83181432561",
+        "currentSha256": "1736404902214a36e153a507f48b913e8cddffa3a0698ccbe9f3f83181432561",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/minecraft/nbt/package-info.class",
+        "bytes": 211,
+        "oldSha256": "2f4038254ef381421ed4f6eb6d5361dd2ae95a7b4cb788814c47851e640103db",
+        "currentSha256": "2f4038254ef381421ed4f6eb6d5361dd2ae95a7b4cb788814c47851e640103db",
+        "identical": true,
+        "classfile": true
+      },
+      {
+        "entry": "fernflower_abstract_parameter_names.txt",
+        "bytes": 3065,
+        "oldSha256": "4a1ff520ac963e0229874646291f8645e2f7058f29aa316f2c9c7f5b12e5b81f",
+        "currentSha256": "4a1ff520ac963e0229874646291f8645e2f7058f29aa316f2c9c7f5b12e5b81f",
+        "identical": true,
+        "classfile": false
+      },
+      {
+        "entry": "mcmod.info",
+        "bytes": 395,
+        "oldSha256": "f0111fe6682b7fb5d2d9c76d28a4c4a38edb9baa428fde2c758ee97a717162b7",
+        "currentSha256": "f0111fe6682b7fb5d2d9c76d28a4c4a38edb9baa428fde2c758ee97a717162b7",
+        "identical": true,
+        "classfile": false
+      }
+    ],
+    "additions": [
+      {
+        "entry": "dev/orthlib/api/mesh/",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/api/mesh/MeshDefinition.class",
+        "bytes": 2559,
+        "sha256": "07aeaebea375d70731ed873ef5c7cd68af3b4ae1ebc37148faa4f53a4d5d4426",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/mesh/MeshInputs.class",
+        "bytes": 1880,
+        "sha256": "596f9c93513786a91c8d837bff33fb41b8d37935aca478a559b688f848811dea",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/mesh/MeshMaterial.class",
+        "bytes": 2731,
+        "sha256": "31c0a1ad0a458d6a3f859b8e3a7ba3aadab077d9439079906cce2fe1cbc04d9b",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/mesh/MeshQuad$1.class",
+        "bytes": 885,
+        "sha256": "83263d4c0acbf2e11bb5331c9c839376b90d4946633bac0c2f45b29dbe075749",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/mesh/MeshQuad.class",
+        "bytes": 9389,
+        "sha256": "e0ceb5e3173bf69bcbded391f09fd1d37ca9e7a80049b028f0be95f59ec8738f",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/mesh/MeshVertex.class",
+        "bytes": 2416,
+        "sha256": "407e505ef430bc1a056bf304450a5888a388e6e321c32bec67c07fb1808d0521",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/api/mesh/package-info.class",
+        "bytes": 206,
+        "sha256": "fd1a6768696ce2c79f2800a73c291f541f2dfc5b1775202f0f4c16a1f031e55f",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classfile": false
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshCapture$Identity.class",
+        "bytes": 1996,
+        "sha256": "546ab3aa6e4aaa557d5ab60d271d797085a706759952428ac14e4c574d744eac",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshCapture.class",
+        "bytes": 2494,
+        "sha256": "a2124ea9785f97d5d5ec45362c14b17c2133983a7b793210fae8a876693b47f1",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshEmission$Invalidated.class",
+        "bytes": 2097,
+        "sha256": "ee7a86f4b1dc6d3213e2ca6e0056869224c2bba7908e35142b54d1c135c74b0d",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshEmission$Rejected.class",
+        "bytes": 1725,
+        "sha256": "93952f0326c22f7279c93f2d2fff792e7180097a72e73e7d28a522c59cef72da",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshEmission$Written.class",
+        "bytes": 1673,
+        "sha256": "0550d8f737ee64683cd456bb04052cfaeca926ff8a3f731ec8ae3faecf0076d8",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshEmission.class",
+        "bytes": 430,
+        "sha256": "ecfce200151f7eb9057d5a159508b9649abccacc3bf9191e093c1a4a51b437a4",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshFailure.class",
+        "bytes": 1270,
+        "sha256": "1e51a2665d64c622d0686dad5a77f5c069e413b9287d5337b9156baa8aaad428",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshPlan$1.class",
+        "bytes": 1549,
+        "sha256": "f6a2ccf0d5964566e093588064ee27c40147128f7bcc1ca3333ec85a6168b9f3",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshPlan$NativeModel.class",
+        "bytes": 2998,
+        "sha256": "917e6330422d64e53b10f9cb1e0338212f3858345a1e8231022aff239e585e0b",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshPlan$Selection$Ready.class",
+        "bytes": 1850,
+        "sha256": "7522f33ed850711007149f595cd02942f0b3c069efd3f7f1a04a3c1a102cc227",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshPlan$Selection$Rejected.class",
+        "bytes": 1815,
+        "sha256": "b763b2a2aa8e7163196c3cd8e451d52e5258c211574a45031db0e96b0891c9ef",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshPlan$Selection.class",
+        "bytes": 411,
+        "sha256": "cff1440a61c70f9dcc90f7a069f0cef96fb61dea0879f59d070da40cbb37eedf",
+        "classfile": true
+      },
+      {
+        "entry": "dev/orthlib/client/mesh/MeshPlan.class",
+        "bytes": 17884,
+        "sha256": "061b288812321a57ab1cc3332dabf6be85545c8d84fb1d4757a3657926379a4b",
+        "classfile": true
+      }
+    ]
+  },
+  "sourceComparison": {
+    "worldFiles": 5,
+    "adapterFiles": 2,
+    "groups": {
+      "world": [
+        {
+          "relativePath": "core/src/main/java/dev/orthlib/api/world/BlockPosition.java",
+          "historicalSource": {
+            "path": "<root>/.worktrees/qualification-world-01/core/src/main/java/dev/orthlib/api/world/BlockPosition.java",
+            "bytes": 176,
+            "sha256": "a27e7f164f7f10266d29de523797f32251f1cc19cdf9e6985079e6f740e6e5b9"
+          },
+          "currentCandidateSource": {
+            "path": "<root>/.worktrees/qualification-coverage-14/core/src/main/java/dev/orthlib/api/world/BlockPosition.java",
+            "bytes": 176,
+            "sha256": "a27e7f164f7f10266d29de523797f32251f1cc19cdf9e6985079e6f740e6e5b9"
+          },
+          "residentSource": {
+            "path": "<root>/core/src/main/java/dev/orthlib/api/world/BlockPosition.java",
+            "bytes": 176,
+            "sha256": "a27e7f164f7f10266d29de523797f32251f1cc19cdf9e6985079e6f740e6e5b9"
+          },
+          "historicalBuildInventorySha256": "a27e7f164f7f10266d29de523797f32251f1cc19cdf9e6985079e6f740e6e5b9",
+          "inCurrentBuildSourceInventory": true,
+          "currentBuildInventorySha256": "a27e7f164f7f10266d29de523797f32251f1cc19cdf9e6985079e6f740e6e5b9",
+          "identical": true
+        },
+        {
+          "relativePath": "core/src/main/java/dev/orthlib/api/world/BlockVolume.java",
+          "historicalSource": {
+            "path": "<root>/.worktrees/qualification-world-01/core/src/main/java/dev/orthlib/api/world/BlockVolume.java",
+            "bytes": 2088,
+            "sha256": "042aa545ca382bcaeec4ed6fc73e8fc18004d6b4a5735c4d5afbb8c27204b7b8"
+          },
+          "currentCandidateSource": {
+            "path": "<root>/.worktrees/qualification-coverage-14/core/src/main/java/dev/orthlib/api/world/BlockVolume.java",
+            "bytes": 2088,
+            "sha256": "042aa545ca382bcaeec4ed6fc73e8fc18004d6b4a5735c4d5afbb8c27204b7b8"
+          },
+          "residentSource": {
+            "path": "<root>/core/src/main/java/dev/orthlib/api/world/BlockVolume.java",
+            "bytes": 2088,
+            "sha256": "042aa545ca382bcaeec4ed6fc73e8fc18004d6b4a5735c4d5afbb8c27204b7b8"
+          },
+          "historicalBuildInventorySha256": "042aa545ca382bcaeec4ed6fc73e8fc18004d6b4a5735c4d5afbb8c27204b7b8",
+          "inCurrentBuildSourceInventory": true,
+          "currentBuildInventorySha256": "042aa545ca382bcaeec4ed6fc73e8fc18004d6b4a5735c4d5afbb8c27204b7b8",
+          "identical": true
+        },
+        {
+          "relativePath": "core/src/main/java/dev/orthlib/api/world/VerticalQuery.java",
+          "historicalSource": {
+            "path": "<root>/.worktrees/qualification-world-01/core/src/main/java/dev/orthlib/api/world/VerticalQuery.java",
+            "bytes": 5045,
+            "sha256": "e39ae4e3182fca4b693982e34834be07da3c68b16bcc4990730cf0ee8dc9089c"
+          },
+          "currentCandidateSource": {
+            "path": "<root>/.worktrees/qualification-coverage-14/core/src/main/java/dev/orthlib/api/world/VerticalQuery.java",
+            "bytes": 5045,
+            "sha256": "e39ae4e3182fca4b693982e34834be07da3c68b16bcc4990730cf0ee8dc9089c"
+          },
+          "residentSource": {
+            "path": "<root>/core/src/main/java/dev/orthlib/api/world/VerticalQuery.java",
+            "bytes": 5045,
+            "sha256": "e39ae4e3182fca4b693982e34834be07da3c68b16bcc4990730cf0ee8dc9089c"
+          },
+          "historicalBuildInventorySha256": "e39ae4e3182fca4b693982e34834be07da3c68b16bcc4990730cf0ee8dc9089c",
+          "inCurrentBuildSourceInventory": true,
+          "currentBuildInventorySha256": "e39ae4e3182fca4b693982e34834be07da3c68b16bcc4990730cf0ee8dc9089c",
+          "identical": true
+        },
+        {
+          "relativePath": "core/src/main/java/dev/orthlib/api/world/WorldObservations.java",
+          "historicalSource": {
+            "path": "<root>/.worktrees/qualification-world-01/core/src/main/java/dev/orthlib/api/world/WorldObservations.java",
+            "bytes": 13688,
+            "sha256": "16ba8e472e5e02f348f399af4c1bf384ced0ca07017c270770a672f19aef5758"
+          },
+          "currentCandidateSource": {
+            "path": "<root>/.worktrees/qualification-coverage-14/core/src/main/java/dev/orthlib/api/world/WorldObservations.java",
+            "bytes": 13688,
+            "sha256": "16ba8e472e5e02f348f399af4c1bf384ced0ca07017c270770a672f19aef5758"
+          },
+          "residentSource": {
+            "path": "<root>/core/src/main/java/dev/orthlib/api/world/WorldObservations.java",
+            "bytes": 13688,
+            "sha256": "16ba8e472e5e02f348f399af4c1bf384ced0ca07017c270770a672f19aef5758"
+          },
+          "historicalBuildInventorySha256": "16ba8e472e5e02f348f399af4c1bf384ced0ca07017c270770a672f19aef5758",
+          "inCurrentBuildSourceInventory": true,
+          "currentBuildInventorySha256": "16ba8e472e5e02f348f399af4c1bf384ced0ca07017c270770a672f19aef5758",
+          "identical": true
+        },
+        {
+          "relativePath": "core/src/main/java/dev/orthlib/api/world/package-info.java",
+          "historicalSource": {
+            "path": "<root>/.worktrees/qualification-world-01/core/src/main/java/dev/orthlib/api/world/package-info.java",
+            "bytes": 267,
+            "sha256": "4cd8a93db580f3fbc33836fc5bc169fdb43d197fa367e9212862c9e888a3c77d"
+          },
+          "currentCandidateSource": {
+            "path": "<root>/.worktrees/qualification-coverage-14/core/src/main/java/dev/orthlib/api/world/package-info.java",
+            "bytes": 267,
+            "sha256": "4cd8a93db580f3fbc33836fc5bc169fdb43d197fa367e9212862c9e888a3c77d"
+          },
+          "residentSource": {
+            "path": "<root>/core/src/main/java/dev/orthlib/api/world/package-info.java",
+            "bytes": 267,
+            "sha256": "4cd8a93db580f3fbc33836fc5bc169fdb43d197fa367e9212862c9e888a3c77d"
+          },
+          "historicalBuildInventorySha256": "4cd8a93db580f3fbc33836fc5bc169fdb43d197fa367e9212862c9e888a3c77d",
+          "inCurrentBuildSourceInventory": true,
+          "currentBuildInventorySha256": "4cd8a93db580f3fbc33836fc5bc169fdb43d197fa367e9212862c9e888a3c77d",
+          "identical": true
+        }
+      ],
+      "cubature": [
+        {
+          "relativePath": "src/cubature/java/dev/orthlib/integration/cubature/CubatureObservations.java",
+          "historicalSource": {
+            "path": "<root>/.worktrees/qualification-world-01/src/cubature/java/dev/orthlib/integration/cubature/CubatureObservations.java",
+            "bytes": 3837,
+            "sha256": "1b7be811753391ee08ae744cf706f03c01ae08db5b71d9c2ec2fce2522372bc1"
+          },
+          "currentCandidateSource": {
+            "path": "<root>/.worktrees/qualification-coverage-14/src/cubature/java/dev/orthlib/integration/cubature/CubatureObservations.java",
+            "bytes": 3837,
+            "sha256": "1b7be811753391ee08ae744cf706f03c01ae08db5b71d9c2ec2fce2522372bc1"
+          },
+          "residentSource": {
+            "path": "<root>/src/cubature/java/dev/orthlib/integration/cubature/CubatureObservations.java",
+            "bytes": 3837,
+            "sha256": "1b7be811753391ee08ae744cf706f03c01ae08db5b71d9c2ec2fce2522372bc1"
+          },
+          "historicalBuildInventorySha256": "1b7be811753391ee08ae744cf706f03c01ae08db5b71d9c2ec2fce2522372bc1",
+          "inCurrentBuildSourceInventory": true,
+          "currentBuildInventorySha256": "1b7be811753391ee08ae744cf706f03c01ae08db5b71d9c2ec2fce2522372bc1",
+          "identical": true
+        },
+        {
+          "relativePath": "src/cubature/java/dev/orthlib/integration/cubature/package-info.java",
+          "historicalSource": {
+            "path": "<root>/.worktrees/qualification-world-01/src/cubature/java/dev/orthlib/integration/cubature/package-info.java",
+            "bytes": 249,
+            "sha256": "7e02a40e357df956c68cc1890fb65c51babd84142aed0f382e7c745281e0b3a5"
+          },
+          "currentCandidateSource": {
+            "path": "<root>/.worktrees/qualification-coverage-14/src/cubature/java/dev/orthlib/integration/cubature/package-info.java",
+            "bytes": 249,
+            "sha256": "7e02a40e357df956c68cc1890fb65c51babd84142aed0f382e7c745281e0b3a5"
+          },
+          "residentSource": {
+            "path": "<root>/src/cubature/java/dev/orthlib/integration/cubature/package-info.java",
+            "bytes": 249,
+            "sha256": "7e02a40e357df956c68cc1890fb65c51babd84142aed0f382e7c745281e0b3a5"
+          },
+          "historicalBuildInventorySha256": "7e02a40e357df956c68cc1890fb65c51babd84142aed0f382e7c745281e0b3a5",
+          "inCurrentBuildSourceInventory": true,
+          "currentBuildInventorySha256": "7e02a40e357df956c68cc1890fb65c51babd84142aed0f382e7c745281e0b3a5",
+          "identical": true
+        }
+      ]
+    }
+  },
+  "historicalNativeRuns": [
+    {
+      "runId": "w0-server-002",
+      "collection": {
+        "path": "<root>/evidence/world-owner/qualification-20261106/w0-server-002-collection.json",
+        "bytes": 10617,
+        "sha256": "2307e1f51be0e5bdeaed9bddc1dfcff5a3b924d64d77822767ca8330ff0f0a38"
+      },
+      "status": "passed",
+      "assertions": 38,
+      "rootSha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838",
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev.jar",
+          "bytes": 324219,
+          "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+        },
+        {
+          "role": "probe",
+          "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev-platform-probe.jar",
+          "bytes": 22576,
+          "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+        },
+        {
+          "role": "worldProbe",
+          "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev-world-probe.jar",
+          "bytes": 38067,
+          "sha256": "3a859077941244fe5e3c435d1708de1320ec2e47b56573cfb1da3a58649dc4cb"
+        },
+        {
+          "role": "adapter",
+          "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev-cubature.jar",
+          "bytes": 4126,
+          "sha256": "8be029a42063b118bfe16fda4cb61b6a63c061597775eab72c78a68832deb8cb"
+        },
+        {
+          "role": "cubature",
+          "path": "<root>/.worktrees/qualification-world-01/.local/owner-qualification/cubature-70ed8b1/Cubature-cleanroom.jar",
+          "bytes": 1125087,
+          "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826"
+        }
+      ],
+      "inputFingerprint": "aa72ce430beff1d5ffed06ce02e06ddbf736ed0a9a78c8067041a07e575da0f3",
+      "scope": "Historical installed native provider evidence; server and detached-client scope only."
+    },
+    {
+      "runId": "w0-client-001",
+      "collection": {
+        "path": "<root>/evidence/world-owner/qualification-20261106/w0-client-001-collection.json",
+        "bytes": 12852,
+        "sha256": "514204fc0edbe5d62f845977158ac0e8bec22e7b1523db90da53d5b3d68d0682"
+      },
+      "status": "passed",
+      "assertions": 43,
+      "rootSha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838",
+      "candidateArtifacts": [
+        {
+          "role": "orthlib",
+          "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev.jar",
+          "bytes": 324219,
+          "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+        },
+        {
+          "role": "probe",
+          "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev-platform-probe.jar",
+          "bytes": 22576,
+          "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+        },
+        {
+          "role": "worldProbe",
+          "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev-world-probe.jar",
+          "bytes": 38067,
+          "sha256": "3a859077941244fe5e3c435d1708de1320ec2e47b56573cfb1da3a58649dc4cb"
+        },
+        {
+          "role": "adapter",
+          "path": "<root>/.worktrees/qualification-world-01/build/libs/orthlib-0.5.0-dev-cubature.jar",
+          "bytes": 4126,
+          "sha256": "8be029a42063b118bfe16fda4cb61b6a63c061597775eab72c78a68832deb8cb"
+        },
+        {
+          "role": "cubature",
+          "path": "<root>/.worktrees/qualification-world-01/.local/owner-qualification/cubature-70ed8b1/Cubature-cleanroom.jar",
+          "bytes": 1125087,
+          "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826"
+        }
+      ],
+      "inputFingerprint": "533e7aefaa4ea9e31c2426480072bf5d836c5de3310644d2092399a6e3bb86fa",
+      "scope": "Historical installed native provider evidence; server and detached-client scope only."
+    }
+  ],
+  "currentCommonServerRegression": {
+    "collection": {
+      "path": "<root>/evidence/mesh/qualification-20261106/regression/mesh-server-01/collection.json",
+      "bytes": 6906,
+      "sha256": "5571854b203968efdddf52470d3d1314ef2ce0caa76a8566e72b3d32664b1446"
+    },
+    "runId": "mesh-server-01",
+    "status": "passed",
+    "assertions": 15,
+    "actualRootArtifact": {
+      "path": "<root>/.worktrees/qualification-mesh-01/build/libs/orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    "matchesCurrentRoot": true,
+    "inputFingerprint": "0311a28e0341acba8c69318f7ab9380517bcbc4266a4d61054f7ed35478fb505",
+    "scope": "Existing exact-current-root common dedicated-server regression. It does not execute the optional Cubature provider.",
+    "installedRootArtifact": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\run\\installed\\mesh-server-01\\server\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    "serverClientIsolation": true
+  },
+  "conclusion": "The historical W0/W1/W2 native-provider evidence retains its original root, adapter and owner identities. Every prior root archive entry and the reviewed world/adapter sources remain unchanged in the current root generation; new entries are confined to mesh packages. This is a bounded identity inheritance bridge supported by the existing current-root common-server regression, not a fresh execution of the current root with Cubature.",
+  "boundaries": {
+    "newNativeExecution": false,
+    "currentRootWithCubatureExecutedByThisReview": false,
+    "historicalReceiptsModified": false,
+    "nativeClaimsExpanded": false,
+    "unexercisedOwnerFeaturesQualified": false,
+    "connectedClientQualified": false,
+    "fullPackQualified": false,
+    "rivenAdoptionQualified": false,
+    "humanVisualAcceptance": false,
+    "qualificationScope": "Only the original registered observation/query provider behavior and preserved exact adapter/owner inputs. The known nonfatal owner MixinItemMap error and all historical scope limits remain unchanged."
+  }
+}

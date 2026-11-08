@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "runId": "coverage-surface-lifecycle-02",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+  },
+  "inputFingerprint": "53b654ae95f0dbcbf20b5863e4978ef110d38205de845fb0ec61e9257b9fc1a4",
+  "status": "passed",
+  "finishedAtUtc": "2026-11-07T02:06:24.849396400Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "bootstrap": "official-cleanroom-foundation-client",
+    "mapping": "SRG"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\client",
+    "pid": 67400,
+    "profile": "coverage-native",
+    "group": "surface_lifecycle",
+    "scenario": {},
+    "deobfuscatedEnvironment": false,
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "codeSources": {
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-coverage-14/run/coverage-native/coverage-surface-lifecycle-02/client/mods/orthlib-0.5.0-dev-coverage-probe.jar!/dev/orthlib/verification/coverage/CoverageProbeMod.class",
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-coverage-14/run/coverage-native/coverage-surface-lifecycle-02/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class"
+    },
+    "modSources": {
+      "probe": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "orthlib": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\client\\mods\\orthlib-0.5.0-dev.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "clientThreadId": 3,
+    "worldDirectory": "<root>\\.worktrees\\qualification-coverage-14\\run\\coverage-native\\coverage-surface-lifecycle-02\\client\\saves\\orthlib-coverage-coverage-surface-lifecycle-02",
+    "worldLoaded": true,
+    "shutdown": {
+      "channelOpenAfterDrain": false,
+      "worldReleasedAtFrame": 46,
+      "clientDrainThreadId": 3,
+      "serverThreadId": 50,
+      "channelClosedAtFrame": 45,
+      "serverStoppedBeforeWorldRelease": true
+    },
+    "worldRetired": true,
+    "returnedToMainMenu": true,
+    "framebuffer": {
+      "height": 540,
+      "width": 960
+    },
+    "lastPhase": "RETURNED",
+    "renderedFrames": 75,
+    "clientTicks": 83
+  },
+  "checks": {
+    "coverage_root_loaded": {
+      "detail": "Root mod loaded in isolated native client",
+      "passed": true
+    },
+    "coverage_exact_java": {
+      "detail": "Exact pinned JDK runtime",
+      "passed": true
+    },
+    "coverage_exact_cleanroom": {
+      "detail": "Exact selected loader",
+      "passed": true
+    },
+    "coverage_mapping_srg": {
+      "detail": "Installed SRG scenario",
+      "passed": true
+    },
+    "coverage_optional_absent": {
+      "detail": "Optional MUI adapter absent",
+      "passed": true
+    },
+    "coverage_context": {
+      "detail": "Borrowed current native context on owner thread",
+      "passed": true
+    },
+    "coverage_lwjgl": {
+      "detail": "Pinned supplied LWJGL label",
+      "passed": true
+    },
+    "coverage_integrated_world": {
+      "detail": "Actual fresh integrated server",
+      "passed": true
+    },
+    "coverage_real_client_world": {
+      "detail": "Actual connected client world",
+      "passed": true
+    },
+    "coverage_scene_completed": {
+      "detail": "Selected scene completed its registered state machine",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_depth_inventory": {
+      "detail": "Four exact seven-quad native depth captures",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_depth_order": {
+      "detail": "Depth winners are independent of front-to-back/reverse submission order",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_depth_regions": {
+      "detail": "Independent interior/occluded and clear regions have declared native RGBA/depth",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_depth_state": {
+      "detail": "Touched state restored and every owned FBO attachment retired",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_cover_transitions": {
+      "detail": "Actual integrated-server changes reached concrete absent/replacement client states",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_cover_stale": {
+      "detail": "The same captured present cover is rejected after absence and distinct replacement, preserving nonempty sink prefix",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_cover_outputs": {
+      "detail": "Present/replacement emit their own four vertices; actual absence is an explicit zero-write owner omission",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_damage_callbacks": {
+      "detail": "Actual native breaking-progress TESR and composed native capture run before/after atlas reload, following an observed new-generation ordinary callback",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_damage_fresh": {
+      "detail": "Fresh selected collision model and stage-six sprite produce native geometry and pixels after reload",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_damage_state": {
+      "detail": "Native breaking callbacks and captures restore their touched state",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_stale_atlas": {
+      "detail": "Old atlas capture rejects before touching a nonempty native sink",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_reload_identity": {
+      "detail": "One actual native resource reload replaces the borrowed white and destroy sprite objects",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_reader_retirement": {
+      "detail": "Private client readers stop before retirement; old plans are not handed to native chunk workers",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_plan_retirement": {
+      "detail": "All seven plans per actual generation retire after world/reader teardown",
+      "passed": true
+    },
+    "coverage_surface_lifecycle_lifecycle_atlas_borrowed": {
+      "detail": "CPU plan retirement preserves the current native atlas texture",
+      "passed": true
+    },
+    "coverage_world_retired": {
+      "detail": "Native world teardown completed before final capture",
+      "passed": true
+    },
+    "coverage_main_menu_return": {
+      "detail": "Disconnected main menu after native server/world shutdown",
+      "passed": true
+    },
+    "coverage_native_capture": {
+      "detail": "Selected native scene output and returned main-menu pixels retained",
+      "passed": true
+    },
+    "coverage_no_gl_error": {
+      "detail": "No GL error after native scene output and cleanup",
+      "passed": true
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "screenshots/surface_lifecycle-depth_before_far_first.png",
+    "screenshots/surface_lifecycle-depth_before_near_first.png",
+    "screenshots/surface_lifecycle-damage_before.png",
+    "screenshots/surface_lifecycle-damage_world_before.png",
+    "screenshots/surface_lifecycle-depth_after_far_first.png",
+    "screenshots/surface_lifecycle-depth_after_near_first.png",
+    "screenshots/surface_lifecycle-damage_after.png",
+    "screenshots/surface_lifecycle-damage_world_after.png",
+    "screenshots/main-menu.png"
+  ],
+  "artifacts": [
+    "data/surface_lifecycle-cases.json"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

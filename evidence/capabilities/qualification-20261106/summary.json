@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "kind": "orthlib-capability-qualification",
+  "capturedAtUtc": "2026-11-06T22:27:23.288938+00:00",
+  "sourceWorkspace": "<root>\\.worktrees\\qualification-0.5-01",
+  "version": "0.5.0-dev",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "sourceDigest": "4be9133d6f108e05d53e1d3a8e190d367ae1acbc382bdd82eb8d560008ad5c14",
+  "sourceFiles": 210,
+  "sourceCurrentlyMatches": true,
+  "artifacts": {
+    "runtime": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    "development": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 320109,
+      "sha256": "6f6a51417cfaa5a18aa5c2dfb4889b7289fdefc0da34cf06e5c3d37734f9fc3f"
+    },
+    "sources": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-sources.jar",
+      "bytes": 98412,
+      "sha256": "442aaf551fe74ad1e24574c111fb52b8cbb1f0dc19692cd634dfc02159ae6139"
+    },
+    "core": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 224312,
+      "sha256": "88ad70336ad34953de3f5161286a835565ae765a167113c12c1e8d19dfeeae90"
+    },
+    "core_sources": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\libs\\orthlib-core-0.5.0-dev-sources.jar",
+      "bytes": 69463,
+      "sha256": "1c00dba1fd3fba77c195f9fef44401d68bd2dc74151096e31de7736608698a0d"
+    },
+    "testkit": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42"
+    },
+    "testkit_sources": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db"
+    },
+    "mui": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    "mui_development": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f"
+    },
+    "mui_sources": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be"
+    },
+    "platform_probe": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    "platform_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe-mcp.jar",
+      "bytes": 21937,
+      "sha256": "46e9db39b4039e3d0eb83ce30f4c77001aade342ed73433de53741fc819a4ba4"
+    },
+    "native_probe": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-native-probe.jar",
+      "bytes": 26151,
+      "sha256": "2c23da0a3f225348d46cf76a10010bba5f6d1120079ee30b04ac6a693de80641"
+    },
+    "native_probe_installed": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    "program_probe": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-program-probe.jar",
+      "bytes": 44434,
+      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f"
+    },
+    "program_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-program-probe-mcp.jar",
+      "bytes": 43782,
+      "sha256": "a5ce1cd95e63fc4999a2664b396d97e71f7d59749677bba50d330bfcde73f7d4"
+    },
+    "render_probe": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-render-probe.jar",
+      "bytes": 44204,
+      "sha256": "bfe601315fab1f716a5d3bb12b0878223498ff2180238f49774bb054c4b8c850"
+    },
+    "render_probe_development": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-render-probe-mcp.jar",
+      "bytes": 43524,
+      "sha256": "52f57213de158bdbf22d368bc9e7523d29e375ae82df1f5dc54d619ea44599ce"
+    }
+  },
+  "build": {
+    "status": "passed",
+    "bound": true,
+    "receipt": "build/build.json",
+    "tests": {
+      "core": 237,
+      "common_client": 59,
+      "testkit": 11,
+      "mui": 9
+    },
+    "totalTests": 316
+  },
+  "exportedConsumers": {
+    "infrastructure": {
+      "checksPerProcess": [
+        11,
+        11
+      ],
+      "receipt": "consumers/infrastructure.json"
+    },
+    "geometry": {
+      "checks": 8,
+      "receipt": "consumers/geometry-world.json"
+    },
+    "world": {
+      "checks": 14,
+      "receipt": "consumers/geometry-world.json"
+    },
+    "program": {
+      "checks": 24,
+      "compiledWorkflows": [
+        "GUI source replacement, typed draw and explicit disposal",
+        "Full-image program binding with caller-owned framebuffer and texture"
+      ],
+      "nativeExecuted": false,
+      "receipt": "consumers/program/receipt.json"
+    }
+  },
+  "classFileAudit": {
+    "status": "passed",
+    "archiveClassEntries": 452,
+    "scannedClassesLoaded": false,
+    "jvmVerification": false,
+    "runtimeAbsenceProven": false,
+    "receipt": "classfiles/receipt.json"
+  },
+  "nativeRuns": [
+    {
+      "runId": "programs-native-01",
+      "scenario": "client",
+      "profile": "program",
+      "assertions": 50,
+      "captures": 4,
+      "status": "passed",
+      "inputFingerprint": "405b97c76b7a7342c52919bf864dd0557fd782f29270bf5add499cd4087ce3d0",
+      "collection": "native/programs-native-01/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    },
+    {
+      "runId": "rendering-native-01",
+      "scenario": "client",
+      "profile": "rendering",
+      "assertions": 37,
+      "captures": 5,
+      "status": "passed",
+      "inputFingerprint": "efa5cb989c0e13e5af07e6c1a6a59e5c6d607918ffe048818d80fae1187b0c05",
+      "collection": "native/rendering-native-01/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    },
+    {
+      "runId": "capabilities-server-01",
+      "scenario": "server",
+      "profile": "platform",
+      "assertions": 15,
+      "captures": 0,
+      "status": "passed",
+      "inputFingerprint": "4447cd2573dfd9d1797d512388d77cd6111e7356e00feebd992d34a0780b2151",
+      "collection": "native/capabilities-server-01/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    },
+    {
+      "runId": "a1-mui-001",
+      "scenario": "mui",
+      "profile": "A1-installed",
+      "assertions": 48,
+      "captures": 8,
+      "status": "passed",
+      "inputFingerprint": "2274db3a0303b631b0fa2fb3c45b80e3537f32101f9b545e1696efda8f2cecda",
+      "collection": "native/a1-mui-001/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    },
+    {
+      "runId": "a1-base-001",
+      "scenario": "base",
+      "profile": "A1-installed",
+      "assertions": 5,
+      "captures": 1,
+      "status": "passed",
+      "inputFingerprint": "749e96b87f8302fae78b2050ccceb3b4d85b56a4c93be9b61cc07b44fbc4d200",
+      "collection": "native/a1-base-001/collection.json",
+      "sourceMatchesBoundBuild": true,
+      "rootMatchesBoundBuild": true
+    }
+  ],
+  "boundaries": {
+    "R0": "Synthetic finite-view native block/item/damage/cover fixture passed; live-world chunk-worker publication gate remains open.",
+    "R1": "Program resource acceptance profile qualified by exported compile/no-context checks, installed program execution and common-server regression. Context loss is explicit host notification, not physical context destruction.",
+    "G1": "Pure exported picking API qualified; no Minecraft adapter or native side parity claim.",
+    "W0_W1_W2": "Core and exported consumer evidence only here. Optional owner adapter/native qualification is a separate candidate.",
+    "A1": "Exact MUI3.1.6 installed presence/absence profile passed. No multiplayer, physical-input or consumer migration claim."
+  },
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false,
+  "masterPlanComplete": false,
+  "laterBuildIsolation": {
+    "runId": "chunk-build-02",
+    "sourceWorkspace": "<root>\\.worktrees\\qualification-chunk-01",
+    "sourceDigest": "9c867eb7b0ce17d65a5fc3b0f1bae3bafad24efdde111db9f3a9858b6af6f4e9",
+    "receipt": "build-isolation/build.json",
+    "totalTests": 316,
+    "rootArtifactUnchanged": true,
+    "defaultCubatureInputAbsentAtReview": true,
+    "cubatureIdentityTaskExecuted": false,
+    "nativeChunkQualification": false,
+    "scope": "Separate later aggregate and chunk-probe build; explicitly bounded assemble dependencies preserve optional owner isolation."
+  }
+}

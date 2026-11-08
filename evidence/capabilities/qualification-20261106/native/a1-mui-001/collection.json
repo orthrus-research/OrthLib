@@ -1,0 +1,301 @@
+{
+  "schema": 1,
+  "profile": "A1-installed",
+  "status": "passed",
+  "runId": "a1-mui-001",
+  "scenario": "mui",
+  "collectedAtUtc": "2026-11-06T22:08:13.124063+00:00",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "2274db3a0303b631b0fa2fb3c45b80e3537f32101f9b545e1696efda8f2cecda",
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\launch.json",
+    "bytes": 756960,
+    "sha256": "498cf5952825af0312dca56849f352b3f3fc08db5605a3fed5b466d35ff1629e"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\receipt.json",
+    "bytes": 9864,
+    "sha256": "675732476132b3a09107059c077f2d9c5854a573405abdbe8c752b0850759108"
+  },
+  "events": {
+    "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\events.jsonl",
+    "bytes": 11372,
+    "sha256": "10134edba93650599a4df79c842a1fa191f4986f4f5028e4e6862cdd5990defa"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\process.log",
+    "bytes": 37115,
+    "sha256": "612253e259e98d2aa607453689342aca283d77f8cc6be74f9f7d48fdc5df6d27",
+    "fatalFailureMarkers": 0
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\source-snapshot.zip",
+    "bytes": 395978,
+    "sha256": "be21de93aa6689b93c3bda55c0546b9eb17b3752f8d689a2a5809aaed7ce7145"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "role": "probe",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "role": "adapter",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    {
+      "role": "modularui",
+      "version": "3.1.6",
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\modularui\\3.1.6\\be2d067fe4e8815c5c025416019f9a8037d26be0\\modularui-3.1.6.jar",
+      "bytes": 2338491,
+      "sha256": "4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54"
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "role": "adapter",
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    {
+      "role": "modularui",
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\modularui-3.1.6.jar",
+      "bytes": 2338491,
+      "sha256": "4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "classLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\class-load.log",
+      "bytes": 2765248,
+      "sha256": "856522bb04a8a4cf10bcb4f70d2ffc690d2608fd57b32ebe4916ba5a845b51b3"
+    },
+    "loadedClassCount": 13466,
+    "actualSources": {
+      "orthlib": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev.jar",
+        "bytes": 324219,
+        "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+      },
+      "probe": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+        "bytes": 26340,
+        "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+      },
+      "minecraftClient": {
+        "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+        "bytes": 10180113,
+        "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+      },
+      "cleanroom": {
+        "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+        "bytes": 12795007,
+        "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+      },
+      "lwjgl": {
+        "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+        "bytes": 1255440,
+        "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+      },
+      "adapter": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev-mui.jar",
+        "bytes": 9068,
+        "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+      },
+      "modularui": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\modularui-3.1.6.jar",
+        "bytes": 2338491,
+        "sha256": "4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54"
+      }
+    },
+    "optionalClassesAbsent": false
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\native-libraries.log",
+      "bytes": 144346,
+      "sha256": "e712d540a92dacf77ca2640bad56854ea8d3f38c99c42cf7242a5a83baa67510"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\awt.dll",
+        "bytes": 1428096,
+        "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+      },
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\tmp\\jna-110625440\\jna5816723471474377746.dll",
+        "bytes": 273408,
+        "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+        "bytes": 531456,
+        "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+        "bytes": 364032,
+        "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+      }
+    ],
+    "unresolvedNames": [
+      "Advapi32",
+      "Kernel32",
+      "Ole32.dll",
+      "OleAut32.dll",
+      "PowrProf"
+    ],
+    "lwjglNativeCount": 2,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "assertions": 48,
+  "screenshots": [
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\01-initial.png",
+      "bytes": 406535,
+      "sha256": "15314d50090d8919c31f534099d1ac4b7034ea6a9c27bac2dfeb5854b3e91658",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\02-manifest-reload.png",
+      "bytes": 406515,
+      "sha256": "cfdc9d9414deef84c30b69d3c5af0a68a8a463c4ff373774f3f08f0a521c36be",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\03-texture-reload.png",
+      "bytes": 406510,
+      "sha256": "449da5fac16f9bf9d978b17e16bddb75249e8d04b739b07bfabbb671a3a06924",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\04-missing-fallback.png",
+      "bytes": 405530,
+      "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\05-malformed-fallback.png",
+      "bytes": 405530,
+      "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\06-explicit-null.png",
+      "bytes": 405530,
+      "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\07-resized.png",
+      "bytes": 239010,
+      "sha256": "af57104d3ee1e9c409124e0106db54af7c80822237dee38de949dc17e245cdb7",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\08-closed.png",
+      "bytes": 486651,
+      "sha256": "df4ab574c3a8e4e79322af1076b37d634416dbfcb6eebf05641528bdd933914e",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "installableArtifactRuntimeQualified": true,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

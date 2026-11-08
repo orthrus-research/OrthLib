@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "capturedAtUtc": "2026-11-06T21:48:41.624305+00:00",
+  "scope": "Read-only source and artifact inventory; no runtime qualification",
+  "repositories": {
+    "riven": {
+      "path": "<riven>",
+      "head": "6be08046b6111ba2bb0295f3e98b50d1eb5f39f7",
+      "status": ""
+    },
+    "cubature": {
+      "path": "<riven>\\dev\\CubicChunks",
+      "head": "70ed8b18022f34476678f4222ec7b8a85a31bc01",
+      "status": ""
+    }
+  },
+  "sourceFiles": {
+    "riven": [
+      {
+        "path": "<riven>\\src\\main\\java\\cc\\orthrus\\riven\\RivenCommand.java",
+        "bytes": 43209,
+        "sha256": "d0f06d006b6572dbf8f0aef0259e8563ad7872a7bf8d610a2876365cef290cd2",
+        "relativePath": "src/main/java/cc/orthrus/riven/RivenCommand.java"
+      },
+      {
+        "path": "<riven>\\src\\main\\java\\cc\\orthrus\\riven\\FirstAnimals.java",
+        "bytes": 9617,
+        "sha256": "3bf14b3f1664cee245120e5a3f0cb808f75863593680c43933b604494b09f35f",
+        "relativePath": "src/main/java/cc/orthrus/riven/FirstAnimals.java"
+      },
+      {
+        "path": "<riven>\\docs\\RUNTIME.md",
+        "bytes": 27645,
+        "sha256": "d505914e496e587929c34834fdc7cb0e5170821ad3aefb33d5aeb9c937091961",
+        "relativePath": "docs/RUNTIME.md"
+      },
+      {
+        "path": "<riven>\\dev\\cc.lock.json",
+        "bytes": 5191,
+        "sha256": "9e1a9f772af239fdb0a15446d95d6ffc57c8a4042f5429cd0622a7bd80cc5e38",
+        "relativePath": "dev/cc.lock.json"
+      }
+    ],
+    "cubature": [
+      {
+        "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\ICubeProvider.java",
+        "bytes": 2321,
+        "sha256": "1c91ebf21a9c82c082d1eecaa0ccec927cec3a98c4f7e62dc8636059c05b1c63",
+        "relativePath": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubeProvider.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\ICube.java",
+        "bytes": 9992,
+        "sha256": "5e5def2684f13cf2e1c0c42a75708989daa2fc34d7ee7fdd9602571c1979cc6d",
+        "relativePath": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICube.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\IMinMaxHeight.java",
+        "bytes": 1886,
+        "sha256": "b597624aad7ba120ef51928879432bf986e1d62e692f3d84e422490aaebe0ee7",
+        "relativePath": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IMinMaxHeight.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\server\\CubeProviderServer.java",
+        "bytes": 38538,
+        "sha256": "551ddc7cbcd72b75cc7129b7853525645008e35f9777b6d345f4d2711d9ec104",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/CubeProviderServer.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\client\\CubeProviderClient.java",
+        "bytes": 7298,
+        "sha256": "df6264bb4c61248e4c27f1576fe52193b5901d7f33f7ac738a6a721e0866763c",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/client/CubeProviderClient.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\world\\cube\\Cube.java",
+        "bytes": 30457,
+        "sha256": "12abcc7783bd3276143df0d6f96febc704539e1a2b4588794dc40d2e5f12619a",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/cube/Cube.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\world\\cube\\BlankCube.java",
+        "bytes": 3605,
+        "sha256": "45d97472f880852946eb2b9e6d4657eb9cb91915493d71a984a571c09e3c98e5",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/cube/BlankCube.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+        "bytes": 14515,
+        "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld_HeightLimits.java",
+        "bytes": 13544,
+        "sha256": "bcc0517b66270dd067b9cd92817ee658714c772422dddbcffdbd52ce286a3618",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinWorld_CollisionCheck.java",
+        "bytes": 7006,
+        "sha256": "561e034246ab55ab71e65f599529e2cef314dd239f3f0ece269659b8d31b7991",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_CollisionCheck.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinPathNavigateGround.java",
+        "bytes": 4492,
+        "sha256": "0994d8f467e56094f98fe8e456618ecfed8252453e33bd3b4f85da8bb48511b6",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPathNavigateGround.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\compat\\distanthorizons\\CubicChunkSnapshot.java",
+        "bytes": 13042,
+        "sha256": "aea28e24226824cbbce5e4e7ef74ba6f265e1b510de21971a94c22457ddc678b",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicChunkSnapshot.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\server\\delivery\\DeferredArrivals.java",
+        "bytes": 8506,
+        "sha256": "cb850a2871b05f4189d75196f290251519fd9f6b9e67741f5de3a91a62b4be0b",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/DeferredArrivals.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\server\\PlayerCubeMap.java",
+        "bytes": 51963,
+        "sha256": "16e5914e170361ddaf80d2ae510796ed678cff55fcbaa570662e0005f322f589",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/PlayerCubeMap.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinNetHandlerPlayServer_DeferredArrival.java",
+        "bytes": 2793,
+        "sha256": "823c6d08a83e66100261f872b8b9788cc67143d124d13c8d0ae170f9a2b6555e",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinNetHandlerPlayServer_DeferredArrival.java"
+      },
+      {
+        "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\vanillaclient\\MixinNetHandlerPlayServer.java",
+        "bytes": 13948,
+        "sha256": "9f87c5d2ea5c6d27111c62f883bc4cd5fae4896fbae0dbee2834ed9338d34a3d",
+        "relativePath": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinNetHandlerPlayServer.java"
+      }
+    ]
+  },
+  "artifact": {
+    "path": "<riven>\\dev\\pins\\Cubature-cleanroom.jar",
+    "bytes": 1125087,
+    "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826",
+    "classfileVersions": [
+      [
+        52,
+        0
+      ],
+      [
+        69,
+        0
+      ]
+    ]
+  },
+  "sourcesArtifact": {
+    "path": "<riven>\\dev\\pins\\Cubature-cleanroom-sources.jar",
+    "bytes": 915214,
+    "sha256": "97f56d6c752dc2e8e57aaebd1f9541fa1048fd7f56e89d8279e50ab346d93063"
+  },
+  "sourcesMatches": [
+    {
+      "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubeProvider.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/api/world/ICubeProvider.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICube.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/api/world/ICube.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IMinMaxHeight.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/api/world/IMinMaxHeight.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/CubeProviderServer.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/server/CubeProviderServer.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/client/CubeProviderClient.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/client/CubeProviderClient.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/cube/Cube.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/world/cube/Cube.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/cube/BlankCube.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/world/cube/BlankCube.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_CollisionCheck.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_CollisionCheck.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPathNavigateGround.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPathNavigateGround.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicChunkSnapshot.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicChunkSnapshot.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/DeferredArrivals.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/DeferredArrivals.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/PlayerCubeMap.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/server/PlayerCubeMap.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinNetHandlerPlayServer_DeferredArrival.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinNetHandlerPlayServer_DeferredArrival.java",
+      "matchesIgnoringLineEndings": true
+    },
+    {
+      "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinNetHandlerPlayServer.java",
+      "archiveEntry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinNetHandlerPlayServer.java",
+      "matchesIgnoringLineEndings": true
+    }
+  ],
+  "orthlibTarget": {
+    "path": "<root>\\verification\\platform.json",
+    "bytes": 576,
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "gates": {
+    "w1Demand": "confirmed: RivenCommand.trees complete loaded footprint",
+    "w2Candidate": "Cubature MixinPathNavigateGround bounded vertical support search",
+    "ownerNativeOnOrthlibTarget": "incomplete",
+    "w3OwnerCompletion": "incomplete: no request token/application/ACK callback or Riven adopter",
+    "u1ConsumerGap": "not established"
+  },
+  "nativeLaunchPerformed": false,
+  "ownerSourcesChanged": false
+}

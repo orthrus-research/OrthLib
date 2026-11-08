@@ -1,0 +1,2215 @@
+{
+  "schema": 1,
+  "capturedAtUtc": "2026-10-29T16:05:50.326006+00:00",
+  "catalogue": {
+    "path": "<root>\\docs\\world-compatibility-candidates.md",
+    "sha256": "d316778e923fb9e47da386fcc7bd25c178184353c977894acbdec134792d99fe",
+    "candidateCount": 25
+  },
+  "scope": {
+    "kind": "candidate audit, not implementation",
+    "minecraftLaunched": false,
+    "cubatureMixinsAppliedToProbe": false,
+    "productionSourceChangedByThisAudit": false,
+    "runtimeGameplayDefectsReproduced": false,
+    "geometry": "expanded Cartesian vertical bounds and cubic residency; no wrapped topology or changed gravity inferred"
+  },
+  "cubature": {
+    "root": "<riven>\\dev\\CubicChunks",
+    "head": "7c43f694f7e8bc374fb2d2975e1d08f96f6b8346",
+    "workingTreeStatus": [],
+    "arrivalApiNotice": "DeferredArrivals and callers are newly committed development code, not a stable addon-facing API or released guarantees. Contents rechecked after concurrent commit."
+  },
+  "baseline": {
+    "orthlib": "Cleanroom 0.7.12-alpha, Java25",
+    "nativeArtifact": {
+      "path": "<gradle-home>\\caches\\9.8.1\\transforms\\d11d1141acfe040a756af3ec9f8c8014\\transformed\\minecraft-patched.jar",
+      "bytes": 7002796,
+      "sha256": "9af97174609a856c93f98edb3dbeba481d2442c9ecb37fe2f6b05503c659e206"
+    },
+    "rivenRuntimeLock": {
+      "path": "<riven>\\runtime.lock.json",
+      "sha256": "bede397adfa0ab17256f895cc88b4e57a64045f3311c5dc8e6184d50a4cc9392"
+    },
+    "rivenRuntime": {
+      "cleanroom": "0.7.9-alpha",
+      "javaMajor": 26
+    },
+    "compatibilityClaim": "No support or runtime equivalence inferred across these distinct lanes."
+  },
+  "nativeDecompilation": {
+    "decompiler": {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.vineflower\\vineflower\\1.11.2\\f02c1f554d5bd9cc0fd74d4977efba364d85e739\\vineflower-1.11.2.jar",
+      "sha256": "e1e2415e7f78b34960402c4beddfc88e033d7842a23ecd132a8ec2eadd54f6bf"
+    },
+    "localOnlySourceRoot": "<root>\\.local\\world-candidates\\native-out",
+    "derivedSourceCount": 77,
+    "classCount": 166,
+    "classHashes": {
+      "net/minecraft/block/BlockBeacon$1$1.class": "b1f551bb6ef805009851fd5bec69e6750721ff67dc23f75d3e962dd05cc6014a",
+      "net/minecraft/block/BlockBeacon$1.class": "cb790182d0774281994c09a2d6168e064bb6bb67ef47d44b8d41d24fe970c243",
+      "net/minecraft/block/BlockBeacon.class": "67878eba9f696a1fce2d210220b25d06a93628255ec7e2ff4d4c9784d356e37d",
+      "net/minecraft/block/BlockBed$EnumPartType.class": "e3811e7e39ac14c54adae90cd07a9e1c31f3f1bb9bf4ee1c19104525e22d95f2",
+      "net/minecraft/block/BlockBed.class": "2e2008d54b9210367507ae3c5098758145d3793e4fc398af3309a836b49af652",
+      "net/minecraft/block/BlockDynamicLiquid.class": "202d87228365a783acd589b5d013111ebeb8017c6c6335f77a035c58a918697f",
+      "net/minecraft/block/BlockFalling.class": "fae7ecea17a2f38f76a8f485cff48e24163d90a8a02f0c639bbed7a31164b2b0",
+      "net/minecraft/block/BlockFire.class": "795fa73f4053dcb7e52340e6a7f5ee8c7ded5e29aaa906826f66cdedea96b9ae",
+      "net/minecraft/block/BlockPistonBase$1.class": "409c2ce50beff55fa3b0f5a79650af9ccb0ae3aeaeb0e5d3f055501dbeb5bc25",
+      "net/minecraft/block/BlockPistonBase.class": "c2709badb45e54ebc209c599cb045804f3cf9f80cd4edd9cc83932b88d2b31e7",
+      "net/minecraft/block/BlockPortal$1.class": "204dc8cf600f26603dbfcd07f5b68ccb357627bfc028873ba4691f1eabe0d85c",
+      "net/minecraft/block/BlockPortal$Size.class": "96919dc2ac8bfe1bfa531b96c62cbb8d62a536a29456ad2695e90b57db9aafef",
+      "net/minecraft/block/BlockPortal.class": "f3c95e59f4e5d6806158efe3a89d5c082982f5a06eca85779a7f6a2fc628285a",
+      "net/minecraft/client/network/NetHandlerPlayClient$1$1.class": "540e67637a3d3afa8f09fa29beb62698827064477b126a05f53e46a7d049dcda",
+      "net/minecraft/client/network/NetHandlerPlayClient$1.class": "05009f2dec81218a40ff830c36220802b4dd240efcd0bde401f2c5a6a7220cdf",
+      "net/minecraft/client/network/NetHandlerPlayClient$2.class": "b2cc016c4a8edbec2282d80f7e46f2fab103b97dd848fbef3be19139ab46eca6",
+      "net/minecraft/client/network/NetHandlerPlayClient$3.class": "11647c7073451a91f4df6c03e6e0c32828e3e672d821b80c0d1e417faa5c8064",
+      "net/minecraft/client/network/NetHandlerPlayClient.class": "1c0bbcbef45db4fec52703b1c0506393c1bb6a830fabf17228fa72f9f108e08f",
+      "net/minecraft/client/renderer/EntityRenderer$1.class": "5562cce9a918757807a86463c3be265071d01f39c8c6cd5d29dfc36a1d0bc5a7",
+      "net/minecraft/client/renderer/EntityRenderer$2.class": "9236edfcf9f225164a7e74e61a605721427aaeda8654e3661abf84e4504108be",
+      "net/minecraft/client/renderer/EntityRenderer$3.class": "28c2fa0268955657a1492cbe36315253e7ab48e0a2f4a5b3c7483b240191c6d9",
+      "net/minecraft/client/renderer/EntityRenderer$4.class": "147a3dc3e6a234c3437ce52f6bc7f7057a2cf66a4b16a7840bdb59667614e3e0",
+      "net/minecraft/client/renderer/EntityRenderer.class": "6dbda0c559300662a10e3277138414d8df777823829689b35ac66636eac6adf7",
+      "net/minecraft/client/renderer/RenderGlobal$1.class": "059424478afecc23186284c22a73bd9f922120772be02f6d9653f9181beb5fed",
+      "net/minecraft/client/renderer/RenderGlobal$2.class": "0e635e96d1c7739eebb414cf4f7606b2f85cf97a5a6e78ca040ab6a8eca56c7e",
+      "net/minecraft/client/renderer/RenderGlobal$ContainerLocalRenderInformation.class": "42ef5efb15abdda590ae014c0b9123e28db84924612e5ae9391db45d5cc28e82",
+      "net/minecraft/client/renderer/RenderGlobal.class": "9f8267f050d45c78577b37c75c3110680c6ab74a777b3caa08459c11856de074",
+      "net/minecraft/client/renderer/ViewFrustum.class": "9a4cd7c80e3f27b917d398e3fd286b13f4c9a12e6c5e17c141df3001a58695f7",
+      "net/minecraft/client/renderer/entity/RenderManager.class": "befe8170519171635b929012f161209cb1f38e2a1ad7134824ded4b83d1cb8a7",
+      "net/minecraft/command/CommandBase$1.class": "454595c3352a9ebfd9bca37fb2880a222a433e30cfed0d4d97c77d27af9fc043",
+      "net/minecraft/command/CommandBase$2.class": "521f38cfa7d21a59dcd56ad3976c631085bf57d85f0431da4e2596fa37806497",
+      "net/minecraft/command/CommandBase$CoordinateArg.class": "d888a6db05241f57690293e02588b2d57f154c235ec43446cb56350ab8e93a03",
+      "net/minecraft/command/CommandBase.class": "ac3edd5e705d4492fdb503b9b2b4638067cdb644170627b0a08234bbef270823",
+      "net/minecraft/command/CommandClone$StaticCloneData.class": "c35455b60ee178c126c1a4fea957a20b2dcdf7a436602b624d6f64c69b935720",
+      "net/minecraft/command/CommandClone.class": "1869f0baa87c876c9d2c387e861013052d14e1e841c54a783919e7f0d1185061",
+      "net/minecraft/command/CommandExecuteAt.class": "f1da916b032f1ce140827fd94675529910097ff8407ab4cb292cdf13f6585b8f",
+      "net/minecraft/command/CommandFill.class": "a32b1d028cc5b49b4b3ea9bc9f278a1f146ef06541d4637ac2355e28f14edce6",
+      "net/minecraft/command/CommandSetSpawnpoint.class": "ab92f34a04a37a1ae300b79b912cf59b8d2ab900a996079628a480d314cb4d9a",
+      "net/minecraft/command/CommandSpreadPlayers$Position.class": "7218124741dc3dff81739b575f0decc22bac7e2842807deb23d647b93692aa17",
+      "net/minecraft/command/CommandSpreadPlayers.class": "a98b46fb95455b2949c1b401fa4fae4fc0eae1d33345e52421b4b08fa213842b",
+      "net/minecraft/command/CommandTP.class": "835e93c191bb6f20a7695bad42f2c098dce110af8c8248bfc09041da0c0a7963",
+      "net/minecraft/entity/Entity$1.class": "1924be2c4f1a23f936bdeee45750d12957de64a44bc50a6c60e833beac41678d",
+      "net/minecraft/entity/Entity$2.class": "5cd38cadab1336f36dbb2e4c02e3ece76fa90c4e22a94cea61c02f7f8d50078c",
+      "net/minecraft/entity/Entity$3.class": "b065423701f52915f55c9cae6a02ee7f93586793a4c8dd298f3d72975f8eafca",
+      "net/minecraft/entity/Entity$4.class": "817b64d9ddd806c4e3a454fe4aab776499498691e6d0ba159bcf5d5b56124e9c",
+      "net/minecraft/entity/Entity$5.class": "fd350411ee7f10550d2196dcc25ca995f80f4d5d6443a9cbbaaee45391819555",
+      "net/minecraft/entity/Entity$6.class": "23abb374f11ba85a434c16df3cd1a37550c5c50af7c30b00c21feda025c2e585",
+      "net/minecraft/entity/Entity.class": "f3284ff58f2ac82597cd99d27b7865b0790a4b2226fa980a5cf5fa5fe20d5081",
+      "net/minecraft/entity/EntityLivingBase$1.class": "04543f0a8241ae466020eadf4ce0f02bfe8383160571718ffb961373fd4c1d6d",
+      "net/minecraft/entity/EntityLivingBase.class": "29b16d68177b6ce401ebd68a200e771d139c76611c599593f5e917df8426c5e6",
+      "net/minecraft/entity/EntityTracker$1.class": "cdb847b54ac3ad9af454d12ff92885dc28d1257695ab04d79bf64d27969f83de",
+      "net/minecraft/entity/EntityTracker.class": "e0af3934e06098ee0fb23db554f4c404a072668424dc6b5d87ff7269b87259e2",
+      "net/minecraft/entity/EntityTrackerEntry.class": "c0bd29d2f0e3576e7a5df95a2d508e49844dea1df12d188e5115c71a2bd87c5c",
+      "net/minecraft/entity/item/EntityEnderPearl.class": "2025eaddaf5a24fd845b333bdd73dfc7556950734967e53be87244c22c5e075f",
+      "net/minecraft/entity/item/EntityFallingBlock.class": "1b1554c95edb655b2b98f17339c142941d80b28ed8513421a376f1827460ec99",
+      "net/minecraft/entity/monster/EntityEnderman$1.class": "c7fc323df3c36f1ff473841bac45a6a87a09cd5845013d2e7e56c7b8d39bfbad",
+      "net/minecraft/entity/monster/EntityEnderman$AIFindPlayer$1.class": "592c51c36c2d8d8f1397757e17309cb374b472fa77ce81760d5fe61f0364177a",
+      "net/minecraft/entity/monster/EntityEnderman$AIFindPlayer.class": "d744932322f91822b61cdc17809af808b5f952088317821ebd858c80c1bef298",
+      "net/minecraft/entity/monster/EntityEnderman$AIPlaceBlock.class": "5655101be3446186c8d59fd4c6c622e018e6b17938f33ae4dcc9d10feba58770",
+      "net/minecraft/entity/monster/EntityEnderman$AITakeBlock.class": "b961aa463a5f19b9b87b9994b2f4e2ef6aeec2746c88ed81e9dcf01d0a6347a7",
+      "net/minecraft/entity/monster/EntityEnderman.class": "50cecc32f24a8552f768ff4a9a9be5e4d3c53c70ace59ae908a63287fd95f22c",
+      "net/minecraft/entity/monster/EntitySnowman.class": "f44f6bb7bf27af98a46bdc55dc8503174728f0e0f8414ba7104d8797759c2f73",
+      "net/minecraft/entity/passive/EntityBat.class": "244d2c69546e30ebc38609cad27c19af447cafa8f49f3fd3f496128ae4b8a4c6",
+      "net/minecraft/entity/player/EntityPlayer$1.class": "8c5085c7c5f234243740a42867ab922d29d2e591c2cf3f140c090df48cba3d8c",
+      "net/minecraft/entity/player/EntityPlayer$2.class": "507e97b8665adabea1f2fb8b36bdb724db53106731da6c9a1ec81cbf22e8ef0d",
+      "net/minecraft/entity/player/EntityPlayer$EnumChatVisibility.class": "7474e90a4c3c476289bfea13879a56c4cacc033ee2296a3752a6b3716ac10d2d",
+      "net/minecraft/entity/player/EntityPlayer$SleepEnemyPredicate.class": "34b46811963bd90fe61371dc217bb74b0f505273c3e73e405ad6fa48681bb7f8",
+      "net/minecraft/entity/player/EntityPlayer$SleepResult.class": "9b303241300663258c3bd6af3a0e71fb769b1269a8d28d17548199125b548ef8",
+      "net/minecraft/entity/player/EntityPlayer.class": "46a75062b2a367231e70183e5dbc3e08a1113cf93473e4b453a97faf556dda59",
+      "net/minecraft/entity/player/EntityPlayerMP$1.class": "b7dcd7080cb01ef4471a8044121548e9f642b108962f205d81e6a17b83bc4c92",
+      "net/minecraft/entity/player/EntityPlayerMP.class": "e5e7ec1ed2739f7834a9ff06d3983ddc23ee9053b283f7e3ee0525ec2dbc1b90",
+      "net/minecraft/item/ItemChorusFruit.class": "a4dc6868106c58e311f4002c38fbf249ee434f55fb239edd437f19b8505e39a7",
+      "net/minecraft/item/ItemMap.class": "d6af622dac7286db82d4b7fc543b595c9e37547c525c0eb9055bc7c988d3e3f8",
+      "net/minecraft/nbt/NBTUtil.class": "1f3fb1fa6439c00237e2e2223f602eda42faed881df04bb57810566fe885f0ab",
+      "net/minecraft/network/NetHandlerPlayServer$1.class": "9d334581c69ef7c210c2116579957343d022301d2c075405dc94bd379e37d1f1",
+      "net/minecraft/network/NetHandlerPlayServer$2.class": "c929e57b0c7c3363e7001f3ba30470179225edf5d29c25c127e0d93354f7787f",
+      "net/minecraft/network/NetHandlerPlayServer$3.class": "7239a65fe37fadcd6ea870b9e8bf73a1b0462a46344adbb951a5e285943da310",
+      "net/minecraft/network/NetHandlerPlayServer$4.class": "90e7d78ececd74d0bebf73a386eade1e23a22aee2d3c74cfb4b647d5813cd107",
+      "net/minecraft/network/NetHandlerPlayServer.class": "3b61c97b039a3f0c4d523eb0e14d80a351dd0132a9a7ba336157c64685c61712",
+      "net/minecraft/network/PacketBuffer.class": "7c8b504d1cfdbdd2a70c4bb9cbc821408e8be294bdd5804f9fb569c6eecaeecb",
+      "net/minecraft/network/play/server/SPacketBlockChange.class": "1cf86e7f952d87ccb842c6823b31fb589459a7e1434d435feeace11b1ddd5539",
+      "net/minecraft/network/play/server/SPacketChunkData.class": "533c121f98f9e38a6efdd50008399d38c3e44174a066426677a13d8353ab3447",
+      "net/minecraft/network/play/server/SPacketMultiBlockChange$BlockUpdateData.class": "cde5451696d54b6629a854c8d431660df1c76f5f707a194288109d3fd1d7982f",
+      "net/minecraft/network/play/server/SPacketMultiBlockChange.class": "fe7a8e24887ae7a6bddda72cc6a80e504d56430259d43707ae669e5558f90f33",
+      "net/minecraft/network/play/server/SPacketSpawnPosition.class": "fb0d65199228dc4d085f4007bebd3f03a91318a5eede31e575ae9ffde2af2ae1",
+      "net/minecraft/pathfinding/FlyingNodeProcessor.class": "c36616de05f4e5bc729648459a5945f32620d95adc6034ec9693b1d5816a11c7",
+      "net/minecraft/pathfinding/NodeProcessor.class": "cb7280c16159abf15fef924da948129852b0e80bb2521b8f2ce61364042087a3",
+      "net/minecraft/pathfinding/PathFinder.class": "5fd319b04c16ffe4ed54bf0ae53aa5b91359cba5630edc46a26b0192539afe13",
+      "net/minecraft/pathfinding/PathNavigate.class": "9199fa55f6f96b437eb24ff40e052f722aa1c5be84926ee001be6833c68461d7",
+      "net/minecraft/pathfinding/PathNavigateFlying.class": "241fb7a1782ff754503e661ef1127f09b874fb2f1a30b515c42130d163d00eaa",
+      "net/minecraft/pathfinding/PathNavigateGround.class": "261b27cef70326c0634ca4b81f9d473f2d2b0d33dfa2371ec16089fe15a0e678",
+      "net/minecraft/pathfinding/PathNavigateSwimmer.class": "2824cf6b969103b30691d1cb5db462ea335266e62b58bb8de09849ace4e5c189",
+      "net/minecraft/pathfinding/PathPoint.class": "55711f348bf636ab418f3bdd1756208edb81ecaa034e749677838f4d3b91639f",
+      "net/minecraft/pathfinding/WalkNodeProcessor.class": "5448c91e8bfaa53f1210506c4f8cd77dfb586e57d6b5ccacfb00b0ca26b85e0a",
+      "net/minecraft/server/management/PlayerChunkMap$1.class": "4903698c69b587cc0283b9086a41aea8d9121c0fbc7a68347a8f3c72481a3686",
+      "net/minecraft/server/management/PlayerChunkMap$2.class": "7b2435838e677f899d229b2046fd661f86906f51905885a1e037fe95180a8cd1",
+      "net/minecraft/server/management/PlayerChunkMap$3.class": "ebf92a6b691e872e3c018c6adfec7848148255133721a61d3a245bf9d29822b4",
+      "net/minecraft/server/management/PlayerChunkMap$4.class": "f4256b06ba622c1099e03047cd7e375c3ed1dcbfb29285a600e1ef9950286c7c",
+      "net/minecraft/server/management/PlayerChunkMap$5.class": "5436d92567e45c586ab0847c124cffa87f9e083272af366af44482814e54a4c2",
+      "net/minecraft/server/management/PlayerChunkMap.class": "f750360e7bc179ada7b88db038380fea03afa03d830ae47a7e5de1a01919ab65",
+      "net/minecraft/server/management/PlayerList$1.class": "d472a93f8ab6d88750c6f89995b658da4de56a725d30e6e53cd6487705fb8a74",
+      "net/minecraft/server/management/PlayerList.class": "caf332569de4164225501665c154916149b239128ae38756a91d43e617c32894",
+      "net/minecraft/tileentity/TileEntityBeacon$BeamSegment.class": "aa0695de53bccc8c71f586e3f283cb17910a77b05257881ff28ae0fc1d2ae7f7",
+      "net/minecraft/tileentity/TileEntityBeacon.class": "ff215f97753e8941917f9cd0465615d1f7ac84281945cedba042fd8989ebe25d",
+      "net/minecraft/tileentity/TileEntityEndGateway.class": "fd6cc040226065f07c1499202e78c25dd471c02658bf080f770f03e21aa619a2",
+      "net/minecraft/tileentity/TileEntityEndPortal.class": "8e4a13fe55096f1f275c863e4d11d0b022b1216fcfd06c8fee14270cd7b3803e",
+      "net/minecraft/util/math/AxisAlignedBB.class": "62e1a69f1481b564881b362c79bf8c92c7b2f523fcdf47bdd7e0d87b83a745fa",
+      "net/minecraft/util/math/BlockPos$1$1.class": "2800d7ab579aa74b23d429e2f2789e5d949d861cbd76874ad377a653d8f0aa3f",
+      "net/minecraft/util/math/BlockPos$1.class": "d55098c8ee729749c5c8c2c167111bf14559ed406a96f313b58990d90917943e",
+      "net/minecraft/util/math/BlockPos$2$1.class": "bb5a0dd747fb5d6a8393300f80577a15512f003728649f78da4bf0c146fb845a",
+      "net/minecraft/util/math/BlockPos$2.class": "834d3e4ab995a73e1f3f16ba893aaf3b592703680f96603cde77f7136be0aa91",
+      "net/minecraft/util/math/BlockPos$3.class": "77c552f13ff8067d441869e6e7b037ec1f83e855935c1abc012b5d4156af9cce",
+      "net/minecraft/util/math/BlockPos$MutableBlockPos.class": "05913aac5ff3b54bf0bb2d94e2f859c38d7b290d1d533aa9e53c9b7cc982cde5",
+      "net/minecraft/util/math/BlockPos$PooledMutableBlockPos.class": "75b30fab2c563e3484ae16d28d9048dbb9f0eb10f9d69a7cc14698e7af32f6a4",
+      "net/minecraft/util/math/BlockPos.class": "f1c29209898f264f81f8475cf377749df2402326d3bebf00ea36c3be44a79eab",
+      "net/minecraft/util/math/ChunkPos.class": "3408622d14a4ab1fcf15049c48dc03811bb80b74a7d865128ad8f40044bd203d",
+      "net/minecraft/util/math/MathHelper.class": "2af9c238e50eb8f8893b365c9f08fea957bc0161124c0ab8313c89fa79efaf17",
+      "net/minecraft/util/math/Vec3i.class": "67b399d43f078c019dddddf28a3303c379b34bf0bc4410a55e1ec1673b46aae0",
+      "net/minecraft/world/ChunkCache.class": "6031f8c00dcb141a0e3c3cf171f46a474833e2060168d81403c4f4b3e61f0208",
+      "net/minecraft/world/Teleporter$PortalPosition.class": "dd75098db33a28041c6dad9c7b8d6e87e6a597e4f3f347d022f7fa68a7b470fe",
+      "net/minecraft/world/Teleporter.class": "685f89e52ddcc7cddd839b54a79b2d249a07c3b129319b888ba865e63caecd02",
+      "net/minecraft/world/World$1.class": "d1c662e144a3541b5658b72743b190383482a64f4342767f37f86b0bf3fb081a",
+      "net/minecraft/world/World$2.class": "68a74d0bc20b90a46491bf3866bab10b27d33be8fff2e689714af5bd2c358d8d",
+      "net/minecraft/world/World$3.class": "00d6a77e5fd83cf8f43496743366638d804283a035edfbf4d32213d4d76afd4e",
+      "net/minecraft/world/World$4.class": "40a83326e2b3f0392d44e0220bc9379854ad38da9b020231a728bd34f796d498",
+      "net/minecraft/world/World$5.class": "6815f1b26b57d924d0928ce601811e18fe6de83fe691e1ee16eeeada67f7cc89",
+      "net/minecraft/world/World.class": "d4cabf744c7854585b1c20483c8a4b1558567b75b4e2912b8e205e7d20a99159",
+      "net/minecraft/world/WorldEntitySpawner.class": "74f48dfcc3543c723950dbe0d3d752cf8dcde24a1c6e9644eeb989098ef106f1",
+      "net/minecraft/world/WorldProvider$WorldSleepResult.class": "feaae538f5ba5e8de0dd47eaad7ee0a5431178d3a9fface9d5b5362da9e3fd63",
+      "net/minecraft/world/WorldProvider.class": "bc53d8f230874d06859aaef7196d123976617913147e5fb1843d9239195e5e53",
+      "net/minecraft/world/WorldProviderEnd.class": "f4ae5391969db5d9c96ef12de22e3ad4fe359c45d038d632799a0db00dea011c",
+      "net/minecraft/world/WorldProviderHell$1.class": "1d56b1b139c7619c5662fec83888ae5a1fdd54d690b27d321199ee8f57e0cf32",
+      "net/minecraft/world/WorldProviderHell.class": "fc6014836e9eed2ccb42b67baf5e335a850b577acbe22ecb675c5d35c74e3057",
+      "net/minecraft/world/WorldProviderSurface.class": "5ff8872c0b3ed21a324d16348c11db16aedb47a69cdb3e0d8d80168c8edfcb25",
+      "net/minecraft/world/WorldServer$1.class": "1ffb9419c758d83fdbd4271250e482c75a7b8611d3da37f6003a189ace1b9a5d",
+      "net/minecraft/world/WorldServer$ServerBlockEventList.class": "edad0381e01fe2db0ea3ff8011cbc922a02f7eb03b1d5fdb34d9a55b282f5c97",
+      "net/minecraft/world/WorldServer.class": "d8a810a54b2b8672a8f17e41b229f77ae37073782f1b5d55eefc4e1b74b93342",
+      "net/minecraft/world/border/WorldBorder.class": "c6d5c2e1b2db3ef5b93dfd0fe8eddc882dbb926152c27e2e372ee27a27a35ba5",
+      "net/minecraft/world/chunk/Chunk$1.class": "75329cf15be73ca4cf42afa647ebff0c734b65bf704c3637a1144b56773250bf",
+      "net/minecraft/world/chunk/Chunk$EnumCreateEntityType.class": "293d1a8aa8788980c82eed313d12619807ac22b9433c4ab99e3f4b69cc21079e",
+      "net/minecraft/world/chunk/Chunk.class": "51d34a9eb8979e46f5ef3301c4caddb3fdea288c6cdf1fa4f231a3b55e936cc9",
+      "net/minecraft/world/chunk/ChunkPrimer.class": "ddbe898a28e3a43aaf14a627bb2466c0020d553779a886afd991374dfb4328c0",
+      "net/minecraft/world/chunk/EmptyChunk.class": "34e00d926734c6da16c9986b48a3b5278861db0c4badb83674e5276e54228cd8",
+      "net/minecraft/world/chunk/storage/ExtendedBlockStorage.class": "5db55d7f38be71266a165647e5548ae3c1048927c2f3b7d273ec15541e42f623",
+      "net/minecraft/world/gen/structure/MapGenStructure$1.class": "4ec68655d29a390b5d4675c892db95d8299d6217a5f5de6504cefc6ff160de97",
+      "net/minecraft/world/gen/structure/MapGenStructure$2.class": "2ff8b9099b2d5e354c47b5ee49b12ff6ece39d3da60c10831793d1cf9f1d765f",
+      "net/minecraft/world/gen/structure/MapGenStructure$3.class": "1d6dd25d1a180a989c8247bedc8fb394065fbd870bdec6e5eee94fb375487ae1",
+      "net/minecraft/world/gen/structure/MapGenStructure.class": "4a60c6b8fd925c03cf738efd109b4f4fd8a8c52305999a0ff53af1d87c0fda09",
+      "net/minecraft/world/gen/structure/StructureBoundingBox$1.class": "0617e6aa311c3f96ec63be1c5ed3368f8684297a2e7481a7b9ee3d51099b1c03",
+      "net/minecraft/world/gen/structure/StructureBoundingBox.class": "961849c90c14880c7f88b1eb7e89ea2cd32c7462d84bb7a90e650edd5ecc7b20",
+      "net/minecraft/world/gen/structure/StructureComponent$1.class": "8ea7d86c6e5c5dc5aed3bc1c729645caa4c4fcf816db536b9c3a99ed561c5a0b",
+      "net/minecraft/world/gen/structure/StructureComponent$BlockSelector.class": "7a76a2ef365ab52b4a4549db1a4e5b461016b47806e70ece3b701e36a09d4ed7",
+      "net/minecraft/world/gen/structure/StructureComponent.class": "a11c525a86e72e5a8c392b9e96802ee99afac9c4c358f21d327d099987890af3",
+      "net/minecraft/world/storage/MapData$MapInfo.class": "42501e062280f570dd045c9da2e646d22e8719ea41a44482ce950be30cdc42a0",
+      "net/minecraft/world/storage/MapData.class": "d6a1a90d95c708493c7358d903d2eba03f49414d21d34769310b3d3bbc0245fa",
+      "net/minecraft/world/storage/WorldInfo$1.class": "9f75b1718f2e0b026cda03b3b77de3f5fe8501183bbed0babab1cfba0c8aab4c",
+      "net/minecraft/world/storage/WorldInfo$10.class": "7cd27ccfbf2abfe854fbce3429d5e9213281f195c7e6a7079661ed9d34526459",
+      "net/minecraft/world/storage/WorldInfo$2.class": "002481ef5a8da86a8e7fb75af861ed7fd4a2a4d380b9299a559ef9b34628eb3a",
+      "net/minecraft/world/storage/WorldInfo$3.class": "a696bccb341ea8a1c5969be25b8a4cd7dbc1f6857de588023744bb5b70ce9ade",
+      "net/minecraft/world/storage/WorldInfo$4.class": "71873561e738a843903810e2b0dd446d4ee3bc1fc4fc8e40e3cbc5e78f100583",
+      "net/minecraft/world/storage/WorldInfo$5.class": "958ac578df64b57e399ef0e63bd11c6662aabf1e04e69b87b86fe111de836b1a",
+      "net/minecraft/world/storage/WorldInfo$6.class": "1aedab3d5433ec6618b95b7dcc260e23b17f7fbd0012a4a45cf7504ea206d609",
+      "net/minecraft/world/storage/WorldInfo$7.class": "3ccec4061adda579332b9efc050b9c0138a980802ca0481edefa392f9e36b743",
+      "net/minecraft/world/storage/WorldInfo$8.class": "15ed9d8fa04bac5bba29be1f8c13c1911c3269740faec9067e7a958bf8e7c49a",
+      "net/minecraft/world/storage/WorldInfo$9.class": "01a6bd308d216be39456eeb9c603ec716e8aefe2958f4746b9aaa0570460a5fa",
+      "net/minecraft/world/storage/WorldInfo.class": "43d70bb17eece10aa7b2364bf49f1d987ca07fe6f3838d44f8cf589204755e1c"
+    },
+    "sourceHashes": {
+      "net/minecraft/block/BlockBeacon.java": "99490b06eb1d17604e69dd3e1a22b050adae58a3d67d84f86955775082ee02dd",
+      "net/minecraft/block/BlockBed.java": "079c03e95a9ee460b4cdf8784248686fea26368765a76574fc4b78a15db7fe90",
+      "net/minecraft/block/BlockDynamicLiquid.java": "01584b92d348b8ad4670bd8017e12cb29a06d2ad5963d0dd6fa043be4a7e743c",
+      "net/minecraft/block/BlockFalling.java": "1c1f53205ea502fd2def6f15abc95356ff9c50d8c77bcfd76b976fd24c57ed47",
+      "net/minecraft/block/BlockFire.java": "5abe29a59ac0ba521d19dfab6fd40d55b0264b3efd9baf2e9b766f3771a4ab07",
+      "net/minecraft/block/BlockPistonBase.java": "91728c060a27bc1786a84f63a293182f6c43ace67060a7908bfbf1220e5847e7",
+      "net/minecraft/block/BlockPortal.java": "9f629c378ba26c49041fcc61050bd43439e3c06fc14763a91812e9d30881d12f",
+      "net/minecraft/command/CommandBase.java": "ada8800c5fa874736b8c99c97e73554217d08c4db6f48f1399a616b789d9fed4",
+      "net/minecraft/command/CommandClone.java": "6d3b0b6da0316e1cbef88b57ab44d1566ed27486df750a6b10ff164e1eb20863",
+      "net/minecraft/command/CommandExecuteAt.java": "7cb1f8fad9af5cf5c6c5d6b6d4d3dd026c55bb056a4149ce382ed7293eb08fcb",
+      "net/minecraft/command/CommandFill.java": "7b58e35c8312202e29748b8bcc44444ba0ddadc23a41e64dca003c032ac27c12",
+      "net/minecraft/command/CommandSetSpawnpoint.java": "5d05667ddf9015dcbf457efb5a48179a11193916a9acb7466c7f95491f7ef6ab",
+      "net/minecraft/command/CommandSpreadPlayers.java": "d1c0c863616abc626e895e7fdb92e46c685bd277ba5e3a5cd701ea79f619e96a",
+      "net/minecraft/command/CommandTP.java": "bf65c00a1f0f8ea759aa0222d09a8bc4c344b75b8ae5e24954fb9b8307189a1d",
+      "net/minecraft/entity/Entity.java": "5513a4798b36213c01cdba40adc9d2a5effb9c5873474e06771631a004189f87",
+      "net/minecraft/entity/EntityLivingBase.java": "c57ad8e83313fb829ea311c7430cd27dcfd4aa697f369e8192bc3f561e04b242",
+      "net/minecraft/entity/EntityTracker.java": "01bef5826d5d652b10c24f907c56304ee4ecdd298e4c4ff28ce9f81cb514ff70",
+      "net/minecraft/entity/EntityTrackerEntry.java": "d7fa598ff40d11f451672e76509abc57c7ed03cd16fc94cbd3795c196b810b82",
+      "net/minecraft/item/ItemChorusFruit.java": "0d718f998936293b93fa3d99ec30c275e53952aaa826ed48ea5f5de78ec10e64",
+      "net/minecraft/item/ItemMap.java": "1f34cde86a4a4a0deb3fc47ef1b9f596048d4776f4714d73dd446916a6e4c17c",
+      "net/minecraft/nbt/NBTUtil.java": "5dfac9f4e02c60222918d78819a14106193ba9c0bc9e60703eb4898addd84654",
+      "net/minecraft/network/NetHandlerPlayServer.java": "3516aa2952ab5bb2d939ab4cfc934c039adc883eca9cfef4efbe730a6ef4221c",
+      "net/minecraft/network/PacketBuffer.java": "cad5af299576ab064402f96b727e44017fe63117fd00cc39a6f7cd89bb14b6e8",
+      "net/minecraft/pathfinding/FlyingNodeProcessor.java": "2da91aa6bd400e8da33738fa3ef28ab40a53c599092a72ffd82d1c09f959a33e",
+      "net/minecraft/pathfinding/NodeProcessor.java": "7f199184c4f9f8661dc4f106782cbda86838d9fb1b1e9691d70fce4e8b8f2c19",
+      "net/minecraft/pathfinding/PathFinder.java": "600c5f6764d61d19ae55aa5ef3ec5cc5797c4327596e3d14544d17cfcf324eda",
+      "net/minecraft/pathfinding/PathNavigate.java": "2741166ba68cdec7a4bdcac53638b9a54d0829edd0ff0565e2986e286f6d3fdf",
+      "net/minecraft/pathfinding/PathNavigateFlying.java": "e530b8998277d0438739fc69c7684fe5f69766e633a697992ba72a6137db9fb7",
+      "net/minecraft/pathfinding/PathNavigateGround.java": "120c780e1b621278933801de9d94391344185878c173fc80f349d979c42cb75e",
+      "net/minecraft/pathfinding/PathNavigateSwimmer.java": "81b223f66995cffe547ee4c52a1948102217155f09d1ff5eef679f66965cec8e",
+      "net/minecraft/pathfinding/PathPoint.java": "26c7f2a4063fd6d289aee1ee594a9a85c194afebda6ceafc83b3de72be9c314e",
+      "net/minecraft/pathfinding/WalkNodeProcessor.java": "99a22ecc08e18810d69c29c56ef9928ca7a1a65c16cecfeb5acc2165748bc66f",
+      "net/minecraft/tileentity/TileEntityBeacon.java": "d7168bf3b667be529916328b034018574d1648b004e111bc85e70cc6358386f8",
+      "net/minecraft/tileentity/TileEntityEndGateway.java": "905e1901457e5aadcfb23859de6bcc286b66543ec2707d8769d3e7f285b140d5",
+      "net/minecraft/tileentity/TileEntityEndPortal.java": "430effe1e958f2fc00384e88e0c391b53077be07651032677eacc2572d06862b",
+      "net/minecraft/world/ChunkCache.java": "43fefb557f91b71f2a1bcdf83928f8f05a6fe508c75df59488544ce378fc2584",
+      "net/minecraft/world/Teleporter.java": "92c2225e3ac77ae0a9f8ef77b2a5dc4286bd4277c754fe63db940a8faeb8952a",
+      "net/minecraft/world/World.java": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2",
+      "net/minecraft/world/WorldEntitySpawner.java": "ae61622f1392aa994da83665200a9a698a3e1066fc8ada9907b417ad3eb5bc78",
+      "net/minecraft/world/WorldProvider.java": "3ff0fe52ad3cca82553c4dc98fdcf13071e8774375c1fe389aa79db47c4d064f",
+      "net/minecraft/world/WorldProviderEnd.java": "f2fa22a48f8d3ad1b0fd1e52326739f9f2de8bcf6fdd0acddbafe1c1e6940629",
+      "net/minecraft/world/WorldProviderHell.java": "f727ec41a0f0180938ce1100687ceb662340230181a20e911df711e9f6398321",
+      "net/minecraft/world/WorldProviderSurface.java": "c81957297413756d40c921de9aeea54c16614dbb59557ea4591920accee11af2",
+      "net/minecraft/world/WorldServer.java": "18261d1d5096490a7b0c325a05cafffe2e58ca551659b1ee3e6fc8ed97c66047",
+      "net/minecraft/world/border/WorldBorder.java": "b1707d8d37ed1930d5af6ceb877ea0c31b8e5e4ea268eb1a349ac6562498ee19",
+      "net/minecraft/world/chunk/Chunk.java": "91ed8bf1284de9d536b7ce61114959bd2e7f894d3245f7a853d269fdf44a4037",
+      "net/minecraft/world/chunk/ChunkPrimer.java": "3cd316fabbda472aa0cec04d8a4ebfdb9c3fa530793018ca0f37da4afb8e39cf",
+      "net/minecraft/world/chunk/EmptyChunk.java": "e69f0eab8a653de9b58ba805c8b17bcec71f63ae0dc679facf738b200237ed48",
+      "net/minecraft/world/storage/MapData.java": "f7e410fd68b86f0908189da64c9de256638e9279605e7d377c9c8d3f5ed7dbf5",
+      "net/minecraft/world/storage/WorldInfo.java": "d03981df7a97311f10c3b6ebb76ac9218ac108f3d5efcc7ee2f102a9a751aa14",
+      "net/minecraft/world/gen/structure/MapGenStructure.java": "b95360fbebb631ad362bab20e8ae18cb76a8813dca9a468893775c37724637f3",
+      "net/minecraft/world/gen/structure/StructureBoundingBox.java": "8b96d89ff4b4a15cbee3283c5e494a73e7c35c1fd48d8c84a2c2865b568b03d6",
+      "net/minecraft/world/gen/structure/StructureComponent.java": "c12895f6463c4e230130550cf0884129bf51656bf4ea0156c7e0f5cd5881919b",
+      "net/minecraft/world/chunk/storage/ExtendedBlockStorage.java": "61aa64ecd0db88943817dc742b67c0317b512e4558e9dedf027fce5845f011d8",
+      "net/minecraft/util/math/AxisAlignedBB.java": "15425fff39a50ffbbcb0f9a4752505b61aabb3c1243f89dff31f39833f5507de",
+      "net/minecraft/util/math/BlockPos.java": "340f4c8c90e5a8dfd213c732b321245dc20dd188f0f747ba53a034d86d197958",
+      "net/minecraft/util/math/ChunkPos.java": "aa811e2d6b48c783eed740c832a0a33c236cfd2ae3aeba9ea0be4f61ffdfba65",
+      "net/minecraft/util/math/MathHelper.java": "3fd09487a7ff251480b957ce48f56cbd5a087c881985b54385948b9d9eb11e82",
+      "net/minecraft/util/math/Vec3i.java": "403f0b167b5fc435475b9a4da6bdaaaf58b47020320e2fe08207942f698efce8",
+      "net/minecraft/server/management/PlayerChunkMap.java": "de81fa2b2dac62495929d3c0569d199c3bd4d129caff97ae7fbae00fa267f0a1",
+      "net/minecraft/server/management/PlayerList.java": "1efa02e6acf2f261cf54572ab2551e05b315c4d65368d7f352ec780dc26e5f6a",
+      "net/minecraft/network/play/server/SPacketBlockChange.java": "7e4adf9bf3c912b778fde92ff7e03f2c20eb80336d52fd7112299a94a6bf6e1e",
+      "net/minecraft/network/play/server/SPacketChunkData.java": "325f4a837cfd840e6fd137c959cea61858332c7b790082aa967a9561b6a8bd7d",
+      "net/minecraft/network/play/server/SPacketMultiBlockChange.java": "258ec55ddf512f9015ee929ba3b36d013f50e71565193794a0ce825871734fc8",
+      "net/minecraft/network/play/server/SPacketSpawnPosition.java": "4f49e904955355e86b4373618203b90aab1a55d1c7c4a3bdb0979bd88016befd",
+      "net/minecraft/entity/item/EntityEnderPearl.java": "bdde6ef885ac152c0e4c500c3d168a25df06352636764d00d34a14a3e7969ad6",
+      "net/minecraft/entity/item/EntityFallingBlock.java": "b2cd8f05bb80c4e8d2262f99c323bc70adfa8fbc63d78b05da5a604eee9e92a2",
+      "net/minecraft/entity/monster/EntityEnderman.java": "258c8c5ddfdbd5d3ae9c6d9c7068b5a9b3ff66f56ed7c375c4d43fadaab5f566",
+      "net/minecraft/entity/monster/EntitySnowman.java": "ab8a6eb880114f0165df6e43656a86e2c2db68237fbbd577744a6abbeedf4e66",
+      "net/minecraft/entity/passive/EntityBat.java": "1a80c5421510f70815989b73451615af3954ed85ea4f73489106bc57b4f43a50",
+      "net/minecraft/entity/player/EntityPlayer.java": "2b1201b2a397cbfc16cb0dd65e097a08a1eba22494049d6a7954896b785fde54",
+      "net/minecraft/entity/player/EntityPlayerMP.java": "c4be3dc4fed68c50db007a7285f72b2ccdf9156f0600fe75cebc09e9c3709643",
+      "net/minecraft/client/network/NetHandlerPlayClient.java": "549d3898fed416d24ea95c059f5e61090e4485ee9cf4c70f0fe97c8b4c246d56",
+      "net/minecraft/client/renderer/EntityRenderer.java": "22ca0b91c8965952a8e65a3602ebf8454ada83fc1b6e1399f5c808f8bd551af2",
+      "net/minecraft/client/renderer/RenderGlobal.java": "0cc8bfd38712526fd2843783186d60a7074f13ba8677cf84190acf97aa8ebb34",
+      "net/minecraft/client/renderer/ViewFrustum.java": "277773bd1b509f3b8cec82dc51479b0ec828db1c076e762256d8ad98a6dffe30",
+      "net/minecraft/client/renderer/entity/RenderManager.java": "1e55547548c476d17546c71883766f35322a88c9d954ed6229b21063172daa09"
+    },
+    "redistribution": "Derived Minecraft sources stay private under .local; only identities, references and independently authored findings are recorded."
+  },
+  "standaloneProbes": {
+    "path": "<root>\\evidence\\world-assumption-probes.json",
+    "sha256": "0814ad559feb5909b1647dcc1432c544770fc3c7de016bdb45c92f72b65fab4e",
+    "results": {
+      "packedY0EqualsY4096": true,
+      "decodedY2048": -2048,
+      "decodedYMinus2049": 2047,
+      "nodeHashY64EqualsY320": true,
+      "nodeProcessorReturnsSameNode": true,
+      "secondRequestedY": 320,
+      "secondReturnedY": 64,
+      "assertions": 5,
+      "minecraftLaunched": false,
+      "cubatureMixinsApplied": false
+    }
+  },
+  "priorityCounts": {
+    "P0": 7,
+    "P1": 14,
+    "P2": 4,
+    "P3": 0
+  },
+  "sourceAnchorCount": 88,
+  "sourceFileCount": 72,
+  "sourceFiles": [
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\block\\BlockBeacon.java",
+      "bytes": 4849,
+      "sha256": "99490b06eb1d17604e69dd3e1a22b050adae58a3d67d84f86955775082ee02dd",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\block\\BlockBed.java",
+      "bytes": 15078,
+      "sha256": "079c03e95a9ee460b4cdf8784248686fea26368765a76574fc4b78a15db7fe90",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\client\\renderer\\EntityRenderer.java",
+      "bytes": 84204,
+      "sha256": "22ca0b91c8965952a8e65a3602ebf8454ada83fc1b6e1399f5c808f8bd551af2",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\client\\renderer\\ViewFrustum.java",
+      "bytes": 4881,
+      "sha256": "277773bd1b509f3b8cec82dc51479b0ec828db1c076e762256d8ad98a6dffe30",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandClone.java",
+      "bytes": 12235,
+      "sha256": "6d3b0b6da0316e1cbef88b57ab44d1566ed27486df750a6b10ff164e1eb20863",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandFill.java",
+      "bytes": 8323,
+      "sha256": "7b58e35c8312202e29748b8bcc44444ba0ddadc23a41e64dca003c032ac27c12",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandSpreadPlayers.java",
+      "bytes": 13085,
+      "sha256": "d1c0c863616abc626e895e7fdb92e46c685bd277ba5e3a5cd701ea79f619e96a",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandTP.java",
+      "bytes": 6490,
+      "sha256": "bf65c00a1f0f8ea759aa0222d09a8bc4c344b75b8ae5e24954fb9b8307189a1d",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\Entity.java",
+      "bytes": 94881,
+      "sha256": "5513a4798b36213c01cdba40adc9d2a5effb9c5873474e06771631a004189f87",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\EntityLivingBase.java",
+      "bytes": 94566,
+      "sha256": "c57ad8e83313fb829ea311c7430cd27dcfd4aa697f369e8192bc3f561e04b242",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\item\\EntityEnderPearl.java",
+      "bytes": 5465,
+      "sha256": "bdde6ef885ac152c0e4c500c3d168a25df06352636764d00d34a14a3e7969ad6",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\monster\\EntitySnowman.java",
+      "bytes": 7035,
+      "sha256": "ab8a6eb880114f0165df6e43656a86e2c2db68237fbbd577744a6abbeedf4e66",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\player\\EntityPlayer.java",
+      "bytes": 84498,
+      "sha256": "2b1201b2a397cbfc16cb0dd65e097a08a1eba22494049d6a7954896b785fde54",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\player\\EntityPlayerMP.java",
+      "bytes": 49926,
+      "sha256": "c4be3dc4fed68c50db007a7285f72b2ccdf9156f0600fe75cebc09e9c3709643",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\item\\ItemChorusFruit.java",
+      "bytes": 1788,
+      "sha256": "0d718f998936293b93fa3d99ec30c275e53952aaa826ed48ea5f5de78ec10e64",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\nbt\\NBTUtil.java",
+      "bytes": 8792,
+      "sha256": "5dfac9f4e02c60222918d78819a14106193ba9c0bc9e60703eb4898addd84654",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\network\\NetHandlerPlayServer.java",
+      "bytes": 71263,
+      "sha256": "3516aa2952ab5bb2d939ab4cfc934c039adc883eca9cfef4efbe730a6ef4221c",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\NodeProcessor.java",
+      "bytes": 2496,
+      "sha256": "7f199184c4f9f8661dc4f106782cbda86838d9fb1b1e9691d70fce4e8b8f2c19",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\PathNavigateGround.java",
+      "bytes": 9283,
+      "sha256": "120c780e1b621278933801de9d94391344185878c173fc80f349d979c42cb75e",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\PathPoint.java",
+      "bytes": 3628,
+      "sha256": "26c7f2a4063fd6d289aee1ee594a9a85c194afebda6ceafc83b3de72be9c314e",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\WalkNodeProcessor.java",
+      "bytes": 20303,
+      "sha256": "99a22ecc08e18810d69c29c56ef9928ca7a1a65c16cecfeb5acc2165748bc66f",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\server\\management\\PlayerList.java",
+      "bytes": 47092,
+      "sha256": "1efa02e6acf2f261cf54572ab2551e05b315c4d65368d7f352ec780dc26e5f6a",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\tileentity\\TileEntityBeacon.java",
+      "bytes": 13822,
+      "sha256": "d7168bf3b667be529916328b034018574d1648b004e111bc85e70cc6358386f8",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\tileentity\\TileEntityEndGateway.java",
+      "bytes": 9569,
+      "sha256": "905e1901457e5aadcfb23859de6bcc286b66543ec2707d8769d3e7f285b140d5",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\util\\math\\BlockPos.java",
+      "bytes": 16032,
+      "sha256": "340f4c8c90e5a8dfd213c732b321245dc20dd188f0f747ba53a034d86d197958",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\util\\math\\ChunkPos.java",
+      "bytes": 1902,
+      "sha256": "aa811e2d6b48c783eed740c832a0a33c236cfd2ae3aeba9ea0be4f61ffdfba65",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\ChunkCache.java",
+      "bytes": 6675,
+      "sha256": "43fefb557f91b71f2a1bcdf83928f8f05a6fe508c75df59488544ce378fc2584",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\Teleporter.java",
+      "bytes": 14765,
+      "sha256": "92c2225e3ac77ae0a9f8ef77b2a5dc4286bd4277c754fe63db940a8faeb8952a",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+      "bytes": 123782,
+      "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\WorldEntitySpawner.java",
+      "bytes": 13334,
+      "sha256": "ae61622f1392aa994da83665200a9a698a3e1066fc8ada9907b417ad3eb5bc78",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\border\\WorldBorder.java",
+      "bytes": 6906,
+      "sha256": "b1707d8d37ed1930d5af6ceb877ea0c31b8e5e4ea268eb1a349ac6562498ee19",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\chunk\\Chunk.java",
+      "bytes": 46569,
+      "sha256": "91ed8bf1284de9d536b7ce61114959bd2e7f894d3245f7a853d269fdf44a4037",
+      "kind": "exact-native-derived-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\IColumn.java",
+      "bytes": 5820,
+      "sha256": "d6d55024eacfc136e19cef9c2c1dd185adea2594583b524e64ebe6a007270058",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\ICubeProvider.java",
+      "bytes": 2321,
+      "sha256": "1c91ebf21a9c82c082d1eecaa0ccec927cec3a98c4f7e62dc8636059c05b1c63",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\ICubicWorldServer.java",
+      "bytes": 3736,
+      "sha256": "5ebda31e5ffdbe8fb90d6becdaacf747e47e53efe7c459c695a9f9f40c6b5b55",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\IMinMaxHeight.java",
+      "bytes": 1886,
+      "sha256": "b597624aad7ba120ef51928879432bf986e1d62e692f3d84e422490aaebe0ee7",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\CubicChunksMixinConfig.java",
+      "bytes": 18277,
+      "sha256": "ce20edd1f23a92ef6ff43a52a48a052015f43b55c6a7c6ed7eff1f8680d6fb5b",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinRenderGlobal.java",
+      "bytes": 9877,
+      "sha256": "429b519c2972dbe826c75b5d045190139f52ef0895254d784ac95cbab9150f4d",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinViewFrustum_RenderHeightFix.java",
+      "bytes": 11639,
+      "sha256": "4390b357b360459b9114f5f9764350851abfe39c6402e07f1686eb9a34104b51",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinWorldProvider.java",
+      "bytes": 3085,
+      "sha256": "93303cf66da785e41aeb8f76330dd2722f50459f47afdee937754fc6339c3b28",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Column.java",
+      "bytes": 6713,
+      "sha256": "2895e20b2f0a112b353f1a44aae322c290454c14f126098a9e31f2fc84167456",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Cubes.java",
+      "bytes": 43062,
+      "sha256": "bfea99b762a48d15d2f6a168102ba644ef111fbd9d3c5770fcf69ae657ae9df0",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinEntity_DeathFix.java",
+      "bytes": 2241,
+      "sha256": "25cceb0dfd1ca47c66462be20f92def7d0395f96fcf66847bdc908767cfa93bd",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinNetHandlerPlayServer_DeferredArrival.java",
+      "bytes": 1874,
+      "sha256": "dc70b6135003697bf78e790213e8ebd4b1f0a9e31aa2ae479007963c7ab8d729",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+      "bytes": 14515,
+      "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldEntitySpawner.java",
+      "bytes": 2653,
+      "sha256": "d697f3024c3c924bbe4a87792d4dd1ef4b56cf9c961d1508a548569f8d0f01b9",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldProvider.java",
+      "bytes": 6061,
+      "sha256": "6c8dfb81f779af96ec2c5ef280fa7608d528919a7a4e2675a98b43eee4dfff43",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldServer.java",
+      "bytes": 18830,
+      "sha256": "c7570f09f89c920641ccf48370e3ad4e3e945165f0caee2b2426e04a13093889",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld_HeightLimits.java",
+      "bytes": 13544,
+      "sha256": "bcc0517b66270dd067b9cd92817ee658714c772422dddbcffdbd52ce286a3618",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core_sided\\vanilla\\common\\MixinPlayerList_Vanilla_Sided.java",
+      "bytes": 4108,
+      "sha256": "2264c56ee89b5e412d18cc17f313e6b4fed613cd48e898188f666ee8aef9f80d",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\client\\MixinEntityRenderer_RainBiome.java",
+      "bytes": 1297,
+      "sha256": "ffc9117af59dbc7888f40dc61c479dde0ba1e3544b7b90676c47be5ab8ac671f",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinBlockBeaconAsyncUpdate.java",
+      "bytes": 4456,
+      "sha256": "a8943949401ff46bf0c5e12c70530e36119f50b743bd568bb93f7223d4fa9696",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinBlockPortal_Size_HeightLimits.java",
+      "bytes": 2293,
+      "sha256": "d669fcfc7404e044d2f3d9fb90d823b1c44e591e83a91af33db42b4867396fe4",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinEntityLivingBase.java",
+      "bytes": 3120,
+      "sha256": "4b6df8a041ac14cf4c427d5489ea56b92894d6f3c6ad38f9b0c6320338f70c50",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinEntitySnowman_MeltBiome.java",
+      "bytes": 1339,
+      "sha256": "0fc7086257234db2bcba163f61ed1b2a54692f45abe993ff82aef906599875fb",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinItemChorusFruit.java",
+      "bytes": 2521,
+      "sha256": "b963e8b8ae465801a5f28efce4af8fcf73174e86c95c8230ad6c1dfa176477f4",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinPacketBufferBlockPosWrite.java",
+      "bytes": 2912,
+      "sha256": "0662d2b759d63fcba22660b3abf426fb9c2eb3ab99f856432f42059f1f4ee238",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinPathNavigateGround.java",
+      "bytes": 4492,
+      "sha256": "0994d8f467e56094f98fe8e456618ecfed8252453e33bd3b4f85da8bb48511b6",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinTeleporter.java",
+      "bytes": 9904,
+      "sha256": "009a3e4fc48dfad8ba218502019582bec29ca9c541a54aaa8c2e89f3dcd4d9e6",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinTileEntityEndGateway.java",
+      "bytes": 3514,
+      "sha256": "00d24e4b20a613a0d6453c62126214b601cff4c1e34ef7206140c263b0c1c9c5",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinWalkNodeProcessor_HeightLimit.java",
+      "bytes": 3872,
+      "sha256": "da007023059c5cc3e68cc06bfecfef2433a0a01597f5ba43a1d64975a69c8e67",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\MixinTileEntityBeacon.java",
+      "bytes": 2033,
+      "sha256": "87ae765df8da6855f71d3681e11a8e5ba3990f1c50850ad5007a27539234b832",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandFill.java",
+      "bytes": 5199,
+      "sha256": "2339adefdc5803d9680d96a95ff66b18f6943f15f23dcbe3fbf3619c22325432",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandTP.java",
+      "bytes": 4533,
+      "sha256": "775ce01bc66705c176828e6a15b2cfbef4202ce1e20b03646a53155ba93d894a",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandTeleport.java",
+      "bytes": 3796,
+      "sha256": "150da0e1ea6a9bc7507e76013a2b1ad48544e40aefc34c52fc3b224ccec9a9ea",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandsHeightLimits.java",
+      "bytes": 4198,
+      "sha256": "8048aea601b664260789f0fab621e38bad7b02346949499fff13dccadae01486",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinChunkCache.java",
+      "bytes": 5691,
+      "sha256": "77f97943221a396d446249c4c3d48f1fa87a999d7afd5352b0d10e5d7df96213",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinPathNavigate.java",
+      "bytes": 6088,
+      "sha256": "bcf15c513e6679119ba097342e2d171244255befc14718affab63312e606ffef",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinWorld_SlowCollisionCheck.java",
+      "bytes": 5697,
+      "sha256": "5587d33f8b0f65436cf1bea12a25dda801379278800a6e072729224f42b842d9",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\server\\DeferredArrivals.java",
+      "bytes": 4998,
+      "sha256": "8c5f843ee4f7c1f7491afd7e63e43a77239c0af8c800749ba19d06fe7e49583b",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\world\\CubeWorldEntitySpawner.java",
+      "bytes": 11445,
+      "sha256": "a772311d44220b9e282dd9bff94f3f3426d692f725ef989002ec8317ba5cbd15",
+      "kind": "cubature-working-tree-source"
+    },
+    {
+      "path": "<riven>\\docs\\RUNTIME.md",
+      "bytes": 23728,
+      "sha256": "54373f12b11ad271b31097f82c9ccf60ca878e07ed89ea21388fbdca3eef40f9",
+      "kind": "riven-working-tree-context"
+    }
+  ],
+  "references": {
+    "N-World-Bounds": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+      "line": 225,
+      "kind": "exact-native-derived-source",
+      "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+    },
+    "N-Border": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\border\\WorldBorder.java",
+      "line": 26,
+      "kind": "exact-native-derived-source",
+      "sha256": "b1707d8d37ed1930d5af6ceb877ea0c31b8e5e4ea268eb1a349ac6562498ee19"
+    },
+    "N-Block-Read": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+      "line": 767,
+      "kind": "exact-native-derived-source",
+      "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+    },
+    "N-Loaded": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+      "line": 238,
+      "kind": "exact-native-derived-source",
+      "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+    },
+    "N-Collision": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+      "line": 1150,
+      "kind": "exact-native-derived-source",
+      "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+    },
+    "N-Teleport": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\network\\NetHandlerPlayServer.java",
+      "line": 550,
+      "kind": "exact-native-derived-source",
+      "sha256": "3516aa2952ab5bb2d939ab4cfc934c039adc883eca9cfef4efbe730a6ef4221c"
+    },
+    "N-Teleport-ACK": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\network\\NetHandlerPlayServer.java",
+      "line": 379,
+      "kind": "exact-native-derived-source",
+      "sha256": "3516aa2952ab5bb2d939ab4cfc934c039adc883eca9cfef4efbe730a6ef4221c"
+    },
+    "N-Respawn": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\server\\management\\PlayerList.java",
+      "line": 465,
+      "kind": "exact-native-derived-source",
+      "sha256": "1efa02e6acf2f261cf54572ab2551e05b315c4d65368d7f352ec780dc26e5f6a"
+    },
+    "N-Transfer": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\server\\management\\PlayerList.java",
+      "line": 568,
+      "kind": "exact-native-derived-source",
+      "sha256": "1efa02e6acf2f261cf54572ab2551e05b315c4d65368d7f352ec780dc26e5f6a"
+    },
+    "N-Change-Dimension": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\player\\EntityPlayerMP.java",
+      "line": 549,
+      "kind": "exact-native-derived-source",
+      "sha256": "c4be3dc4fed68c50db007a7285f72b2ccdf9156f0600fe75cebc09e9c3709643"
+    },
+    "N-Attempt-Teleport": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\EntityLivingBase.java",
+      "line": 2356,
+      "kind": "exact-native-derived-source",
+      "sha256": "c57ad8e83313fb829ea311c7430cd27dcfd4aa697f369e8192bc3f561e04b242"
+    },
+    "N-Chorus": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\item\\ItemChorusFruit.java",
+      "line": 25,
+      "kind": "exact-native-derived-source",
+      "sha256": "0d718f998936293b93fa3d99ec30c275e53952aaa826ed48ea5f5de78ec10e64"
+    },
+    "N-Pearl": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\item\\EntityEnderPearl.java",
+      "line": 106,
+      "kind": "exact-native-derived-source",
+      "sha256": "bdde6ef885ac152c0e4c500c3d168a25df06352636764d00d34a14a3e7969ad6"
+    },
+    "N-Bed-Spawn": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\player\\EntityPlayer.java",
+      "line": 1452,
+      "kind": "exact-native-derived-source",
+      "sha256": "2b1201b2a397cbfc16cb0dd65e097a08a1eba22494049d6a7954896b785fde54"
+    },
+    "N-Bed-Exit": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\block\\BlockBed.java",
+      "line": 207,
+      "kind": "exact-native-derived-source",
+      "sha256": "079c03e95a9ee460b4cdf8784248686fea26368765a76574fc4b78a15db7fe90"
+    },
+    "N-Command-TP": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandTP.java",
+      "line": 55,
+      "kind": "exact-native-derived-source",
+      "sha256": "bf65c00a1f0f8ea759aa0222d09a8bc4c344b75b8ae5e24954fb9b8307189a1d"
+    },
+    "N-Spread": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandSpreadPlayers.java",
+      "line": 324,
+      "kind": "exact-native-derived-source",
+      "sha256": "d1c0c863616abc626e895e7fdb92e46c685bd277ba5e3a5cd701ea79f619e96a"
+    },
+    "N-Gateway": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\tileentity\\TileEntityEndGateway.java",
+      "line": 175,
+      "kind": "exact-native-derived-source",
+      "sha256": "905e1901457e5aadcfb23859de6bcc286b66543ec2707d8769d3e7f285b140d5"
+    },
+    "N-Portal": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\Teleporter.java",
+      "line": 82,
+      "kind": "exact-native-derived-source",
+      "sha256": "92c2225e3ac77ae0a9f8ef77b2a5dc4286bd4277c754fe63db940a8faeb8952a"
+    },
+    "N-Column-Height": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+      "line": 649,
+      "kind": "exact-native-derived-source",
+      "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+    },
+    "N-BlockPos": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\util\\math\\BlockPos.java",
+      "line": 154,
+      "kind": "exact-native-derived-source",
+      "sha256": "340f4c8c90e5a8dfd213c732b321245dc20dd188f0f747ba53a034d86d197958"
+    },
+    "N-ChunkPos": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\util\\math\\ChunkPos.java",
+      "line": 14,
+      "kind": "exact-native-derived-source",
+      "sha256": "aa811e2d6b48c783eed740c832a0a33c236cfd2ae3aeba9ea0be4f61ffdfba65"
+    },
+    "N-NBT-Pos": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\nbt\\NBTUtil.java",
+      "line": 165,
+      "kind": "exact-native-derived-source",
+      "sha256": "5dfac9f4e02c60222918d78819a14106193ba9c0bc9e60703eb4898addd84654"
+    },
+    "N-PathPoint": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\PathPoint.java",
+      "line": 46,
+      "kind": "exact-native-derived-source",
+      "sha256": "26c7f2a4063fd6d289aee1ee594a9a85c194afebda6ceafc83b3de72be9c314e"
+    },
+    "N-NodeProcessor": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\NodeProcessor.java",
+      "line": 33,
+      "kind": "exact-native-derived-source",
+      "sha256": "7f199184c4f9f8661dc4f106782cbda86838d9fb1b1e9691d70fce4e8b8f2c19"
+    },
+    "N-Chunk-Arrays": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\chunk\\Chunk.java",
+      "line": 67,
+      "kind": "exact-native-derived-source",
+      "sha256": "91ed8bf1284de9d536b7ce61114959bd2e7f894d3245f7a853d269fdf44a4037"
+    },
+    "N-Entity-Lists": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\chunk\\Chunk.java",
+      "line": 1161,
+      "kind": "exact-native-derived-source",
+      "sha256": "91ed8bf1284de9d536b7ce61114959bd2e7f894d3245f7a853d269fdf44a4037"
+    },
+    "N-Block-Iteration": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\util\\math\\BlockPos.java",
+      "line": 165,
+      "kind": "exact-native-derived-source",
+      "sha256": "340f4c8c90e5a8dfd213c732b321245dc20dd188f0f747ba53a034d86d197958"
+    },
+    "N-ChunkCache": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\ChunkCache.java",
+      "line": 22,
+      "kind": "exact-native-derived-source",
+      "sha256": "43fefb557f91b71f2a1bcdf83928f8f05a6fe508c75df59488544ce378fc2584"
+    },
+    "N-Ray": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+      "line": 791,
+      "kind": "exact-native-derived-source",
+      "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+    },
+    "N-Path-Ground": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\PathNavigateGround.java",
+      "line": 38,
+      "kind": "exact-native-derived-source",
+      "sha256": "120c780e1b621278933801de9d94391344185878c173fc80f349d979c42cb75e"
+    },
+    "N-Walk": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\WalkNodeProcessor.java",
+      "line": 40,
+      "kind": "exact-native-derived-source",
+      "sha256": "99a22ecc08e18810d69c29c56ef9928ca7a1a65c16cecfeb5acc2165748bc66f"
+    },
+    "N-Beacon": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\tileentity\\TileEntityBeacon.java",
+      "line": 81,
+      "kind": "exact-native-derived-source",
+      "sha256": "d7168bf3b667be529916328b034018574d1648b004e111bc85e70cc6358386f8"
+    },
+    "N-Beacon-Async": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\block\\BlockBeacon.java",
+      "line": 114,
+      "kind": "exact-native-derived-source",
+      "sha256": "99490b06eb1d17604e69dd3e1a22b050adae58a3d67d84f86955775082ee02dd"
+    },
+    "N-Snowman": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\monster\\EntitySnowman.java",
+      "line": 97,
+      "kind": "exact-native-derived-source",
+      "sha256": "ab8a6eb880114f0165df6e43656a86e2c2db68237fbbd577744a6abbeedf4e66"
+    },
+    "N-Rain": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\client\\renderer\\EntityRenderer.java",
+      "line": 1432,
+      "kind": "exact-native-derived-source",
+      "sha256": "22ca0b91c8965952a8e65a3602ebf8454ada83fc1b6e1399f5c808f8bd551af2"
+    },
+    "N-Fog": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\client\\renderer\\EntityRenderer.java",
+      "line": 1642,
+      "kind": "exact-native-derived-source",
+      "sha256": "22ca0b91c8965952a8e65a3602ebf8454ada83fc1b6e1399f5c808f8bd551af2"
+    },
+    "N-Spawner": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\WorldEntitySpawner.java",
+      "line": 164,
+      "kind": "exact-native-derived-source",
+      "sha256": "ae61622f1392aa994da83665200a9a698a3e1066fc8ada9907b417ad3eb5bc78"
+    },
+    "N-ViewFrustum": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\client\\renderer\\ViewFrustum.java",
+      "line": 53,
+      "kind": "exact-native-derived-source",
+      "sha256": "277773bd1b509f3b8cec82dc51479b0ec828db1c076e762256d8ad98a6dffe30"
+    },
+    "N-Void": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\Entity.java",
+      "line": 457,
+      "kind": "exact-native-derived-source",
+      "sha256": "5513a4798b36213c01cdba40adc9d2a5effb9c5873474e06771631a004189f87"
+    },
+    "C-MinMax": {
+      "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\IMinMaxHeight.java",
+      "line": 39,
+      "kind": "cubature-working-tree-source",
+      "sha256": "b597624aad7ba120ef51928879432bf986e1d62e692f3d84e422490aaebe0ee7"
+    },
+    "C-Cube-Provider": {
+      "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\ICubeProvider.java",
+      "line": 38,
+      "kind": "cubature-working-tree-source",
+      "sha256": "1c91ebf21a9c82c082d1eecaa0ccec927cec3a98c4f7e62dc8636059c05b1c63"
+    },
+    "C-Force-Cube": {
+      "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\ICubicWorldServer.java",
+      "line": 69,
+      "kind": "cubature-working-tree-source",
+      "sha256": "5ebda31e5ffdbe8fb90d6becdaacf747e47e53efe7c459c695a9f9f40c6b5b55"
+    },
+    "C-Column-API": {
+      "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\IColumn.java",
+      "line": 60,
+      "kind": "cubature-working-tree-source",
+      "sha256": "d6d55024eacfc136e19cef9c2c1dd185adea2594583b524e64ebe6a007270058"
+    },
+    "C-World-Bounds": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld_HeightLimits.java",
+      "line": 97,
+      "kind": "cubature-working-tree-source",
+      "sha256": "bcc0517b66270dd067b9cd92817ee658714c772422dddbcffdbd52ce286a3618"
+    },
+    "C-World-Height": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+      "line": 242,
+      "kind": "cubature-working-tree-source",
+      "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e"
+    },
+    "C-Provider": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldProvider.java",
+      "line": 75,
+      "kind": "cubature-working-tree-source",
+      "sha256": "6c8dfb81f779af96ec2c5ef280fa7608d528919a7a4e2675a98b43eee4dfff43"
+    },
+    "C-Block-Read": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+      "line": 313,
+      "kind": "cubature-working-tree-source",
+      "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e"
+    },
+    "C-Loaded": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld_HeightLimits.java",
+      "line": 180,
+      "kind": "cubature-working-tree-source",
+      "sha256": "bcc0517b66270dd067b9cd92817ee658714c772422dddbcffdbd52ce286a3618"
+    },
+    "C-Collision": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinWorld_SlowCollisionCheck.java",
+      "line": 58,
+      "kind": "cubature-working-tree-source",
+      "sha256": "5587d33f8b0f65436cf1bea12a25dda801379278800a6e072729224f42b842d9"
+    },
+    "C-Deferred-Mixin": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinNetHandlerPlayServer_DeferredArrival.java",
+      "line": 32,
+      "kind": "cubature-working-tree-source",
+      "sha256": "dc70b6135003697bf78e790213e8ebd4b1f0a9e31aa2ae479007963c7ab8d729"
+    },
+    "C-Deferred": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\server\\DeferredArrivals.java",
+      "line": 53,
+      "kind": "cubature-working-tree-source",
+      "sha256": "8c5f843ee4f7c1f7491afd7e63e43a77239c0af8c800749ba19d06fe7e49583b"
+    },
+    "C-Attempt-Teleport": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinEntityLivingBase.java",
+      "line": 59,
+      "kind": "cubature-working-tree-source",
+      "sha256": "4b6df8a041ac14cf4c427d5489ea56b92894d6f3c6ad38f9b0c6320338f70c50"
+    },
+    "C-Chorus": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinItemChorusFruit.java",
+      "line": 43,
+      "kind": "cubature-working-tree-source",
+      "sha256": "b963e8b8ae465801a5f28efce4af8fcf73174e86c95c8230ad6c1dfa176477f4"
+    },
+    "C-Respawn": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core_sided\\vanilla\\common\\MixinPlayerList_Vanilla_Sided.java",
+      "line": 62,
+      "kind": "cubature-working-tree-source",
+      "sha256": "2264c56ee89b5e412d18cc17f313e6b4fed613cd48e898188f666ee8aef9f80d"
+    },
+    "C-Command-TP": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandTP.java",
+      "line": 83,
+      "kind": "cubature-working-tree-source",
+      "sha256": "775ce01bc66705c176828e6a15b2cfbef4202ce1e20b03646a53155ba93d894a"
+    },
+    "C-Command-Teleport": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandTeleport.java",
+      "line": 67,
+      "kind": "cubature-working-tree-source",
+      "sha256": "150da0e1ea6a9bc7507e76013a2b1ad48544e40aefc34c52fc3b224ccec9a9ea"
+    },
+    "C-Gateway": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinTileEntityEndGateway.java",
+      "line": 49,
+      "kind": "cubature-working-tree-source",
+      "sha256": "00d24e4b20a613a0d6453c62126214b601cff4c1e34ef7206140c263b0c1c9c5"
+    },
+    "C-Portal": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinTeleporter.java",
+      "line": 71,
+      "kind": "cubature-working-tree-source",
+      "sha256": "009a3e4fc48dfad8ba218502019582bec29ca9c541a54aaa8c2e89f3dcd4d9e6"
+    },
+    "C-Portal-Frame": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinBlockPortal_Size_HeightLimits.java",
+      "line": 45,
+      "kind": "cubature-working-tree-source",
+      "sha256": "d669fcfc7404e044d2f3d9fb90d823b1c44e591e83a91af33db42b4867396fe4"
+    },
+    "C-Surface": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+      "line": 327,
+      "kind": "cubature-working-tree-source",
+      "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e"
+    },
+    "C-Column-Height": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Column.java",
+      "line": 180,
+      "kind": "cubature-working-tree-source",
+      "sha256": "2895e20b2f0a112b353f1a44aae322c290454c14f126098a9e31f2fc84167456"
+    },
+    "C-Position-Packet": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinPacketBufferBlockPosWrite.java",
+      "line": 48,
+      "kind": "cubature-working-tree-source",
+      "sha256": "0662d2b759d63fcba22660b3abf426fb9c2eb3ab99f856432f42059f1f4ee238"
+    },
+    "C-Chunk-Storage": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Cubes.java",
+      "line": 151,
+      "kind": "cubature-working-tree-source",
+      "sha256": "bfea99b762a48d15d2f6a168102ba644ef111fbd9d3c5770fcf69ae657ae9df0"
+    },
+    "C-Set-Storage": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Cubes.java",
+      "line": 942,
+      "kind": "cubature-working-tree-source",
+      "sha256": "bfea99b762a48d15d2f6a168102ba644ef111fbd9d3c5770fcf69ae657ae9df0"
+    },
+    "C-Entity-Queries": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Cubes.java",
+      "line": 803,
+      "kind": "cubature-working-tree-source",
+      "sha256": "bfea99b762a48d15d2f6a168102ba644ef111fbd9d3c5770fcf69ae657ae9df0"
+    },
+    "C-ChunkCache": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinChunkCache.java",
+      "line": 70,
+      "kind": "cubature-working-tree-source",
+      "sha256": "77f97943221a396d446249c4c3d48f1fa87a999d7afd5352b0d10e5d7df96213"
+    },
+    "C-Cube-Iteration": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+      "line": 201,
+      "kind": "cubature-working-tree-source",
+      "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e"
+    },
+    "C-Path-Ground": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinPathNavigateGround.java",
+      "line": 55,
+      "kind": "cubature-working-tree-source",
+      "sha256": "0994d8f467e56094f98fe8e456618ecfed8252453e33bd3b4f85da8bb48511b6"
+    },
+    "C-Walk": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinWalkNodeProcessor_HeightLimit.java",
+      "line": 49,
+      "kind": "cubature-working-tree-source",
+      "sha256": "da007023059c5cc3e68cc06bfecfef2433a0a01597f5ba43a1d64975a69c8e67"
+    },
+    "C-PathNavigate": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinPathNavigate.java",
+      "line": 61,
+      "kind": "cubature-working-tree-source",
+      "sha256": "bcf15c513e6679119ba097342e2d171244255befc14718affab63312e606ffef"
+    },
+    "C-Path-Config": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\CubicChunksMixinConfig.java",
+      "line": 236,
+      "kind": "cubature-working-tree-source",
+      "sha256": "ce20edd1f23a92ef6ff43a52a48a052015f43b55c6a7c6ed7eff1f8680d6fb5b"
+    },
+    "C-Beacon": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\MixinTileEntityBeacon.java",
+      "line": 37,
+      "kind": "cubature-working-tree-source",
+      "sha256": "87ae765df8da6855f71d3681e11a8e5ba3990f1c50850ad5007a27539234b832"
+    },
+    "C-Beacon-Async": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinBlockBeaconAsyncUpdate.java",
+      "line": 69,
+      "kind": "cubature-working-tree-source",
+      "sha256": "a8943949401ff46bf0c5e12c70530e36119f50b743bd568bb93f7223d4fa9696"
+    },
+    "C-Snowman": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinEntitySnowman_MeltBiome.java",
+      "line": 24,
+      "kind": "cubature-working-tree-source",
+      "sha256": "0fc7086257234db2bcba163f61ed1b2a54692f45abe993ff82aef906599875fb"
+    },
+    "C-Rain": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\client\\MixinEntityRenderer_RainBiome.java",
+      "line": 24,
+      "kind": "cubature-working-tree-source",
+      "sha256": "ffc9117af59dbc7888f40dc61c479dde0ba1e3544b7b90676c47be5ab8ac671f"
+    },
+    "C-Fog": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinWorldProvider.java",
+      "line": 57,
+      "kind": "cubature-working-tree-source",
+      "sha256": "93303cf66da785e41aeb8f76330dd2722f50459f47afdee937754fc6339c3b28"
+    },
+    "C-Spawner": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldEntitySpawner.java",
+      "line": 50,
+      "kind": "cubature-working-tree-source",
+      "sha256": "d697f3024c3c924bbe4a87792d4dd1ef4b56cf9c961d1508a548569f8d0f01b9"
+    },
+    "C-Cube-Spawner": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\world\\CubeWorldEntitySpawner.java",
+      "line": 248,
+      "kind": "cubature-working-tree-source",
+      "sha256": "a772311d44220b9e282dd9bff94f3f3426d692f725ef989002ec8317ba5cbd15"
+    },
+    "C-Ticks": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldServer.java",
+      "line": 276,
+      "kind": "cubature-working-tree-source",
+      "sha256": "c7570f09f89c920641ccf48370e3ad4e3e945165f0caee2b2426e04a13093889"
+    },
+    "C-ViewFrustum": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinViewFrustum_RenderHeightFix.java",
+      "line": 48,
+      "kind": "cubature-working-tree-source",
+      "sha256": "4390b357b360459b9114f5f9764350851abfe39c6402e07f1686eb9a34104b51"
+    },
+    "C-RenderGlobal": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinRenderGlobal.java",
+      "line": 198,
+      "kind": "cubature-working-tree-source",
+      "sha256": "429b519c2972dbe826c75b5d045190139f52ef0895254d784ac95cbab9150f4d"
+    },
+    "N-Fill-Volume": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandFill.java",
+      "line": 58,
+      "kind": "exact-native-derived-source",
+      "sha256": "7b58e35c8312202e29748b8bcc44444ba0ddadc23a41e64dca003c032ac27c12"
+    },
+    "N-Clone-Volume": {
+      "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandClone.java",
+      "line": 49,
+      "kind": "exact-native-derived-source",
+      "sha256": "6d3b0b6da0316e1cbef88b57ab44d1566ed27486df750a6b10ff164e1eb20863"
+    },
+    "C-Fill": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandFill.java",
+      "line": 73,
+      "kind": "cubature-working-tree-source",
+      "sha256": "2339adefdc5803d9680d96a95ff66b18f6943f15f23dcbe3fbf3619c22325432"
+    },
+    "C-Clone": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandsHeightLimits.java",
+      "line": 45,
+      "kind": "cubature-working-tree-source",
+      "sha256": "8048aea601b664260789f0fab621e38bad7b02346949499fff13dccadae01486"
+    },
+    "C-Void": {
+      "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinEntity_DeathFix.java",
+      "line": 48,
+      "kind": "cubature-working-tree-source",
+      "sha256": "25cceb0dfd1ca47c66462be20f92def7d0395f96fcf66847bdc908767cfa93bd"
+    },
+    "R-Runtime-Bounds": {
+      "path": "<riven>\\docs\\RUNTIME.md",
+      "line": 24,
+      "kind": "riven-working-tree-context",
+      "sha256": "54373f12b11ad271b31097f82c9ccf60ca878e07ed89ea21388fbdca3eef40f9"
+    }
+  },
+  "candidates": [
+    {
+      "id": "W01",
+      "priority": "P0",
+      "title": "World bounds and full destination domain",
+      "catalogueLine": 58,
+      "sourceLabels": [
+        "C-MinMax",
+        "C-Provider",
+        "C-Void",
+        "C-World-Bounds",
+        "C-World-Height",
+        "N-Border",
+        "N-Void",
+        "N-World-Bounds",
+        "R-Runtime-Bounds"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\IMinMaxHeight.java",
+          "line": 39,
+          "kind": "cubature-working-tree-source",
+          "sha256": "b597624aad7ba120ef51928879432bf986e1d62e692f3d84e422490aaebe0ee7"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldProvider.java",
+          "line": 75,
+          "kind": "cubature-working-tree-source",
+          "sha256": "6c8dfb81f779af96ec2c5ef280fa7608d528919a7a4e2675a98b43eee4dfff43"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinEntity_DeathFix.java",
+          "line": 48,
+          "kind": "cubature-working-tree-source",
+          "sha256": "25cceb0dfd1ca47c66462be20f92def7d0395f96fcf66847bdc908767cfa93bd"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld_HeightLimits.java",
+          "line": 97,
+          "kind": "cubature-working-tree-source",
+          "sha256": "bcc0517b66270dd067b9cd92817ee658714c772422dddbcffdbd52ce286a3618"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+          "line": 242,
+          "kind": "cubature-working-tree-source",
+          "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\border\\WorldBorder.java",
+          "line": 26,
+          "kind": "exact-native-derived-source",
+          "sha256": "b1707d8d37ed1930d5af6ceb877ea0c31b8e5e4ea268eb1a349ac6562498ee19"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\Entity.java",
+          "line": 457,
+          "kind": "exact-native-derived-source",
+          "sha256": "5513a4798b36213c01cdba40adc9d2a5effb9c5873474e06771631a004189f87"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+          "line": 225,
+          "kind": "exact-native-derived-source",
+          "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+        },
+        {
+          "path": "<riven>\\docs\\RUNTIME.md",
+          "line": 24,
+          "kind": "riven-working-tree-context",
+          "sha256": "54373f12b11ad271b31097f82c9ccf60ca878e07ed89ea21388fbdca3eef40f9"
+        }
+      ],
+      "coverageMarkdown": "Cubature supplies min/max bounds, can deliberately fake\n`World.getHeight` for compatibility, and distinguishes maximum world and\ngeneration coordinates in its provider. Reuse\n[`IMinMaxHeight`][C-MinMax], [world bounds][C-World-Bounds],\n[compatibility height][C-World-Height] and [provider height][C-Provider].\nRiven's terrain content range is separately recorded from the native world's\nsaved legal bounds. Its runtime notes record an older mismatched floor causing\nvoid damage below it; terrain presence alone does not establish a legal player\nposition or void-damage policy. [Runtime bounds distinction][R-Runtime-Bounds].\nNative `Entity.onEntityUpdate` kills below Y\u221264; Cubature already derives that\nthreshold from `getMinHeight()\u221264`. That policy threshold is distinct from both\nthe legal block minimum and the generator's content floor.\n[Native void threshold][N-Void], [existing void correction][C-Void].",
+      "candidateMarkdown": "immutable minimum-inclusive/maximum-exclusive bounds, separate\ngeneration bounds, and checked composition with a horizontal border and a\nconsumer's full AABB. Span arithmetic uses `long`; a span is not an allocation\nsize. Test feet inside but head outside, actual surface Y0, negative minimum,\nnonfinite coordinates and extreme coordinate arithmetic."
+    },
+    {
+      "id": "W02",
+      "priority": "P0",
+      "title": "Nonloading block observations",
+      "catalogueLine": 87,
+      "sourceLabels": [
+        "C-Block-Read",
+        "C-Cube-Provider",
+        "N-Block-Read"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+          "line": 313,
+          "kind": "cubature-working-tree-source",
+          "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\ICubeProvider.java",
+          "line": 38,
+          "kind": "cubature-working-tree-source",
+          "sha256": "1c91ebf21a9c82c082d1eecaa0ccec927cec3a98c4f7e62dc8636059c05b1c63"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+          "line": 767,
+          "kind": "exact-native-derived-source",
+          "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+        }
+      ],
+      "coverageMarkdown": "the owning public provider already distinguishes\n`getLoadedCube` from `getCube`. [Provider API][C-Cube-Provider].",
+      "candidateMarkdown": "nonloading observations that distinguish known block state,\nunavailable cube and out-of-bounds. Known air remains a known state. Tests must\nprove zero loading/generation on unavailable samples, distinguish resident air\nfrom placeholders and preserve owner-thread admission."
+    },
+    {
+      "id": "W03",
+      "priority": "P0",
+      "title": "Whole-volume residency and temporary interest",
+      "catalogueLine": 103,
+      "sourceLabels": [
+        "C-Force-Cube",
+        "C-Loaded",
+        "N-Loaded"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\ICubicWorldServer.java",
+          "line": 69,
+          "kind": "cubature-working-tree-source",
+          "sha256": "5ebda31e5ffdbe8fb90d6becdaacf747e47e53efe7c459c695a9f9f40c6b5b55"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld_HeightLimits.java",
+          "line": 180,
+          "kind": "cubature-working-tree-source",
+          "sha256": "bcc0517b66270dd067b9cd92817ee658714c772422dddbcffdbd52ce286a3618"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+          "line": 238,
+          "kind": "exact-native-derived-source",
+          "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+        }
+      ],
+      "coverageMarkdown": "Cubature checks cubes, but client\n`isAreaLoaded(..., allowEmpty=true)` short-circuits true, while its single-block\npredicate can distinguish `BlankCube`. Its public cube provider and\n`ICubicWorldServer.forceChunk/unforceChunk` already own residency and tickets.\n[Cube predicates][C-Loaded], [cube ticket API][C-Force-Cube].",
+      "candidateMarkdown": "conservative region-residency observations and an optional\nowner-backed temporary-interest lease. State must distinguish resident,\ngenerated, lit and delivered; placeholder policy is explicit. Cubature owns\nticket acquisition/release and scheduling. A lease releases only its own\nidentity-safe interest, preserving preexisting/foreign tickets and the same\nworld incarnation. Test column-present/cube-absent,\nhead/support crossing seams, cancellation, overlapping leases and world unload."
+    },
+    {
+      "id": "W04",
+      "priority": "P0",
+      "title": "Collision admission before declaring a landing clear",
+      "catalogueLine": 123,
+      "sourceLabels": [
+        "C-Collision",
+        "N-Collision"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinWorld_SlowCollisionCheck.java",
+          "line": 58,
+          "kind": "cubature-working-tree-source",
+          "sha256": "5587d33f8b0f65436cf1bea12a25dda801379278800a6e072729224f42b842d9"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+          "line": 1150,
+          "kind": "exact-native-derived-source",
+          "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+        }
+      ],
+      "coverageMarkdown": "Cubature's selectable collision correction admits columns and\nchecks the actual sampled block's loaded state. It still intentionally skips\nunavailable block data. [Existing collision correction][C-Collision].",
+      "candidateMarkdown": "verify a conservative full AABB footprint and native sample halo,\nincluding required support/headroom, before delegating collision shapes to the\nnative API. Revalidate admission on the owner thread. Arbitrary mod collision\ncallbacks may still read or load additional world data; this is not a promise\nof side-effect-free native collision. Return\nunavailable rather than clear when data is missing. Test tall/wide entities,\nslabs, liquids, cube edges, foreign shape providers and unload between\nobservation and action. Geometry and material policy remain consumer-owned."
+    },
+    {
+      "id": "W05",
+      "priority": "P0",
+      "title": "Teleport request versus server application versus client ACK",
+      "catalogueLine": 145,
+      "sourceLabels": [
+        "C-Deferred",
+        "C-Deferred-Mixin",
+        "N-Teleport",
+        "N-Teleport-ACK"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\server\\DeferredArrivals.java",
+          "line": 53,
+          "kind": "cubature-working-tree-source",
+          "sha256": "8c5f843ee4f7c1f7491afd7e63e43a77239c0af8c800749ba19d06fe7e49583b"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinNetHandlerPlayServer_DeferredArrival.java",
+          "line": 32,
+          "kind": "cubature-working-tree-source",
+          "sha256": "dc70b6135003697bf78e790213e8ebd4b1f0a9e31aa2ae479007963c7ab8d729"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\network\\NetHandlerPlayServer.java",
+          "line": 550,
+          "kind": "exact-native-derived-source",
+          "sha256": "3516aa2952ab5bb2d939ab4cfc934c039adc883eca9cfef4efbe730a6ef4221c"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\network\\NetHandlerPlayServer.java",
+          "line": 379,
+          "kind": "exact-native-derived-source",
+          "sha256": "3516aa2952ab5bb2d939ab4cfc934c039adc883eca9cfef4efbe730a6ef4221c"
+        }
+      ],
+      "candidateMarkdown": "an explicit request/result contract and post-arrival work,\ndelegating trustworthy completion to Cubature. A column considered ready is\nnot proof of collision-volume residency, lighting or client rendering. A helper\ncannot synthesize completion by comparing coordinates, and should not silently\nforce `teleportNow`. [Development arrival policy][C-Deferred].\nTest immediate/deferred/same-position requests, frozen relative coordinates,\nsupersession, timeout, exact-once completion and server-application/ACK ordering."
+    },
+    {
+      "id": "W06",
+      "priority": "P0",
+      "title": "Arrival requests bound to an entity/session incarnation",
+      "catalogueLine": 163,
+      "sourceLabels": [
+        "C-Deferred",
+        "N-Respawn"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\server\\DeferredArrivals.java",
+          "line": 53,
+          "kind": "cubature-working-tree-source",
+          "sha256": "8c5f843ee4f7c1f7491afd7e63e43a77239c0af8c800749ba19d06fe7e49583b"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\server\\management\\PlayerList.java",
+          "line": 465,
+          "kind": "exact-native-derived-source",
+          "sha256": "1efa02e6acf2f261cf54572ab2551e05b315c4d65368d7f352ec780dc26e5f6a"
+        }
+      ],
+      "candidateMarkdown": "request incarnation and latest-request admission using existing\nOrthLib `OwnerIdentity`, `ObservedHandle` and `LatestTaskGate` contracts. Cubature\nmust own actual queue invalidation and completion. Test same-UUID respawn,\nreconnect in the same world, dimension transfer, world retirement and request A\ncompleting after request B."
+    },
+    {
+      "id": "W07",
+      "priority": "P1",
+      "title": "Prepare dimension transfers before native mutation",
+      "catalogueLine": 178,
+      "sourceLabels": [
+        "N-Change-Dimension",
+        "N-Transfer"
+      ],
+      "sources": [
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\player\\EntityPlayerMP.java",
+          "line": 549,
+          "kind": "exact-native-derived-source",
+          "sha256": "c4be3dc4fed68c50db007a7285f72b2ccdf9156f0600fe75cebc09e9c3709643"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\server\\management\\PlayerList.java",
+          "line": 568,
+          "kind": "exact-native-derived-source",
+          "sha256": "1efa02e6acf2f261cf54572ab2551e05b315c4d65368d7f352ec780dc26e5f6a"
+        }
+      ],
+      "candidateMarkdown": "an owner-backed destination preflight/transfer plan admitted\nbefore native mutation. Preserve movement-factor ratios and all native travel\nevents. Test non-8 movement factors, veto, unprepared destination, changed player\nincarnation, exactly-once events and cancellation before mutation. Actual player\ntransfer remains Cubature/Forge ownership."
+    },
+    {
+      "id": "W08",
+      "priority": "P1",
+      "title": "Safe landing and random teleport search",
+      "catalogueLine": 194,
+      "sourceLabels": [
+        "C-Attempt-Teleport",
+        "C-Chorus",
+        "N-Attempt-Teleport",
+        "N-Chorus",
+        "N-Pearl"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinEntityLivingBase.java",
+          "line": 59,
+          "kind": "cubature-working-tree-source",
+          "sha256": "4b6df8a041ac14cf4c427d5489ea56b92894d6f3c6ad38f9b0c6320338f70c50"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinItemChorusFruit.java",
+          "line": 43,
+          "kind": "cubature-working-tree-source",
+          "sha256": "b963e8b8ae465801a5f28efce4af8fcf73174e86c95c8230ad6c1dfa176477f4"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\EntityLivingBase.java",
+          "line": 2356,
+          "kind": "exact-native-derived-source",
+          "sha256": "c57ad8e83313fb829ea311c7430cd27dcfd4aa697f369e8192bc3f561e04b242"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\item\\ItemChorusFruit.java",
+          "line": 25,
+          "kind": "exact-native-derived-source",
+          "sha256": "0d718f998936293b93fa3d99ec30c275e53952aaa826ed48ea5f5de78ec10e64"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\item\\EntityEnderPearl.java",
+          "line": 106,
+          "kind": "exact-native-derived-source",
+          "sha256": "bdde6ef885ac152c0e4c500c3d168a25df06352636764d00d34a14a3e7969ad6"
+        }
+      ],
+      "coverageMarkdown": "Cubature already corrects the minimum/maximum and stops support\nsearch at unavailable cubes. [Landing correction][C-Attempt-Teleport],\n[chorus correction][C-Chorus].",
+      "candidateMarkdown": "bounded safe-landing search with explicit vertical window,\nentity AABB, support/material rules and unavailable/exhausted outcomes; W05\nsupplies post-arrival effects. Test underground shelves versus surface, negative\nY, high terrain, liquids, tall entities, missing support and finite work."
+    },
+    {
+      "id": "W09",
+      "priority": "P1",
+      "title": "Respawn and bed destination availability",
+      "catalogueLine": 213,
+      "sourceLabels": [
+        "C-Respawn",
+        "N-Bed-Exit",
+        "N-Bed-Spawn",
+        "N-Respawn"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core_sided\\vanilla\\common\\MixinPlayerList_Vanilla_Sided.java",
+          "line": 62,
+          "kind": "cubature-working-tree-source",
+          "sha256": "2264c56ee89b5e412d18cc17f313e6b4fed613cd48e898188f666ee8aef9f80d"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\block\\BlockBed.java",
+          "line": 207,
+          "kind": "exact-native-derived-source",
+          "sha256": "079c03e95a9ee460b4cdf8784248686fea26368765a76574fc4b78a15db7fe90"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\player\\EntityPlayer.java",
+          "line": 1452,
+          "kind": "exact-native-derived-source",
+          "sha256": "2b1201b2a397cbfc16cb0dd65e097a08a1eba22494049d6a7954896b785fde54"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\server\\management\\PlayerList.java",
+          "line": 465,
+          "kind": "exact-native-derived-source",
+          "sha256": "1efa02e6acf2f261cf54572ab2551e05b315c4d65368d7f352ec780dc26e5f6a"
+        }
+      ],
+      "coverageMarkdown": "Cubature preloads nearby cube Y offsets and corrects the ceiling.\nThis is existing synchronous coverage, not proof that a future deferred\ngeneration path has reconciled every respawn step. [Respawn correction][C-Respawn].",
+      "candidateMarkdown": "bounded respawn preflight/clearance observation, reusing W03/W08\nand the incarnation guard. Keep bed, forced-spawn and respawn event policy\nnative. Test lost/blocked beds, floor/ceiling seams, forced spawns and player\nreplacement while preparation is pending."
+    },
+    {
+      "id": "W10",
+      "priority": "P1",
+      "title": "Command coordinate validation and success reporting",
+      "catalogueLine": 230,
+      "sourceLabels": [
+        "C-Command-TP",
+        "C-Command-Teleport",
+        "N-Command-TP"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandTP.java",
+          "line": 83,
+          "kind": "cubature-working-tree-source",
+          "sha256": "775ce01bc66705c176828e6a15b2cfbef4202ce1e20b03646a53155ba93d894a"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandTeleport.java",
+          "line": 67,
+          "kind": "cubature-working-tree-source",
+          "sha256": "150da0e1ea6a9bc7507e76013a2b1ad48544e40aefc34c52fc3b224ccec9a9ea"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandTP.java",
+          "line": 55,
+          "kind": "exact-native-derived-source",
+          "sha256": "bf65c00a1f0f8ea759aa0222d09a8bc4c344b75b8ae5e24954fb9b8307189a1d"
+        }
+      ],
+      "candidateMarkdown": "destination-world coordinate resolution plus reporting that\nexplicitly says accepted/pending/applied according to the caller's policy.\nPreserve native permissions, parser semantics, relative coordinates and the\ncompletion contract in W05. Test console/entity senders, sender versus\ndestination world, finite numbers, exact limits and queued-command reporting."
+    },
+    {
+      "id": "W11",
+      "priority": "P1",
+      "title": "`/spreadplayers` surface selection, owner follow-up",
+      "catalogueLine": 244,
+      "sourceLabels": [
+        "N-Spread"
+      ],
+      "sources": [
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandSpreadPlayers.java",
+          "line": 324,
+          "kind": "exact-native-derived-source",
+          "sha256": "d1c0c863616abc626e895e7fdb92e46c685bd277ba5e3a5cd701ea79f619e96a"
+        }
+      ],
+      "candidateMarkdown": "reuse W08/W14's bounded surface/landing query for opt-in mod\ncommands. Correcting vanilla `/spreadplayers` itself belongs to Cubature.\nTest support only below zero/above 255, all-air columns, unsafe materials,\nunavailable cubes and bounded work over many requested positions. This remains\na source-backed candidate until targeted native reproduction."
+    },
+    {
+      "id": "W12",
+      "priority": "P1",
+      "title": "End Gateway exit and highest-block search, owner follow-up",
+      "catalogueLine": 257,
+      "sourceLabels": [
+        "C-Gateway",
+        "N-Gateway"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinTileEntityEndGateway.java",
+          "line": 49,
+          "kind": "cubature-working-tree-source",
+          "sha256": "00d24e4b20a613a0d6453c62126214b601cff4c1e34ef7206140c263b0c1c9c5"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\tileentity\\TileEntityEndGateway.java",
+          "line": 175,
+          "kind": "exact-native-derived-source",
+          "sha256": "905e1901457e5aadcfb23859de6bcc286b66543ec2707d8769d3e7f285b140d5"
+        }
+      ],
+      "candidateMarkdown": "bounded column/landing search and explicit target-region\navailability. Actual gateway repair stays in Cubature. Test End terrain entirely\nbelow zero/above 255, empty legacy slab, missing target cubes and world-edge\nclearance without generating an unrelated 0\u2013255 region.\nThis matters when the End or custom destination actually uses a cubic world;\nthe current Riven overworld profile alone does not reproduce it."
+    },
+    {
+      "id": "W13",
+      "priority": "P2",
+      "title": "Portal search windows and whole-frame availability",
+      "catalogueLine": 273,
+      "sourceLabels": [
+        "C-Portal",
+        "C-Portal-Frame",
+        "N-Portal"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinTeleporter.java",
+          "line": 71,
+          "kind": "cubature-working-tree-source",
+          "sha256": "009a3e4fc48dfad8ba218502019582bec29ca9c541a54aaa8c2e89f3dcd4d9e6"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinBlockPortal_Size_HeightLimits.java",
+          "line": 45,
+          "kind": "cubature-working-tree-source",
+          "sha256": "d669fcfc7404e044d2f3d9fb90d823b1c44e591e83a91af33db42b4867396fe4"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\Teleporter.java",
+          "line": 82,
+          "kind": "exact-native-derived-source",
+          "sha256": "92c2225e3ac77ae0a9f8ef77b2a5dc4286bd4277c754fe63db940a8faeb8952a"
+        }
+      ],
+      "candidateMarkdown": "checked, world-clipped search windows and whole-frame residency\nadmission shared by consumers. Do not copy the portal engine into OrthLib.\nTest negative/high portal Y, extreme window arithmetic, a frame crossing bounds,\npartially unavailable frames and candidates outside a configured search budget."
+    },
+    {
+      "id": "W14",
+      "priority": "P1",
+      "title": "Surface height must name a purpose and reference Y",
+      "catalogueLine": 288,
+      "sourceLabels": [
+        "C-Column-API",
+        "C-Column-Height",
+        "C-Surface",
+        "N-Column-Height"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\IColumn.java",
+          "line": 60,
+          "kind": "cubature-working-tree-source",
+          "sha256": "d6d55024eacfc136e19cef9c2c1dd185adea2594583b524e64ebe6a007270058"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Column.java",
+          "line": 180,
+          "kind": "cubature-working-tree-source",
+          "sha256": "2895e20b2f0a112b353f1a44aae322c290454c14f126098a9e31f2fc84167456"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+          "line": 327,
+          "kind": "cubature-working-tree-source",
+          "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+          "line": 649,
+          "kind": "exact-native-derived-source",
+          "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+        }
+      ],
+      "coverageMarkdown": "Cubature's top-solid query scans below precipitation height. The\npublic column API accepts a reference Y, but the inspected implementation\ncurrently returns the same top/staging result regardless of that reference.\n[World surface scan][C-Surface], [column API][C-Column-API],\n[column implementation][C-Column-Height].",
+      "candidateMarkdown": "bounded reference-Y surface queries naming opacity top,\nprecipitation top, solid support or safe feet position. Test actual Y0 versus\nunknown, stacked caves, transparent blocks, fluid policy and no suitable surface\ninside the requested vertical band."
+    },
+    {
+      "id": "W15",
+      "priority": "P0",
+      "title": "Full-coordinate identity and explicit compact-codec limits",
+      "catalogueLine": 307,
+      "sourceLabels": [
+        "C-Position-Packet",
+        "N-BlockPos",
+        "N-ChunkPos",
+        "N-NBT-Pos"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinPacketBufferBlockPosWrite.java",
+          "line": 48,
+          "kind": "cubature-working-tree-source",
+          "sha256": "0662d2b759d63fcba22660b3abf426fb9c2eb3ab99f856432f42059f1f4ee238"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\util\\math\\BlockPos.java",
+          "line": 154,
+          "kind": "exact-native-derived-source",
+          "sha256": "340f4c8c90e5a8dfd213c732b321245dc20dd188f0f747ba53a034d86d197958"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\util\\math\\ChunkPos.java",
+          "line": 14,
+          "kind": "exact-native-derived-source",
+          "sha256": "aa811e2d6b48c783eed740c832a0a33c236cfd2ae3aeba9ea0be4f61ffdfba65"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\nbt\\NBTUtil.java",
+          "line": 165,
+          "kind": "exact-native-derived-source",
+          "sha256": "5dfac9f4e02c60222918d78819a14106193ba9c0bc9e60703eb4898addd84654"
+        }
+      ],
+      "coverageMarkdown": "Cubature extends `PacketBuffer` position encoding with a sentinel\nand extra Y value. That fixes the owning wire path, not arbitrary direct\n`BlockPos.toLong` keys or NBT longs. [Packet correction][C-Position-Packet].",
+      "candidateMarkdown": "full-coordinate immutable identity for consumer-owned caches and\nversioned three-int codecs for consumer-owned storage. Include dimension/world\nincarnation where identity requires it; compact codecs must reject values beyond\ntheir declared range. Native integer X/Y/Z NBT helpers can already encode full\npositions: [`NBTUtil.createPosTag/getPosFromTag`][N-NBT-Pos].\nTest Y\u22122049/\u22122048/2047/2048, Y versus Y+4096, equal XZ/different Y,\nnegative seams and data-version migration. Do not replace Cubature's protocol."
+    },
+    {
+      "id": "W16",
+      "priority": "P1",
+      "title": "Navigation nodes need full coordinate identity, owner follow-up",
+      "catalogueLine": 329,
+      "sourceLabels": [
+        "N-NodeProcessor",
+        "N-PathPoint"
+      ],
+      "sources": [
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\NodeProcessor.java",
+          "line": 33,
+          "kind": "exact-native-derived-source",
+          "sha256": "7f199184c4f9f8661dc4f106782cbda86838d9fb1b1e9691d70fce4e8b8f2c19"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\PathPoint.java",
+          "line": 46,
+          "kind": "exact-native-derived-source",
+          "sha256": "26c7f2a4063fd6d289aee1ee594a9a85c194afebda6ceafc83b3de72be9c314e"
+        }
+      ],
+      "candidateMarkdown": "collision-safe full XYZ keys for consumer search structures,\nwith explicit bounds for any compact representation. A native node-map repair\nbelongs to Cubature. A hash collision alone is not evidence that every high-Y\npath fails: reproduce one search spanning both positions. Test negative Y,\n256-separated nodes, both coordinates returned intact and one search's full\nadmission domain. Three arbitrary 32-bit axes cannot all fit losslessly in 64 bits."
+    },
+    {
+      "id": "W17",
+      "priority": "P1",
+      "title": "Sparse section access instead of a 16-section array",
+      "catalogueLine": 345,
+      "sourceLabels": [
+        "C-Chunk-Storage",
+        "C-Column-API",
+        "C-Set-Storage",
+        "N-Chunk-Arrays"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Cubes.java",
+          "line": 151,
+          "kind": "cubature-working-tree-source",
+          "sha256": "bfea99b762a48d15d2f6a168102ba644ef111fbd9d3c5770fcf69ae657ae9df0"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\CubicChunksAPI\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\api\\world\\IColumn.java",
+          "line": 60,
+          "kind": "cubature-working-tree-source",
+          "sha256": "d6d55024eacfc136e19cef9c2c1dd185adea2594583b524e64ebe6a007270058"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Cubes.java",
+          "line": 942,
+          "kind": "cubature-working-tree-source",
+          "sha256": "bfea99b762a48d15d2f6a168102ba644ef111fbd9d3c5770fcf69ae657ae9df0"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\chunk\\Chunk.java",
+          "line": 67,
+          "kind": "exact-native-derived-source",
+          "sha256": "91ed8bf1284de9d536b7ce61114959bd2e7f894d3245f7a853d269fdf44a4037"
+        }
+      ],
+      "coverageMarkdown": "Cubature bridges internal accesses to cube storage while facade\nentries remain limited to indices 0..15; replacing storage arrays on cubic\ncolumns is explicitly rejected. Public `IColumn` already exposes loaded cubes.\n[Cube-backed storage][C-Chunk-Storage], [replacement rejection][C-Set-Storage],\n[column API][C-Column-API].",
+      "candidateMarkdown": "sparse read-only section traversal over an explicit Y window and\nloading policy. Test negative/high cubes, empty storage, sparse gaps and a very\nlarge configured height without allocating a world-height-sized array.\nStorage ownership and writes remain native."
+    },
+    {
+      "id": "W18",
+      "priority": "P1",
+      "title": "Entity queries instead of raw vertical section lists",
+      "catalogueLine": 362,
+      "sourceLabels": [
+        "C-Entity-Queries",
+        "N-Entity-Lists"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinChunk_Cubes.java",
+          "line": 803,
+          "kind": "cubature-working-tree-source",
+          "sha256": "bfea99b762a48d15d2f6a168102ba644ef111fbd9d3c5770fcf69ae657ae9df0"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\chunk\\Chunk.java",
+          "line": 1161,
+          "kind": "exact-native-derived-source",
+          "sha256": "91ed8bf1284de9d536b7ce61114959bd2e7f894d3245f7a853d269fdf44a4037"
+        }
+      ],
+      "coverageMarkdown": "Cubature already implements ordinary AABB entity queries through\ncube containers. [Cube-backed entity queries][C-Entity-Queries].",
+      "candidateMarkdown": "prefer corrected `World.getEntitiesWithinAABB` first; add bounded\nquery/snapshot helpers only for a concrete consumer that otherwise scans raw\nlists. Test entities at different Y in the same XZ column, deduplication,\nunloaded cubes, live mutation and caller-owned filtering. OrthLib does not\nmaintain a second entity index."
+    },
+    {
+      "id": "W19",
+      "priority": "P1",
+      "title": "Region admission, sparse traversal and cache budgets",
+      "catalogueLine": 377,
+      "sourceLabels": [
+        "C-ChunkCache",
+        "C-Clone",
+        "C-Cube-Iteration",
+        "C-Fill",
+        "N-Block-Iteration",
+        "N-ChunkCache",
+        "N-Clone-Volume",
+        "N-Fill-Volume"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinChunkCache.java",
+          "line": 70,
+          "kind": "cubature-working-tree-source",
+          "sha256": "77f97943221a396d446249c4c3d48f1fa87a999d7afd5352b0d10e5d7df96213"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandsHeightLimits.java",
+          "line": 45,
+          "kind": "cubature-working-tree-source",
+          "sha256": "8048aea601b664260789f0fab621e38bad7b02346949499fff13dccadae01486"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorld.java",
+          "line": 201,
+          "kind": "cubature-working-tree-source",
+          "sha256": "d2740a9cd2e19cd063492c6a829d71bd3fdefb22dcdafb9320d2811b2894859e"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\command\\MixinCommandFill.java",
+          "line": 73,
+          "kind": "cubature-working-tree-source",
+          "sha256": "2339adefdc5803d9680d96a95ff66b18f6943f15f23dcbe3fbf3619c22325432"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\util\\math\\BlockPos.java",
+          "line": 165,
+          "kind": "exact-native-derived-source",
+          "sha256": "340f4c8c90e5a8dfd213c732b321245dc20dd188f0f747ba53a034d86d197958"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\ChunkCache.java",
+          "line": 22,
+          "kind": "exact-native-derived-source",
+          "sha256": "43fefb557f91b71f2a1bcdf83928f8f05a6fe508c75df59488544ce378fc2584"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandClone.java",
+          "line": 49,
+          "kind": "exact-native-derived-source",
+          "sha256": "6d3b0b6da0316e1cbef88b57ab44d1566ed27486df750a6b10ff164e1eb20863"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\command\\CommandFill.java",
+          "line": 58,
+          "kind": "exact-native-derived-source",
+          "sha256": "7b58e35c8312202e29748b8bcc44444ba0ddadc23a41e64dca003c032ac27c12"
+        }
+      ],
+      "coverageMarkdown": "Cubature has sparse loaded-cube iteration and corrected cube\ntests. Its selectable cache uses `Cube[dx][dy][dz]`, invokes `getCube` and can\nreturn air for missing/out-of-view data. [Cube cache][C-ChunkCache],\n[cube iteration][C-Cube-Iteration].",
+      "candidateMarkdown": "checked region-volume admission, sparse views or detached\nsnapshots with unavailable-cell metadata, and resumable budgeted traversal.\nReject excessive work before allocation, iteration or loading. Test overflowing\ncoordinate differences/products, long thin volumes, cancellation and unloaded\ngaps. This is not a replacement native `ChunkCache` or a new scheduler."
+    },
+    {
+      "id": "W20",
+      "priority": "P1",
+      "title": "Loaded-only ray queries with explicit exhaustion",
+      "catalogueLine": 407,
+      "sourceLabels": [
+        "N-Ray"
+      ],
+      "sources": [
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\World.java",
+          "line": 791,
+          "kind": "exact-native-derived-source",
+          "sha256": "5c94024cd66b39009ab07be3835b2d80bb6595619fbbc24dbe0e5299d688f7f2"
+        }
+      ],
+      "candidateMarkdown": "bounded loaded-only ray observations distinguishing hit, miss,\nunavailable and budget exhaustion, while delegating each block's collision shape\nto the native API. Test rays over 200 cell steps, an unavailable cube before a\nlater obstruction, negative-Y seams, zero-length/invalid rays and custom shapes."
+    },
+    {
+      "id": "W21",
+      "priority": "P1",
+      "title": "Bounded navigation search and residency footprints",
+      "catalogueLine": 421,
+      "sourceLabels": [
+        "C-Path-Config",
+        "C-Path-Ground",
+        "C-PathNavigate",
+        "C-Walk",
+        "N-Path-Ground",
+        "N-Walk"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\CubicChunksMixinConfig.java",
+          "line": 236,
+          "kind": "cubature-working-tree-source",
+          "sha256": "ce20edd1f23a92ef6ff43a52a48a052015f43b55c6a7c6ed7eff1f8680d6fb5b"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinPathNavigateGround.java",
+          "line": 55,
+          "kind": "cubature-working-tree-source",
+          "sha256": "0994d8f467e56094f98fe8e456618ecfed8252453e33bd3b4f85da8bb48511b6"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\selectable\\common\\MixinPathNavigate.java",
+          "line": 61,
+          "kind": "cubature-working-tree-source",
+          "sha256": "bcf15c513e6679119ba097342e2d171244255befc14718affab63312e606ffef"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinWalkNodeProcessor_HeightLimit.java",
+          "line": 49,
+          "kind": "cubature-working-tree-source",
+          "sha256": "da007023059c5cc3e68cc06bfecfef2433a0a01597f5ba43a1d64975a69c8e67"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\PathNavigateGround.java",
+          "line": 38,
+          "kind": "exact-native-derived-source",
+          "sha256": "120c780e1b621278933801de9d94391344185878c173fc80f349d979c42cb75e"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\pathfinding\\WalkNodeProcessor.java",
+          "line": 40,
+          "kind": "exact-native-derived-source",
+          "sha256": "99a22ecc08e18810d69c29c56ef9928ca7a1a65c16cecfeb5acc2165748bc66f"
+        }
+      ],
+      "coverageMarkdown": "Cubature already corrects vertical bounds and unloaded samples.\nIts selectable navigation optimization supplies 3D cache regions and a 256-axis\ncap, but defaults false; that cap cannot be assumed active for all worlds.\n[Ground correction][C-Path-Ground], [walk correction][C-Walk],\n[optional cache logic][C-PathNavigate], [default setting][C-Path-Config].",
+      "candidateMarkdown": "reuse W08/W19's bounded searches and checked footprints for\nconsumer planning. Keep pathfinding, passability and door/swim behavior native.\nTest all-air/all-solid columns, distant vertical targets, unloaded support,\nnegative fractional positions and both optimizer settings."
+    },
+    {
+      "id": "W22",
+      "priority": "P1",
+      "title": "Beacon beams and vertical effect queries, owner follow-up",
+      "catalogueLine": 440,
+      "sourceLabels": [
+        "C-Beacon",
+        "C-Beacon-Async",
+        "N-Beacon",
+        "N-Beacon-Async"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\noncritical\\common\\MixinTileEntityBeacon.java",
+          "line": 37,
+          "kind": "cubature-working-tree-source",
+          "sha256": "87ae765df8da6855f71d3681e11a8e5ba3990f1c50850ad5007a27539234b832"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinBlockBeaconAsyncUpdate.java",
+          "line": 69,
+          "kind": "cubature-working-tree-source",
+          "sha256": "a8943949401ff46bf0c5e12c70530e36119f50b743bd568bb93f7223d4fa9696"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\tileentity\\TileEntityBeacon.java",
+          "line": 81,
+          "kind": "exact-native-derived-source",
+          "sha256": "d7168bf3b667be529916328b034018574d1648b004e111bc85e70cc6358386f8"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\block\\BlockBeacon.java",
+          "line": 114,
+          "kind": "exact-native-derived-source",
+          "sha256": "99490b06eb1d17604e69dd3e1a22b050adae58a3d67d84f86955775082ee02dd"
+        }
+      ],
+      "coverageMarkdown": "the inspected beacon correction adjusts the lower base limit;\nthe async correction uses cached cubes and stops at unavailable data/sky\nobstruction. No correction of the native upper beam limit was found.\n[Base correction][C-Beacon], [async correction][C-Beacon-Async].",
+      "candidateMarkdown": "bounded vertical occlusion/beam queries and continuation cursors\nshared by mod machines/scanners. Native beacon effects and missing corrections\nstay with Cubature. Test an obstructing roof/stained glass above 256, negative-Y\nbeacon, long loaded column, unload during continuation and very large effect\nregions. Targeted gameplay reproduction remains pending."
+    },
+    {
+      "id": "W23",
+      "priority": "P2",
+      "title": "Local biome, precipitation surface and depth are different facts",
+      "catalogueLine": 458,
+      "sourceLabels": [
+        "C-Fog",
+        "C-Rain",
+        "C-Snowman",
+        "N-Fog",
+        "N-Rain",
+        "N-Snowman"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinWorldProvider.java",
+          "line": 57,
+          "kind": "cubature-working-tree-source",
+          "sha256": "93303cf66da785e41aeb8f76330dd2722f50459f47afdee937754fc6339c3b28"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\client\\MixinEntityRenderer_RainBiome.java",
+          "line": 24,
+          "kind": "cubature-working-tree-source",
+          "sha256": "ffc9117af59dbc7888f40dc61c479dde0ba1e3544b7b90676c47be5ab8ac671f"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\fixes\\common\\MixinEntitySnowman_MeltBiome.java",
+          "line": 24,
+          "kind": "cubature-working-tree-source",
+          "sha256": "0fc7086257234db2bcba163f61ed1b2a54692f45abe993ff82aef906599875fb"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\client\\renderer\\EntityRenderer.java",
+          "line": 1642,
+          "kind": "exact-native-derived-source",
+          "sha256": "22ca0b91c8965952a8e65a3602ebf8454ada83fc1b6e1399f5c808f8bd551af2"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\client\\renderer\\EntityRenderer.java",
+          "line": 1432,
+          "kind": "exact-native-derived-source",
+          "sha256": "22ca0b91c8965952a8e65a3602ebf8454ada83fc1b6e1399f5c808f8bd551af2"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\entity\\monster\\EntitySnowman.java",
+          "line": 97,
+          "kind": "exact-native-derived-source",
+          "sha256": "ab8a6eb880114f0165df6e43656a86e2c2db68237fbbd577744a6abbeedf4e66"
+        }
+      ],
+      "coverageMarkdown": "Cubature already corrects local snowman biome, rain-surface biome\nand cubic void-fog factor. [Snowman correction][C-Snowman],\n[rain correction][C-Rain], [fog correction][C-Fog].",
+      "candidateMarkdown": "an explicitly purposed environment observation only if consumers\nneed several facts together: local biome, surface elevation, depth and sky\nvisibility. A wrapper around `World.getBiome(realPosition)` alone adds little.\nTest same XZ/different underground biomes, snow above a hot deep layer,\nprecipitation above a cavern and unavailable surface evidence. Rendering and\nshader behavior remain native/consumer-owned."
+    },
+    {
+      "id": "W24",
+      "priority": "P2",
+      "title": "Resident, tickable and surface-column domains",
+      "catalogueLine": 478,
+      "sourceLabels": [
+        "C-Cube-Spawner",
+        "C-Spawner",
+        "C-Ticks",
+        "N-Spawner"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\world\\CubeWorldEntitySpawner.java",
+          "line": 248,
+          "kind": "cubature-working-tree-source",
+          "sha256": "a772311d44220b9e282dd9bff94f3f3426d692f725ef989002ec8317ba5cbd15"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldEntitySpawner.java",
+          "line": 50,
+          "kind": "cubature-working-tree-source",
+          "sha256": "d697f3024c3c924bbe4a87792d4dd1ef4b56cf9c961d1508a548569f8d0f01b9"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\common\\MixinWorldServer.java",
+          "line": 276,
+          "kind": "cubature-working-tree-source",
+          "sha256": "c7570f09f89c920641ccf48370e3ad4e3e945165f0caee2b2426e04a13093889"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\world\\WorldEntitySpawner.java",
+          "line": 164,
+          "kind": "exact-native-derived-source",
+          "sha256": "ae61622f1392aa994da83665200a9a698a3e1066fc8ada9907b417ad3eb5bc78"
+        }
+      ],
+      "coverageMarkdown": "Cubature installs cube-aware spawning and samples within cubes.\nIt separates column weather from player/forced tickable cubes and deduplicates\ntick work. [Spawner correction][C-Spawner], [cube sample][C-Cube-Spawner],\n[tick domains][C-Ticks].",
+      "candidateMarkdown": "explicit domain selection for consumer queries/sampling, reusing\nW03/W19. Add no spawn rules, mob-cap engine or competing tick scheduler.\nTest players separated vertically in one column, forced cubes without players,\nunsent/unloaded cubes and a cube present in multiple demand sets."
+    },
+    {
+      "id": "W25",
+      "priority": "P2",
+      "title": "Camera-relative vertical windows for overlays and selectors",
+      "catalogueLine": 495,
+      "sourceLabels": [
+        "C-RenderGlobal",
+        "C-ViewFrustum",
+        "N-ViewFrustum"
+      ],
+      "sources": [
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinRenderGlobal.java",
+          "line": 198,
+          "kind": "cubature-working-tree-source",
+          "sha256": "429b519c2972dbe826c75b5d045190139f52ef0895254d784ac95cbab9150f4d"
+        },
+        {
+          "path": "<riven>\\dev\\CubicChunks\\src\\main\\java\\io\\github\\opencubicchunks\\cubicchunks\\core\\asm\\mixin\\core\\client\\MixinViewFrustum_RenderHeightFix.java",
+          "line": 48,
+          "kind": "cubature-working-tree-source",
+          "sha256": "4390b357b360459b9114f5f9764350851abfe39c6402e07f1686eb9a34104b51"
+        },
+        {
+          "path": "<root>\\.local\\world-candidates\\native-out\\net\\minecraft\\client\\renderer\\ViewFrustum.java",
+          "line": 53,
+          "kind": "exact-native-derived-source",
+          "sha256": "277773bd1b509f3b8cec82dc51479b0ec828db1c076e762256d8ad98a6dffe30"
+        }
+      ],
+      "coverageMarkdown": "Cubature already corrects vanilla vertical rendering and the\nborder; optional renderer integrations have their own floor/section handling.\n[View correction][C-ViewFrustum], [border rendering correction][C-RenderGlobal].",
+      "candidateMarkdown": "a pure bounded camera-relative vertical-window calculation for\nconsumer minimaps, inspectors and selectors, if needed. OrthLib does not take\nownership of terrain sections or GL state. Test negative section boundaries,\nlarge camera Y, overflow in section counts and each renderer integration\nseparately. A plain `AxisAlignedBB` is not intrinsically invalid in a tall world."
+    }
+  ]
+}

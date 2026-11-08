@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "profile": "W0-installed",
+  "status": "passed",
+  "runId": "w0-server-002",
+  "scenario": "server",
+  "collectedAtUtc": "2026-11-06T22:13:36.437251+00:00",
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "aa72ce430beff1d5ffed06ce02e06ddbf736ed0a9a78c8067041a07e575da0f3",
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\launch.json",
+    "bytes": 178762,
+    "sha256": "21d94c96ca005c6cac11df3507b70a4fc1e35c6250f8f73ba06b4b2487cfed86"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\evidence\\receipt.json",
+    "bytes": 4093,
+    "sha256": "bc9d427608773f09717b1c4c6e3f38b7a8341cf59a527821bb1607403238f1da"
+  },
+  "worldReceipt": {
+    "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\evidence\\world-receipt.json",
+    "bytes": 15750,
+    "sha256": "57fef493219c853383ac85c1460606f3726dcaf48180caed1362ef4963b6b8ab"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\process.log",
+    "bytes": 24052,
+    "sha256": "e0b41a1c3590b206ddf98b0aa3c415c314805df0a2d4ff301d77cea0f8f42150",
+    "fatalFailureMarkers": 0,
+    "knownOwnerMixinItemMapWarningPresent": true
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\evidence\\source-snapshot.zip",
+    "bytes": 434560,
+    "sha256": "294856e10e7c6342e9618fd4aa3115a882d9e4c347e34e4730a772f37f9591ae"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-world-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "role": "probe",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-world-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    {
+      "role": "worldProbe",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-world-01\\build\\libs\\orthlib-0.5.0-dev-world-probe.jar",
+      "bytes": 38067,
+      "sha256": "3a859077941244fe5e3c435d1708de1320ec2e47b56573cfb1da3a58649dc4cb"
+    },
+    {
+      "role": "adapter",
+      "classfileMajor": 70,
+      "classfileMinor": 0,
+      "path": "<root>\\.worktrees\\qualification-world-01\\build\\libs\\orthlib-0.5.0-dev-cubature.jar",
+      "bytes": 4126,
+      "sha256": "8be029a42063b118bfe16fda4cb61b6a63c061597775eab72c78a68832deb8cb"
+    },
+    {
+      "role": "cubature",
+      "ownerCommit": "70ed8b18022f34476678f4222ec7b8a85a31bc01",
+      "path": "<root>\\.worktrees\\qualification-world-01\\.local\\owner-qualification\\cubature-70ed8b1\\Cubature-cleanroom.jar",
+      "bytes": 1125087,
+      "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826"
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    {
+      "role": "worldProbe",
+      "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\orthlib-0.5.0-dev-world-probe.jar",
+      "bytes": 38067,
+      "sha256": "3a859077941244fe5e3c435d1708de1320ec2e47b56573cfb1da3a58649dc4cb"
+    },
+    {
+      "role": "adapter",
+      "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\orthlib-0.5.0-dev-cubature.jar",
+      "bytes": 4126,
+      "sha256": "8be029a42063b118bfe16fda4cb61b6a63c061597775eab72c78a68832deb8cb"
+    },
+    {
+      "role": "cubature",
+      "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\Cubature-cleanroom.jar",
+      "bytes": 1125087,
+      "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "observedRuntimeSources": {
+    "cleanroom": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    "minecraftServer": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\minecraft-server-1.12.2.jar",
+      "bytes": 30222121,
+      "sha256": "fe1f9274e6dad9191bf6e6e8e36ee6ebc737f373603df0946aafcded0d53167e"
+    }
+  },
+  "classLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\class-load.log",
+      "bytes": 2099999,
+      "sha256": "730f7299456095ef79e23372dd7ac2e3d46bfd986793be201718dc13a3f60c7d"
+    },
+    "loadedClassCount": 10234,
+    "actualSources": {
+      "dev.orthlib.OrthLib": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\orthlib-0.5.0-dev.jar",
+      "dev.orthlib.verification.platform.PlatformProbeMod": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "dev.orthlib.verification.world.WorldProbeMod": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\orthlib-0.5.0-dev-world-probe.jar",
+      "dev.orthlib.integration.cubature.CubatureObservations": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\orthlib-0.5.0-dev-cubature.jar",
+      "io.github.opencubicchunks.cubicchunks.api.world.ICubicWorld": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\Cubature-cleanroom.jar",
+      "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\mods\\Cubature-cleanroom.jar",
+      "net.minecraftforge.fml.common.Loader": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar"
+    },
+    "serverClientIsolation": true
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-world-01\\run\\installed-world\\w0-server-002\\server\\native-libraries.log",
+      "bytes": 81374,
+      "sha256": "6b266e5e92fe8d0f16e6077afcc13a89836024f3e35f1efa08b6431912bf2e9b"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      }
+    ],
+    "unresolvedNames": [],
+    "lwjglNativeCount": 0,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "screenshots": [],
+  "assertions": 38,
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "nativeProviderRuntimeQualified": true,
+  "connectedClientQualified": false,
+  "fullPackQualified": false,
+  "heldMapQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

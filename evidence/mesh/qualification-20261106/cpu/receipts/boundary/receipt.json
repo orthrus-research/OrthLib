@@ -1,0 +1,1205 @@
+{
+  "schema": 1,
+  "status": "measured",
+  "suite": "boundary",
+  "startedAtUtc": "2026-11-06T23:17:35.288158+00:00",
+  "preparation": {
+    "path": "<root>\\.local\\mesh-native\\native-plan-002\\preparation.json",
+    "bytes": 309309,
+    "sha256": "f73bb1bc9e2625abadbebfcd4dc581b36be77a6e708a8cc2cb334e9c8e55602e"
+  },
+  "calibration": {
+    "path": "<root>\\.local\\mesh-native\\native-plan-002\\calibration\\receipt.json",
+    "bytes": 24293,
+    "sha256": "8f2a4b1bb77cf86df391f22a5729c8f552788d7bfb2ca27754ecc55457d19791"
+  },
+  "cpu": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logicalCpus": 32,
+    "windowsCpu": {
+      "Name": "13th Gen Intel(R) Core(TM) i9-13900K",
+      "NumberOfCores": 24,
+      "NumberOfLogicalProcessors": 32
+    }
+  },
+  "source": {
+    "core/src/main/java/dev/orthlib/api/geometry/Affine3.java": "1dab558958e3c6ea0410cd257f80ae5e0fc858a4383501edc47d365f6e97eef7",
+    "core/src/main/java/dev/orthlib/api/geometry/Bounds3.java": "8879652265a4bc1a16e1b48f4792d73adeb93383f5623b38c87b27eb4ff90007",
+    "core/src/main/java/dev/orthlib/api/geometry/BoxFace.java": "093268f336e84f55eb3d0f201b18625905cba2143bb13b8660288d7e3063da81",
+    "core/src/main/java/dev/orthlib/api/geometry/IndexedShape.java": "3be5646d008a13e571673cf557b130f8851177e0db481c218cb918acd58f7ef8",
+    "core/src/main/java/dev/orthlib/api/geometry/package-info.java": "f15e729ad6906b0266a0eee93c118c7c451786d0aad6febbe6c78244902f1831",
+    "core/src/main/java/dev/orthlib/api/geometry/PickResult.java": "6619ed0344b1b4c77e5ccb03cfa941dc0d289fd7d8c05b1635fd6cb6e519b271",
+    "core/src/main/java/dev/orthlib/api/geometry/Point3.java": "196e94da26625f3df954f8ecc7c6bd2a744a79b4623af468924855df1ffe9de3",
+    "core/src/main/java/dev/orthlib/api/geometry/Segment3.java": "ab71344160c2d4fa614758101cec51dab1c4a0b3bd6a3c74ce1bdc59d28537e3",
+    "core/src/main/java/dev/orthlib/api/geometry/ShapeHit.java": "c0908c826189b44cadcbf9b31a480c9f49c6837eb6b7174c462103e4e33d88b8",
+    "core/src/main/java/dev/orthlib/api/geometry/ShapeSet.java": "521cd949384e07c757ac35f9d2a453e13949485a28d6b2517fb2baab0c2c3322",
+    "core/src/main/java/dev/orthlib/api/mesh/MeshDefinition.java": "624dc9aa37a576705fe79364c095c5a61d04c5d0f4d3e5dd7a21afbd4adb8d56",
+    "core/src/main/java/dev/orthlib/api/mesh/MeshInputs.java": "8affc3663b86049bf710d039639ba58d39a67e5338c2fa1c574d139505e74b86",
+    "core/src/main/java/dev/orthlib/api/mesh/MeshMaterial.java": "ab8212b956cdd25f6a19ad82462926cd8cc5edc47e8ff394b8e682bd673170b0",
+    "core/src/main/java/dev/orthlib/api/mesh/MeshQuad.java": "f1fc9cb59539631f521edc320f31f6cf26b843532b7704d8e5d5660dd52509af",
+    "core/src/main/java/dev/orthlib/api/mesh/MeshVertex.java": "85cc4df0957d5cb2ae2d0d6e8882e0f554ce089938c59c784ae37faed6f61c2b",
+    "core/src/main/java/dev/orthlib/api/mesh/package-info.java": "0f853ce67b7d56e4cd2d37c9d339753eff3adf8051b90a48c96a97558dd7812a",
+    "src/main/java/dev/orthlib/client/mesh/MeshCapture.java": "2d2c2d2f1f29a23f03cd1c1561369a76779212eda31785bdb375950ddd593c2b",
+    "src/main/java/dev/orthlib/client/mesh/MeshEmission.java": "9c12b86fd9791f406784226c4bb939dc9cce2ea3e9470414edd742dfde6714ef",
+    "src/main/java/dev/orthlib/client/mesh/MeshFailure.java": "ea5d4a45a0991f558b65d10d4056d8b1b634ab74aeed214f6a6144a19c0cebf4",
+    "src/main/java/dev/orthlib/client/mesh/MeshPlan.java": "84163ecb8ec2d0248a416b1b62f04e721333c4a8b114e224f335e057cecd01bb",
+    "verification/mesh/dependencies.json": "72a7300787f96a9c91eaf16334362ff5c7d31b07856a4cdfe2705b93580accb6",
+    "verification/mesh/native/inputs/LightUtil-javap.txt": "4d7d96aa44c622529f7ef7e2f06a79aa7d32f998aeabb2fd97ce2336a9fdd780",
+    "verification/mesh/native/inputs/LightUtil-provenance.json": "c64f0e6889ff406ef0812cbbe9b363b7681a9cff2753aaa2a374ded84407c4b7",
+    "verification/mesh/native/profile.json": "93231781acd793e9c398819422b3e141f38dcf8c537b82ac9c9acc09b30db7ee",
+    "verification/mesh/native/README.md": "163e878258062200a74fff863387f22cfd732ca30716859dc10835c0dd18f463",
+    "verification/mesh/native/run.py": "e381b1df42825982224b3a7ada4f4a7384c5266d398ffd12cf492f8c0657d46b",
+    "verification/mesh/native/src/dev/orthlib/verification/meshnative/ConstructionStaging.java": "217541ce03958ef27e0e4e8e2be7403e8a819e55105cef8b484e81360281142c",
+    "verification/mesh/native/src/dev/orthlib/verification/meshnative/HeapAgent.java": "716d3c7044081a2d6b3ebfc18c6df5f460af8d1ff7598cc5875fd777218be816",
+    "verification/mesh/native/src/dev/orthlib/verification/meshnative/NativeInputs.java": "5bba794379b75e1bcc91472facd8a952744030224e63c2a29c06810962eb320c",
+    "verification/mesh/native/src/dev/orthlib/verification/meshnative/NativePacking.java": "2b92ed2e6a78eb91af973a83691c74a479c18ed125fc05886720639eca3a02a3",
+    "verification/mesh/native/src/dev/orthlib/verification/meshnative/NativePlanBenchmark.java": "2edac26e7b7b4d146a5900583f7d8df75d5a82bd82edd5528616331c9d0b10b2",
+    "verification/mesh/native/src/dev/orthlib/verification/meshnative/NativePlanOracles.java": "a3a709541233bc9f9bc288b68d999107ff5a50b3e0d8e821e8a2aa397f4c8dfc",
+    "verification/mesh/native/src/dev/orthlib/verification/meshnative/OwnedFootprint.java": "9a7b3a146287de88f2777ab39b5b33e1b84f358b5b32deb3f1c03503534ac18c",
+    "verification/mesh/native/src/dev/orthlib/verification/meshnative/RecordingConsumer.java": "fc21fb4275e5b21e0f144c2509cad20612f51f06a7702b233cd9848fe7004c2c",
+    "verification/mesh/native/test_run.py": "a485e2c83ffeb141c1ebfdb37beccce1f9cee8bfbbabc5a1ee5803837bf9d55d",
+    "verification/mesh/native-plan-profile.json": "304bcf4223ed9b3a00e62efd01452cb29c9a96af3201ac63425137e80a8b509a",
+    "verification/platform.json": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+    "verification/platform_target.py": "0d1bb1fe5681d9d5db744b2a19210bcb36360aa18166eb46d6945150e7a48f37"
+  },
+  "compiledRuntimeInputs": {
+    "classes/dev/orthlib/verification/meshnative/ConstructionStaging.class": "d4bae62be7c4df0dcfd42bccd5126abb815943a33bdec2e358e929d6aa416498",
+    "classes/dev/orthlib/verification/meshnative/HeapAgent.class": "33eb37a14fc387b97d05a0d5d05f400d553dc7abbc33b693fcffee50ac3291f7",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_jmhType.class": "28665e4d7a91598c6140a0514788f9bb1df5d14cd3112a1af5f275264bddfddf",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_jmhType.java": "3f6794a3c4057935eb0efe847704a7a311a118bb8e1ecb699db03b0f01a742d0",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_jmhType_B1.class": "187086c030827cfb47feaed7c858cbc22b3e364510bf06693e3755034efcb770",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_jmhType_B1.java": "dc79640a9bce252766f88c0a21f0a96a9b2f75f709c400645c190d68a82f9717",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_jmhType_B2.class": "146249921c14f0dea410b802474ecf2eb78596cb963b15eff851c32583101f8d",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_jmhType_B2.java": "6c1afb1d12c6250963d3a06e92b9abcc2771636a8b5dba5040bbd44fc3daf817",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_jmhType_B3.class": "ec51ead2a8292dd7dc5d4e56e17c5dd45aab6d88b2e22f7063d21c54c431ceb3",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_jmhType_B3.java": "ec6a4d384f7c52e242fc76f3c764f380676be66a61425695f2ac3b9dad220684",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_oneInFourRebake_jmhTest.class": "4ec5d1e5c1ce2d380a14085050661f21308236aa7e125fb280ee22d24fa31886",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_oneInFourRebake_jmhTest.java": "3c71b6e02cecf194cd14f79cfad776dab4109b81dd48ab6db05ee4d23e08de1c",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_pack_jmhTest.class": "7625014043678ca9eec47fdfbdc953a47a4b665a6db0b25126e4a4362149221b",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_pack_jmhTest.java": "b6d9ca2042496217284791680f0f6a0c67d6cbdd23ab5c9be0c9f6b0adcca980",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_pipe_jmhTest.class": "a5ba8f5e5ffb813d473026d826fd5e329959e26718d2d6f37bf59a1aa1540730",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_pipe_jmhTest.java": "571ea8b7505b866bd7854fc6423b5701e89add512cd277bf1c4a819747f40625",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_planBake_jmhTest.class": "e49b05cef8e7efb84a9ac27576d0601bb977f1b556e3f9685708d02148162b54",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_planBake_jmhTest.java": "76464ec9f27e07d34bda0a3ba606e977c2e5c2cb4b808bf71db3859a8a29429b",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_selection_jmhTest.class": "dbf6664ebfcd9e22ef40b27efbd397777aa33846a1bafcd83c422962bc346f5c",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_selection_jmhTest.java": "680a703ee56537936f663f32a6d04afaaf5055a0b0cab6fc7581d7b0f9014879",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Shared_jmhType.class": "a96c8661d7463980bfa0d81406b262eb86ca9d739ddbe2e601c00127cd373ec7",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Shared_jmhType.java": "424db7690d6d4931bd81138be2338a60aa603debce21dc60d0ac0a4e92f778ff",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Shared_jmhType_B1.class": "840bb7713941a16f9fbdcc10a50c36544ed0709a8ac5de54e628e1e3b1376732",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Shared_jmhType_B1.java": "205088584a116e848cfb6457b6d9c9d834d85cedd1330e3d41b2585c307196f8",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Shared_jmhType_B2.class": "b9c04e48defb0c42e3c4c3b2359d113b50e09d11438ced0a8165e93044039e26",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Shared_jmhType_B2.java": "354c1322f2f840cc9564fd90f9af70a356d5b0a7c3ae9b43652ac1839b92701d",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Shared_jmhType_B3.class": "261d00dd269be6af67eedcd0212002b2b40ca182a1190d8662ed181a6a7e5271",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Shared_jmhType_B3.java": "b2a924b66d1abf9f64023bde06894b8f8281f2652a23255ffc6b0a85d359f3e0",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_sourceAdmission_jmhTest.class": "0730c8939d7c9b0a3479443d499147a03999e38ea5d05f71104515615ed20404",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_sourceAdmission_jmhTest.java": "e36ccbdf2aadb29bbf219048e8b56544e83077dde157283b24ec5adb5113585c",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Worker_jmhType.class": "d498425fbe20c0344f6181ce90b57f511c28f478556137d01a7a0af207918d17",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Worker_jmhType.java": "ab553ce1c19f85a0e4735872925a8a4c22a3b8e1487b86ca9672dcd24b9de57e",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Worker_jmhType_B1.class": "e49143329d10576a9076a042d678ca5e5a95e779a8a1e7a3db394e52928b5a20",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Worker_jmhType_B1.java": "184b8499a21086e4ceea5b8475ec96c6db81dc3f6ddb892a58c118b33c19958d",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Worker_jmhType_B2.class": "3d3a3d853c5384168cef97ebd82ac006bde7495354a174591bfcccd9aa108705",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Worker_jmhType_B2.java": "a485c0063d813a953b745d8cfc635113e81c072f3c27dcf416e9b56fe9127fa9",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Worker_jmhType_B3.class": "485359393c790438a9767f2c45d65b50f12997599eee364ade44a6821791bcd5",
+    "classes/dev/orthlib/verification/meshnative/jmh_generated/NativePlanBenchmark_Worker_jmhType_B3.java": "0e838b85055ab5dfecc01bcbb15237db2a0d1dfd8193a09158fa5edbe191b456",
+    "classes/dev/orthlib/verification/meshnative/NativeInputs$RawMaterial.class": "4eea1ac11fdbdee5a4e7a08132bad122aba2e75ddad00159aecf34ae9179441a",
+    "classes/dev/orthlib/verification/meshnative/NativeInputs$RawQuad.class": "93c496e04ff045e38ff4882183c23f6347b6771493ccb443f06f2a32f8d4fa21",
+    "classes/dev/orthlib/verification/meshnative/NativeInputs$RawVertex.class": "26c32824e6a116a0db17bc5d2c595237549d5248a2687ccbda13ec13db0afc0d",
+    "classes/dev/orthlib/verification/meshnative/NativeInputs$Sprite.class": "2aec74d2cd5372d92034d7ab8491698822cd23ae183e5e96384b0a83de099901",
+    "classes/dev/orthlib/verification/meshnative/NativeInputs.class": "e3780be7d56c7e42609833bb90eaf7e306fa877ea220bb17d224661be8021c6c",
+    "classes/dev/orthlib/verification/meshnative/NativePacking$1.class": "cd2a16d5875a335d56f0dc6cf7bbab6bae5f4081ec12879963a5541ede575556",
+    "classes/dev/orthlib/verification/meshnative/NativePacking$Batch.class": "11f2e15cafda301a54d824f221302dfdbcfa3bf5bf759bd1b042b4babd56da00",
+    "classes/dev/orthlib/verification/meshnative/NativePacking$Strategy.class": "9ccad469194d6072ca4eb5a2dfaeb73cb9da3dfb22a4ef8ad6cc6f2acb2f77e8",
+    "classes/dev/orthlib/verification/meshnative/NativePacking.class": "c7ea6d512e23de71cb85b36266275ce81b85a3e585dce4dadc3e66544c717a07",
+    "classes/dev/orthlib/verification/meshnative/NativePlanBenchmark$Shared.class": "6782680a991ab8f3f3174d5b65002109a817fe477c5c177c18463387a33e6406",
+    "classes/dev/orthlib/verification/meshnative/NativePlanBenchmark$Worker.class": "82998130381f88a4fc7667c8559a42d4cd5a663ddf24e84a1450299d48ad6355",
+    "classes/dev/orthlib/verification/meshnative/NativePlanBenchmark.class": "c760bcfc025fdc3225144dcda3b38bbcdb26a1a99604273f1b0150983c48381c",
+    "classes/dev/orthlib/verification/meshnative/NativePlanOracles$1.class": "a84157ecd365aed4a8dab7d87020cada3dfeb2edd147512c4fc26525b375cdb1",
+    "classes/dev/orthlib/verification/meshnative/NativePlanOracles.class": "abe1babd71608febb03e9eadf4ea9d2e994904d9c62874cd8687f5f443de8a08",
+    "classes/dev/orthlib/verification/meshnative/OwnedFootprint$Result.class": "fb97d8a32b905b4b8d59cc491fa2890f269f514b99ba6121a0347dbde23edb66",
+    "classes/dev/orthlib/verification/meshnative/OwnedFootprint.class": "4690c0115681cbe6bd826ac2139aadd6b3736e97dfb11acf7f41bd0fc159e8f2",
+    "classes/dev/orthlib/verification/meshnative/RecordingConsumer.class": "8d2a356b46304c42cae91134f0d9241ae3c3629dbc726d2d56e5c6c58344ada1",
+    "classes/META-INF/BenchmarkList": "3af4960a89e809e2a06f853eea01a5f1507e06f4c4195394ec8e8e4aa3b1d408",
+    "classes/META-INF/CompilerHints": "d4a03a307021734697da310b2ff4d51b09e375405cf38f0c1e1c74a522f9f704"
+  },
+  "configuration": {
+    "version": "1.37",
+    "forks": 3,
+    "warmupIterations": 5,
+    "warmupSeconds": 0.5,
+    "measurementIterations": 5,
+    "measurementSeconds": 0.3,
+    "jvmArgs": [
+      "-Xms512m",
+      "-Xmx512m",
+      "-XX:+UseG1GC",
+      "--illegal-final-field-mutation=deny"
+    ],
+    "profiler": "gc",
+    "unit": "ns/op"
+  },
+  "cases": [
+    {
+      "benchmark": "planBake",
+      "params": {
+        "quads": "6",
+        "materials": "1",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "planBake",
+      "params": {
+        "quads": "6",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "planBake",
+      "params": {
+        "quads": "4096",
+        "materials": "1",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "planBake",
+      "params": {
+        "quads": "4096",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "sourceAdmission",
+      "params": {
+        "quads": "6",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "sourceAdmission",
+      "params": {
+        "quads": "4096",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "oneInFourRebake",
+      "params": {
+        "quads": "6",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "oneInFourRebake",
+      "params": {
+        "quads": "4096",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "selection",
+      "params": {
+        "quads": "6",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "selection",
+      "params": {
+        "quads": "4096",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "pipe",
+      "params": {
+        "quads": "6",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    },
+    {
+      "benchmark": "pipe",
+      "params": {
+        "quads": "4096",
+        "materials": "32",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1
+    }
+  ],
+  "quietWindowDeclared": true,
+  "nativeWorldQualified": false,
+  "fullPackQualified": false,
+  "finishedAtUtc": "2026-11-06T23:20:24.682156+00:00",
+  "results": [
+    {
+      "benchmark": "planBake",
+      "params": {
+        "materials": "1",
+        "quads": "6",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 3896.0491919326955,
+      "confidence99_9": [
+        3829.7379636768123,
+        3962.3604201885787
+      ],
+      "relativeError": 0.017020120894055888,
+      "maxPerForkFirstLastDrift": 0.008990022374689136,
+      "stable": true,
+      "bytesAllocatedPerOperation": 13264.090822294273,
+      "effectiveMaterialDiversity": 1,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.017020120894055888,
+      "referenceMaxPerForkFirstLastDrift": 0.008990022374689136
+    },
+    {
+      "benchmark": "planBake",
+      "params": {
+        "materials": "32",
+        "quads": "6",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 4423.153937382838,
+      "confidence99_9": [
+        4279.830355743805,
+        4566.477519021872
+      ],
+      "relativeError": 0.032403028171304644,
+      "maxPerForkFirstLastDrift": 0.06091859392138338,
+      "stable": true,
+      "bytesAllocatedPerOperation": 15120.102981949902,
+      "effectiveMaterialDiversity": 6,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.032403028171304644,
+      "referenceMaxPerForkFirstLastDrift": 0.06091859392138338
+    },
+    {
+      "benchmark": "planBake",
+      "params": {
+        "materials": "1",
+        "quads": "4096",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 2461247.9215958584,
+      "confidence99_9": [
+        2412922.2199471057,
+        2509573.623244611
+      ],
+      "relativeError": 0.01963463380699108,
+      "maxPerForkFirstLastDrift": 0.029615535659445278,
+      "stable": true,
+      "bytesAllocatedPerOperation": 7854257.597531855,
+      "effectiveMaterialDiversity": 1,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.01963463380699108,
+      "referenceMaxPerForkFirstLastDrift": 0.029615535659445278
+    },
+    {
+      "benchmark": "planBake",
+      "params": {
+        "materials": "32",
+        "quads": "4096",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 2473163.1483960296,
+      "confidence99_9": [
+        2424079.365577586,
+        2522246.931214473
+      ],
+      "relativeError": 0.019846560810303473,
+      "maxPerForkFirstLastDrift": 0.01681189731045448,
+      "stable": true,
+      "bytesAllocatedPerOperation": 7856113.877593852,
+      "effectiveMaterialDiversity": 32,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.019846560810303473,
+      "referenceMaxPerForkFirstLastDrift": 0.01681189731045448
+    },
+    {
+      "benchmark": "sourceAdmission",
+      "params": {
+        "materials": "32",
+        "quads": "6",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 4069.0634879217732,
+      "confidence99_9": [
+        3915.2432842939115,
+        4222.883691549635
+      ],
+      "relativeError": 0.03780236019527522,
+      "maxPerForkFirstLastDrift": 0.03139647592713782,
+      "stable": true,
+      "bytesAllocatedPerOperation": 9576.094829796448,
+      "effectiveMaterialDiversity": 6,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.03780236019527522,
+      "referenceMaxPerForkFirstLastDrift": 0.03139647592713782
+    },
+    {
+      "benchmark": "sourceAdmission",
+      "params": {
+        "materials": "32",
+        "quads": "4096",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 760338.2018152133,
+      "confidence99_9": [
+        753436.0241537921,
+        767240.3794766346
+      ],
+      "relativeError": 0.0090777730816933,
+      "maxPerForkFirstLastDrift": 0.007712103096877623,
+      "stable": true,
+      "bytesAllocatedPerOperation": 2496633.7588597666,
+      "effectiveMaterialDiversity": 32,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.0090777730816933,
+      "referenceMaxPerForkFirstLastDrift": 0.007712103096877623
+    },
+    {
+      "benchmark": "oneInFourRebake",
+      "params": {
+        "materials": "32",
+        "quads": "6",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 1096.3784412278076,
+      "confidence99_9": [
+        1076.1245148227315,
+        1116.6323676328836
+      ],
+      "relativeError": 0.018473481093256545,
+      "maxPerForkFirstLastDrift": 0.00480654247552755,
+      "stable": true,
+      "bytesAllocatedPerOperation": 3784.0255510690854,
+      "effectiveMaterialDiversity": 6,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.018473481093256545,
+      "referenceMaxPerForkFirstLastDrift": 0.00480654247552755
+    },
+    {
+      "benchmark": "oneInFourRebake",
+      "params": {
+        "materials": "32",
+        "quads": "4096",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 613402.3641038672,
+      "confidence99_9": [
+        602890.2709310441,
+        623914.4572766903
+      ],
+      "relativeError": 0.017137353534951525,
+      "maxPerForkFirstLastDrift": 0.031180863327126405,
+      "stable": true,
+      "bytesAllocatedPerOperation": 1964032.450820753,
+      "effectiveMaterialDiversity": 32,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.017137353534951525,
+      "referenceMaxPerForkFirstLastDrift": 0.031180863327126405
+    },
+    {
+      "benchmark": "selection",
+      "params": {
+        "materials": "32",
+        "quads": "6",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 2.8818089028854232,
+      "confidence99_9": [
+        2.6273354099067534,
+        3.136282395864093
+      ],
+      "relativeError": 0.08830338914002142,
+      "maxPerForkFirstLastDrift": 0.1590885136506094,
+      "stable": false,
+      "bytesAllocatedPerOperation": 16.00006704348273,
+      "effectiveMaterialDiversity": 6,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.08830338914002142,
+      "referenceMaxPerForkFirstLastDrift": 0.1590885136506094
+    },
+    {
+      "benchmark": "selection",
+      "params": {
+        "materials": "32",
+        "quads": "4096",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 2.928330469543032,
+      "confidence99_9": [
+        2.8192321402771032,
+        3.0374287988089606
+      ],
+      "relativeError": 0.03725615342962073,
+      "maxPerForkFirstLastDrift": 0.054766904458912705,
+      "stable": true,
+      "bytesAllocatedPerOperation": 16.000068161502963,
+      "effectiveMaterialDiversity": 32,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.03725615342962073,
+      "referenceMaxPerForkFirstLastDrift": 0.054766904458912705
+    },
+    {
+      "benchmark": "pipe",
+      "params": {
+        "materials": "32",
+        "quads": "6",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 1284.2795534671468,
+      "confidence99_9": [
+        1256.6279463029284,
+        1311.9311606313652
+      ],
+      "relativeError": 0.02153083188902909,
+      "maxPerForkFirstLastDrift": 0.004546290604102166,
+      "stable": true,
+      "bytesAllocatedPerOperation": 336.02980846943234,
+      "effectiveMaterialDiversity": 6,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.02153083188902909,
+      "referenceMaxPerForkFirstLastDrift": 0.004546290604102166
+    },
+    {
+      "benchmark": "pipe",
+      "params": {
+        "materials": "32",
+        "quads": "4096",
+        "strategy": "NATIVE_BUILDER"
+      },
+      "threads": 1,
+      "nanosecondsPerWholeOperation": 897490.3945688162,
+      "confidence99_9": [
+        888833.379433101,
+        906147.4097045313
+      ],
+      "relativeError": 0.009645802549089368,
+      "maxPerForkFirstLastDrift": 0.009559931188952469,
+      "stable": true,
+      "bytesAllocatedPerOperation": 229396.8197097534,
+      "effectiveMaterialDiversity": 32,
+      "comparison": "reference",
+      "relativeToReference": 1.0,
+      "referenceRelativeError": 0.009645802549089368,
+      "referenceMaxPerForkFirstLastDrift": 0.009559931188952469
+    }
+  ],
+  "rawResults": [
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-000.json",
+      "bytes": 8452,
+      "sha256": "48ede105efb3573fb7432891d80d0480cd39093ea7500b0d81a493d59fd77509"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-001.json",
+      "bytes": 8419,
+      "sha256": "bc370106256f3a1292eae2462022fa9127eab171ba18c9fc1b9bdf0e2628f236"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-002.json",
+      "bytes": 8373,
+      "sha256": "42364c3c56cb67050013d1632819027c5fdc6a9b1487e4d0a82a11ff48d19ea7"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-003.json",
+      "bytes": 8342,
+      "sha256": "512f20139b6e35d023920d0597a9289737d88e8fe045546a1745a3f372312fd5"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-004.json",
+      "bytes": 8402,
+      "sha256": "a7b24f4cdb6abd750eef023f2422b9a4c01771d21f787617feb954b50cb75571"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-005.json",
+      "bytes": 8376,
+      "sha256": "94842b5ff49d03ed70fdec797d998c26a00a2d9417a0813820c6bdceb57733fe"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-006.json",
+      "bytes": 8455,
+      "sha256": "8d95dff57c23d812bfff930cb081acdc99cce36769a1ba357bd81e4e40097f93"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-007.json",
+      "bytes": 8409,
+      "sha256": "54530ea4da9419aac8a49d760ed4ad7bb67c42e27337885b85e7349220dba454"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-008.json",
+      "bytes": 8421,
+      "sha256": "e3c2329204d3e81dd060ddd0c1f3a902320045d20b99712f8ec0afc6cd0a6e55"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-009.json",
+      "bytes": 8424,
+      "sha256": "713bde46162dafb11bf2df90c56de9aac59498d260f657d0ba4397948fa82d7f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-010.json",
+      "bytes": 8086,
+      "sha256": "f36736e8a6c491180bbbbcda05e79133d46934e829765428dcec947ac36b508f"
+    },
+    {
+      "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-011.json",
+      "bytes": 8088,
+      "sha256": "fd1c10c374a6c84a4c0b309b83575b31379eee44c276f1faa76228e1320774d6"
+    }
+  ],
+  "executions": [
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.planBake$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-000.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=1",
+        "-p",
+        "quads=6",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-000.log.args",
+        "bytes": 599,
+        "sha256": "5b0b172d3645657c95a0a801a29046470e4b8514e3315d73a7aeb0de2ab1785d"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-000.log",
+        "bytes": 9886,
+        "sha256": "2bd8621c33ad5e526f2f1d6f93bea360734e94c5cf53e9200dd6cfa25e41bce2"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.planBake$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-001.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=6",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-001.log.args",
+        "bytes": 600,
+        "sha256": "5da3ce32361e4c12da4a4f4603ec2e5d0c893e6beec5fd57b7cb5b90d8edeac8"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-001.log",
+        "bytes": 9896,
+        "sha256": "2d231475b7360a52a4c24a37ad8f36b5de156ba6506606a9ee41a783030255ac"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.planBake$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-002.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=1",
+        "-p",
+        "quads=4096",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-002.log.args",
+        "bytes": 602,
+        "sha256": "b173ed30037958b80661f42f8e2902f62286a08f69d02b8aa8bcc316cfc38aad"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-002.log",
+        "bytes": 10075,
+        "sha256": "8c1a3f9b8a85b8449dc29c215b9ab5ac9e4c54dca94a905e0604e56a1398efc3"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.planBake$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-003.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=4096",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-003.log.args",
+        "bytes": 603,
+        "sha256": "1ef97be1e32fb1f62fb2b4e30a2be7fa409e34993e61627e14f5fa98698d50a9"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-003.log",
+        "bytes": 10076,
+        "sha256": "0a9b3e4ab469f1aae65d19c4f2cf1f0c3a30eadfac4ad964b584b76c0123b980"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.sourceAdmission$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-004.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=6",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-004.log.args",
+        "bytes": 607,
+        "sha256": "371c9f85bff95abe6cdad014fcdca0eca41d30f5217b9870826fd416c3323bd4"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-004.log",
+        "bytes": 9955,
+        "sha256": "944185d3c7028e89c1211eef7c47a3f6ad02575bc08ee81e587e0ed321735eb5"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.sourceAdmission$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-005.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=4096",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-005.log.args",
+        "bytes": 610,
+        "sha256": "4d68a2e2a1430a734e51a774b9ae8eb06ba056db1acd8f4c075ddc2cc60b15c5"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-005.log",
+        "bytes": 10116,
+        "sha256": "62e0724546da3e47edcd5c1df84d326b5d3c1fb2d7853ffeee9987744863f18c"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.oneInFourRebake$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-006.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=6",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-006.log.args",
+        "bytes": 607,
+        "sha256": "1ac5ebdc3cba1e1fa593aa728cfa8cb80402a987644404bc026139d975f9e459"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-006.log",
+        "bytes": 9944,
+        "sha256": "a549377274d5d9ca8e026b7cf96d756d4e549ba19c63aa2b0b695c20f1ebe741"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.oneInFourRebake$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-007.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=4096",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-007.log.args",
+        "bytes": 610,
+        "sha256": "0632daca8863f612bf3f7fb5030538dc7224021bc7bc8bfacc2e6e8f330666e8"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-007.log",
+        "bytes": 10123,
+        "sha256": "00fc3ce8f13eb9137d29d37500a323257766a74b61dfa0e8d3ba1b9060831f5f"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.selection$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-008.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=6",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-008.log.args",
+        "bytes": 601,
+        "sha256": "f3c62e4845a0476b8035f92a61492c51977b1ef1d3a8038acd00d56ad7273dfd"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-008.log",
+        "bytes": 9728,
+        "sha256": "fb936c0daf2d36eb75cddb70ae0249471f7ce341b28e47b4111f2ba1bccfaaf8"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.selection$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-009.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=4096",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-009.log.args",
+        "bytes": 604,
+        "sha256": "1e0a9be1fab0153af4e21ab086379bff3a3d687fc104cbd2582b1dcf9d555875"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-009.log",
+        "bytes": 9731,
+        "sha256": "bc525c59620218ea45e4c98327ba41a0ef47d319d8b742292f315b3004474e2f"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.pipe$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-010.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=6",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-010.log.args",
+        "bytes": 596,
+        "sha256": "cdcc19f9c74b75b7048007721f80ac1b0543f4ce995b9a2d8f379a558be8f347"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-010.log",
+        "bytes": 9210,
+        "sha256": "7bc29a6f4ab580b7dab5d8c79ea5769d549ae8fcb1a31fbd6cb22fb5fe9c7166"
+      },
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "<jdk>\\bin\\java.exe",
+        "-cp",
+        "<root>\\.local\\mesh-native\\native-plan-002\\runtime-classpath.jar",
+        "org.openjdk.jmh.Main",
+        "^dev\\.orthlib\\.verification\\.meshnative\\.NativePlanBenchmark\\.pipe$",
+        "-jvm",
+        "<jdk>\\bin\\java.exe",
+        "-jvmArgs",
+        "-Xms512m -Xmx512m -XX:+UseG1GC --illegal-final-field-mutation=deny",
+        "-f",
+        "3",
+        "-wi",
+        "5",
+        "-w",
+        "500ms",
+        "-i",
+        "5",
+        "-r",
+        "300ms",
+        "-prof",
+        "gc",
+        "-foe",
+        "true",
+        "-rf",
+        "json",
+        "-rff",
+        "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-011.json",
+        "-t",
+        "1",
+        "-p",
+        "materials=32",
+        "-p",
+        "quads=4096",
+        "-p",
+        "strategy=NATIVE_BUILDER"
+      ],
+      "argumentFile": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-011.log.args",
+        "bytes": 599,
+        "sha256": "8b01c6f8191c9cd6d4610f9a8077693328ce90d53fb62fbc25a7e109c79b5b42"
+      },
+      "log": {
+        "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\case-011.log",
+        "bytes": 9377,
+        "sha256": "dc023478b5db7350f2396985654a6b1e479b1160f22bc5c25e956a78d128687e"
+      },
+      "exitCode": 0
+    }
+  ],
+  "jmh": {
+    "path": "<root>\\.local\\mesh-native\\native-plan-002\\boundary\\jmh.json",
+    "bytes": 75032,
+    "sha256": "25b4823362b5f9d2e55ce2785a35dc56a9bf7e776381be41a721c7d238bbd512"
+  },
+  "residentProductionSourceUnchanged": true,
+  "selection": "No automatic production optimization; packing-stage results require native and retained-resource gates"
+}

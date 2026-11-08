@@ -1,0 +1,592 @@
+{
+  "schema": 1,
+  "runId": "coverage-geometry-01",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "6cd4d01e13c5afaf1e3a67d198305b50c9958c66fd466aead5acd059ac0ac71b",
+  "status": "passed",
+  "finishedAtUtc": "2026-11-06T23:48:19.316802800Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "mapping": "SRG",
+    "bootstrap": "official-cleanroom-foundation-client"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\client",
+    "pid": 60924,
+    "profile": "coverage-native",
+    "group": "geometry",
+    "scenario": {
+      "geometryCases": 12,
+      "nativeColorCases": 1296,
+      "nativePipeCases": 1280,
+      "nativePipeQuads": 21120,
+      "nativeFrameCases": 64,
+      "machineMaskCases": 128,
+      "borderCases": 96,
+      "vertexByteOrder": "LITTLE_ENDIAN",
+      "blockedCases": 32768,
+      "blockedTemplates": 192,
+      "nativeBlockedTemplates": 168,
+      "partialMaskCases": 768,
+      "materialCases": 20744,
+      "materialParts": 44,
+      "materialNativeQuads": 326472,
+      "materialEmissionQuads": 1896,
+      "materialPlansCreated": 15742,
+      "materialPlansRetired": 15742,
+      "orientedPolicyRows": 864,
+      "orientedNativePasses": 800,
+      "orientedPlansRetired": 32,
+      "checkerViews": 6,
+      "alphaPixelCases": 6,
+      "pixelStateBefore": {
+        "enabled:3042": true,
+        "enabled:32826": false,
+        "2900": 7424,
+        "alphaReference": 0.1,
+        "clearColor": "[0.1840671, 0.21596587, 0.2712694, 0.0]",
+        "textureEnabled:33984": true,
+        "textureEnabled:33985": false,
+        "35725": 0,
+        "enabled:36281": false,
+        "2932": 515,
+        "3333": 4,
+        "enabled:2912": false,
+        "36010": 1,
+        "clearDepth": 1.0,
+        "enabled:2884": true,
+        "texture:33984": 31,
+        "texture:33985": 14,
+        "depthWrite": true,
+        "3317": 4,
+        "32968": 771,
+        "32969": 770,
+        "enabled:3089": false,
+        "colorMask": "[true, true, true, true]",
+        "enabled:3008": true,
+        "2885": 1029,
+        "viewport": "[0, 0, 960, 540]",
+        "lightmapX": 0.0,
+        "enabled:2929": true,
+        "lightmapY": 240.0,
+        "2976": 5888,
+        "modelView": "[1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, -2000.0, 1.0]",
+        "2979": 2,
+        "projection": "[0.004166667, 0.0, 0.0, 0.0, 0.0, -0.0074074073, 0.0, 0.0, 0.0, 0.0, -0.001, 0.0, -1.0, 1.0, -2.0, 1.0]",
+        "enabled:2896": false,
+        "32970": 0,
+        "32971": 1,
+        "3009": 516,
+        "36006": 1,
+        "36007": 3,
+        "color": "[1.0, 1.0, 1.0, 1.0]",
+        "2980": 1,
+        "34016": 33984
+      },
+      "pixelStateAfter": {
+        "enabled:3042": true,
+        "enabled:32826": false,
+        "2900": 7424,
+        "alphaReference": 0.1,
+        "clearColor": "[0.1840671, 0.21596587, 0.2712694, 0.0]",
+        "textureEnabled:33984": true,
+        "textureEnabled:33985": false,
+        "35725": 0,
+        "enabled:36281": false,
+        "2932": 515,
+        "3333": 4,
+        "enabled:2912": false,
+        "36010": 1,
+        "clearDepth": 1.0,
+        "enabled:2884": true,
+        "texture:33984": 31,
+        "texture:33985": 14,
+        "depthWrite": true,
+        "3317": 4,
+        "32968": 771,
+        "32969": 770,
+        "enabled:3089": false,
+        "colorMask": "[true, true, true, true]",
+        "enabled:3008": true,
+        "2885": 1029,
+        "viewport": "[0, 0, 960, 540]",
+        "lightmapX": 0.0,
+        "enabled:2929": true,
+        "lightmapY": 240.0,
+        "2976": 5888,
+        "modelView": "[1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, -2000.0, 1.0]",
+        "2979": 2,
+        "projection": "[0.004166667, 0.0, 0.0, 0.0, 0.0, -0.0074074073, 0.0, 0.0, 0.0, 0.0, -0.001, 0.0, -1.0, 1.0, -2.0, 1.0]",
+        "enabled:2896": false,
+        "32970": 0,
+        "32971": 1,
+        "3009": 516,
+        "36006": 1,
+        "36007": 3,
+        "color": "[1.0, 1.0, 1.0, 1.0]",
+        "2980": 1,
+        "34016": 33984
+      },
+      "lighting_tint_calls": 4,
+      "lighting_forge_pipeline": true,
+      "ownedWorkerThreadIds": [
+        62,
+        63
+      ],
+      "worldCases": 6,
+      "worldViews": 6,
+      "modelGenerations": 2,
+      "ownedBufferIds": [
+        1631,
+        1632,
+        1633,
+        1634
+      ],
+      "deletedBufferIds": [
+        1631,
+        1632,
+        1633,
+        1634
+      ],
+      "liveBuffers": 0,
+      "liveWorkers": 0,
+      "plansCreated": 26,
+      "plansRetired": 26,
+      "livePlans": 0,
+      "borrowedAtlasTexture": 11,
+      "borrowedAtlasAlive": true
+    },
+    "deobfuscatedEnvironment": false,
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "codeSources": {
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-coverage-01/run/coverage-native/coverage-geometry-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-coverage-01/run/coverage-native/coverage-geometry-01/client/mods/orthlib-0.5.0-dev-coverage-probe.jar!/dev/orthlib/verification/coverage/CoverageProbeMod.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class"
+    },
+    "modSources": {
+      "orthlib": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "probe": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "clientThreadId": 3,
+    "worldDirectory": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\client\\saves\\orthlib-coverage-coverage-geometry-01",
+    "worldLoaded": true,
+    "worldRetired": true,
+    "returnedToMainMenu": true,
+    "framebuffer": {
+      "width": 960,
+      "height": 540
+    },
+    "lastPhase": "RETURNED",
+    "renderedFrames": 282,
+    "clientTicks": 161
+  },
+  "checks": {
+    "coverage_root_loaded": {
+      "detail": "Root mod loaded in isolated native client",
+      "passed": true
+    },
+    "coverage_exact_java": {
+      "detail": "Exact pinned JDK runtime",
+      "passed": true
+    },
+    "coverage_exact_cleanroom": {
+      "detail": "Exact selected loader",
+      "passed": true
+    },
+    "coverage_mapping_srg": {
+      "detail": "Installed SRG scenario",
+      "passed": true
+    },
+    "coverage_optional_absent": {
+      "detail": "Optional MUI adapter absent",
+      "passed": true
+    },
+    "coverage_context": {
+      "detail": "Borrowed current native context on owner thread",
+      "passed": true
+    },
+    "coverage_lwjgl": {
+      "detail": "Pinned supplied LWJGL label",
+      "passed": true
+    },
+    "coverage_integrated_world": {
+      "detail": "Actual fresh integrated server",
+      "passed": true
+    },
+    "coverage_real_client_world": {
+      "detail": "Actual connected client world",
+      "passed": true
+    },
+    "coverage_geometry_native_geometry": {
+      "detail": "All frozen nonunit and reflected/nonuniform samples have native positions, UVs, outward normals and light faces",
+      "passed": true
+    },
+    "coverage_geometry_native_color_bytes": {
+      "detail": "All channel tuples preserve RGBA bytes separately from logical ARGB and little-endian ABGR words",
+      "passed": true
+    },
+    "coverage_geometry_native_pipe_matrix": {
+      "detail": "Every frozen pipe mask/width and terminal flag case passes native bounds, normal, face and material checks",
+      "passed": true
+    },
+    "coverage_geometry_native_frame_matrix": {
+      "detail": "All frame cover masks retain only uncovered inset native faces",
+      "passed": true
+    },
+    "coverage_geometry_machine_side_masks": {
+      "detail": "All64 consumer side masks distinguish boundary cull buckets and inset general faces",
+      "passed": true
+    },
+    "coverage_geometry_border_inputs": {
+      "detail": "All96 oriented border cases bake native strips; blocked disconnected faces emit none",
+      "passed": true
+    },
+    "coverage_geometry_blocked_matrix": {
+      "detail": "Every connection/blocked-side combination at every width matches independent border/full-overlay counts",
+      "passed": true
+    },
+    "coverage_geometry_blocked_templates": {
+      "detail": "Each selected lateral overlay maps to a native template; full-width zero-area laterals explicitly omit",
+      "passed": true
+    },
+    "coverage_geometry_machine_partial_masks": {
+      "detail": "Every side mask on every touched/crossed block boundary preserves the other five interior faces",
+      "passed": true
+    },
+    "coverage_geometry_material_case_inventory": {
+      "detail": "Complete registered material/state matrix emitted bounded raw native observations",
+      "passed": true
+    },
+    "coverage_geometry_material_cable": {
+      "detail": "Ten exact cable aliases, value-equal default paint and ordered insulation passes",
+      "passed": true
+    },
+    "coverage_geometry_material_fluid": {
+      "detail": "Seven fluid aliases, wood-open availability/fallback and material/paint contexts",
+      "passed": true
+    },
+    "coverage_geometry_material_item": {
+      "detail": "Eight item aliases preserve white restrictive overlay immediately after tinted side",
+      "passed": true
+    },
+    "coverage_geometry_material_optical": {
+      "detail": "Untinted optical base precedes tinted normal/active overlay under exact animation policy",
+      "passed": true
+    },
+    "coverage_geometry_material_laser": {
+      "detail": "Explicit layer/activity/config table separates ordinary body from side-only emission",
+      "passed": true
+    },
+    "coverage_geometry_material_native_attributes": {
+      "detail": "Every admitted quad retains native ITEM sprite, color, metadata and ordered packed attributes",
+      "passed": true
+    },
+    "coverage_geometry_material_emission_terminals": {
+      "detail": "Actual emission vertices exclude every open terminal plane",
+      "passed": true
+    },
+    "coverage_geometry_material_plan_retirement": {
+      "detail": "Every temporary native material plan retired on its owner",
+      "passed": true
+    },
+    "coverage_geometry_oriented_face_policy": {
+      "detail": "All registered face-local front, presence, emissive-setting and bloom-availability branches emitted through the native pipeline",
+      "passed": true
+    },
+    "coverage_geometry_oriented_normal_overlay": {
+      "detail": "Simple oriented overlay passes use the ordinary role sprite even when a distinct emissive resource is present",
+      "passed": true
+    },
+    "coverage_geometry_oriented_route_policy": {
+      "detail": "Simple oriented bloom-bucket selection is independent of the emissive-light setting",
+      "passed": true
+    },
+    "coverage_geometry_firebox_admission": {
+      "detail": "Firebox overlay admission requires ordinary and emissive resources and a lateral face other than front",
+      "passed": true
+    },
+    "coverage_geometry_firebox_fallback_light": {
+      "detail": "Firebox overlays retain native (240,240) light on the CUTOUT_MIPPED fallback route",
+      "passed": true
+    },
+    "coverage_geometry_oriented_native_emission": {
+      "detail": "Eight hundred separate native flat-light invocations retain raw source ITEM and resulting BLOCK words",
+      "passed": true
+    },
+    "coverage_geometry_oriented_native_cleanup": {
+      "detail": "Every owned begun buffer finalized and reset, borrowed quad words unchanged, every owned CPU plan retired",
+      "passed": true
+    },
+    "coverage_geometry_checker_pixels": {
+      "detail": "Native ITEM positions, UVs and winding draw every oriented asymmetric checker correctly",
+      "passed": true
+    },
+    "coverage_geometry_alpha_blend_pixels": {
+      "detail": "Native material alpha0/1/127/128/254/255 blends each RGB channel against a known opaque background",
+      "passed": true
+    },
+    "coverage_geometry_pixel_state_restored": {
+      "detail": "Finite framebuffer restores declared host GL state and client-array stack plus VBO binding",
+      "passed": true
+    },
+    "coverage_geometry_lighting_forge_pipeline": {
+      "detail": "Per-quad UV1 adapter requires the shipped Forge light pipeline; no vanilla-pipeline equivalence is inferred",
+      "passed": true
+    },
+    "coverage_geometry_lighting_tint_rgb_alpha": {
+      "detail": "Native flat block tint rounds RGB products and preserves material alpha; tint-handler alpha is ignored",
+      "passed": true
+    },
+    "coverage_geometry_lighting_tint_consecutive": {
+      "detail": "Two consecutive callbacks observe different tint values and produce different native BLOCK data",
+      "passed": true
+    },
+    "coverage_geometry_lighting_untinted_after_tinted": {
+      "detail": "An untinted quad following successful tinted draws receives no previous tint",
+      "passed": true
+    },
+    "coverage_geometry_lighting_light_axes": {
+      "detail": "Public quad-pipe adapter preserves distinct block and sky coordinates through native lighting into BLOCK shorts",
+      "passed": true
+    },
+    "coverage_geometry_lighting_fullbright": {
+      "detail": "Emissive overlay reaches (240,240) without changing material RGBA on the native flat/no-diffuse path",
+      "passed": true
+    },
+    "coverage_geometry_lighting_emissive_fallback": {
+      "detail": "Disabling the consumer emissive adapter retains identical overlay geometry, texture and color with ordinary dark light",
+      "passed": true
+    },
+    "coverage_geometry_lighting_local_origins": {
+      "detail": "Actual native adapter plus explicit borrowed-buffer translation preserves unit-local float geometry at negative, chunk-boundary and large origins; finite-view evidence only",
+      "passed": true
+    },
+    "coverage_geometry_lighting_normal_directions": {
+      "detail": "Six production-baked outward normals select native directional diffuse factors while material alpha remains 127",
+      "passed": true
+    },
+    "coverage_geometry_lighting_ao_asymmetry": {
+      "detail": "A declared asymmetric finite neighborhood produces different native flat/AO output and unequal AO vertex colors",
+      "passed": true
+    },
+    "coverage_geometry_lighting_self_lit_route": {
+      "detail": "Native renderModel selects AO for unlit state and flat for actual GLOWSTONE state; explicit MeshPlan.emit routing is not used as that proof",
+      "passed": true
+    },
+    "coverage_geometry_lighting_native_world": {
+      "detail": "Actual client world supplies the native direct-buffer state/light query; this row is not chunk-worker publication evidence",
+      "passed": true
+    },
+    "coverage_geometry_lighting_tint_failure_observed": {
+      "detail": "Registered native tint callback throws after invocation and the owned host discards its failed buffer",
+      "passed": true
+    },
+    "coverage_geometry_lighting_failure_reuse_observed": {
+      "detail": "Same-owned-renderer untinted followup is actually attempted and classified; failed-renderer reuse safety is not admitted",
+      "passed": true
+    },
+    "coverage_geometry_lighting_owned_renderer_recovery": {
+      "detail": "Replacing only the fixture-owned native renderer after discarded preparation restores the exact untinted baseline",
+      "passed": true
+    },
+    "coverage_geometry_owned_workers": {
+      "detail": "Private native dispatcher has exactly two identifiable owned workers",
+      "passed": true
+    },
+    "coverage_geometry_world_full": {
+      "detail": "Actual native worker buffers and uploaded VBOs match the selected immutable machine input and fixed pipe/frame",
+      "passed": true
+    },
+    "coverage_geometry_world_inset": {
+      "detail": "Actual native worker buffers and uploaded VBOs match the selected immutable machine input and fixed pipe/frame",
+      "passed": true
+    },
+    "coverage_geometry_world_absent": {
+      "detail": "Actual native worker buffers and uploaded VBOs match the selected immutable machine input and fixed pipe/frame",
+      "passed": true
+    },
+    "coverage_geometry_world_invalid": {
+      "detail": "Actual native worker buffers and uploaded VBOs match the selected immutable machine input and fixed pipe/frame",
+      "passed": true
+    },
+    "coverage_geometry_world_restored": {
+      "detail": "Actual native worker buffers and uploaded VBOs match the selected immutable machine input and fixed pipe/frame",
+      "passed": true
+    },
+    "coverage_geometry_model_reload": {
+      "detail": "Actual resource reload installed a new bound native model generation while retaining old worker inputs",
+      "passed": true
+    },
+    "coverage_geometry_world_reloaded": {
+      "detail": "Actual native worker buffers and uploaded VBOs match the selected immutable machine input and fixed pipe/frame",
+      "passed": true
+    },
+    "coverage_geometry_native_publications": {
+      "detail": "Every observed nonempty chunk rebuilt on an owned native worker and published on the context owner",
+      "passed": true
+    },
+    "coverage_geometry_dynamic_state_callbacks": {
+      "detail": "Native actual/extended state and immutable per-state machine dispatch both ran on chunk workers",
+      "passed": true
+    },
+    "coverage_geometry_six_world_views": {
+      "detail": "Six real native world views retained after verified numeric matrices and native uploads",
+      "passed": true
+    },
+    "coverage_geometry_world_material_composition": {
+      "detail": "All five material families participated in each real native upload; laser emission uses the fixture\u0027s explicit TRANSLUCENT layer mapping",
+      "passed": true
+    },
+    "coverage_scene_completed": {
+      "detail": "Selected scene completed its registered state machine",
+      "passed": true
+    },
+    "coverage_geometry_owned_cleanup": {
+      "detail": "Owned native workers stopped and all private VBOs were deleted on the current context",
+      "passed": true
+    },
+    "coverage_geometry_plan_retirement": {
+      "detail": "All model generations retired only after the host stopped global native world workers",
+      "passed": true
+    },
+    "coverage_geometry_borrowed_atlas_alive": {
+      "detail": "Retiring CPU plans leaves the borrowed native atlas alive",
+      "passed": true
+    },
+    "coverage_world_retired": {
+      "detail": "Native world teardown completed before final capture",
+      "passed": true
+    },
+    "coverage_main_menu_return": {
+      "detail": "Disconnected main menu after native server/world shutdown",
+      "passed": true
+    },
+    "coverage_native_capture": {
+      "detail": "Selected native scene output and returned main-menu pixels retained",
+      "passed": true
+    },
+    "coverage_no_gl_error": {
+      "detail": "No GL error after native scene output and cleanup",
+      "passed": true
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "screenshots/geometry-checker_min_x.png",
+    "screenshots/geometry-checker_max_x.png",
+    "screenshots/geometry-checker_min_y.png",
+    "screenshots/geometry-checker_max_y.png",
+    "screenshots/geometry-checker_min_z.png",
+    "screenshots/geometry-checker_max_z.png",
+    "screenshots/geometry-blend_0.png",
+    "screenshots/geometry-blend_1.png",
+    "screenshots/geometry-blend_127.png",
+    "screenshots/geometry-blend_128.png",
+    "screenshots/geometry-blend_254.png",
+    "screenshots/geometry-blend_255.png",
+    "screenshots/geometry-world_north.png",
+    "screenshots/geometry-world_south.png",
+    "screenshots/geometry-world_west.png",
+    "screenshots/geometry-world_east.png",
+    "screenshots/geometry-world_up.png",
+    "screenshots/geometry-world_down.png",
+    "screenshots/main-menu.png"
+  ],
+  "artifacts": [
+    "data/geometry-pipe_part0.json",
+    "data/geometry-pipe_part1.json",
+    "data/geometry-pipe_part2.json",
+    "data/geometry-pipe_part3.json",
+    "data/geometry-native_inputs.json",
+    "data/geometry-blocked_part0.json",
+    "data/geometry-blocked_part1.json",
+    "data/geometry-blocked_part2.json",
+    "data/geometry-blocked_part3.json",
+    "data/geometry-blocked_part4.json",
+    "data/geometry-blocked_part5.json",
+    "data/geometry-blocked_part6.json",
+    "data/geometry-blocked_part7.json",
+    "data/geometry-blocked_templates.json",
+    "data/geometry-partial_masks.json",
+    "data/geometry-material_part0.json",
+    "data/geometry-material_part1.json",
+    "data/geometry-material_part2.json",
+    "data/geometry-material_part3.json",
+    "data/geometry-material_part4.json",
+    "data/geometry-material_part5.json",
+    "data/geometry-material_part6.json",
+    "data/geometry-material_part7.json",
+    "data/geometry-material_part8.json",
+    "data/geometry-material_part9.json",
+    "data/geometry-material_part10.json",
+    "data/geometry-material_part11.json",
+    "data/geometry-material_part12.json",
+    "data/geometry-material_part13.json",
+    "data/geometry-material_part14.json",
+    "data/geometry-material_part15.json",
+    "data/geometry-material_part16.json",
+    "data/geometry-material_part17.json",
+    "data/geometry-material_part18.json",
+    "data/geometry-material_part19.json",
+    "data/geometry-material_part20.json",
+    "data/geometry-material_part21.json",
+    "data/geometry-material_part22.json",
+    "data/geometry-material_part23.json",
+    "data/geometry-material_part24.json",
+    "data/geometry-material_part25.json",
+    "data/geometry-material_part26.json",
+    "data/geometry-material_part27.json",
+    "data/geometry-material_part28.json",
+    "data/geometry-material_part29.json",
+    "data/geometry-material_part30.json",
+    "data/geometry-material_part31.json",
+    "data/geometry-material_part32.json",
+    "data/geometry-material_part33.json",
+    "data/geometry-material_part34.json",
+    "data/geometry-material_part35.json",
+    "data/geometry-material_part36.json",
+    "data/geometry-material_part37.json",
+    "data/geometry-material_part38.json",
+    "data/geometry-material_part39.json",
+    "data/geometry-material_part40.json",
+    "data/geometry-material_part41.json",
+    "data/geometry-material_part42.json",
+    "data/geometry-material_part43.json",
+    "data/geometry-material_policy.json",
+    "data/geometry-oriented.json",
+    "data/geometry-pixels.json",
+    "data/geometry-lighting.json",
+    "data/geometry-world.json"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

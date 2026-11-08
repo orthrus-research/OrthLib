@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "runId": "coverage-support-02",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "9ad1a615227aafcac0bf2f1fad653cf372734864f77541aaeacd1d7dc2e91ad5",
+  "status": "failed",
+  "finishedAtUtc": "2026-11-07T00:06:16.364595100Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "mapping": "SRG",
+    "bootstrap": "official-cleanroom-foundation-client"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-coverage-02\\run\\coverage-native\\coverage-support-02\\client",
+    "pid": 63516,
+    "profile": "coverage-native",
+    "group": "support",
+    "scenario": {
+      "effectRetirementBeforeDrain": {
+        "closed": true,
+        "contextLost": false,
+        "resources": 0,
+        "nativeObjects": 4,
+        "pendingRetirements": 4,
+        "activeBindings": 0,
+        "createdPrograms": 4,
+        "deletedPrograms": 0,
+        "createdShaders": 10,
+        "deletedShaders": 10,
+        "abandonedObjects": 0,
+        "deletionAttempts": 10,
+        "deletionFailures": 0,
+        "diagnostics": [
+          {
+            "operation": "replace-fragment",
+            "message": "coverage-intentional-bad-stage: java.lang.IllegalStateException: 0(2) : error C0000: syntax error, unexpected \u0027;\u0027, expecting \"::\" at token \";\"\n"
+          }
+        ]
+      },
+      "effectRetirementDrain": {
+        "attempted": 4,
+        "deleted": 4,
+        "pending": 0
+      },
+      "effectRetirementAfterDrain": {
+        "closed": true,
+        "contextLost": false,
+        "resources": 0,
+        "nativeObjects": 0,
+        "pendingRetirements": 0,
+        "activeBindings": 0,
+        "createdPrograms": 4,
+        "deletedPrograms": 4,
+        "createdShaders": 10,
+        "deletedShaders": 10,
+        "abandonedObjects": 0,
+        "deletionAttempts": 14,
+        "deletionFailures": 0,
+        "diagnostics": [
+          {
+            "operation": "replace-fragment",
+            "message": "coverage-intentional-bad-stage: java.lang.IllegalStateException: 0(2) : error C0000: syntax error, unexpected \u0027;\u0027, expecting \"::\" at token \";\"\n"
+          }
+        ]
+      },
+      "effectRetirementAttachments": {
+        "liveFramebuffers": 0,
+        "liveTextures": 0
+      },
+      "effectStages": 14,
+      "effectFramebufferCount": 12,
+      "effectMaxChannelError": 1
+    },
+    "deobfuscatedEnvironment": false,
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "codeSources": {
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-coverage-02/run/coverage-native/coverage-support-02/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-coverage-02/run/coverage-native/coverage-support-02/client/mods/orthlib-0.5.0-dev-coverage-probe.jar!/dev/orthlib/verification/coverage/CoverageProbeMod.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class"
+    },
+    "modSources": {
+      "orthlib": "<root>\\.worktrees\\qualification-coverage-02\\run\\coverage-native\\coverage-support-02\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "probe": "<root>\\.worktrees\\qualification-coverage-02\\run\\coverage-native\\coverage-support-02\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "clientThreadId": 3,
+    "worldDirectory": "<root>\\.worktrees\\qualification-coverage-02\\run\\coverage-native\\coverage-support-02\\client\\saves\\orthlib-coverage-coverage-support-02",
+    "worldLoaded": true,
+    "lastPhase": "SCENE",
+    "renderedFrames": 41,
+    "clientTicks": 64
+  },
+  "checks": {
+    "coverage_root_loaded": {
+      "passed": true,
+      "detail": "Root mod loaded in isolated native client"
+    },
+    "coverage_exact_java": {
+      "passed": true,
+      "detail": "Exact pinned JDK runtime"
+    },
+    "coverage_exact_cleanroom": {
+      "passed": true,
+      "detail": "Exact selected loader"
+    },
+    "coverage_mapping_srg": {
+      "passed": true,
+      "detail": "Installed SRG scenario"
+    },
+    "coverage_optional_absent": {
+      "passed": true,
+      "detail": "Optional MUI adapter absent"
+    },
+    "coverage_context": {
+      "passed": true,
+      "detail": "Borrowed current native context on owner thread"
+    },
+    "coverage_lwjgl": {
+      "passed": true,
+      "detail": "Pinned supplied LWJGL label"
+    },
+    "coverage_integrated_world": {
+      "passed": true,
+      "detail": "Actual fresh integrated server"
+    },
+    "coverage_real_client_world": {
+      "passed": true,
+      "detail": "Actual connected client world"
+    },
+    "coverage_support_effects_context": {
+      "passed": true,
+      "detail": "Native program and framebuffer operations available"
+    },
+    "coverage_support_effects_failure_retains": {
+      "passed": true,
+      "detail": "Failed graph-stage replacement retained the applied program"
+    },
+    "coverage_support_effects_callback_restore": {
+      "passed": true,
+      "detail": "Exceptional composition callback released program binding"
+    },
+    "coverage_support_effects_reload": {
+      "passed": true,
+      "detail": "Successful R1 stage replacement produced the independently expected post-reload output"
+    },
+    "coverage_support_effects_stage_outputs": {
+      "passed": true,
+      "detail": "All pixels of fourteen native stage outputs matched independent integer CPU references within two channels"
+    },
+    "coverage_support_effects_stage_order": {
+      "passed": true,
+      "detail": "Declared separable-blur and threshold-blur-combine graphs executed in exact order"
+    },
+    "coverage_support_effects_resize": {
+      "passed": true,
+      "detail": "Both graph dimensions executed after owned-target recreation"
+    },
+    "coverage_support_effects_borrowed_inputs": {
+      "passed": true,
+      "detail": "Composition preserved borrowed source attachments and input pixels"
+    },
+    "coverage_support_effects_owned_retirement": {
+      "passed": true,
+      "detail": "Owned retirement after explicit drain: programObjects\u003d0, pending\u003d0, activeBindings\u003d0, liveTextures\u003d0, liveFramebuffers\u003d0"
+    },
+    "coverage_support_effects_state_restore": {
+      "passed": true,
+      "detail": "Composition restored the registered native framebuffer, viewport and draw state"
+    },
+    "coverage_support_effects_gl_error": {
+      "passed": true,
+      "detail": "No GL error after effect composition and cleanup"
+    },
+    "coverage_support_sprites_missing": {
+      "passed": true,
+      "detail": "Native atlas resolves an absent name to its own missing sprite"
+    },
+    "coverage_support_sprites_animation_source": {
+      "passed": true,
+      "detail": "Native borrowed animated sprite has multiple distinct source frames"
+    },
+    "coverage_support_sprites_uv": {
+      "passed": true,
+      "detail": "Native atlas UV and dimensions satisfy bounded sprite reads"
+    },
+    "coverage_support_particles_deterministic_count": {
+      "passed": true,
+      "detail": "Six full/thin hit faces plus explicit 64/16 destruction grids, with absent sprite producing no particle"
+    },
+    "coverage_support_particles_native_output": {
+      "passed": true,
+      "detail": "Every supplied particle was ticked and submitted by the native manager, with tinted atlas pixels absent from the empty scene"
+    },
+    "coverage_support_particles_faces_bounds_tint": {
+      "passed": true,
+      "detail": "All twelve hit-face positions and explicit full/thin grids match independent bounds/count/tint rules"
+    },
+    "coverage_support_particles_initial_retirement": {
+      "passed": true,
+      "detail": "Native manager updates expired all initial bounded-lifetime particles"
+    },
+    "coverage_support_sprites_animation_native": {
+      "passed": true,
+      "detail": "Native atlas animation changed actual GPU sprite pixels while native ticks advanced"
+    },
+    "coverage_support_sprites_reload": {
+      "passed": true,
+      "detail": "Actual native resource reload/stitch produced a fresh host atlas generation"
+    },
+    "coverage_support_sprites_reload_lookup": {
+      "passed": true,
+      "detail": "Post-reload lookups use the native current atlas"
+    },
+    "coverage_support_particles_reload_output": {
+      "passed": false,
+      "detail": "Current-generation particles use the actual native manager after reload"
+    },
+    "coverage_support_atlas_borrowed": {
+      "passed": true,
+      "detail": "Support fixtures retired only owned objects and left native atlas ownership intact"
+    }
+  },
+  "errors": [
+    "java.lang.IllegalStateException: coverage_support_particles_reload_output: Current-generation particles use the actual native manager after reload"
+  ],
+  "screenshots": [
+    "screenshots/support-blur_initial.png",
+    "screenshots/support-bloom_initial.png",
+    "screenshots/support-blur_resized.png",
+    "screenshots/support-bloom_resized.png",
+    "screenshots/support-particles_baseline.png",
+    "screenshots/support-particles.png",
+    "screenshots/support-particles_reloaded.png"
+  ],
+  "artifacts": [
+    "data/support-effect_stages.json"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

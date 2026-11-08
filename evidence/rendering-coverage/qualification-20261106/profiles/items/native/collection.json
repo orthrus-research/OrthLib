@@ -1,0 +1,576 @@
+{
+  "schema": 1,
+  "runId": "coverage-items-01",
+  "profile": "coverage-items",
+  "group": "items",
+  "scenario": "client",
+  "status": "passed",
+  "collectedAtUtc": "2026-11-06T23:52:04.633276+00:00",
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "8e053aad407e1fdbb0edad67c70efb7c07558c23b47b5c64a09085c5cbd47ee0",
+  "scope": "Machine/pipe/facade inputs through actual GUI, first/third-person held and dropped native routes, 54 separate transforms, immutable native tint and configured-FBO next-item comparisons. Raw arrays/filter/GUI-depth restoration is reconciled; other GL/lighting and owner-thread checks remain native assertions. No arbitrary inherited-state restoration, silhouette localization, full R3 closure or owner migration.",
+  "exercisedMatrixGroups": [
+    "R3-02",
+    "R3-04",
+    "R3-06",
+    "R3-13"
+  ],
+  "semantic": {
+    "cases": [
+      "gui",
+      "machine_first_person",
+      "machine_third_person",
+      "machine_dropped",
+      "pipe_first_person",
+      "pipe_third_person",
+      "pipe_dropped",
+      "facade_first_person",
+      "facade_third_person",
+      "facade_dropped",
+      "gui_reload"
+    ],
+    "actualNativeCases": 11,
+    "transforms": {
+      "rows": 54,
+      "maximumError": 0.0,
+      "tolerance": 2e-06
+    },
+    "attributes": {
+      "models": 3,
+      "quads": 18,
+      "vertices": 72,
+      "quadHashes": {
+        "machine": 47388730944500577,
+        "pipe": 16404829952710689,
+        "facade": -41926665608413023
+      }
+    },
+    "tints": {
+      "logicalArgb": [
+        4281831885,
+        4291978023
+      ],
+      "vertices": 48,
+      "callbacks": 12
+    },
+    "nextUnrelatedDraws": 17,
+    "ownedFramebufferDraws": 24,
+    "retiredPlans": 8,
+    "screenshotsRequireVisualReview": true,
+    "itemSilhouetteLocalizationClaimed": false,
+    "stateEvidence": {
+      "clientArraysAtlasFiltersAndZLevel": "raw before/after reconciliation",
+      "otherDeclaredGlAndLighting": "native fixture checks",
+      "nextUnrelatedPixels": "fixture-configured framebuffer comparison"
+    },
+    "arbitraryInheritedStateRestorationClaimed": false,
+    "fullR3MatrixQualified": false,
+    "consumerMigrationQualified": false
+  },
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\launch.json",
+    "bytes": 794380,
+    "sha256": "dd969c402f904b98ca5ac5a59da9d73d42e227747be033526b64017f784e307e"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\receipt.json",
+    "bytes": 10400,
+    "sha256": "e86f2b3eb190dc00d8c1d1acfac701ab426be8a84f5e41ea4b2570a53cc14c56"
+  },
+  "buildReceipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\build-receipt.json",
+    "bytes": 137962,
+    "sha256": "ddc094a399abc63af5379b1e3209f620aaf4ddad9ff67c8781b71f9c3f01efe2"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\process.log",
+    "bytes": 16343,
+    "sha256": "ad27165f701123331d7e05294586e5fd5f66d97d5415c9dc0efc546334f5bb32",
+    "fatalFailureMarkers": 0
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\source-snapshot.zip",
+    "bytes": 1239683,
+    "sha256": "8c7881aecf82f6f8519940eafa7d7f14179c5748090213c4aa53bed74de6135d"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 569488,
+      "sha256": "02fe3e7c6edadd2aa1a54f62534c14596a72d1cb8895d743026fabb5f3e2adcc",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 569488,
+      "sha256": "02fe3e7c6edadd2aa1a54f62534c14596a72d1cb8895d743026fabb5f3e2adcc"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "runtimeInputCount": 1438,
+  "observedRuntimeSources": {
+    "cleanroom": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    "lwjgl": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    "minecraftClient": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    },
+    "minecraftServer": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    }
+  },
+  "classLoads": {
+    "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client\\class-load.log",
+    "bytes": 2879846,
+    "sha256": "4e73d7b51a56a0132cf9ee8b20adb50f396686fdf52a6c16f784f76bf27fe9f5",
+    "loadedClassCount": 13890,
+    "requiredClasses": [
+      "dev.orthlib.OrthLib",
+      "dev.orthlib.verification.coverage.CoverageContext",
+      "dev.orthlib.verification.coverage.CoverageProbeMod",
+      "dev.orthlib.verification.coverage.items.ItemModels",
+      "dev.orthlib.verification.coverage.items.ItemPixelChecks",
+      "dev.orthlib.verification.coverage.items.ItemsScenario",
+      "dev.orthlib.verification.coverage.items.ItemsScenario$ActualGuiScreen"
+    ],
+    "optionalOwnerIntegrationsAbsent": true
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client\\native-libraries.log",
+      "bytes": 149626,
+      "sha256": "53c17127bf1fd6ac8baee2409ef20f99985a37ae818d76049241c3f4e0d65432"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\awt.dll",
+        "bytes": 1428096,
+        "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+      },
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\tmp\\jna-110625440\\jna601187100825373183.dll",
+        "bytes": 273408,
+        "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+        "bytes": 531456,
+        "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+        "bytes": 364032,
+        "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+      }
+    ],
+    "unresolvedNames": [
+      "Advapi32",
+      "Kernel32",
+      "Ole32.dll",
+      "OleAut32.dll",
+      "PowrProf"
+    ],
+    "lwjglNativeCount": 2,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "assertions": 34,
+  "nativeCases": 11,
+  "screenshots": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_baseline.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_baseline.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-tint_a.png",
+      "bytes": 1584,
+      "sha256": "85964ad829c050bf91097c8704731289ec6fd2e9e8c4dac4b66645f081b2b3d0",
+      "relative": "screenshots/items-tint_a.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_tint_a.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_tint_a.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-tint_b.png",
+      "bytes": 1584,
+      "sha256": "334973da3925d7b80b893f9870a447ec4ba7231d6bdf74e062d6a6db352ca7e0",
+      "relative": "screenshots/items-tint_b.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_tint_b.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_tint_b.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-fbo_builtin.png",
+      "bytes": 1411,
+      "sha256": "8d787fa5caea6bd3081a392186edd69bf6812fe0527f76a4171e7ae3ff4c7c1f",
+      "relative": "screenshots/items-fbo_builtin.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_builtin.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_builtin.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-fbo_fast.png",
+      "bytes": 1559,
+      "sha256": "369035765ccee023a5f90fd25b845305bc03f8a3830f421d36047f7aaefa3263",
+      "relative": "screenshots/items-fbo_fast.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_fast.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_fast.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-fbo_invalid.png",
+      "bytes": 857,
+      "sha256": "62635d64fcf104d481390d124a1d70d500b6e97f1468237bbde3d35c8cdc53ae",
+      "relative": "screenshots/items-fbo_invalid.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_invalid.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_invalid.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-fbo_exception.png",
+      "bytes": 1411,
+      "sha256": "8d787fa5caea6bd3081a392186edd69bf6812fe0527f76a4171e7ae3ff4c7c1f",
+      "relative": "screenshots/items-fbo_exception.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_exception.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_exception.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-gui.png",
+      "bytes": 5241,
+      "sha256": "e1f68c8a1db6b17adf0576f3abb5ec76e128f52a030f20d4e4feb22df07ed3d8",
+      "relative": "screenshots/items-gui.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_gui.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_gui.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-machine_first_person.png",
+      "bytes": 159212,
+      "sha256": "08aa3ad38013821830782a531cd1eb56ecb7e671683e3fac3af18f4c75b30a3b",
+      "relative": "screenshots/items-machine_first_person.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_machine_first_person.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_machine_first_person.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-machine_third_person.png",
+      "bytes": 127990,
+      "sha256": "995ab7dea1275310f324ff628864f2a9d346a552a2b6c67556528f308fac4393",
+      "relative": "screenshots/items-machine_third_person.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_machine_third_person.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_machine_third_person.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-machine_dropped.png",
+      "bytes": 124463,
+      "sha256": "93c947ed1324d070ae44cb03283c4b5ad63ca2e5cc968025045cdbf959d50d03",
+      "relative": "screenshots/items-machine_dropped.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_machine_dropped.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_machine_dropped.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-pipe_first_person.png",
+      "bytes": 111074,
+      "sha256": "3eace02731be1493137bec2d1b937cd9fa2a8198513873f75fb076b28be08d7e",
+      "relative": "screenshots/items-pipe_first_person.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_pipe_first_person.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_pipe_first_person.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-pipe_third_person.png",
+      "bytes": 86905,
+      "sha256": "cb9ae63d577a41a9ab7ccaeb908ccb29f7554b360e631bcd17aaee8b38468e70",
+      "relative": "screenshots/items-pipe_third_person.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_pipe_third_person.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_pipe_third_person.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-pipe_dropped.png",
+      "bytes": 98379,
+      "sha256": "3412edab47cfdaf6674032d81c76661e0d9a38204a3af468ea256dbeb46e5a0a",
+      "relative": "screenshots/items-pipe_dropped.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_pipe_dropped.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_pipe_dropped.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-facade_first_person.png",
+      "bytes": 89083,
+      "sha256": "524a172b04fd3d0a2ae9509f66a4fcbcd7242b441f0240d94d8b5c33d059b411",
+      "relative": "screenshots/items-facade_first_person.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_facade_first_person.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_facade_first_person.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-facade_third_person.png",
+      "bytes": 80130,
+      "sha256": "64beff5ac8c90e841a6438a8c6da18fae4dd8b2b15834f524702dcd0171747d3",
+      "relative": "screenshots/items-facade_third_person.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_facade_third_person.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_facade_third_person.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-facade_dropped.png",
+      "bytes": 95388,
+      "sha256": "5f4ab5f2501e5813b97f4e08c87ac4f75e93263339bcbb413efabd19019ec150",
+      "relative": "screenshots/items-facade_dropped.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_facade_dropped.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_facade_dropped.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-gui_reload.png",
+      "bytes": 7360,
+      "sha256": "bc944ab45d5622b4425a805498cd7087958f37991e84c413a0b68794d7712575",
+      "relative": "screenshots/items-gui_reload.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\items-next_gui_reload.png",
+      "bytes": 5173,
+      "sha256": "c93fb16fed0356dd961c7fe3456e87e739796f5381f3e36bacf5afce8f463bce",
+      "relative": "screenshots/items-next_gui_reload.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\screenshots\\main-menu.png",
+      "bytes": 365375,
+      "sha256": "abcaed230eb56005da1185d2acb8d613e9447d9e1d8eecd13cd9ba55e3bcd8c0",
+      "relative": "screenshots/main-menu.png",
+      "width": 960,
+      "height": 540
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\evidence\\data\\items-contexts.json",
+      "bytes": 264925,
+      "sha256": "bd9ec63df0830583d48edb20be15ede81c847e72a8802c62e9f4b73376425539",
+      "relative": "data/items-contexts.json"
+    }
+  ],
+  "savedWorld": {
+    "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-items-01\\client\\saves\\orthlib-coverage-coverage-items-01\\level.dat",
+    "bytes": 13257,
+    "sha256": "ac04152eb1e44543b8b12ea0f9c7f432c63adab5dbd8c82613d93721eefe2a9d"
+  },
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "installableArtifactRuntimeQualified": true,
+  "completeR3MatrixQualified": false,
+  "ownerMigrationQualified": false,
+  "cclRemovalQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

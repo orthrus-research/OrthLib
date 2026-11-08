@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "artifact": "<root>/.local/owner-qualification/cubature-70ed8b1/Cubature-cleanroom.jar",
+  "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826",
+  "tool": "<jdk>\\bin\\javap.exe",
+  "javaVersion": "openjdk version \"26.0.2.1\" 2026-08-18\nOpenJDK Runtime Environment Temurin-26.0.2.1+1 (build 26.0.2.1+1)\nOpenJDK 64-Bit Server VM Temurin-26.0.2.1+1 (build 26.0.2.1+1, mixed mode, sharing)\n",
+  "scope": "Selected installed owner methods; static disassembly is not native execution evidence",
+  "methods": [
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer",
+      "signature": "public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getLoadedCube(int, int, int);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getLoadedCube(int, int, int);\n    Code:\n         0: aload_0\n         1: getfield      #123                // Field cubeMap:Lio/github/opencubicchunks/cubicchunks/api/util/XYZMap;\n         4: iload_1\n         5: iload_2\n         6: iload_3\n         7: invokevirtual #622                // Method io/github/opencubicchunks/cubicchunks/api/util/XYZMap.get:(III)Lio/github/opencubicchunks/cubicchunks/api/util/XYZAddressable;\n        10: checkcast     #439                // class io/github/opencubicchunks/cubicchunks/core/world/cube/Cube\n        13: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer",
+      "signature": "public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getLoadedCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getLoadedCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);\n    Code:\n         0: aload_0\n         1: aload_1\n         2: invokevirtual #608                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getX:()I\n         5: aload_1\n         6: invokevirtual #611                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getY:()I\n         9: aload_1\n        10: invokevirtual #614                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getZ:()I\n        13: invokevirtual #624                // Method getLoadedCube:(III)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n        16: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer",
+      "signature": "public io.github.opencubicchunks.cubicchunks.api.world.ICube getLoadedCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.api.world.ICube getLoadedCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);\n    Code:\n         0: aload_0\n         1: aload_1\n         2: invokevirtual #1133               // Method getLoadedCube:(Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n         5: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer",
+      "signature": "public io.github.opencubicchunks.cubicchunks.api.world.ICube getLoadedCube(int, int, int);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.api.world.ICube getLoadedCube(int, int, int);\n    Code:\n         0: aload_0\n         1: iload_1\n         2: iload_2\n         3: iload_3\n         4: invokevirtual #624                // Method getLoadedCube:(III)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n         7: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "signature": "public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getCube(int, int, int);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getCube(int, int, int);\n    Code:\n         0: aload_0\n         1: iload_1\n         2: iload_2\n         3: iload_3\n         4: invokevirtual #270                // Method getLoadedCube:(III)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n         7: astore        4\n         9: aload         4\n        11: ifnonnull     19\n        14: aload_0\n        15: getfield      #65                 // Field blankCube:Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n        18: areturn\n        19: aload         4\n        21: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "signature": "public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);\n    Code:\n         0: aload_0\n         1: aload_1\n         2: invokevirtual #208                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getX:()I\n         5: aload_1\n         6: invokevirtual #216                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getY:()I\n         9: aload_1\n        10: invokevirtual #211                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getZ:()I\n        13: invokevirtual #273                // Method getCube:(III)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n        16: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "signature": "public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getLoadedCube(int, int, int);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getLoadedCube(int, int, int);\n    Code:\n         0: aload_0\n         1: getfield      #51                 // Field cubeMap:Lio/github/opencubicchunks/cubicchunks/api/util/XYZMap;\n         4: iload_1\n         5: iload_2\n         6: iload_3\n         7: invokevirtual #277                // Method io/github/opencubicchunks/cubicchunks/api/util/XYZMap.get:(III)Lio/github/opencubicchunks/cubicchunks/api/util/XYZAddressable;\n        10: checkcast     #151                // class io/github/opencubicchunks/cubicchunks/core/world/cube/Cube\n        13: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "signature": "public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getLoadedCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.core.world.cube.Cube getLoadedCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);\n    Code:\n         0: aload_0\n         1: aload_1\n         2: invokevirtual #208                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getX:()I\n         5: aload_1\n         6: invokevirtual #216                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getY:()I\n         9: aload_1\n        10: invokevirtual #211                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getZ:()I\n        13: invokevirtual #270                // Method getLoadedCube:(III)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n        16: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "signature": "public io.github.opencubicchunks.cubicchunks.api.world.ICube getCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.api.world.ICube getCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);\n    Code:\n         0: aload_0\n         1: aload_1\n         2: invokevirtual #358                // Method getCube:(Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n         5: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "signature": "public io.github.opencubicchunks.cubicchunks.api.world.ICube getCube(int, int, int);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.api.world.ICube getCube(int, int, int);\n    Code:\n         0: aload_0\n         1: iload_1\n         2: iload_2\n         3: iload_3\n         4: invokevirtual #273                // Method getCube:(III)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n         7: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "signature": "public io.github.opencubicchunks.cubicchunks.api.world.ICube getLoadedCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.api.world.ICube getLoadedCube(io.github.opencubicchunks.cubicchunks.api.util.CubePos);\n    Code:\n         0: aload_0\n         1: aload_1\n         2: invokevirtual #202                // Method getLoadedCube:(Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n         5: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient",
+      "signature": "public io.github.opencubicchunks.cubicchunks.api.world.ICube getLoadedCube(int, int, int);",
+      "disassembly": "  public io.github.opencubicchunks.cubicchunks.api.world.ICube getLoadedCube(int, int, int);\n    Code:\n         0: aload_0\n         1: iload_1\n         2: iload_2\n         3: iload_3\n         4: invokevirtual #270                // Method getLoadedCube:(III)Lio/github/opencubicchunks/cubicchunks/core/world/cube/Cube;\n         7: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.Cube",
+      "signature": "public net.minecraft.block.state.IBlockState getBlockState(net.minecraft.util.math.BlockPos);",
+      "disassembly": "  public net.minecraft.block.state.IBlockState getBlockState(net.minecraft.util.math.BlockPos);\n    Code:\n         0: aload_0\n         1: aload_1\n         2: invokevirtual #272                // Method net/minecraft/util/math/BlockPos.func_177958_n:()I\n         5: aload_1\n         6: invokevirtual #275                // Method net/minecraft/util/math/BlockPos.func_177956_o:()I\n         9: aload_1\n        10: invokevirtual #278                // Method net/minecraft/util/math/BlockPos.func_177952_p:()I\n        13: invokevirtual #279                // Method getBlockState:(III)Lnet/minecraft/block/state/IBlockState;\n        16: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.Cube",
+      "signature": "public net.minecraft.block.state.IBlockState getBlockState(int, int, int);",
+      "disassembly": "  public net.minecraft.block.state.IBlockState getBlockState(int, int, int);\n    Code:\n         0: aload_0\n         1: getfield      #169                // Field storage:Lnet/minecraft/world/chunk/storage/ExtendedBlockStorage;\n         4: getstatic     #167                // Field NULL_STORAGE:Lnet/minecraft/world/chunk/storage/ExtendedBlockStorage;\n         7: if_acmpne     17\n        10: getstatic     #292                // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;\n        13: invokevirtual #298                // Method net/minecraft/block/Block.func_176223_P:()Lnet/minecraft/block/state/IBlockState;\n        16: areturn\n        17: aload_0\n        18: getfield      #169                // Field storage:Lnet/minecraft/world/chunk/storage/ExtendedBlockStorage;\n        21: iload_1\n        22: invokestatic  #304                // Method io/github/opencubicchunks/cubicchunks/api/util/Coords.blockToLocal:(I)I\n        25: iload_2\n        26: invokestatic  #304                // Method io/github/opencubicchunks/cubicchunks/api/util/Coords.blockToLocal:(I)I\n        29: iload_3\n        30: invokestatic  #304                // Method io/github/opencubicchunks/cubicchunks/api/util/Coords.blockToLocal:(I)I\n        33: invokevirtual #307                // Method net/minecraft/world/chunk/storage/ExtendedBlockStorage.func_177485_a:(III)Lnet/minecraft/block/state/IBlockState;\n        36: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.Cube",
+      "signature": "public int getX();",
+      "disassembly": "  public int getX();\n    Code:\n         0: aload_0\n         1: getfield      #129                // Field coords:Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;\n         4: invokevirtual #553                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getX:()I\n         7: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.Cube",
+      "signature": "public int getY();",
+      "disassembly": "  public int getY();\n    Code:\n         0: aload_0\n         1: getfield      #129                // Field coords:Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;\n         4: invokevirtual #562                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getY:()I\n         7: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.Cube",
+      "signature": "public int getZ();",
+      "disassembly": "  public int getZ();\n    Code:\n         0: aload_0\n         1: getfield      #129                // Field coords:Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;\n         4: invokevirtual #568                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getZ:()I\n         7: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.Cube",
+      "signature": "public boolean containsBlockPos(net.minecraft.util.math.BlockPos);",
+      "disassembly": "  public boolean containsBlockPos(net.minecraft.util.math.BlockPos);\n    Code:\n         0: aload_0\n         1: getfield      #129                // Field coords:Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;\n         4: invokevirtual #553                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getX:()I\n         7: aload_1\n         8: invokevirtual #272                // Method net/minecraft/util/math/BlockPos.func_177958_n:()I\n        11: invokestatic  #583                // Method io/github/opencubicchunks/cubicchunks/api/util/Coords.blockToCube:(I)I\n        14: if_icmpne     55\n        17: aload_0\n        18: getfield      #129                // Field coords:Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;\n        21: invokevirtual #562                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getY:()I\n        24: aload_1\n        25: invokevirtual #275                // Method net/minecraft/util/math/BlockPos.func_177956_o:()I\n        28: invokestatic  #583                // Method io/github/opencubicchunks/cubicchunks/api/util/Coords.blockToCube:(I)I\n        31: if_icmpne     55\n        34: aload_0\n        35: getfield      #129                // Field coords:Lio/github/opencubicchunks/cubicchunks/api/util/CubePos;\n        38: invokevirtual #568                // Method io/github/opencubicchunks/cubicchunks/api/util/CubePos.getZ:()I\n        41: aload_1\n        42: invokevirtual #278                // Method net/minecraft/util/math/BlockPos.func_177952_p:()I\n        45: invokestatic  #583                // Method io/github/opencubicchunks/cubicchunks/api/util/Coords.blockToCube:(I)I\n        48: if_icmpne     55\n        51: iconst_1\n        52: goto          56\n        55: iconst_0\n        56: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.Cube",
+      "signature": "public boolean isCubeLoaded();",
+      "disassembly": "  public boolean isCubeLoaded();\n    Code:\n         0: aload_0\n         1: getfield      #404                // Field isCubeLoaded:Z\n         4: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.BlankCube",
+      "signature": "public boolean containsBlockPos(net.minecraft.util.math.BlockPos);",
+      "disassembly": "  public boolean containsBlockPos(net.minecraft.util.math.BlockPos);\n    Code:\n         0: iconst_0\n         1: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.BlankCube",
+      "signature": "public net.minecraft.block.state.IBlockState getBlockState(net.minecraft.util.math.BlockPos);",
+      "disassembly": "  public net.minecraft.block.state.IBlockState getBlockState(net.minecraft.util.math.BlockPos);\n    Code:\n         0: getstatic     #63                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;\n         3: invokevirtual #69                 // Method net/minecraft/block/Block.func_176223_P:()Lnet/minecraft/block/state/IBlockState;\n         6: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.core.world.cube.BlankCube",
+      "signature": "public net.minecraft.block.state.IBlockState getBlockState(int, int, int);",
+      "disassembly": "  public net.minecraft.block.state.IBlockState getBlockState(int, int, int);\n    Code:\n         0: getstatic     #63                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;\n         3: invokevirtual #69                 // Method net/minecraft/block/Block.func_176223_P:()Lnet/minecraft/block/state/IBlockState;\n         6: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.XYZMap",
+      "signature": "private int getPointerIndex(int, int, int);",
+      "disassembly": "  private int getPointerIndex(int, int, int);\n    Code:\n         0: iload_1\n         1: iload_2\n         2: iload_3\n         3: invokestatic  #99                 // Method hash:(III)I\n         6: aload_0\n         7: getfield      #101                // Field mask:I\n        10: iand\n        11: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.XYZMap",
+      "signature": "private int getNextPointerIndex(int);",
+      "disassembly": "  private int getNextPointerIndex(int);\n    Code:\n         0: iinc          1, 1\n         3: iload_1\n         4: aload_0\n         5: getfield      #101                // Field mask:I\n         8: iand\n         9: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.XYZMap",
+      "signature": "public T get(int, int, int);",
+      "disassembly": "  public T get(int, int, int);\n    Code:\n         0: aload_0\n         1: iload_1\n         2: iload_2\n         3: iload_3\n         4: invokevirtual #132                // Method getPointerIndex:(III)I\n         7: istore        4\n         9: aload_0\n        10: getfield      #79                 // Field bucketsByHash:[Lio/github/opencubicchunks/cubicchunks/api/util/XYZAddressable;\n        13: iload         4\n        15: aaload\n        16: astore        5\n        18: aload         5\n        20: ifnull        79\n        23: aload         5\n        25: invokeinterface #124,  1          // InterfaceMethod io/github/opencubicchunks/cubicchunks/api/util/XYZAddressable.getX:()I\n        30: iload_1\n        31: if_icmpne     59\n        34: aload         5\n        36: invokeinterface #127,  1          // InterfaceMethod io/github/opencubicchunks/cubicchunks/api/util/XYZAddressable.getY:()I\n        41: iload_2\n        42: if_icmpne     59\n        45: aload         5\n        47: invokeinterface #130,  1          // InterfaceMethod io/github/opencubicchunks/cubicchunks/api/util/XYZAddressable.getZ:()I\n        52: iload_3\n        53: if_icmpne     59\n        56: aload         5\n        58: areturn\n        59: aload_0\n        60: iload         4\n        62: invokevirtual #134                // Method getNextPointerIndex:(I)I\n        65: istore        4\n        67: aload_0\n        68: getfield      #79                 // Field bucketsByHash:[Lio/github/opencubicchunks/cubicchunks/api/util/XYZAddressable;\n        71: iload         4\n        73: aaload\n        74: astore        5\n        76: goto          18\n        79: aconst_null\n        80: areturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.CubePos",
+      "signature": "public int getX();",
+      "disassembly": "  public int getX();\n    Code:\n         0: aload_0\n         1: getfield      #30                 // Field cubeX:I\n         4: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.CubePos",
+      "signature": "public int getY();",
+      "disassembly": "  public int getY();\n    Code:\n         0: aload_0\n         1: getfield      #32                 // Field cubeY:I\n         4: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.CubePos",
+      "signature": "public int getZ();",
+      "disassembly": "  public int getZ();\n    Code:\n         0: aload_0\n         1: getfield      #34                 // Field cubeZ:I\n         4: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.Coords",
+      "signature": "public static int blockToLocal(int);",
+      "disassembly": "  public static int blockToLocal(int);\n    Code:\n         0: iload_0\n         1: bipush        15\n         3: iand\n         4: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.Coords",
+      "signature": "public static int blockToCube(int);",
+      "disassembly": "  public static int blockToCube(int);\n    Code:\n         0: iload_0\n         1: iconst_4\n         2: ishr\n         3: ireturn"
+    },
+    {
+      "owner": "io.github.opencubicchunks.cubicchunks.api.util.Coords",
+      "signature": "public static int blockToCube(double);",
+      "disassembly": "  public static int blockToCube(double);\n    Code:\n         0: dload_0\n         1: invokestatic  #72                 // Method net/minecraft/util/math/MathHelper.func_76128_c:(D)I\n         4: invokestatic  #74                 // Method blockToCube:(I)I\n         7: ireturn"
+    }
+  ]
+}

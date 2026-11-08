@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+  "scope": "Manually reviewed primary semantics; no target parity or migration completion claim",
+  "rows": [
+    {
+      "id": "MTE-DISPATCH",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+        "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+        "line": 60,
+        "member": "preInit/onModelsBake"
+      },
+      "inputs": [
+        "Native block render dispatch",
+        "Model bake registry"
+      ],
+      "outputs": [
+        "Machine world renderer",
+        "Built-in item model route"
+      ],
+      "requiredBehavior": "Preserve custom machine dispatch and dynamic item-stack rendering without reproducing enum injection by default.",
+      "disposition": "unresolved",
+      "proposedTarget": "R0 native model/extended-state and TEISR seam assessment",
+      "acceptanceFixture": "R0 dynamic block/item dispatch; R3 actual owner adapter",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "MTE-WORLD",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+        "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+        "line": 94,
+        "member": "renderBlock"
+      },
+      "inputs": [
+        "IBlockAccess",
+        "BlockPos",
+        "IBlockState",
+        "Borrowed BufferBuilder",
+        "Native render layer"
+      ],
+      "outputs": [
+        "Emitted/admitted result",
+        "Machine and cover vertices"
+      ],
+      "requiredBehavior": "Reject absent/invalid machine; derive six side visibility flags; translate to block position; locate lighting; emit machine only in its permitted layer and then covers.",
+      "disposition": "OrthLib capability",
+      "proposedTarget": "R2 validated mesh executor; consumer retains machine/layer/side policy",
+      "acceptanceFixture": "R0 borrowed buffer/lighting; R3 layer/coverage parity",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "MTE-ITEM",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+        "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+        "line": 73,
+        "member": "renderItem"
+      },
+      "inputs": [
+        "Represented ItemStack",
+        "Native item transform",
+        "Optional fast renderer"
+      ],
+      "outputs": [
+        "ITEM-format vertices and draw"
+      ],
+      "requiredBehavior": "Render the represented machine stack and optional fast geometry under its item context; caller owns start/draw and transient render context.",
+      "disposition": "OrthLib capability",
+      "proposedTarget": "R2 native item sink; consumer owns represented-stack dispatch",
+      "acceptanceFixture": "R3 GUI/held/dropped transforms and exception cleanup",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": "Owner adapter must clear transient stack context on exceptions; the inspected caller clears only on its normal path.",
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "MTE-DAMAGE",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/handler/MetaTileEntityRenderer.java",
+        "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+        "line": 135,
+        "member": "handleRenderBlockDamage"
+      },
+      "inputs": [
+        "Machine and cover collision cuboids",
+        "Native destroy-stage sprite",
+        "Borrowed buffer"
+      ],
+      "outputs": [
+        "Damage geometry"
+      ],
+      "requiredBehavior": "Map destroy-stage sprite onto all machine and cover collision cuboids translated to block position. Collision shape policy need not equal visual mesh shape.",
+      "disposition": "OrthLib capability",
+      "proposedTarget": "R2/R3 cuboid emission and native sprite projection",
+      "acceptanceFixture": "R0 native damage model; R3 non-cubic and cover damage parity",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "PIPE-WORLD",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 176,
+        "member": "renderBlock"
+      },
+      "inputs": [
+        "Pipe tile/type/material",
+        "Paint color",
+        "Visual/blocked connections",
+        "Render layer",
+        "Borrowed buffer"
+      ],
+      "outputs": [
+        "Pipe/frame/other-layer/cover vertices"
+      ],
+      "requiredBehavior": "Capture attributes, side masks and lighting. CUTOUT selects pipe/frame emission; other admitted layers select their overrides; covers retain separate layer policy.",
+      "disposition": "OrthLib capability",
+      "proposedTarget": "R2 mesh execution with consumer-defined pipe/material inputs",
+      "acceptanceFixture": "R3 connection-mask, layer, tint, frame and cover matrix",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "PIPE-ITEM",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 151,
+        "member": "renderItem"
+      },
+      "inputs": [
+        "Represented pipe stack",
+        "Pipe type/material",
+        "Native item context"
+      ],
+      "outputs": [
+        "ITEM-format pipe draw"
+      ],
+      "requiredBehavior": "Item presentation uses fixed north/south connection mask 12, unblocked sides and type thickness. Material color packing remains consumer policy.",
+      "disposition": "consumer helper",
+      "proposedTarget": "Consumer geometry selection using R2 item emission",
+      "acceptanceFixture": "R3 GUI/held/dropped pipe item outputs",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "PIPE-CONNECTIONS",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 257,
+        "member": "renderPipeBlock/renderPipeCube"
+      },
+      "inputs": [
+        "Directional connection bits",
+        "Neighbor-size and cover bits",
+        "Thickness",
+        "Blocked connections"
+      ],
+      "outputs": [
+        "Open/side faces",
+        "Connected cuboids",
+        "Overlays"
+      ],
+      "requiredBehavior": "Preserve no-connection shape, opposite-only opening, connected cuboids, smaller-neighbor caps and covered-end offset. The cover offset is 0.001.",
+      "disposition": "consumer helper",
+      "proposedTarget": "Consumer shape selection composed with R2 face emission",
+      "acceptanceFixture": "R3 directional connection classes, covers and depth ordering",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "PIPE-FRAME",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 225,
+        "member": "renderFrame"
+      },
+      "inputs": [
+        "Frame sprite/tint",
+        "Cover bits",
+        "Position",
+        "Light matrix"
+      ],
+      "outputs": [
+        "Uncovered frame faces"
+      ],
+      "requiredBehavior": "Use frame bounds 0.001 to 0.999 with material sprite and opaque tint; omit covered faces according to connection bits.",
+      "disposition": "consumer helper",
+      "proposedTarget": "Consumer frame selection with R2 transform/UV/light/color inputs",
+      "acceptanceFixture": "R3 per-face cover occlusion and atlas reload",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "PIPE-RESTRICTOR",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java",
+        "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+        "line": 318,
+        "member": "renderPipeSide"
+      },
+      "inputs": [
+        "Face orientation",
+        "Connected/blocked directions",
+        "Border-map overlays"
+      ],
+      "outputs": [
+        "Base side and oriented restriction overlays"
+      ],
+      "requiredBehavior": "Map blocked-and-connected directions into face-relative borders and compose the selected overlays after base side layers.",
+      "disposition": "consumer helper",
+      "proposedTarget": "Consumer border policy with R2 layered UV/color emission",
+      "acceptanceFixture": "R3 face orientations and blocked-border combinations",
+      "ownershipAndThread": "Client only; CPU emission uses caller-admitted world view and borrowed sink. GL draw requires current context thread.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "GUI-PROGRAM",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/api/gui/resources/ShaderTexture.java",
+        "sha256": "cd0c4720e4f69e0d9b2c32b28580105893a9ec525343170f92f61378f12df389",
+        "line": 42,
+        "member": "createShader/createRawShader/updateRawShader/dispose"
+      },
+      "inputs": [
+        "Shader source/location",
+        "Replacement request",
+        "Cached GUI lifetime"
+      ],
+      "outputs": [
+        "Usable program or unavailable state",
+        "Explicit retirement"
+      ],
+      "requiredBehavior": "Own complete program generations and compile/link intermediates. Failed replacement preserves current generation. Close retires owned handles after active pins drain.",
+      "disposition": "OrthLib capability",
+      "proposedTarget": "R1 program resources",
+      "acceptanceFixture": "R1 staging failure, stale borrower and deferred close",
+      "ownershipAndThread": "Context-thread program operations; consumer owns sources and cache policy.",
+      "intentionalDifferences": "The inspected caller deletes only its shader and disposes before replacement compile. R1 intentionally provides complete retirement and preserves the old usable generation after staging failure.",
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "GUI-UNIFORMS",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/api/gui/resources/ShaderTexture.java",
+        "sha256": "cd0c4720e4f69e0d9b2c32b28580105893a9ec525343170f92f61378f12df389",
+        "line": 98,
+        "member": "draw"
+      },
+      "inputs": [
+        "GUI rectangle",
+        "Resolution multiplier",
+        "Consumer uniform inputs"
+      ],
+      "outputs": [
+        "Shader-backed GUI draw"
+      ],
+      "requiredBehavior": "Resolution uses scaled width/height. Initialize every active uniform on each use and restore prior program state after normal or exceptional draw.",
+      "disposition": "OrthLib capability",
+      "proposedTarget": "R1 complete draw inputs and pinned binding scope",
+      "acceptanceFixture": "R1 default/omitted uniform and nested/exceptional draw fixtures",
+      "ownershipAndThread": "Context thread; GUI geometry and presentation values remain consumer-owned.",
+      "intentionalDifferences": "Explicit state restoration replaces unbind-to-zero behavior; per-draw defaults prevent stale optional inputs.",
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "FULL-IMAGE",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/client/shader/Shaders.java",
+        "sha256": "2479d2b59dbffc78d2b8fed8ccd1eac9da235d369d6e99386afadc17574b87a8",
+        "line": 106,
+        "member": "renderFullImageInFBO"
+      },
+      "inputs": [
+        "Borrowed framebuffer",
+        "Shared immutable shader sources",
+        "Per-draw uniforms"
+      ],
+      "outputs": [
+        "Full-target image draw",
+        "Same borrowed framebuffer"
+      ],
+      "requiredBehavior": "Preserve full-image output without owning/deleting the caller framebuffer. Resolution uses framebuffer dimensions and restoration of bindings/viewport is explicit and exception-safe.",
+      "disposition": "OrthLib capability",
+      "proposedTarget": "R1 source sharing/binding scope; consumer framebuffer composition",
+      "acceptanceFixture": "R1 two exported consumer workflows with FBO/state assertions",
+      "ownershipAndThread": "Context thread; framebuffer and dimensions are consumer-owned.",
+      "intentionalDifferences": "The inspected caller does not restore previous framebuffer/viewport. The replacement host contract makes restoration explicit.",
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    },
+    {
+      "id": "COVER-HIT-POLICY",
+      "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+      "source": {
+        "file": "src/main/java/gregtech/api/cover/CoverRayTracer.java",
+        "sha256": "cfe1bb66a948aa968baf53069e6f3a43b183ff3cad0a39241238dc7e3dd90618",
+        "line": 33,
+        "member": "rayTraceCoverableSide/traceCoverSide"
+      },
+      "inputs": [
+        "Native/indexed local hit",
+        "Typed cover/pipe/primary payload",
+        "Grid placement policy"
+      ],
+      "outputs": [
+        "Consumer-selected cover side or no hit"
+      ],
+      "requiredBehavior": "Pipe tracing and block retrace are distinct caller routes. Cover/pipe payloads select explicit sides; primary payload may use grid mapping; absent/unknown payload falls back to grid mapping.",
+      "disposition": "consumer helper",
+      "proposedTarget": "G1 typed local hits; consumer retains cover/grid priority meaning",
+      "acceptanceFixture": "G1 geometry oracle plus separate owner adapter parity",
+      "ownershipAndThread": "Common caller; server/client geometry must agree. G1 does not grant a strict nonloading world-read guarantee.",
+      "intentionalDifferences": null,
+      "proofStatus": "incomplete",
+      "semanticReview": "Source behavior identified; target parity is unproved"
+    }
+  ]
+}

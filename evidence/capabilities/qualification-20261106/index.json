@@ -1,0 +1,1432 @@
+{
+  "schema": 1,
+  "capturedAtUtc": "2026-11-06T22:27:23.288938+00:00",
+  "sourceWorkspace": "<root>\\.worktrees\\qualification-0.5-01",
+  "copiedFiles": [
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\p0\\capabilities-build-02\\build.json",
+        "bytes": 78105,
+        "sha256": "42871e43b31f70d11a7342e1484a1da363c46f3cf8802a68b759cc5741710ddc"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/build/build.json",
+        "bytes": 78105,
+        "sha256": "42871e43b31f70d11a7342e1484a1da363c46f3cf8802a68b759cc5741710ddc"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\p0\\capabilities-build-02\\build.log",
+        "bytes": 3295,
+        "sha256": "dcaa1918201dff21d095c6c76927d3fe3e5bd9b96504036dfb625e7a8dbb23be"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/build/build.log",
+        "bytes": 3295,
+        "sha256": "dcaa1918201dff21d095c6c76927d3fe3e5bd9b96504036dfb625e7a8dbb23be"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\verification\\platform.json",
+        "bytes": 576,
+        "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/platform.json",
+        "bytes": 576,
+        "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\p0\\capabilities-consumer-01\\infrastructure.json",
+        "bytes": 42790,
+        "sha256": "8d1298fe8dd89303dfbf818879fe6d6ed721ddb4f2664a2f36bf40278e1eb655"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/consumers/infrastructure.json",
+        "bytes": 42790,
+        "sha256": "8d1298fe8dd89303dfbf818879fe6d6ed721ddb4f2664a2f36bf40278e1eb655"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\capabilities\\exported-01\\receipt.json",
+        "bytes": 1106,
+        "sha256": "2a78efa4bcb95052aa01b54219368857a5f973a168359b8d9c2d03833a2b690f"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/consumers/geometry-world.json",
+        "bytes": 1106,
+        "sha256": "2a78efa4bcb95052aa01b54219368857a5f973a168359b8d9c2d03833a2b690f"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\classfiles\\capabilities-classfiles-01\\receipt.json",
+        "bytes": 32486,
+        "sha256": "da8271a97d17d02710d25650443f45515d179644ba6df36c3c60247754205081"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/classfiles/receipt.json",
+        "bytes": 32486,
+        "sha256": "da8271a97d17d02710d25650443f45515d179644ba6df36c3c60247754205081"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\classfiles\\capabilities-classfiles-01\\scanner.json",
+        "bytes": 437505,
+        "sha256": "9308d8b1d2858145b2e1e436e0acc67c874e25ea4d9d9a479e540ecff7f9a654"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/classfiles/scanner.json",
+        "bytes": 437505,
+        "sha256": "9308d8b1d2858145b2e1e436e0acc67c874e25ea4d9d9a479e540ecff7f9a654"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\classfiles\\capabilities-classfiles-01\\compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/classfiles/compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\classfiles\\capabilities-classfiles-01\\scanner.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/classfiles/scanner.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\collection.json",
+        "bytes": 9824,
+        "sha256": "220dfdee7a3e659f6acbcaf6cd809a1003059bcbd6ffc5f7badd7c57fe4f9a28"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/programs-native-01/collection.json",
+        "bytes": 9824,
+        "sha256": "220dfdee7a3e659f6acbcaf6cd809a1003059bcbd6ffc5f7badd7c57fe4f9a28"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\receipt.json",
+        "bytes": 13299,
+        "sha256": "0699fd186b107b7c5b47f338979cf12f0063f1dc143fdc6e0a7fca6f5bb59100"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/programs-native-01/receipt.json",
+        "bytes": 13299,
+        "sha256": "0699fd186b107b7c5b47f338979cf12f0063f1dc143fdc6e0a7fca6f5bb59100"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\process.log",
+        "bytes": 10795,
+        "sha256": "bd4a1435ee7fe8955c88c1caf7f07c3c2ccf7913fdd0f8050bf93c2ec3d23b32"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/programs-native-01/process.log",
+        "bytes": 10795,
+        "sha256": "bd4a1435ee7fe8955c88c1caf7f07c3c2ccf7913fdd0f8050bf93c2ec3d23b32"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\screenshots\\program-gui.png",
+        "bytes": 290,
+        "sha256": "2fa96e57bb325e0a9af30f12b040a67fad096fcb119da18487c71b6b18d09452"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/programs-native-01/screenshots/program-gui.png",
+        "bytes": 290,
+        "sha256": "2fa96e57bb325e0a9af30f12b040a67fad096fcb119da18487c71b6b18d09452"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\screenshots\\program-replacement.png",
+        "bytes": 288,
+        "sha256": "396f449f53a49238aa047220a95d90973641692a9bddeeedf4d44e0b3ceb358c"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/programs-native-01/screenshots/program-replacement.png",
+        "bytes": 288,
+        "sha256": "396f449f53a49238aa047220a95d90973641692a9bddeeedf4d44e0b3ceb358c"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\screenshots\\program-full-image.png",
+        "bytes": 293,
+        "sha256": "aba237bd96d98d0d7f1a849ec8e68bf725662315e4cf6490a5dd7ce2657390ce"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/programs-native-01/screenshots/program-full-image.png",
+        "bytes": 293,
+        "sha256": "aba237bd96d98d0d7f1a849ec8e68bf725662315e4cf6490a5dd7ce2657390ce"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\screenshots\\main-menu.png",
+        "bytes": 342198,
+        "sha256": "3e3b47a2b4ab1bd1cc33c5091c5144833cd6302235fe47c74fedc850f943b898"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/programs-native-01/screenshots/main-menu.png",
+        "bytes": 342198,
+        "sha256": "3e3b47a2b4ab1bd1cc33c5091c5144833cd6302235fe47c74fedc850f943b898"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\collection.json",
+        "bytes": 10104,
+        "sha256": "1fb7c36f4f52f439efe89e905bdd38dadec3d047d6fe26cb00aad899659c0c6b"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/rendering-native-01/collection.json",
+        "bytes": 10104,
+        "sha256": "1fb7c36f4f52f439efe89e905bdd38dadec3d047d6fe26cb00aad899659c0c6b"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\receipt.json",
+        "bytes": 12259,
+        "sha256": "dd89488a81bc3784a4e9d70b06a58bb048dabe049875d6585d3a52d8aea6b25b"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/rendering-native-01/receipt.json",
+        "bytes": 12259,
+        "sha256": "dd89488a81bc3784a4e9d70b06a58bb048dabe049875d6585d3a52d8aea6b25b"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\process.log",
+        "bytes": 10793,
+        "sha256": "2a3319c1e6fb82e36ab3a1858405b51c4bd9ab84839c95d976202aba29be914c"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/rendering-native-01/process.log",
+        "bytes": 10793,
+        "sha256": "2a3319c1e6fb82e36ab3a1858405b51c4bd9ab84839c95d976202aba29be914c"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\rendering-block.png",
+        "bytes": 7182,
+        "sha256": "cb3f697e262caa615440cb8a66c1ec24fdc1c99f5f3f3d691c8835a91af5fb46"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/rendering-native-01/screenshots/rendering-block.png",
+        "bytes": 7182,
+        "sha256": "cb3f697e262caa615440cb8a66c1ec24fdc1c99f5f3f3d691c8835a91af5fb46"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\rendering-item.png",
+        "bytes": 2714,
+        "sha256": "2767ab4ac6abb03abe1b2f04458e39eee36a803379aea56eb8a49b7077ff2544"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/rendering-native-01/screenshots/rendering-item.png",
+        "bytes": 2714,
+        "sha256": "2767ab4ac6abb03abe1b2f04458e39eee36a803379aea56eb8a49b7077ff2544"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\rendering-damage.png",
+        "bytes": 4472,
+        "sha256": "4254ed522f4654a46df66b5346f4bd9919d568b7a6ad7fe1ac95cb56920570a0"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/rendering-native-01/screenshots/rendering-damage.png",
+        "bytes": 4472,
+        "sha256": "4254ed522f4654a46df66b5346f4bd9919d568b7a6ad7fe1ac95cb56920570a0"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\rendering-cover.png",
+        "bytes": 896,
+        "sha256": "af76a3a6135952e6e368315ded459c456171414073a2c17384288cedc50cfa71"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/rendering-native-01/screenshots/rendering-cover.png",
+        "bytes": 896,
+        "sha256": "af76a3a6135952e6e368315ded459c456171414073a2c17384288cedc50cfa71"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\main-menu.png",
+        "bytes": 339771,
+        "sha256": "13c6b0b2a861dc49fffd091c0c200fabd4d82fdd9111e95e6a4f1b6a5062f9ec"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/rendering-native-01/screenshots/main-menu.png",
+        "bytes": 339771,
+        "sha256": "13c6b0b2a861dc49fffd091c0c200fabd4d82fdd9111e95e6a4f1b6a5062f9ec"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\evidence\\collection.json",
+        "bytes": 6968,
+        "sha256": "b34a11c40deb6abfb9dc42689dad904b80b6b67473b50749d6a3d166f024d382"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/capabilities-server-01/collection.json",
+        "bytes": 6968,
+        "sha256": "b34a11c40deb6abfb9dc42689dad904b80b6b67473b50749d6a3d166f024d382"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\evidence\\receipt.json",
+        "bytes": 4107,
+        "sha256": "afcb4e36af0185f24993857870316e2fa7bb0eb2ae48d9a1b75843cc38eb526e"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/capabilities-server-01/receipt.json",
+        "bytes": 4107,
+        "sha256": "afcb4e36af0185f24993857870316e2fa7bb0eb2ae48d9a1b75843cc38eb526e"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\process.log",
+        "bytes": 9456,
+        "sha256": "0c8c5f3fba0499c48acacedee84531f8f3c597be0c39f068c4f1b64e3fafdc72"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/capabilities-server-01/process.log",
+        "bytes": 9456,
+        "sha256": "0c8c5f3fba0499c48acacedee84531f8f3c597be0c39f068c4f1b64e3fafdc72"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\collection.json",
+        "bytes": 13480,
+        "sha256": "a9c59f6e11d4060b25e22e1caf08545fd2db8562b64e77402541c907a1483133"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/collection.json",
+        "bytes": 13480,
+        "sha256": "a9c59f6e11d4060b25e22e1caf08545fd2db8562b64e77402541c907a1483133"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\receipt.json",
+        "bytes": 9864,
+        "sha256": "675732476132b3a09107059c077f2d9c5854a573405abdbe8c752b0850759108"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/receipt.json",
+        "bytes": 9864,
+        "sha256": "675732476132b3a09107059c077f2d9c5854a573405abdbe8c752b0850759108"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\events.jsonl",
+        "bytes": 11372,
+        "sha256": "10134edba93650599a4df79c842a1fa191f4986f4f5028e4e6862cdd5990defa"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/events.jsonl",
+        "bytes": 11372,
+        "sha256": "10134edba93650599a4df79c842a1fa191f4986f4f5028e4e6862cdd5990defa"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\process.log",
+        "bytes": 37115,
+        "sha256": "612253e259e98d2aa607453689342aca283d77f8cc6be74f9f7d48fdc5df6d27"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/process.log",
+        "bytes": 37115,
+        "sha256": "612253e259e98d2aa607453689342aca283d77f8cc6be74f9f7d48fdc5df6d27"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\01-initial.png",
+        "bytes": 406535,
+        "sha256": "15314d50090d8919c31f534099d1ac4b7034ea6a9c27bac2dfeb5854b3e91658"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/screenshots/01-initial.png",
+        "bytes": 406535,
+        "sha256": "15314d50090d8919c31f534099d1ac4b7034ea6a9c27bac2dfeb5854b3e91658"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\02-manifest-reload.png",
+        "bytes": 406515,
+        "sha256": "cfdc9d9414deef84c30b69d3c5af0a68a8a463c4ff373774f3f08f0a521c36be"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/screenshots/02-manifest-reload.png",
+        "bytes": 406515,
+        "sha256": "cfdc9d9414deef84c30b69d3c5af0a68a8a463c4ff373774f3f08f0a521c36be"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\03-texture-reload.png",
+        "bytes": 406510,
+        "sha256": "449da5fac16f9bf9d978b17e16bddb75249e8d04b739b07bfabbb671a3a06924"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/screenshots/03-texture-reload.png",
+        "bytes": 406510,
+        "sha256": "449da5fac16f9bf9d978b17e16bddb75249e8d04b739b07bfabbb671a3a06924"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\04-missing-fallback.png",
+        "bytes": 405530,
+        "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/screenshots/04-missing-fallback.png",
+        "bytes": 405530,
+        "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\05-malformed-fallback.png",
+        "bytes": 405530,
+        "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/screenshots/05-malformed-fallback.png",
+        "bytes": 405530,
+        "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\06-explicit-null.png",
+        "bytes": 405530,
+        "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/screenshots/06-explicit-null.png",
+        "bytes": 405530,
+        "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\07-resized.png",
+        "bytes": 239010,
+        "sha256": "af57104d3ee1e9c409124e0106db54af7c80822237dee38de949dc17e245cdb7"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/screenshots/07-resized.png",
+        "bytes": 239010,
+        "sha256": "af57104d3ee1e9c409124e0106db54af7c80822237dee38de949dc17e245cdb7"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\08-closed.png",
+        "bytes": 486651,
+        "sha256": "df4ab574c3a8e4e79322af1076b37d634416dbfcb6eebf05641528bdd933914e"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-mui-001/screenshots/08-closed.png",
+        "bytes": 486651,
+        "sha256": "df4ab574c3a8e4e79322af1076b37d634416dbfcb6eebf05641528bdd933914e"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\collection.json",
+        "bytes": 9559,
+        "sha256": "a48b7c52437c8196a6f42735e6de6fe15627827d630afcaa5ba5468b90250666"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-base-001/collection.json",
+        "bytes": 9559,
+        "sha256": "a48b7c52437c8196a6f42735e6de6fe15627827d630afcaa5ba5468b90250666"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\receipt.json",
+        "bytes": 2906,
+        "sha256": "b29b3d8ff4b393ba435d3e4cb171883f6917c3c97d96317552f88ed63d2ed071"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-base-001/receipt.json",
+        "bytes": 2906,
+        "sha256": "b29b3d8ff4b393ba435d3e4cb171883f6917c3c97d96317552f88ed63d2ed071"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\events.jsonl",
+        "bytes": 1018,
+        "sha256": "f56ef2440866fe182c55221f1badf76cbafe397838dbf808f9d1b1cabc85b2ff"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-base-001/events.jsonl",
+        "bytes": 1018,
+        "sha256": "f56ef2440866fe182c55221f1badf76cbafe397838dbf808f9d1b1cabc85b2ff"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\process.log",
+        "bytes": 10783,
+        "sha256": "a754bf07f141107de259d4d4697a1cf4db085d8ebd782e634ca815b85180059b"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-base-001/process.log",
+        "bytes": 10783,
+        "sha256": "a754bf07f141107de259d4d4697a1cf4db085d8ebd782e634ca815b85180059b"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\screenshots\\01-base-menu.png",
+        "bytes": 562259,
+        "sha256": "9a0dd71efd140c831c476db0787e8f1ce807deac7693db286b56cd523307aff4"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/native/a1-base-001/screenshots/01-base-menu.png",
+        "bytes": 562259,
+        "sha256": "9a0dd71efd140c831c476db0787e8f1ce807deac7693db286b56cd523307aff4"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\receipt.json",
+        "bytes": 5054,
+        "sha256": "a90dc73c0b5bf010765645778c15949614c3423507d6c2eb458524a453429cc7"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/consumers/program/receipt.json",
+        "bytes": 5054,
+        "sha256": "a90dc73c0b5bf010765645778c15949614c3423507d6c2eb458524a453429cc7"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/consumers/program/compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\execution.log",
+        "bytes": 84,
+        "sha256": "65ceea0ad8d1fac9320c1ab3098af3a2f60f3952bda576b31f1eaa3f10108b8f"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/consumers/program/execution.log",
+        "bytes": 84,
+        "sha256": "65ceea0ad8d1fac9320c1ab3098af3a2f60f3952bda576b31f1eaa3f10108b8f"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-chunk-01\\evidence\\p0\\chunk-build-02\\build.json",
+        "bytes": 83562,
+        "sha256": "21349d561f6eabf6dc0ebc90bef1e6942e8c027a8e80a85a74d588bd0896944d"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/build-isolation/build.json",
+        "bytes": 83562,
+        "sha256": "21349d561f6eabf6dc0ebc90bef1e6942e8c027a8e80a85a74d588bd0896944d"
+      }
+    },
+    {
+      "original": {
+        "path": "<root>\\.worktrees\\qualification-chunk-01\\evidence\\p0\\chunk-build-02\\build.log",
+        "bytes": 3114,
+        "sha256": "78f2649d00ab1afa350afb8476b467836380685972997c2d67a93d2a803a1015"
+      },
+      "copy": {
+        "path": "evidence/capabilities/qualification-20261106/build-isolation/build.log",
+        "bytes": 3114,
+        "sha256": "78f2649d00ab1afa350afb8476b467836380685972997c2d67a93d2a803a1015"
+      }
+    }
+  ],
+  "retainedFiles": [
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 320109,
+      "sha256": "6f6a51417cfaa5a18aa5c2dfb4889b7289fdefc0da34cf06e5c3d37734f9fc3f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-sources.jar",
+      "bytes": 98412,
+      "sha256": "442aaf551fe74ad1e24574c111fb52b8cbb1f0dc19692cd634dfc02159ae6139"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 224312,
+      "sha256": "88ad70336ad34953de3f5161286a835565ae765a167113c12c1e8d19dfeeae90"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\libs\\orthlib-core-0.5.0-dev-sources.jar",
+      "bytes": 69463,
+      "sha256": "1c00dba1fd3fba77c195f9fef44401d68bd2dc74151096e31de7736608698a0d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev.jar",
+      "bytes": 21454,
+      "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\testkit\\build\\libs\\orthlib-testkit-0.5.0-dev-sources.jar",
+      "bytes": 6172,
+      "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mui-mcp.jar",
+      "bytes": 8841,
+      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-mui-sources.jar",
+      "bytes": 4748,
+      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-platform-probe-mcp.jar",
+      "bytes": 21937,
+      "sha256": "46e9db39b4039e3d0eb83ce30f4c77001aade342ed73433de53741fc819a4ba4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-native-probe.jar",
+      "bytes": 26151,
+      "sha256": "2c23da0a3f225348d46cf76a10010bba5f6d1120079ee30b04ac6a693de80641"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-program-probe.jar",
+      "bytes": 44434,
+      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-program-probe-mcp.jar",
+      "bytes": 43782,
+      "sha256": "a5ce1cd95e63fc4999a2664b396d97e71f7d59749677bba50d330bfcde73f7d4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-render-probe.jar",
+      "bytes": 44204,
+      "sha256": "bfe601315fab1f716a5d3bb12b0878223498ff2180238f49774bb054c4b8c850"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\libs\\orthlib-0.5.0-dev-render-probe-mcp.jar",
+      "bytes": 43524,
+      "sha256": "52f57213de158bdbf22d368bc9e7523d29e375ae82df1f5dc54d619ea44599ce"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.animation.SampledTrackTest.xml",
+      "bytes": 1041,
+      "sha256": "7d7c82fc3193ec5bb7512a0042086daf760493ab4837e33036247a8b72dd939f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.change.ChangePlanTest.xml",
+      "bytes": 1408,
+      "sha256": "c199076e9e960275dfbba7a137e2b0ca26581407218af57865357c5814506e78"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.diagnostics.StatusCaptureTest.xml",
+      "bytes": 1231,
+      "sha256": "b6e7ff432b2d0baf578813dc5bd00282e45c5161b850bd2f93ee94dedd2cabe2"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.diagnostics.StatusSnapshotTest.xml",
+      "bytes": 1086,
+      "sha256": "046253172cf9d5475cd26ce408d5de2b8c5eff33015e2df7bddbf985ad49e7a5"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.document.DocumentLoaderTest.xml",
+      "bytes": 2484,
+      "sha256": "f80c80dd9df159fca971b1a09245f866192851875952f1977a9e72f2b21942a4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.editing.SnapshotEditSessionTest.xml",
+      "bytes": 3060,
+      "sha256": "5bf2ce7e2f78a4a8a73f0a66660c5297688d73eeea3c80811be6d4652defe2e3"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.geometry.PickingTest.xml",
+      "bytes": 2615,
+      "sha256": "6f79de3567afc2e40f2d055b521752960d6f7ce3eb3eb0d5ed32b750156ca388"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.ownership.GuardedOwnerTest.xml",
+      "bytes": 1512,
+      "sha256": "b894a1dd9a1d78fa018122bfbcbda497fe050adb7c93d22336388260b68e61ca"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.ownership.ResourceScopeTest.xml",
+      "bytes": 1855,
+      "sha256": "602e1be376b024a16165e3767de25f4fab0cde446c595156c01174e312edc413"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.persistence.AtomicFilesTest.xml",
+      "bytes": 2341,
+      "sha256": "e44d3f048d43e38832ff5fb5bf4420100a1b123ebb39e2b0a653c7a5b215e67d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.FaceAuthorizationTest.xml",
+      "bytes": 1236,
+      "sha256": "d549b302f9722753c9d01651078f890bcdadc9e0f38ec641bd160ade42d6b2b9"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.ManifestDiagnosticsTest.xml",
+      "bytes": 618,
+      "sha256": "177aa38a8d2b5b9be0d86756489d0a7e130326448bdebd29a8201657ffde6305"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.RegistryIsolationTest.xml",
+      "bytes": 788,
+      "sha256": "aacb6c5905a10a4c4478ef1b7d01e8b0193ae66fbed14ba0d9239afd9adfefb7"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.StyleCatalogTest.xml",
+      "bytes": 950,
+      "sha256": "9b3c1dd1f1e296ef8273a23e39b830a80cb44f394fc504253e18aefc429c8941"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.VisualCatalogTest.xml",
+      "bytes": 1125,
+      "sha256": "cb9724739ccff27c25d9db630866e16b0178b170bbf0ca5d3a469eae0adc96b8"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.presentation.VisualJsonBudgetTest.xml",
+      "bytes": 1488,
+      "sha256": "3584d1bd567b8608e66b481aef8277a13005344815b082f1ea72a8271a8063a0"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.quantity.OwnedRemainderTest.xml",
+      "bytes": 1173,
+      "sha256": "cdc6c66e889dc64bcf4aac69a8c5d638598480c5da754849c60d10caead5baaa"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.rules.RuleBoundsTest.xml",
+      "bytes": 1094,
+      "sha256": "ddba5be0fd4933c51ee2258f90c781b06551a3bf2f742dd08f6ec03ae21e4010"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.rules.RuleCompositionTest.xml",
+      "bytes": 1541,
+      "sha256": "4265894dce79bd732841488ba9f358dddedfd3681ee8d402b4e690ec1f287ba1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.scheduling.LatestTaskGateTest.xml",
+      "bytes": 1857,
+      "sha256": "c0d2358b8575fa3c5a320c60a9b143598fedab1be6eb59295c1f0a4fceb96242"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.scheduling.WakeGateTest.xml",
+      "bytes": 2097,
+      "sha256": "6ef2898efed2a3a681cad022aa4d3c13dc06e2e4e66fc00e1e71f77cb62f574a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformAttemptTest.xml",
+      "bytes": 2086,
+      "sha256": "56033f3d6174d61f94e4c48e7b4f9c84125ae43bf8e907355295a4829340b5cd"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformOwnershipTest.xml",
+      "bytes": 1412,
+      "sha256": "e7124d045b5e28eb7ed30c2fdfec6facff687f7c19725022214cd195c7a98c7e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.transform.TransformPipelineTest.xml",
+      "bytes": 1503,
+      "sha256": "47436e0903dcf4216fcd51fa398f2c3af4fa4cb2f4e248d9b08b1add78fc95cc"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.validation.DecodeBudgetTest.xml",
+      "bytes": 1052,
+      "sha256": "66db99080bf971543da43976c4c18533b5dc2344807339ca825c56412b2286ab"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.world.VerticalQueryTest.xml",
+      "bytes": 2418,
+      "sha256": "25a4db3edd1fbe33694105c2c75d5d77e47e63e5f61d8b7ab15e3ec4fd380724"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.api.world.WorldObservationsTest.xml",
+      "bytes": 2268,
+      "sha256": "2d3a0677fd8de40c16bccd0482d8456bff891a3c0d7ac63acd7fddfd79e1d853"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.internal.RegistrationHandleTest.xml",
+      "bytes": 585,
+      "sha256": "5fbc9a10a42613ac557e6ed55febcabd4b6a873d81fa32cdf10da38d2a6d53a5"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\core\\build\\test-results\\test\\TEST-dev.orthlib.internal.ReleaseBatchTest.xml",
+      "bytes": 620,
+      "sha256": "253e8074ffae86ebca29bd13eaf298a493e5962f61e03a8328127e19731a1f51"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\test-results\\test\\TEST-dev.orthlib.client.presentation.MinecraftImagesTest.xml",
+      "bytes": 1973,
+      "sha256": "e624f93dbcf176e5c112bd9eae0bdc879061ea3a37cf06ba59cc6bce93ba70ee"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\test-results\\test\\TEST-dev.orthlib.client.presentation.VisualResourceServiceTest.xml",
+      "bytes": 2796,
+      "sha256": "461723571c6796fd4b7bba8c8b8bbc23afe7b02c6cda2290e94210e3a8c8ed09"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\test-results\\test\\TEST-dev.orthlib.client.program.ProgramResourceTest.xml",
+      "bytes": 3531,
+      "sha256": "89fe21c27c4928b8c9d7ad8faaa46525187e5f6923f1127f397056a986fdf5c9"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\test-results\\test\\TEST-dev.orthlib.minecraft.nbt.NbtDecoderTest.xml",
+      "bytes": 2138,
+      "sha256": "6c42d6cb1ebe5de18402285135d4a16ba4061190dd5ab9dedd23f75f3164936c"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.AssetAndConservationTest.xml",
+      "bytes": 756,
+      "sha256": "5944cf249bd15d32203e69733ca4811762f21daa1c7429a4c5a94a6a33d35709"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.ParityProbeTest.xml",
+      "bytes": 960,
+      "sha256": "1634bc8d3603b4af7a966fbf5bd79d4175acc078665e85b8caab9aa12951fa4b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\testkit\\build\\test-results\\test\\TEST-dev.orthlib.testkit.ProcessCheckpointTest.xml",
+      "bytes": 718,
+      "sha256": "ec3953ba0df24479484ba20f95b7c99eb6f73380226766419b64deae99bf717e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\build\\test-results\\muiTest\\TEST-dev.orthlib.integration.mui.MuiPresentationTest.xml",
+      "bytes": 1765,
+      "sha256": "dc27013046722889f8cf8c3a79f83a6f2b7adf164f35e02b4034dfba259dcea7"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\p0\\capabilities-build-02\\build.log",
+      "bytes": 3295,
+      "sha256": "dcaa1918201dff21d095c6c76927d3fe3e5bd9b96504036dfb625e7a8dbb23be"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\classfiles\\capabilities-classfiles-01\\compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\classfiles\\capabilities-classfiles-01\\scanner.json",
+      "bytes": 437505,
+      "sha256": "9308d8b1d2858145b2e1e436e0acc67c874e25ea4d9d9a479e540ecff7f9a654"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\classfiles\\capabilities-classfiles-01\\scanner.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\launch.json",
+      "bytes": 756867,
+      "sha256": "3a650a2f283b43789e1071c33898c884d47a32b72231110da44d17e1b9895345"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\receipt.json",
+      "bytes": 13299,
+      "sha256": "0699fd186b107b7c5b47f338979cf12f0063f1dc143fdc6e0a7fca6f5bb59100"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\process.log",
+      "bytes": 10795,
+      "sha256": "bd4a1435ee7fe8955c88c1caf7f07c3c2ccf7913fdd0f8050bf93c2ec3d23b32"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\source-snapshot.zip",
+      "bytes": 395978,
+      "sha256": "290ad995098ec9feb2972e87d8ac86ffd6ebe9cdd759e2313a8f5d74c8d7b9eb"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\client\\mods\\orthlib-0.5.0-dev-program-probe.jar",
+      "bytes": 44434,
+      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+      "bytes": 684590,
+      "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\client\\class-load.log",
+      "bytes": 2520946,
+      "sha256": "a6ed387c9b408a48ffd0155a8ab0c24ff29e558272bbf8e57d06705668a26036"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\client\\native-libraries.log",
+      "bytes": 144930,
+      "sha256": "f91ab3705937195bf9bf07d2a5a407cbdb4ab4e9781ada9683d8e804ddbb2c0c"
+    },
+    {
+      "path": "<jdk>\\bin\\awt.dll",
+      "bytes": 1428096,
+      "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+    },
+    {
+      "path": "<jdk>\\bin\\extnet.dll",
+      "bytes": 24696,
+      "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+    },
+    {
+      "path": "<jdk>\\bin\\jimage.dll",
+      "bytes": 33408,
+      "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+    },
+    {
+      "path": "<jdk>\\bin\\management.dll",
+      "bytes": 29816,
+      "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+    },
+    {
+      "path": "<jdk>\\bin\\management_ext.dll",
+      "bytes": 36472,
+      "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+    },
+    {
+      "path": "<jdk>\\bin\\net.dll",
+      "bytes": 61048,
+      "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+    },
+    {
+      "path": "<jdk>\\bin\\nio.dll",
+      "bytes": 81536,
+      "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+    },
+    {
+      "path": "<jdk>\\bin\\sunmscapi.dll",
+      "bytes": 49792,
+      "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+    },
+    {
+      "path": "<jdk>\\bin\\syslookup.dll",
+      "bytes": 28800,
+      "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+    },
+    {
+      "path": "<jdk>\\bin\\zip.dll",
+      "bytes": 82048,
+      "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+    },
+    {
+      "path": "<windir>\\System32\\ucrtbase.dll",
+      "bytes": 1399656,
+      "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\tmp\\jna-110625440\\jna15110307515076415390.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\screenshots\\program-gui.png",
+      "bytes": 290,
+      "sha256": "2fa96e57bb325e0a9af30f12b040a67fad096fcb119da18487c71b6b18d09452"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\screenshots\\program-replacement.png",
+      "bytes": 288,
+      "sha256": "396f449f53a49238aa047220a95d90973641692a9bddeeedf4d44e0b3ceb358c"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\screenshots\\program-full-image.png",
+      "bytes": 293,
+      "sha256": "aba237bd96d98d0d7f1a849ec8e68bf725662315e4cf6490a5dd7ce2657390ce"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\screenshots\\main-menu.png",
+      "bytes": 342198,
+      "sha256": "3e3b47a2b4ab1bd1cc33c5091c5144833cd6302235fe47c74fedc850f943b898"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\programs-native-01\\evidence\\java.args",
+      "bytes": 23775,
+      "sha256": "327278237e66f7ff1d9a7a9170f5f9c8ac75b1524222db29a0572738e194d32e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\launch.json",
+      "bytes": 756301,
+      "sha256": "efa0db5443ae77060a46082db82e66963dc425c285a5c347e1d33276267d1995"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\receipt.json",
+      "bytes": 12259,
+      "sha256": "dd89488a81bc3784a4e9d70b06a58bb048dabe049875d6585d3a52d8aea6b25b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\process.log",
+      "bytes": 10793,
+      "sha256": "2a3319c1e6fb82e36ab3a1858405b51c4bd9ab84839c95d976202aba29be914c"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\source-snapshot.zip",
+      "bytes": 395978,
+      "sha256": "690794da147a37f4832e07a35fa6437b6bf6b2907eda1b0926a3ef3caa16c0b1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\client\\mods\\orthlib-0.5.0-dev-render-probe.jar",
+      "bytes": 44204,
+      "sha256": "bfe601315fab1f716a5d3bb12b0878223498ff2180238f49774bb054c4b8c850"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\client\\class-load.log",
+      "bytes": 2509591,
+      "sha256": "69500240b397a2d251c7c87601e2a1bbc082d619012f91c1fdfdb6aa3e51b095"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\client\\native-libraries.log",
+      "bytes": 156690,
+      "sha256": "5751da1bb2db73aba1a034cfaa35b2afdbc21aeaee805408aec6fe94f68a8cd1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\tmp\\jna-110625440\\jna8503096851279948869.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\rendering-block.png",
+      "bytes": 7182,
+      "sha256": "cb3f697e262caa615440cb8a66c1ec24fdc1c99f5f3f3d691c8835a91af5fb46"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\rendering-item.png",
+      "bytes": 2714,
+      "sha256": "2767ab4ac6abb03abe1b2f04458e39eee36a803379aea56eb8a49b7077ff2544"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\rendering-damage.png",
+      "bytes": 4472,
+      "sha256": "4254ed522f4654a46df66b5346f4bd9919d568b7a6ad7fe1ac95cb56920570a0"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\rendering-cover.png",
+      "bytes": 896,
+      "sha256": "af76a3a6135952e6e368315ded459c456171414073a2c17384288cedc50cfa71"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\screenshots\\main-menu.png",
+      "bytes": 339771,
+      "sha256": "13c6b0b2a861dc49fffd091c0c200fabd4d82fdd9111e95e6a4f1b6a5062f9ec"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\rendering-native-01\\evidence\\java.args",
+      "bytes": 23783,
+      "sha256": "1a13ddb22748b9eda4cb688cc512575ad0f8218e5e05a4e9cb25112783aec786"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\launch.json",
+      "bytes": 172092,
+      "sha256": "8e7f48c3314e78c031e3ef383ca8523ed4f77592b7c6b9670eedfe52ebb3e1d5"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\evidence\\receipt.json",
+      "bytes": 4107,
+      "sha256": "afcb4e36af0185f24993857870316e2fa7bb0eb2ae48d9a1b75843cc38eb526e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\process.log",
+      "bytes": 9456,
+      "sha256": "0c8c5f3fba0499c48acacedee84531f8f3c597be0c39f068c4f1b64e3fafdc72"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\evidence\\source-snapshot.zip",
+      "bytes": 395978,
+      "sha256": "d0b39f4a5506a3de14caede3fc148c44451989e75b7cbcf5d23a3c321d14789e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\server\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "bytes": 22576,
+      "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
+    },
+    {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\minecraft-server-1.12.2.jar",
+      "bytes": 30222121,
+      "sha256": "fe1f9274e6dad9191bf6e6e8e36ee6ebc737f373603df0946aafcded0d53167e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\server\\class-load.log",
+      "bytes": 1852126,
+      "sha256": "a67d49e27377c38f5527d928efba5155797689cd660891555dbc6bb9e0bd4270"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\server\\native-libraries.log",
+      "bytes": 81374,
+      "sha256": "e8d7892bcc276111157f4471f2fd984b829a5596dbf2e2f054de4462f40e1221"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed\\capabilities-server-01\\evidence\\java.args",
+      "bytes": 23495,
+      "sha256": "d8f361fa0b70ddc10006601b33696ab44c970fb99410eed133355e94a77a2f13"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\launch.json",
+      "bytes": 756960,
+      "sha256": "498cf5952825af0312dca56849f352b3f3fc08db5605a3fed5b466d35ff1629e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\receipt.json",
+      "bytes": 9864,
+      "sha256": "675732476132b3a09107059c077f2d9c5854a573405abdbe8c752b0850759108"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\events.jsonl",
+      "bytes": 11372,
+      "sha256": "10134edba93650599a4df79c842a1fa191f4986f4f5028e4e6862cdd5990defa"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\process.log",
+      "bytes": 37115,
+      "sha256": "612253e259e98d2aa607453689342aca283d77f8cc6be74f9f7d48fdc5df6d27"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\source-snapshot.zip",
+      "bytes": 395978,
+      "sha256": "be21de93aa6689b93c3bda55c0546b9eb17b3752f8d689a2a5809aaed7ce7145"
+    },
+    {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\modularui\\3.1.6\\be2d067fe4e8815c5c025416019f9a8037d26be0\\modularui-3.1.6.jar",
+      "bytes": 2338491,
+      "sha256": "4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\orthlib-0.5.0-dev-mui.jar",
+      "bytes": 9068,
+      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\mods\\modularui-3.1.6.jar",
+      "bytes": 2338491,
+      "sha256": "4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\class-load.log",
+      "bytes": 2765248,
+      "sha256": "856522bb04a8a4cf10bcb4f70d2ffc690d2608fd57b32ebe4916ba5a845b51b3"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\client\\native-libraries.log",
+      "bytes": 144346,
+      "sha256": "e712d540a92dacf77ca2640bad56854ea8d3f38c99c42cf7242a5a83baa67510"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\tmp\\jna-110625440\\jna5816723471474377746.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\01-initial.png",
+      "bytes": 406535,
+      "sha256": "15314d50090d8919c31f534099d1ac4b7034ea6a9c27bac2dfeb5854b3e91658"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\02-manifest-reload.png",
+      "bytes": 406515,
+      "sha256": "cfdc9d9414deef84c30b69d3c5af0a68a8a463c4ff373774f3f08f0a521c36be"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\03-texture-reload.png",
+      "bytes": 406510,
+      "sha256": "449da5fac16f9bf9d978b17e16bddb75249e8d04b739b07bfabbb671a3a06924"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\04-missing-fallback.png",
+      "bytes": 405530,
+      "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\05-malformed-fallback.png",
+      "bytes": 405530,
+      "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\06-explicit-null.png",
+      "bytes": 405530,
+      "sha256": "fdc303f75b36bca1c8bf3fd1a62d9131e54c8c54a80247bccbbd8a50df6bba39"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\07-resized.png",
+      "bytes": 239010,
+      "sha256": "af57104d3ee1e9c409124e0106db54af7c80822237dee38de949dc17e245cdb7"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\screenshots\\08-closed.png",
+      "bytes": 486651,
+      "sha256": "df4ab574c3a8e4e79322af1076b37d634416dbfcb6eebf05641528bdd933914e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-mui-001\\evidence\\java.args",
+      "bytes": 23228,
+      "sha256": "d2e2472703b063ff59f34b8adc34142687a5b0985372c2e7b75d17a11e72de47"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\launch.json",
+      "bytes": 755744,
+      "sha256": "ac919ee68c6db4526ee26e1fb5099ed308489adbfd6e15601a80069c781d66f5"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\receipt.json",
+      "bytes": 2906,
+      "sha256": "b29b3d8ff4b393ba435d3e4cb171883f6917c3c97d96317552f88ed63d2ed071"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\events.jsonl",
+      "bytes": 1018,
+      "sha256": "f56ef2440866fe182c55221f1badf76cbafe397838dbf808f9d1b1cabc85b2ff"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\process.log",
+      "bytes": 10783,
+      "sha256": "a754bf07f141107de259d4d4697a1cf4db085d8ebd782e634ca815b85180059b"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\source-snapshot.zip",
+      "bytes": 395978,
+      "sha256": "4e0215d1ee3e75962117c841fd49a8c42f9b2f38fa3ee2aa1faa7cf9fc5620ec"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\client\\mods\\orthlib-0.5.0-dev-native-probe-srg.jar",
+      "bytes": 26340,
+      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\client\\class-load.log",
+      "bytes": 2498440,
+      "sha256": "61c7f23bf4e313f79b30b5ae978dedac26ed52042b44baf3b8c68ee66cc2d33a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\client\\native-libraries.log",
+      "bytes": 152651,
+      "sha256": "c9889e335e6431f03d0822341e61d6986c3ee563a635198fd515080c192033a4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\tmp\\jna-110625440\\jna6907634855716664548.dll",
+      "bytes": 273408,
+      "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+      "bytes": 531456,
+      "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+      "bytes": 364032,
+      "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\screenshots\\01-base-menu.png",
+      "bytes": 562259,
+      "sha256": "9a0dd71efd140c831c476db0787e8f1ce807deac7693db286b56cd523307aff4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\run\\installed-mui\\a1-base-001\\evidence\\java.args",
+      "bytes": 23234,
+      "sha256": "0046c73e95c6d46dacf78573ceafe365784ded93f9cf55c3a0297edc5b99a284"
+    },
+    {
+      "path": "<root>\\verification\\ProgramConsumerProbe.java",
+      "bytes": 8185,
+      "sha256": "868cd5249d7647f523d70a3cc8bef92de4391cf849b6cacce89d7f7e171b958f"
+    },
+    {
+      "path": "<root>\\verification\\inspect_program_consumer.py",
+      "bytes": 8397,
+      "sha256": "3011abea220d0596125e2fe733890fd9dd245b361e21ae3c2d6f5a8b421af117"
+    },
+    {
+      "path": "<root>\\verification\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-0.5-01\\evidence\\p0\\capabilities-build-02\\build.json",
+      "bytes": 78105,
+      "sha256": "42871e43b31f70d11a7342e1484a1da363c46f3cf8802a68b759cc5741710ddc"
+    },
+    {
+      "path": "<root>\\build\\verification\\program-consumer\\programs-exported-02\\classes\\ProgramConsumerProbe.class",
+      "bytes": 11608,
+      "sha256": "d9c6b286ebb027ea0e395745aaeeec3130c4e5bf6200a769558af2b3b8bae9bd"
+    },
+    {
+      "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\class-load.log",
+      "bytes": 113311,
+      "sha256": "4117dc2b6e22dfbdb7cba54992027add0ced70c278962e3b12983e9f280ea5b0"
+    },
+    {
+      "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\evidence\\program-consumer\\programs-exported-02\\execution.log",
+      "bytes": 84,
+      "sha256": "65ceea0ad8d1fac9320c1ab3098af3a2f60f3952bda576b31f1eaa3f10108b8f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\build.gradle",
+      "bytes": 17408,
+      "sha256": "74bf5a2b1264f9536c8f9507cc49a9e0b4edddaf0d9b0a62418dc7d84ed3a928"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\evidence\\p0\\chunk-build-02\\build.json",
+      "bytes": 83562,
+      "sha256": "21349d561f6eabf6dc0ebc90bef1e6942e8c027a8e80a85a74d588bd0896944d"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\evidence\\p0\\chunk-build-02\\build.log",
+      "bytes": 3114,
+      "sha256": "78f2649d00ab1afa350afb8476b467836380685972997c2d67a93d2a803a1015"
+    }
+  ],
+  "summary": {
+    "path": "<root>\\evidence\\capabilities\\qualification-20261106\\summary.json",
+    "bytes": 9872,
+    "sha256": "84d6530c3a293261c5a5de90436e9146c2b78624c3c58690de3170d3fa39ab35"
+  }
+}

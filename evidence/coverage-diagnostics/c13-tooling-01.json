@@ -1,0 +1,142 @@
+{
+  "status": "passed",
+  "command": "python -m unittest discover -s verification/coverage_native -p test_*.py",
+  "tests": 274,
+  "seconds": 86.314,
+  "exitCode": 0,
+  "log": {
+    "path": "<root>\\evidence\\coverage-diagnostics\\c13-tooling-01.log",
+    "bytes": 534,
+    "sha256": "9116d66fa7bc92afeb94a14df49793a62e2ec3373675d147993f97a7ac5f005d"
+  },
+  "sourceFiles": [
+    {
+      "path": "<root>\\verification\\coverage_native\\composition.py",
+      "bytes": 22770,
+      "sha256": "bc599dd6ee018e62077a6787ed20bcbaefef6b1fb1b11f66dfe14f3b1981743f"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\coverextra.py",
+      "bytes": 19825,
+      "sha256": "d0e5b6fa733a49fd6747d6cc18ac69ccdf80b98a50ea61cf7a67217b84dc5b49"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\edges_state.py",
+      "bytes": 3248,
+      "sha256": "580f96b20f566a490a136dbb54a6653b3e7b5c3f5185c950c23abfbead389d4d"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\geometry.py",
+      "bytes": 123386,
+      "sha256": "c5aca23eb93e2adcdff96fb621eb3c17b3fe6c83aef1fa6117f3408dd086f6d9"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\item_transparency.py",
+      "bytes": 12153,
+      "sha256": "e6bcdf68dd2eb9990793cb48058483de7e3f08083f28cc81dbc26854efa98b41"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\items.py",
+      "bytes": 37871,
+      "sha256": "314cd97e211c25fd08042430bf1e39bfddd88f003f6fa5aa16ec9536a6c2cae6"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\lifetime.py",
+      "bytes": 15108,
+      "sha256": "e2b911cf3c025571d63d27ce3b3b6a6b7a0be5a16347fedcd5dab9a3a26abc5e"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\nested_items.py",
+      "bytes": 44204,
+      "sha256": "f78e3524929deec382f939fa069e1a35199e2e719606e9e9a3138221563a8d70"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\png.py",
+      "bytes": 8815,
+      "sha256": "a388bb41656fe542f4d61375d34285a0fd72d5d870b7f243351abeb8bd87c068"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\runtime.py",
+      "bytes": 34115,
+      "sha256": "231ab519e4ea065573c66f168608928c2a18a896b958f482c344a3fc075f1367"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\support.py",
+      "bytes": 50072,
+      "sha256": "17427bad970116847f60cc68c4762f1cbd1b1dd1328983ffa286baf1e137b643"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\surfaces.py",
+      "bytes": 88381,
+      "sha256": "c95e6d817cc4eca9d4137e1cc5b75881875ddd12a53f55cc17642a9aafc47045"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_composition.py",
+      "bytes": 3522,
+      "sha256": "24bbebe1bb4eff1fe3d936ac87ee7b3a039ba5fe56d4098a13dee33d16d7c5cb"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_coverextra.py",
+      "bytes": 15723,
+      "sha256": "6f8c4862001be5e839db7d14b4d15298459cc87e6ab22c36676ddd859abbe61d"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_geometry.py",
+      "bytes": 91036,
+      "sha256": "9f0c8133d4e2da059db02de2f71511251315f3aa6d18af4bfbc1a637ccf3e5eb"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_item_transparency.py",
+      "bytes": 4422,
+      "sha256": "3e63775c63b710975579623fd3d36c9ade452bf10856e82c4741a233c85bd933"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_items.py",
+      "bytes": 22615,
+      "sha256": "2e9f0c2ed65035e0e29be22eff41c1dc4ec299a7f917967331200d1ce925eb06"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_lifetime.py",
+      "bytes": 13079,
+      "sha256": "d0b3c7ce1e9a9eb5c02e59c6e5155d438744bae456925bcbb48cbb22b2ea82f1"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_nested_items.py",
+      "bytes": 12519,
+      "sha256": "a4a67862a307f4d0a385e76cb4b97a948e7e47d1d0d1f5278f95d892029bf53b"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_png.py",
+      "bytes": 11170,
+      "sha256": "098cde26cd496f4d051acca1eb27918d249dbff84af3349b8776095de26c9f77"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_runtime.py",
+      "bytes": 24465,
+      "sha256": "69e7276defc48a87ba422f913df49985c17db6db24f109c7228438b61df6deb0"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_support.py",
+      "bytes": 36215,
+      "sha256": "b3ce3fab5b7111f579fd13f778fe06d218a298c20fa63e42c6686d72046dad11"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_surfaces.py",
+      "bytes": 60953,
+      "sha256": "faf1e3fd248e317a9fff952c5b93fb92f38110a17aba91985df4fc70ab3d047b"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_tile_dispatch.py",
+      "bytes": 16623,
+      "sha256": "b29114f34379f79ada9b21fa47ea6bc65a561153434f41c199fb9c3e07d89569"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\tile_dispatch.py",
+      "bytes": 24327,
+      "sha256": "c5e1e318a8ce3bfef8d46f197b5c1079ac5bc9a728e749057739082f7e26171f"
+    }
+  ],
+  "identicalCollectorSnapshots": [
+    "qualification-coverage-07"
+  ]
+}

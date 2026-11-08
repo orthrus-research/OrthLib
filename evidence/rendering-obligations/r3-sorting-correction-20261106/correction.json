@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "kind": "r3-preregistered-ordering-expectation-correction",
+  "recordedAtUtc": "2026-11-06T23:40:01.981458+00:00",
+  "authority": "Parent explicitly authorized the targeted R3-12 wording correction; preserve original bytes and frozen worktrees.",
+  "scope": "Expected behavior correction before native R3 transparency execution; no result-dependent tolerance, ID, source-pin, status, fixture implementation or historical receipt change.",
+  "files": {
+    "docs/acceptance/r3-coverage.md": {
+      "beforeSha256": "4925ab75621da43d66bc1c93b05857358a7a3fb7bdf8b8dce1d8e915002ba853",
+      "original": "evidence/rendering-obligations/r3-sorting-correction-20261106/r3-coverage.original.md",
+      "afterSha256": "9106160e10fd7b39770971129719e6c237f99a7da91a3c387290ede5c4c54557"
+    },
+    "verification/rendering/r3-coverage.json": {
+      "beforeSha256": "7d4b93606f131a4e9915ef62e10336196e565ca8427be4137d4789d36488b677",
+      "original": "evidence/rendering-obligations/r3-sorting-correction-20261106/r3-coverage.original.json",
+      "afterSha256": "bfbdfe1cb07d2205a358ac363c29ae82f3f46aab42ed7bde000ca98d674d47cb"
+    }
+  },
+  "jsonChanges": [
+    {
+      "jsonPointer": "/groups/11/ownerBoundary",
+      "before": "Native layer/sort/upload owner controls ordering; consumer chooses layer/offset. No global OrthLib sorter.",
+      "after": "Native chunk owner sorts/uploads translucent geometry. Native baked items retain ordered model quads/lighting segments; consumer chooses layer/offset and item-order policy. No global OrthLib sorter."
+    },
+    {
+      "jsonPointer": "/groups/11/requiredFixture/minimumCases/2",
+      "before": "Native sorted-chunk and item paths",
+      "after": "Native camera-sorted chunk path and fixed-order baked-item paths with explicit consumer ordering"
+    }
+  ],
+  "nativeSources": [
+    {
+      "artifact": "<gradle-home>/caches/9.8.1/transforms/0e9286df37069b6b74ec23a8e64811c8/transformed/minecraft-patched.jar",
+      "sha256": "934fabe632d355de5e9074f01f81e824b7364e771c2ea8946ed227755643e5ec",
+      "inspection": "Java 26 javap -p -c; bytecode only, no native execution",
+      "classes": [
+        "net.minecraft.client.renderer.RenderItem",
+        "net.minecraft.client.renderer.chunk.RenderChunk",
+        "net.minecraft.client.renderer.BufferBuilder",
+        "net.minecraft.client.renderer.BufferBuilder$1"
+      ],
+      "output": "evidence/rendering-obligations/r3-sorting-correction-20261106/minecraft-ordering.javap.txt",
+      "outputSha256": "7049a50ae907aafe3668d411ab7caedfa13a53e44560040664acdda3ce72bc65"
+    },
+    {
+      "artifact": "<gradle-home>/caches/9.8.1/transforms/fc335181dc4b005ad9d86c2c92fcc26d/transformed/cleanroom-userdev.jar",
+      "sha256": "9f49f3805d79a1b3dd4b30c0dd2adebc6804285b2040fb91e1922aecbbdbc020",
+      "inspection": "Java 26 javap -p -c; bytecode only, no native execution",
+      "classes": [
+        "net.minecraftforge.client.ForgeHooksClient"
+      ],
+      "output": "evidence/rendering-obligations/r3-sorting-correction-20261106/cleanroom-ordering.javap.txt",
+      "outputSha256": "4b51db24021b18e4e97ce173a22480d5afc8a3e5f0d4195d1d30f0152d918490"
+    }
+  ],
+  "bytecodeAnchors": [
+    {
+      "class": "RenderItem",
+      "member": "renderModel(IBakedModel,int,ItemStack)",
+      "offsets": "14-109",
+      "finding": "Begins ITEM/GL_QUADS; iterates EnumFacing.values, renders getQuads(null,face,0), then null-face quads, then draws. No camera-distance sort."
+    },
+    {
+      "class": "RenderItem",
+      "member": "renderQuads(BufferBuilder,List,int,ItemStack)",
+      "offsets": "20-118",
+      "finding": "Ascending List.get(index) at 41 reaches LightUtil.renderQuadColor at 109."
+    },
+    {
+      "class": "RenderItem",
+      "member": "renderModel(IBakedModel,int,ItemStack)",
+      "offsets": "0-13",
+      "finding": "When allowEmissiveItems is enabled delegates to ForgeHooksClient.renderLitItem."
+    },
+    {
+      "class": "ForgeHooksClient",
+      "member": "renderLitItem(RenderItem,IBakedModel,int,ItemStack)",
+      "offsets": "0-76;118-364",
+      "finding": "Gathers facing then null-face quads in order; traverses ascending indices and flushes contiguous lighting/diffuse segments without camera sorting."
+    },
+    {
+      "class": "ForgeHooksClient",
+      "member": "drawSegment(RenderItem,int,ItemStack,List,int,int,boolean,boolean,boolean)",
+      "offsets": "8-15;74-100",
+      "finding": "Begins ITEM, calls RenderItem.renderQuads, draws, clears the segment."
+    },
+    {
+      "class": "RenderChunk",
+      "member": "postRenderBlocks(BlockRenderLayer,float,float,float,BufferBuilder,CompiledChunk)",
+      "offsets": "0-35",
+      "finding": "Nonempty TRANSLUCENT invokes sortVertexData at 22 and retains sorted state at 29-32."
+    },
+    {
+      "class": "RenderChunk",
+      "member": "resortTransparency(float,float,float,ChunkCompileTaskGenerator)",
+      "offsets": "45-84",
+      "finding": "Restores prior compiled state before calling postRenderBlocks."
+    },
+    {
+      "class": "BufferBuilder",
+      "member": "sortVertexData(float,float,float)",
+      "offsets": "24-76;129",
+      "finding": "Computes camera-plus-translation squared quad distances and sorts with Arrays.sort."
+    },
+    {
+      "class": "BufferBuilder$1",
+      "member": "compare(Integer,Integer)",
+      "offsets": "0-21",
+      "finding": "Compares second distance against first for descending distance order."
+    }
+  ],
+  "preserved": {
+    "originalInventory": true,
+    "sourceIds": true,
+    "sourcePins": true,
+    "statuses": true,
+    "frozenWorktrees": true,
+    "oldAudit": true
+  },
+  "result": "Expectation corrected; no native execution or item transparency qualification claimed."
+}

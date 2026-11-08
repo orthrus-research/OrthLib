@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "runId": "presentation-mui-02",
+  "scenario": "mui",
+  "status": "passed",
+  "collectedAtUtc": "2026-10-29T15:17:36.727056+00:00",
+  "assertions": 48,
+  "launch": {
+    "path": "<root>\\run\\native\\presentation-mui-02\\launch.json",
+    "bytes": 35245,
+    "sha256": "5257ac3461b6b0a0125b60b6e5323a1f58a3127f160520e37962d43663d1ef46"
+  },
+  "prelaunch": {
+    "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\prelaunch.json",
+    "bytes": 82832,
+    "sha256": "355c498a131c2c387cae9d88b65b00ee3263ea028acf87bd83b66dba97d5af0c"
+  },
+  "receipt": {
+    "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\receipt.json",
+    "bytes": 7513,
+    "sha256": "57c5f6bc6c70ceef5e267b15224fde62ec4fd5709139389fb2b7b89a0182a70c"
+  },
+  "events": {
+    "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\events.jsonl",
+    "bytes": 11344,
+    "sha256": "9e9b407b9a35e70169a624dcf71a3f4a0479556d027589cac6fae2d0180a2081"
+  },
+  "screenshots": [
+    {
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\screenshots\\01-initial.png",
+      "bytes": 358873,
+      "sha256": "ed495179229347c96649f05aac7544159f0a41c90c8a255661dc415c1e786629",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\screenshots\\02-manifest-reload.png",
+      "bytes": 358893,
+      "sha256": "4cabad22e55c0bbb326f1bcde53e77bf55afdbb9221118ecad917c98dddde3f9",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\screenshots\\03-texture-reload.png",
+      "bytes": 358871,
+      "sha256": "fa4c44175508c53919aea574213ddeb3beb348a32638ae4c123e8c6a10abdfd0",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\screenshots\\04-missing-fallback.png",
+      "bytes": 358029,
+      "sha256": "fa750ce50584782ce280beb7e06f68038cfe29108aa07c2c5e6ad715944fcd5c",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\screenshots\\05-malformed-fallback.png",
+      "bytes": 358024,
+      "sha256": "f40d67929165224cec93fbdd8be145b7d8abd00ac6d6b8d6caf213896345a11c",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\screenshots\\06-explicit-null.png",
+      "bytes": 358031,
+      "sha256": "1f625461dbf070c7aa57683476a6e5898449e239c185d2e3a3503b567370f6bf",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\screenshots\\07-resized.png",
+      "bytes": 205498,
+      "sha256": "760632aca7733eba0612d01db0248a7720ab2b55afd87dbc14f668086fc429cd",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\screenshots\\08-closed.png",
+      "bytes": 466190,
+      "sha256": "f75b0a981829d01fd8ddc3e24d21093baaf31c318160337786bfaf08a0813395",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "candidateArtifacts": [
+    {
+      "role": "main-development",
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\candidate-artifacts\\main-development.jar",
+      "bytes": 207969,
+      "sha256": "9bbbbe2a1fba6e94687e3e2fe4e3033a4a9c79eeb9908836cec0f25488b21aa2"
+    },
+    {
+      "role": "main-installable",
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\candidate-artifacts\\main-installable.jar",
+      "bytes": 211008,
+      "sha256": "5630deba2b8b9b512d9f930bd0c9264a68bb2ae10079d4c0c882b5b452c5fa5d"
+    },
+    {
+      "role": "native-probe",
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\candidate-artifacts\\native-probe.jar",
+      "bytes": 24519,
+      "sha256": "d449ca8aea46762b09977e1e99b64fefcf4b3895f6220968d333d1a1d49736b9"
+    },
+    {
+      "role": "mui-development",
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\candidate-artifacts\\mui-development.jar",
+      "bytes": 8806,
+      "sha256": "194c4c4355c9e2a4f8f91f6e7a5ded061e97ff296063b71211d41e83fa851f70"
+    },
+    {
+      "role": "mui-installable",
+      "path": "<root>\\run\\native\\presentation-mui-02\\evidence\\candidate-artifacts\\mui-installable.jar",
+      "bytes": 9034,
+      "sha256": "aa90f93b46033743e90a1e9cb75af1c0ef57425c677200df8932aa420eefcede"
+    }
+  ],
+  "sourceInputCount": 145,
+  "resolvedRuntimeCount": 150,
+  "testedArtifactMapping": "MCP development JARs on Cleanroom userdev",
+  "installableArtifactRuntimeQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

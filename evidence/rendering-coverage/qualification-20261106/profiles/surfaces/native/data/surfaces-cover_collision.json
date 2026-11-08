@@ -1,0 +1,670 @@
+{
+  "schema": 1,
+  "rows": [
+    {
+      "id": "cover_collision_down_touching",
+      "face": "DOWN",
+      "depth": 0.0,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        6.0,
+        -3.0,
+        -3.0,
+        7.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": false
+    },
+    {
+      "id": "cover_collision_down_half_epsilon",
+      "face": "DOWN",
+      "depth": 5.0E-6,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        6.000005,
+        -3.0,
+        -3.0,
+        7.000005,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_down_epsilon",
+      "face": "DOWN",
+      "depth": 1.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        6.00001,
+        -3.0,
+        -3.0,
+        7.00001,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_down_twice_epsilon",
+      "face": "DOWN",
+      "depth": 2.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        6.00002,
+        -3.0,
+        -3.0,
+        7.00002,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": true,
+      "actual": true,
+      "reverse": true,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_up_touching",
+      "face": "UP",
+      "depth": 0.0,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        8.0,
+        -3.0,
+        -3.0,
+        9.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": false
+    },
+    {
+      "id": "cover_collision_up_half_epsilon",
+      "face": "UP",
+      "depth": 5.0E-6,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.999995,
+        -3.0,
+        -3.0,
+        8.999995,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_up_epsilon",
+      "face": "UP",
+      "depth": 1.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.99999,
+        -3.0,
+        -3.0,
+        8.99999,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_up_twice_epsilon",
+      "face": "UP",
+      "depth": 2.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.99998,
+        -3.0,
+        -3.0,
+        8.99998,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": true,
+      "actual": true,
+      "reverse": true,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_north_touching",
+      "face": "NORTH",
+      "depth": 0.0,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.0,
+        -4.0,
+        -3.0,
+        8.0,
+        -3.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": false
+    },
+    {
+      "id": "cover_collision_north_half_epsilon",
+      "face": "NORTH",
+      "depth": 5.0E-6,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.0,
+        -3.999995,
+        -3.0,
+        8.0,
+        -2.999995
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_north_epsilon",
+      "face": "NORTH",
+      "depth": 1.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.0,
+        -3.99999,
+        -3.0,
+        8.0,
+        -2.99999
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_north_twice_epsilon",
+      "face": "NORTH",
+      "depth": 2.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.0,
+        -3.99998,
+        -3.0,
+        8.0,
+        -2.99998
+      ],
+      "epsilon": 1.0E-5,
+      "expected": true,
+      "actual": true,
+      "reverse": true,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_south_touching",
+      "face": "SOUTH",
+      "depth": 0.0,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.0,
+        -2.0,
+        -3.0,
+        8.0,
+        -1.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": false
+    },
+    {
+      "id": "cover_collision_south_half_epsilon",
+      "face": "SOUTH",
+      "depth": 5.0E-6,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.0,
+        -2.000005,
+        -3.0,
+        8.0,
+        -1.0000049999999998
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_south_epsilon",
+      "face": "SOUTH",
+      "depth": 1.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.0,
+        -2.00001,
+        -3.0,
+        8.0,
+        -1.00001
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_south_twice_epsilon",
+      "face": "SOUTH",
+      "depth": 2.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.0,
+        7.0,
+        -2.00002,
+        -3.0,
+        8.0,
+        -1.0000200000000001
+      ],
+      "epsilon": 1.0E-5,
+      "expected": true,
+      "actual": true,
+      "reverse": true,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_west_touching",
+      "face": "WEST",
+      "depth": 0.0,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -5.0,
+        7.0,
+        -3.0,
+        -4.0,
+        8.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": false
+    },
+    {
+      "id": "cover_collision_west_half_epsilon",
+      "face": "WEST",
+      "depth": 5.0E-6,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.999995,
+        7.0,
+        -3.0,
+        -3.999995,
+        8.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_west_epsilon",
+      "face": "WEST",
+      "depth": 1.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.99999,
+        7.0,
+        -3.0,
+        -3.99999,
+        8.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_west_twice_epsilon",
+      "face": "WEST",
+      "depth": 2.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -4.99998,
+        7.0,
+        -3.0,
+        -3.99998,
+        8.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": true,
+      "actual": true,
+      "reverse": true,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_east_touching",
+      "face": "EAST",
+      "depth": 0.0,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -3.0,
+        7.0,
+        -3.0,
+        -2.0,
+        8.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": false
+    },
+    {
+      "id": "cover_collision_east_half_epsilon",
+      "face": "EAST",
+      "depth": 5.0E-6,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -3.000005,
+        7.0,
+        -3.0,
+        -2.000005,
+        8.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_east_epsilon",
+      "face": "EAST",
+      "depth": 1.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -3.00001,
+        7.0,
+        -3.0,
+        -2.00001,
+        8.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": false,
+      "actual": false,
+      "reverse": false,
+      "native_strict": true
+    },
+    {
+      "id": "cover_collision_east_twice_epsilon",
+      "face": "EAST",
+      "depth": 2.0E-5,
+      "first": [
+        -4.0,
+        7.0,
+        -3.0,
+        -3.0,
+        8.0,
+        -2.0
+      ],
+      "second": [
+        -3.00002,
+        7.0,
+        -3.0,
+        -2.00002,
+        8.0,
+        -2.0
+      ],
+      "epsilon": 1.0E-5,
+      "expected": true,
+      "actual": true,
+      "reverse": true,
+      "native_strict": true
+    }
+  ],
+  "source_sha256": "0942fc3d118a0f7eb210a9bf881468cdd8fcc09621b0a6e7677937e03a197d7c",
+  "epsilon": 1.0E-5,
+  "gates": [
+    {
+      "supplied_count": 0,
+      "actual": false,
+      "expected": false,
+      "thickness": -0.125
+    },
+    {
+      "supplied_count": 1,
+      "actual": false,
+      "expected": false,
+      "thickness": -0.125
+    },
+    {
+      "supplied_count": 0,
+      "actual": false,
+      "expected": false,
+      "thickness": 0.0
+    },
+    {
+      "supplied_count": 1,
+      "actual": false,
+      "expected": false,
+      "thickness": 0.0
+    },
+    {
+      "supplied_count": 0,
+      "actual": false,
+      "expected": false,
+      "thickness": 0.0625
+    },
+    {
+      "supplied_count": 1,
+      "actual": true,
+      "expected": true,
+      "thickness": 0.0625
+    }
+  ],
+  "scope": "Owner six-comparison placement policy over supplied native boxes; no generic OrthLib or native AABB behavior replacement"
+}

@@ -1,0 +1,637 @@
+{
+  "schema": 1,
+  "kind": "mesh-exported-consumer",
+  "runId": "mesh-exported-01",
+  "status": "passed",
+  "capturedAtUtc": "2026-11-06T22:59:19.993162+00:00",
+  "stages": [
+    {
+      "name": "core",
+      "status": "passed",
+      "source": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\MeshConsumerProbe.java",
+        "bytes": 12993,
+        "sha256": "79dc7b05c8d63a9decd2b1e58f751c82412e52e760b5a509dd6aeb58893e0b02"
+      },
+      "compileArgv": [
+        "<jdk>\\bin\\javac.exe",
+        "--release",
+        "26",
+        "-encoding",
+        "UTF-8",
+        "-proc:none",
+        "-classpath",
+        "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+        "-sourcepath",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\empty-sourcepath",
+        "-d",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes",
+        "<root>\\.worktrees\\qualification-mesh-01\\verification\\MeshConsumerProbe.java"
+      ],
+      "runtimeArgv": [
+        "<jdk>\\bin\\java.exe",
+        "--illegal-final-field-mutation=deny",
+        "-Xlog:class+load=info:file=core-class-load.log:time,level,tags:filecount=0",
+        "-classpath",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes;<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+        "MeshConsumerProbe"
+      ],
+      "compileClasspathJars": [
+        "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar"
+      ],
+      "runtimeArtifact": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "expectedChecks": [
+        "java26",
+        "material_channels_policy",
+        "six_face_winding_normals",
+        "nonunit_down_uv_mirror",
+        "explicit_cull_policy",
+        "transform_clears_cull",
+        "reflection_winding_uv_attachment",
+        "nonuniform_shear_normal",
+        "quad_defensive_copy",
+        "quad_vertices_immutable",
+        "definition_order_and_counts",
+        "definition_defensive_copy",
+        "definition_lists_immutable",
+        "inclusive_local_numeric_bounds",
+        "signed_zero_uv_preserved",
+        "reject_nonfinite_uv",
+        "reject_excess_coordinates_uv",
+        "reject_invalid_material_id",
+        "reject_tint_range",
+        "reject_wrong_vertex_count",
+        "reject_negative_material",
+        "reject_missing_material",
+        "reject_nonplanar",
+        "reject_duplicate",
+        "reject_collinear",
+        "reject_bowtie",
+        "reject_concave",
+        "reject_transform_outside_bound",
+        "double_geometry_native_precision_separate",
+        "reject_empty_definition",
+        "maximum_definition_budget",
+        "oversize_quad_list_before_traversal",
+        "oversize_material_before_quad_traversal",
+        "reject_missing_iterator_element",
+        "reject_extra_iterator_element",
+        "reject_null_elements"
+      ],
+      "compileExitCode": 0,
+      "consumerClasses": [
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe$1.class",
+          "bytes": 997,
+          "sha256": "4664150a7e981917110d8425445b7770a05ea519ba315b3cb4ddef87858133fe"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe$2.class",
+          "bytes": 702,
+          "sha256": "4776a3e3a6f39c77658c0dfc73dbe44e994c80475cc649633fde47fd886dfe60"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe$3.class",
+          "bytes": 912,
+          "sha256": "cb329e0b69e2d9406232e2c2a77284a225ba1d3777da059780c8442c6ec667a9"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe$4.class",
+          "bytes": 870,
+          "sha256": "7fe1358075776e307768d5ccf092f358c581587c8acbe90ecf8dc82aef84dde4"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\core\\classes\\MeshConsumerProbe.class",
+          "bytes": 17416,
+          "sha256": "3f44d6b29fff37ac1fab5ece0d9688c34d21cf0df07591b00b8e94f2dfe910fa"
+        }
+      ],
+      "runtimeExitCode": 0,
+      "checks": {
+        "checks": [
+          "java26",
+          "material_channels_policy",
+          "six_face_winding_normals",
+          "nonunit_down_uv_mirror",
+          "explicit_cull_policy",
+          "transform_clears_cull",
+          "reflection_winding_uv_attachment",
+          "nonuniform_shear_normal",
+          "quad_defensive_copy",
+          "quad_vertices_immutable",
+          "definition_order_and_counts",
+          "definition_defensive_copy",
+          "definition_lists_immutable",
+          "inclusive_local_numeric_bounds",
+          "signed_zero_uv_preserved",
+          "reject_nonfinite_uv",
+          "reject_excess_coordinates_uv",
+          "reject_invalid_material_id",
+          "reject_tint_range",
+          "reject_wrong_vertex_count",
+          "reject_negative_material",
+          "reject_missing_material",
+          "reject_nonplanar",
+          "reject_duplicate",
+          "reject_collinear",
+          "reject_bowtie",
+          "reject_concave",
+          "reject_transform_outside_bound",
+          "double_geometry_native_precision_separate",
+          "reject_empty_definition",
+          "maximum_definition_budget",
+          "oversize_quad_list_before_traversal",
+          "oversize_material_before_quad_traversal",
+          "reject_missing_iterator_element",
+          "reject_extra_iterator_element",
+          "reject_null_elements"
+        ],
+        "javaRuntimeVersion": "26.0.2.1+1",
+        "artifactCodeSource": "file:/<root>/.worktrees/qualification-mesh-01/core/build/libs/orthlib-core-0.5.0-dev.jar",
+        "nativeExecuted": false
+      },
+      "classLoadLog": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-class-load.log",
+        "bytes": 114388,
+        "sha256": "c0c19affd23336e6795bb81b9088ce77fbb3632d4e9d0e4c64bd959d6e7e0783"
+      },
+      "nativeOrLoaderClassesLoaded": []
+    },
+    {
+      "name": "embedded-core",
+      "status": "passed",
+      "source": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\MeshConsumerProbe.java",
+        "bytes": 12993,
+        "sha256": "79dc7b05c8d63a9decd2b1e58f751c82412e52e760b5a509dd6aeb58893e0b02"
+      },
+      "compileArgv": [
+        "<jdk>\\bin\\javac.exe",
+        "--release",
+        "26",
+        "-encoding",
+        "UTF-8",
+        "-proc:none",
+        "-classpath",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+        "-sourcepath",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\empty-sourcepath",
+        "-d",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes",
+        "<root>\\.worktrees\\qualification-mesh-01\\verification\\MeshConsumerProbe.java"
+      ],
+      "runtimeArgv": [
+        "<jdk>\\bin\\java.exe",
+        "--illegal-final-field-mutation=deny",
+        "-Xlog:class+load=info:file=embedded-core-class-load.log:time,level,tags:filecount=0",
+        "-classpath",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes;<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+        "MeshConsumerProbe"
+      ],
+      "compileClasspathJars": [
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar"
+      ],
+      "runtimeArtifact": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "expectedChecks": [
+        "java26",
+        "material_channels_policy",
+        "six_face_winding_normals",
+        "nonunit_down_uv_mirror",
+        "explicit_cull_policy",
+        "transform_clears_cull",
+        "reflection_winding_uv_attachment",
+        "nonuniform_shear_normal",
+        "quad_defensive_copy",
+        "quad_vertices_immutable",
+        "definition_order_and_counts",
+        "definition_defensive_copy",
+        "definition_lists_immutable",
+        "inclusive_local_numeric_bounds",
+        "signed_zero_uv_preserved",
+        "reject_nonfinite_uv",
+        "reject_excess_coordinates_uv",
+        "reject_invalid_material_id",
+        "reject_tint_range",
+        "reject_wrong_vertex_count",
+        "reject_negative_material",
+        "reject_missing_material",
+        "reject_nonplanar",
+        "reject_duplicate",
+        "reject_collinear",
+        "reject_bowtie",
+        "reject_concave",
+        "reject_transform_outside_bound",
+        "double_geometry_native_precision_separate",
+        "reject_empty_definition",
+        "maximum_definition_budget",
+        "oversize_quad_list_before_traversal",
+        "oversize_material_before_quad_traversal",
+        "reject_missing_iterator_element",
+        "reject_extra_iterator_element",
+        "reject_null_elements"
+      ],
+      "compileExitCode": 0,
+      "consumerClasses": [
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe$1.class",
+          "bytes": 997,
+          "sha256": "4664150a7e981917110d8425445b7770a05ea519ba315b3cb4ddef87858133fe"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe$2.class",
+          "bytes": 702,
+          "sha256": "4776a3e3a6f39c77658c0dfc73dbe44e994c80475cc649633fde47fd886dfe60"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe$3.class",
+          "bytes": 912,
+          "sha256": "cb329e0b69e2d9406232e2c2a77284a225ba1d3777da059780c8442c6ec667a9"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe$4.class",
+          "bytes": 870,
+          "sha256": "7fe1358075776e307768d5ccf092f358c581587c8acbe90ecf8dc82aef84dde4"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\embedded-core\\classes\\MeshConsumerProbe.class",
+          "bytes": 17416,
+          "sha256": "3f44d6b29fff37ac1fab5ece0d9688c34d21cf0df07591b00b8e94f2dfe910fa"
+        }
+      ],
+      "runtimeExitCode": 0,
+      "checks": {
+        "checks": [
+          "java26",
+          "material_channels_policy",
+          "six_face_winding_normals",
+          "nonunit_down_uv_mirror",
+          "explicit_cull_policy",
+          "transform_clears_cull",
+          "reflection_winding_uv_attachment",
+          "nonuniform_shear_normal",
+          "quad_defensive_copy",
+          "quad_vertices_immutable",
+          "definition_order_and_counts",
+          "definition_defensive_copy",
+          "definition_lists_immutable",
+          "inclusive_local_numeric_bounds",
+          "signed_zero_uv_preserved",
+          "reject_nonfinite_uv",
+          "reject_excess_coordinates_uv",
+          "reject_invalid_material_id",
+          "reject_tint_range",
+          "reject_wrong_vertex_count",
+          "reject_negative_material",
+          "reject_missing_material",
+          "reject_nonplanar",
+          "reject_duplicate",
+          "reject_collinear",
+          "reject_bowtie",
+          "reject_concave",
+          "reject_transform_outside_bound",
+          "double_geometry_native_precision_separate",
+          "reject_empty_definition",
+          "maximum_definition_budget",
+          "oversize_quad_list_before_traversal",
+          "oversize_material_before_quad_traversal",
+          "reject_missing_iterator_element",
+          "reject_extra_iterator_element",
+          "reject_null_elements"
+        ],
+        "javaRuntimeVersion": "26.0.2.1+1",
+        "artifactCodeSource": "file:/<root>/.worktrees/qualification-mesh-01/build/libs/orthlib-0.5.0-dev-mcp.jar",
+        "nativeExecuted": false
+      },
+      "classLoadLog": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-class-load.log",
+        "bytes": 114373,
+        "sha256": "f9ce94a1aaf1e711b3f30b9e4e39e348190bb2ffd1d6cdc06088560e0ac7042f"
+      },
+      "nativeOrLoaderClassesLoaded": []
+    },
+    {
+      "name": "root-admission",
+      "status": "passed",
+      "source": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\MeshNativeConsumerProbe.java",
+        "bytes": 5624,
+        "sha256": "aa75ce55e9ebeaf6991d249b5516077557d233cc5bb46325a3f7b6bbc21e9fdd"
+      },
+      "compileArgv": [
+        "<jdk>\\bin\\javac.exe",
+        "--release",
+        "26",
+        "-encoding",
+        "UTF-8",
+        "-proc:none",
+        "-classpath",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar;<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar;<gradle-home>\\caches\\9.8.1\\transforms\\fc335181dc4b005ad9d86c2c92fcc26d\\transformed\\cleanroom-userdev.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\guava\\33.6.0-jre\\c376b13067cc99a5774403530953f7b05a91e218\\guava-33.6.0-jre.jar;<gradle-home>\\caches\\modules-2\\files-2.1\\org.jspecify\\jspecify\\1.0.0\\7425a601c1c7ec76645a78d22b8c6a627edee507\\jspecify-1.0.0.jar",
+        "-sourcepath",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\root-admission\\empty-sourcepath",
+        "-d",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\root-admission\\classes",
+        "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\MeshNativeConsumerProbe.java"
+      ],
+      "runtimeArgv": [
+        "<jdk>\\bin\\java.exe",
+        "--illegal-final-field-mutation=deny",
+        "-Xlog:class+load=info:file=root-admission-class-load.log:time,level,tags:filecount=0",
+        "-classpath",
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\root-admission\\classes;<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+        "MeshNativeConsumerProbe"
+      ],
+      "compileClasspathJars": [
+        "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+        "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+        "<gradle-home>\\caches\\9.8.1\\transforms\\fc335181dc4b005ad9d86c2c92fcc26d\\transformed\\cleanroom-userdev.jar",
+        "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\guava\\33.6.0-jre\\c376b13067cc99a5774403530953f7b05a91e218\\guava-33.6.0-jre.jar",
+        "<gradle-home>\\caches\\modules-2\\files-2.1\\org.jspecify\\jspecify\\1.0.0\\7425a601c1c7ec76645a78d22b8c6a627edee507\\jspecify-1.0.0.jar"
+      ],
+      "runtimeArtifact": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "expectedChecks": [
+        "java26",
+        "identity_references",
+        "identity_null_rejection",
+        "capture_preserves_identity",
+        "capture_callbacks_are_lazy",
+        "capture_null_rejection",
+        "written_counts",
+        "written_negative_rejection",
+        "rejected_reason",
+        "invalidated_reason_and_count",
+        "invalidated_negative_rejection",
+        "result_null_reason_rejection"
+      ],
+      "compileExitCode": 0,
+      "consumerClasses": [
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\root-admission\\classes\\MeshNativeConsumerProbe$Workflow.class",
+          "bytes": 2967,
+          "sha256": "d6b5e06ff813de6275fdb5767e1112ef6bc1349549534eeba60cf670769e4beb"
+        },
+        {
+          "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\verification\\mesh-consumer\\mesh-exported-01\\root-admission\\classes\\MeshNativeConsumerProbe.class",
+          "bytes": 7815,
+          "sha256": "b82de133e135a3cae2102780b491c7e50029d2f8f1a581e7cf6fb223a7af4b18"
+        }
+      ],
+      "runtimeExitCode": 0,
+      "checks": {
+        "checks": [
+          "java26",
+          "identity_references",
+          "identity_null_rejection",
+          "capture_preserves_identity",
+          "capture_callbacks_are_lazy",
+          "capture_null_rejection",
+          "written_counts",
+          "written_negative_rejection",
+          "rejected_reason",
+          "invalidated_reason_and_count",
+          "invalidated_negative_rejection",
+          "result_null_reason_rejection"
+        ],
+        "javaRuntimeVersion": "26.0.2.1+1",
+        "artifactCodeSource": "file:/<root>/.worktrees/qualification-mesh-01/build/libs/orthlib-0.5.0-dev-mcp.jar",
+        "nativeExecuted": false
+      },
+      "classLoadLog": {
+        "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-class-load.log",
+        "bytes": 96264,
+        "sha256": "8f30f0f2fe8629c9c3934f92b9ded64ea4d0c74fe633879876c54de29b0e8661"
+      },
+      "nativeOrLoaderClassesLoaded": []
+    }
+  ],
+  "productionSourceOutputDirectoriesOnClasspath": false,
+  "nativeExecuted": false,
+  "fullPackQualified": false,
+  "compiledWorkflows": [
+    "Generation-bound native baking and static model borrowing",
+    "Captured request selection, flat/smooth native emission into a caller-begun buffer",
+    "Owner-thread plan retirement"
+  ],
+  "executionScope": "Pure mesh descriptions and public capture/emission data constructors only",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "jdk": {
+    "home": "<jdk>",
+    "properties": {
+      "java.runtime.version": "26.0.2.1+1",
+      "java.vendor": "Eclipse Adoptium",
+      "java.version": "26.0.2.1"
+    },
+    "compiler": "javac 26.0.2.1",
+    "javaExecutableSha256": "f6376b4e14b875a10ff749a8655100fa38e0724573f4789e81b2d52d8b79ed9b",
+    "javacExecutableSha256": "37af9569831b3989919ed16bf1a8310ccdfeaa3b3a1d58bfbc048e58890453b7"
+  },
+  "exports": {
+    "embeddedCoreByteParity": true,
+    "coreClassCount": 191,
+    "rootClassCount": 268,
+    "requiredCoreClasses": [
+      "dev/orthlib/api/mesh/MeshDefinition.class",
+      "dev/orthlib/api/mesh/MeshMaterial.class",
+      "dev/orthlib/api/mesh/MeshQuad.class",
+      "dev/orthlib/api/mesh/MeshVertex.class"
+    ],
+    "requiredRootClasses": [
+      "dev/orthlib/client/mesh/MeshCapture.class",
+      "dev/orthlib/client/mesh/MeshEmission.class",
+      "dev/orthlib/client/mesh/MeshFailure.class",
+      "dev/orthlib/client/mesh/MeshPlan.class"
+    ]
+  },
+  "inputs": {
+    "coreArtifact": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\core\\build\\libs\\orthlib-core-0.5.0-dev.jar",
+      "bytes": 235382,
+      "sha256": "1f0d1ed91a6fff90295b6c3896b8a5577e722bca5a7ac3f2ab3c6649b254121f"
+    },
+    "rootArtifact": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\build\\libs\\orthlib-0.5.0-dev-mcp.jar",
+      "bytes": 350258,
+      "sha256": "945cb50d00713946727939b2ea379d3dc7e9d46e199df65d03c1e7927f27f03b"
+    },
+    "consumer": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\MeshConsumerProbe.java",
+      "bytes": 12993,
+      "sha256": "79dc7b05c8d63a9decd2b1e58f751c82412e52e760b5a509dd6aeb58893e0b02"
+    },
+    "runner": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\inspect_mesh_consumer.py",
+      "bytes": 26572,
+      "sha256": "2817042db92bfcf53243e25fc81bc7dc2734fd9487d03053c6ca5d2d3c8638fb"
+    },
+    "platform": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    "platformHelper": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\platform_target.py",
+      "bytes": 6547,
+      "sha256": "0d1bb1fe5681d9d5db744b2a19210bcb36360aa18166eb46d6945150e7a48f37"
+    },
+    "sourceHelper": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\verification\\evidence_inputs.py",
+      "bytes": 723,
+      "sha256": "6ab6a659a33c1abbf93177b4629b6e1f7de37292142441e9f6d8029b3c12fb22"
+    },
+    "profile": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\docs\\acceptance\\r2-exported.md",
+      "bytes": 3831,
+      "sha256": "25115270f8b47b1701b7b4a0265e7c17c302d1e900a7ce707234d2e9a018ec54"
+    },
+    "buildReceipt": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\p0\\mesh-build-01\\build.json",
+      "bytes": 97080,
+      "sha256": "fd99ea7f70bf0e32386c2e68522fac724f3ddb9fcfb2ea16c029c07c0172a269"
+    },
+    "nativeCompileJar0": {
+      "path": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "bytes": 7002985,
+      "sha256": "934fabe632d355de5e9074f01f81e824b7364e771c2ea8946ed227755643e5ec"
+    },
+    "nativeCompileJar1": {
+      "path": "<gradle-home>\\caches\\9.8.1\\transforms\\fc335181dc4b005ad9d86c2c92fcc26d\\transformed\\cleanroom-userdev.jar",
+      "bytes": 5341874,
+      "sha256": "9f49f3805d79a1b3dd4b30c0dd2adebc6804285b2040fb91e1922aecbbdbc020"
+    },
+    "nativeCompileJar2": {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.google.guava\\guava\\33.6.0-jre\\c376b13067cc99a5774403530953f7b05a91e218\\guava-33.6.0-jre.jar",
+      "bytes": 3064793,
+      "sha256": "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3"
+    },
+    "nativeCompileJar3": {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\org.jspecify\\jspecify\\1.0.0\\7425a601c1c7ec76645a78d22b8c6a627edee507\\jspecify-1.0.0.jar",
+      "bytes": 3819,
+      "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+    },
+    "generatedConsumer": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\MeshNativeConsumerProbe.java",
+      "bytes": 5624,
+      "sha256": "aa75ce55e9ebeaf6991d249b5516077557d233cc5bb46325a3f7b6bbc21e9fdd"
+    }
+  },
+  "nativeCompileAdmission": {
+    "cleanroom": {
+      "artifact": {
+        "path": "<gradle-home>\\caches\\9.8.1\\transforms\\fc335181dc4b005ad9d86c2c92fcc26d\\transformed\\cleanroom-userdev.jar",
+        "bytes": 5341874,
+        "sha256": "9f49f3805d79a1b3dd4b30c0dd2adebc6804285b2040fb91e1922aecbbdbc020"
+      },
+      "manifest": {
+        "manifest-version": "1.0",
+        "implementation-vendor-id": "com.cleanroommc",
+        "implementation-vendor": "CleanroomMC",
+        "implementation-title": "Cleanroom",
+        "specification-vendor": "CleanroomMC",
+        "implementation-version": "0.7.14-alpha",
+        "specification-version": "0.7.14-alpha",
+        "specification-title": "Cleanroom"
+      }
+    },
+    "signatureProviders": {
+      "net/minecraft/client/renderer/BufferBuilder.class": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "net/minecraft/world/IBlockAccess.class": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "net/minecraft/client/renderer/texture/TextureAtlasSprite.class": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "net/minecraft/client/renderer/BlockModelRenderer.class": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "net/minecraft/block/state/IBlockState.class": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "net/minecraft/client/renderer/block/model/IBakedModel.class": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "net/minecraft/util/math/BlockPos.class": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "net/minecraftforge/client/model/pipeline/UnpackedBakedQuad.class": "<gradle-home>\\caches\\9.8.1\\transforms\\fc335181dc4b005ad9d86c2c92fcc26d\\transformed\\cleanroom-userdev.jar"
+    }
+  },
+  "buildSourceDigest": "2e97b2ad2691723aad3f23b3e0d7ea7d596c3d7595a47b8c19669585cfc16dad",
+  "currentSourceDigest": "2e97b2ad2691723aad3f23b3e0d7ea7d596c3d7595a47b8c19669585cfc16dad",
+  "inputSnapshots": {
+    "consumer": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\consumer.java",
+      "bytes": 12993,
+      "sha256": "79dc7b05c8d63a9decd2b1e58f751c82412e52e760b5a509dd6aeb58893e0b02"
+    },
+    "runner": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\runner.py",
+      "bytes": 26572,
+      "sha256": "2817042db92bfcf53243e25fc81bc7dc2734fd9487d03053c6ca5d2d3c8638fb"
+    },
+    "platform": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    "platformHelper": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\platformHelper.py",
+      "bytes": 6547,
+      "sha256": "0d1bb1fe5681d9d5db744b2a19210bcb36360aa18166eb46d6945150e7a48f37"
+    },
+    "sourceHelper": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\sourceHelper.py",
+      "bytes": 723,
+      "sha256": "6ab6a659a33c1abbf93177b4629b6e1f7de37292142441e9f6d8029b3c12fb22"
+    },
+    "profile": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\profile.md",
+      "bytes": 3831,
+      "sha256": "25115270f8b47b1701b7b4a0265e7c17c302d1e900a7ce707234d2e9a018ec54"
+    },
+    "buildReceipt": {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\input-snapshots\\buildReceipt.json",
+      "bytes": 97080,
+      "sha256": "fd99ea7f70bf0e32386c2e68522fac724f3ddb9fcfb2ea16c029c07c0172a269"
+    }
+  },
+  "coreChecksPerArtifact": 36,
+  "rootDataChecks": 12,
+  "logs": [
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-class-load.log",
+      "bytes": 114388,
+      "sha256": "c0c19affd23336e6795bb81b9088ce77fbb3632d4e9d0e4c64bd959d6e7e0783"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\core-execution.log",
+      "bytes": 1151,
+      "sha256": "23beab9ba16dbcdf4ed59ad94ae4c8ae26acd38a8fe4b5f036ff0bb2937b2862"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-class-load.log",
+      "bytes": 114373,
+      "sha256": "f9ce94a1aaf1e711b3f30b9e4e39e348190bb2ffd1d6cdc06088560e0ac7042f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\embedded-core-execution.log",
+      "bytes": 1145,
+      "sha256": "c3476ee163df306845a53979c5b491550feaae2b3ee6539bd2e05fbfad383f26"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-class-load.log",
+      "bytes": 96264,
+      "sha256": "8f30f0f2fe8629c9c3934f92b9ded64ea4d0c74fe633879876c54de29b0e8661"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-mesh-01\\evidence\\mesh-consumer\\mesh-exported-01\\root-admission-execution.log",
+      "bytes": 480,
+      "sha256": "03497b8054f90cfde53d5ea8eb7b9f82c733d6f4630cbd0aae15a818c010a1aa"
+    }
+  ],
+  "finishedAtUtc": "2026-11-06T22:59:22.982859+00:00"
+}

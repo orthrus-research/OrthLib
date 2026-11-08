@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "runId": "coverage-item-transparency-01",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "b752fed71dfdf24346ac14608d2c8dc4f89bf2a5079760edd73e6b671302a1f5",
+  "status": "passed",
+  "finishedAtUtc": "2026-11-07T00:59:17.689089100Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "mapping": "SRG",
+    "bootstrap": "official-cleanroom-foundation-client"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client",
+    "pid": 40968,
+    "profile": "coverage-native",
+    "group": "item_transparency",
+    "scenario": {
+      "transparentItemCases": 32,
+      "transparentNextItems": 32
+    },
+    "deobfuscatedEnvironment": false,
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "codeSources": {
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-coverage-07/run/coverage-native/coverage-item-transparency-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "probe": "jar:file:/<root>/.worktrees/qualification-coverage-07/run/coverage-native/coverage-item-transparency-01/client/mods/orthlib-0.5.0-dev-coverage-probe.jar!/dev/orthlib/verification/coverage/CoverageProbeMod.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class"
+    },
+    "modSources": {
+      "orthlib": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "probe": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "clientThreadId": 3,
+    "worldDirectory": "<root>\\.worktrees\\qualification-coverage-07\\run\\coverage-native\\coverage-item-transparency-01\\client\\saves\\orthlib-coverage-coverage-item-transparency-01",
+    "worldLoaded": true,
+    "worldRetired": true,
+    "returnedToMainMenu": true,
+    "framebuffer": {
+      "width": 960,
+      "height": 540
+    },
+    "lastPhase": "RETURNED",
+    "renderedFrames": 27,
+    "clientTicks": 68
+  },
+  "checks": {
+    "coverage_root_loaded": {
+      "passed": true,
+      "detail": "Root mod loaded in isolated native client"
+    },
+    "coverage_exact_java": {
+      "passed": true,
+      "detail": "Exact pinned JDK runtime"
+    },
+    "coverage_exact_cleanroom": {
+      "passed": true,
+      "detail": "Exact selected loader"
+    },
+    "coverage_mapping_srg": {
+      "passed": true,
+      "detail": "Installed SRG scenario"
+    },
+    "coverage_optional_absent": {
+      "passed": true,
+      "detail": "Optional MUI adapter absent"
+    },
+    "coverage_context": {
+      "passed": true,
+      "detail": "Borrowed current native context on owner thread"
+    },
+    "coverage_lwjgl": {
+      "passed": true,
+      "detail": "Pinned supplied LWJGL label"
+    },
+    "coverage_integrated_world": {
+      "passed": true,
+      "detail": "Actual fresh integrated server"
+    },
+    "coverage_real_client_world": {
+      "passed": true,
+      "detail": "Actual connected client world"
+    },
+    "coverage_item_transparency_case_inventory": {
+      "passed": true,
+      "detail": "Both native branches, two lighting layouts, orders, views and depth-write choices"
+    },
+    "coverage_item_transparency_native_dispatch": {
+      "passed": true,
+      "detail": "Four exact native quad appends per item"
+    },
+    "coverage_item_transparency_borrowed_words": {
+      "passed": true,
+      "detail": "Native rendering preserves all source quad words"
+    },
+    "coverage_item_transparency_host_state": {
+      "passed": true,
+      "detail": "Touched host state, lighting and arrays restore"
+    },
+    "coverage_item_transparency_owned_cleanup": {
+      "passed": true,
+      "detail": "Owned plans and FBO resources retire; borrowed atlas remains live"
+    },
+    "coverage_item_transparency_next_item": {
+      "passed": true,
+      "detail": "All next ordinary item pixels match the pristine baseline"
+    },
+    "coverage_item_transparency_emissive_setting": {
+      "passed": true,
+      "detail": "Each temporary branch selection restores the native setting"
+    },
+    "coverage_item_transparency_gl_error": {
+      "passed": true,
+      "detail": "No pending native GL error"
+    },
+    "coverage_scene_completed": {
+      "passed": true,
+      "detail": "Selected scene completed its registered state machine"
+    },
+    "coverage_world_retired": {
+      "passed": true,
+      "detail": "Native world teardown completed before final capture"
+    },
+    "coverage_main_menu_return": {
+      "passed": true,
+      "detail": "Disconnected main menu after native server/world shutdown"
+    },
+    "coverage_native_capture": {
+      "passed": true,
+      "detail": "Selected native scene output and returned main-menu pixels retained"
+    },
+    "coverage_no_gl_error": {
+      "passed": true,
+      "detail": "No GL error after native scene output and cleanup"
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "screenshots/item_transparency-baseline.png",
+    "screenshots/item_transparency-fallback_unlit_red_blue_front_readonly.png",
+    "screenshots/item_transparency-next_fallback_unlit_red_blue_front_readonly.png",
+    "screenshots/item_transparency-fallback_unlit_red_blue_front_write.png",
+    "screenshots/item_transparency-next_fallback_unlit_red_blue_front_write.png",
+    "screenshots/item_transparency-fallback_unlit_red_blue_back_readonly.png",
+    "screenshots/item_transparency-next_fallback_unlit_red_blue_back_readonly.png",
+    "screenshots/item_transparency-fallback_unlit_red_blue_back_write.png",
+    "screenshots/item_transparency-next_fallback_unlit_red_blue_back_write.png",
+    "screenshots/item_transparency-fallback_unlit_blue_red_front_readonly.png",
+    "screenshots/item_transparency-next_fallback_unlit_blue_red_front_readonly.png",
+    "screenshots/item_transparency-fallback_unlit_blue_red_front_write.png",
+    "screenshots/item_transparency-next_fallback_unlit_blue_red_front_write.png",
+    "screenshots/item_transparency-fallback_unlit_blue_red_back_readonly.png",
+    "screenshots/item_transparency-next_fallback_unlit_blue_red_back_readonly.png",
+    "screenshots/item_transparency-fallback_unlit_blue_red_back_write.png",
+    "screenshots/item_transparency-next_fallback_unlit_blue_red_back_write.png",
+    "screenshots/item_transparency-fallback_segments_red_blue_front_readonly.png",
+    "screenshots/item_transparency-next_fallback_segments_red_blue_front_readonly.png",
+    "screenshots/item_transparency-fallback_segments_red_blue_front_write.png",
+    "screenshots/item_transparency-next_fallback_segments_red_blue_front_write.png",
+    "screenshots/item_transparency-fallback_segments_red_blue_back_readonly.png",
+    "screenshots/item_transparency-next_fallback_segments_red_blue_back_readonly.png",
+    "screenshots/item_transparency-fallback_segments_red_blue_back_write.png",
+    "screenshots/item_transparency-next_fallback_segments_red_blue_back_write.png",
+    "screenshots/item_transparency-fallback_segments_blue_red_front_readonly.png",
+    "screenshots/item_transparency-next_fallback_segments_blue_red_front_readonly.png",
+    "screenshots/item_transparency-fallback_segments_blue_red_front_write.png",
+    "screenshots/item_transparency-next_fallback_segments_blue_red_front_write.png",
+    "screenshots/item_transparency-fallback_segments_blue_red_back_readonly.png",
+    "screenshots/item_transparency-next_fallback_segments_blue_red_back_readonly.png",
+    "screenshots/item_transparency-fallback_segments_blue_red_back_write.png",
+    "screenshots/item_transparency-next_fallback_segments_blue_red_back_write.png",
+    "screenshots/item_transparency-emissive_unlit_red_blue_front_readonly.png",
+    "screenshots/item_transparency-next_emissive_unlit_red_blue_front_readonly.png",
+    "screenshots/item_transparency-emissive_unlit_red_blue_front_write.png",
+    "screenshots/item_transparency-next_emissive_unlit_red_blue_front_write.png",
+    "screenshots/item_transparency-emissive_unlit_red_blue_back_readonly.png",
+    "screenshots/item_transparency-next_emissive_unlit_red_blue_back_readonly.png",
+    "screenshots/item_transparency-emissive_unlit_red_blue_back_write.png",
+    "screenshots/item_transparency-next_emissive_unlit_red_blue_back_write.png",
+    "screenshots/item_transparency-emissive_unlit_blue_red_front_readonly.png",
+    "screenshots/item_transparency-next_emissive_unlit_blue_red_front_readonly.png",
+    "screenshots/item_transparency-emissive_unlit_blue_red_front_write.png",
+    "screenshots/item_transparency-next_emissive_unlit_blue_red_front_write.png",
+    "screenshots/item_transparency-emissive_unlit_blue_red_back_readonly.png",
+    "screenshots/item_transparency-next_emissive_unlit_blue_red_back_readonly.png",
+    "screenshots/item_transparency-emissive_unlit_blue_red_back_write.png",
+    "screenshots/item_transparency-next_emissive_unlit_blue_red_back_write.png",
+    "screenshots/item_transparency-emissive_segments_red_blue_front_readonly.png",
+    "screenshots/item_transparency-next_emissive_segments_red_blue_front_readonly.png",
+    "screenshots/item_transparency-emissive_segments_red_blue_front_write.png",
+    "screenshots/item_transparency-next_emissive_segments_red_blue_front_write.png",
+    "screenshots/item_transparency-emissive_segments_red_blue_back_readonly.png",
+    "screenshots/item_transparency-next_emissive_segments_red_blue_back_readonly.png",
+    "screenshots/item_transparency-emissive_segments_red_blue_back_write.png",
+    "screenshots/item_transparency-next_emissive_segments_red_blue_back_write.png",
+    "screenshots/item_transparency-emissive_segments_blue_red_front_readonly.png",
+    "screenshots/item_transparency-next_emissive_segments_blue_red_front_readonly.png",
+    "screenshots/item_transparency-emissive_segments_blue_red_front_write.png",
+    "screenshots/item_transparency-next_emissive_segments_blue_red_front_write.png",
+    "screenshots/item_transparency-emissive_segments_blue_red_back_readonly.png",
+    "screenshots/item_transparency-next_emissive_segments_blue_red_back_readonly.png",
+    "screenshots/item_transparency-emissive_segments_blue_red_back_write.png",
+    "screenshots/item_transparency-next_emissive_segments_blue_red_back_write.png",
+    "screenshots/main-menu.png"
+  ],
+  "artifacts": [
+    "data/item_transparency-cases.json"
+  ],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

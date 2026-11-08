@@ -1,0 +1,912 @@
+{
+  "schema": 1,
+  "kind": "retained-geometry-semantic-diagnostic",
+  "createdAtUtc": "2026-11-07T00:06:22.219906+00:00",
+  "diagnosticOnly": true,
+  "nativeQualification": false,
+  "retroactiveQualification": false,
+  "originalRun": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01",
+  "originalNativeExitCode": 0,
+  "originalCollectionAccepted": false,
+  "originalSemanticFailure": "Geometry evidence: finite checker sprite atlas bounds differ",
+  "originalFailureReproduction": {
+    "path": "<root>\\evidence\\coverage-diagnostics\\geometry-01\\original-semantic-failure.txt",
+    "bytes": 1582,
+    "sha256": "1a98a5dc937f059f9f7355527298fdcd824e0d162c2ffde5a0274a6d8ad464fc"
+  },
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "6cd4d01e13c5afaf1e3a67d198305b50c9958c66fd466aead5acd059ac0ac71b",
+  "selectedCleanroomProof": {
+    "archive": {
+      "path": "<gradle-home>\\caches\\modules-2\\files-2.1\\com.cleanroommc\\cleanroom-userdev\\0.7.14-alpha\\31bf4a5c6385987a817b27b049d0429165f9b44\\cleanroom-userdev-0.7.14-alpha.jar",
+      "bytes": 9413188,
+      "sha256": "f47526c8973eef78e9e24e24a2b6f56abf7001866e92586f9d09e51e610a4a7a"
+    },
+    "entry": "userdev/patches/net/minecraft/client/renderer/texture/TextureAtlasSprite.java.patch",
+    "patch": {
+      "path": "<root>\\evidence\\coverage-diagnostics\\geometry-01\\selected-TextureAtlasSprite.java.patch",
+      "bytes": 2607,
+      "sha256": "d7304375398e02f94a0918671ed86da359f05aa6c3f1471771879f140bb13a60"
+    },
+    "patchedMinecraftArchive": {
+      "path": "<gradle-home>\\caches\\9.8.1\\transforms\\0e9286df37069b6b74ec23a8e64811c8\\transformed\\minecraft-patched.jar",
+      "bytes": 7002985,
+      "sha256": "934fabe632d355de5e9074f01f81e824b7364e771c2ea8946ed227755643e5ec"
+    },
+    "patchedClassEntry": "net/minecraft/client/renderer/texture/TextureAtlasSprite.class",
+    "patchedClassBytes": 12565,
+    "patchedClassSha256": "17bc91226011a883c3fd59b938a013d51b2770bfcdd134b76d28c6f72696e5dd",
+    "contract": "Pinned patch removes 0.01-pixel UV insets; initSprite uses exact pixel-edge ratios."
+  },
+  "checkerBounds": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+  ],
+  "checkerPackedUv": {
+    "checker_min_x": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "checker_max_x": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "checker_min_y": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "checker_max_y": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "checker_min_z": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "checker_max_z": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "groundSourceContract": {
+    "generator": "3;minecraft:bedrock,2*minecraft:dirt,minecraft:grass;1;",
+    "seed": 472026,
+    "layer": "CUTOUT_MIPPED",
+    "topY": 4,
+    "grid": [
+      16,
+      16
+    ],
+    "nativeTerrainAppearanceQualified": false
+  },
+  "groundCases": [
+    {
+      "case": "full",
+      "cells": 256,
+      "vertices": 1024,
+      "bytes": 28672,
+      "maximumIntegerCoordinateError": 1.1920928955078125e-07,
+      "sha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "cpuSha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "fixtureObjectQuadCounts": {
+        "machine": 0,
+        "pipe": 0,
+        "frame": 0,
+        "cable": 0,
+        "fluid": 0,
+        "item": 0,
+        "optical": 0,
+        "laser": 0
+      }
+    },
+    {
+      "case": "inset",
+      "cells": 256,
+      "vertices": 1024,
+      "bytes": 28672,
+      "maximumIntegerCoordinateError": 1.1920928955078125e-07,
+      "sha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "cpuSha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "fixtureObjectQuadCounts": {
+        "machine": 0,
+        "pipe": 0,
+        "frame": 0,
+        "cable": 0,
+        "fluid": 0,
+        "item": 0,
+        "optical": 0,
+        "laser": 0
+      }
+    },
+    {
+      "case": "absent",
+      "cells": 256,
+      "vertices": 1024,
+      "bytes": 28672,
+      "maximumIntegerCoordinateError": 1.1920928955078125e-07,
+      "sha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "cpuSha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "fixtureObjectQuadCounts": {
+        "machine": 0,
+        "pipe": 0,
+        "frame": 0,
+        "cable": 0,
+        "fluid": 0,
+        "item": 0,
+        "optical": 0,
+        "laser": 0
+      }
+    },
+    {
+      "case": "invalid",
+      "cells": 256,
+      "vertices": 1024,
+      "bytes": 28672,
+      "maximumIntegerCoordinateError": 1.1920928955078125e-07,
+      "sha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "cpuSha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "fixtureObjectQuadCounts": {
+        "machine": 0,
+        "pipe": 0,
+        "frame": 0,
+        "cable": 0,
+        "fluid": 0,
+        "item": 0,
+        "optical": 0,
+        "laser": 0
+      }
+    },
+    {
+      "case": "restored",
+      "cells": 256,
+      "vertices": 1024,
+      "bytes": 28672,
+      "maximumIntegerCoordinateError": 1.1920928955078125e-07,
+      "sha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "cpuSha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "fixtureObjectQuadCounts": {
+        "machine": 0,
+        "pipe": 0,
+        "frame": 0,
+        "cable": 0,
+        "fluid": 0,
+        "item": 0,
+        "optical": 0,
+        "laser": 0
+      }
+    },
+    {
+      "case": "reloaded",
+      "cells": 256,
+      "vertices": 1024,
+      "bytes": 28672,
+      "maximumIntegerCoordinateError": 1.1920928955078125e-07,
+      "sha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "cpuSha256": "767f280d8db9e1befd6382e81492a5eec90afa9dabbed256faa0e3dd201e9a1b",
+      "fixtureObjectQuadCounts": {
+        "machine": 0,
+        "pipe": 0,
+        "frame": 0,
+        "cable": 0,
+        "fluid": 0,
+        "item": 0,
+        "optical": 0,
+        "laser": 0
+      }
+    }
+  ],
+  "correctedSemanticReplay": {
+    "status": "passed",
+    "nativeCases": 53,
+    "artifacts": 64,
+    "captures": 19,
+    "qualified": false,
+    "requiresFreshQualification": true
+  },
+  "bindings": [
+    {
+      "path": "<root>\\evidence\\coverage-diagnostics\\geometry-01\\replay.py",
+      "bytes": 7898,
+      "sha256": "ba56c5988d1a3a58199389e4e6678c0582a039175f5a5767d17f50812fe98883"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\verification\\coverage_native\\geometry.py",
+      "bytes": 119210,
+      "sha256": "7d0346e4c5d8124725c003dfc78e83d837a002053df9bb549c25c4218bc63b1c"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\geometry.py",
+      "bytes": 123386,
+      "sha256": "c5aca23eb93e2adcdff96fb621eb3c17b3fe6c83aef1fa6117f3408dd086f6d9"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\test_geometry.py",
+      "bytes": 91036,
+      "sha256": "9f0c8133d4e2da059db02de2f71511251315f3aa6d18af4bfbc1a637ccf3e5eb"
+    },
+    {
+      "path": "<root>\\verification\\coverage_native\\README.md",
+      "bytes": 5346,
+      "sha256": "68b2bc2f5204a021d0992137564dc85e11b62b78d7f57b13e33aee63847c92f3"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\launch.json",
+      "bytes": 798879,
+      "sha256": "a99060da377df36f9b451f72a30ad34b319c3bbe54116744c23a26ab191fe77f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\receipt.json",
+      "bytes": 24123,
+      "sha256": "03367a429837b75e099ef095436726a82dc1532e6891509ee57c8c84606a196a"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\build-receipt.json",
+      "bytes": 137962,
+      "sha256": "ddc094a399abc63af5379b1e3209f620aaf4ddad9ff67c8781b71f9c3f01efe2"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\source-snapshot.zip",
+      "bytes": 1239683,
+      "sha256": "20d4b6381f1a60cd351bd8171f6c82ff9e70300a4e5b750b323d0a1cf049b669"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\process.log",
+      "bytes": 16380,
+      "sha256": "fda11b15b8da9c9317dc24f3e2bcd4fe8b67294835d1b2f2053560c9cbb3cada"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\client\\class-load.log",
+      "bytes": 2902084,
+      "sha256": "a417350156fe7d92e61f184bf073bbd41f2231616b694cd1f3fdd82d939e2eff"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\client\\native-libraries.log",
+      "bytes": 149462,
+      "sha256": "989725225fd85b1ab648b33145423229335367152cd576610819386fc394c718"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\src\\coverageProbe\\java\\dev\\orthlib\\verification\\coverage\\CoverageClient.java",
+      "bytes": 11195,
+      "sha256": "80ee2671cfa02536ecd242f60ad847f3c3512690f34074b3ef6c5ab2e256c42f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\src\\coverageProbe\\java\\dev\\orthlib\\verification\\coverage\\geometry\\NativePixelCases.java",
+      "bytes": 12907,
+      "sha256": "1df903303d5facbc316019a5dbfcd6b5527955dee5d464d0325196511c096697"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\src\\coverageProbe\\java\\dev\\orthlib\\verification\\coverage\\geometry\\GeometryChunk.java",
+      "bytes": 8390,
+      "sha256": "a929745c03f11488b454cbc2ff89c35297d6a52a1a53b565ac1ce46859129eeb"
+    }
+  ],
+  "nativeArtifacts": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-pipe_part0.json",
+      "bytes": 4142255,
+      "sha256": "9adf1bf6eb6197f8dcb36476e60874f3a09514699b5748dc78c30104d41f1593",
+      "relative": "data/geometry-pipe_part0.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-pipe_part1.json",
+      "bytes": 4142255,
+      "sha256": "2608fa41a8923d595fddf9fd890b5106cded8242725ab5a0993730e8a79ae1c1",
+      "relative": "data/geometry-pipe_part1.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-pipe_part2.json",
+      "bytes": 4142255,
+      "sha256": "f2c2b8201382f9c61dbea6c9fe97396666a33801f2dedbf35549d504073de7db",
+      "relative": "data/geometry-pipe_part2.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-pipe_part3.json",
+      "bytes": 2728175,
+      "sha256": "1c006afa220745d92f2308471e86cdf7a24d2db858a1a3141d1a85dd09fa5af0",
+      "relative": "data/geometry-pipe_part3.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-native_inputs.json",
+      "bytes": 1547766,
+      "sha256": "b0eea785b2122bd755028617acfd38303423d7ea1d3a0365151401b798e694e2",
+      "relative": "data/geometry-native_inputs.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_part0.json",
+      "bytes": 3067954,
+      "sha256": "fbadbb08967b20187a5aba6f36efc85a9d794ccb31430ef00a884c55c34a651f",
+      "relative": "data/geometry-blocked_part0.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_part1.json",
+      "bytes": 3078194,
+      "sha256": "077d6ebdf3efbc005c7207a6856f8e9129b9e1ba7328182246ba29600ae8f695",
+      "relative": "data/geometry-blocked_part1.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_part2.json",
+      "bytes": 3078194,
+      "sha256": "d6db6ea5ffc819265d02cadeba53d026727b38df704f2d268509a706e478fadf",
+      "relative": "data/geometry-blocked_part2.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_part3.json",
+      "bytes": 3078194,
+      "sha256": "723f66793c764a0f6fd00b4c90676e8ffb2e625908f13c44461a1f39d4579a8d",
+      "relative": "data/geometry-blocked_part3.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_part4.json",
+      "bytes": 3098674,
+      "sha256": "9d5b3fb8680068d9f3c723a608dcb96a1862c3abdc831c06fc550d78908bb51c",
+      "relative": "data/geometry-blocked_part4.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_part5.json",
+      "bytes": 3102770,
+      "sha256": "9bf99df75857a77bb201bb8f571ab924f15580ac02e44b772f7793b0cad7cb1a",
+      "relative": "data/geometry-blocked_part5.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_part6.json",
+      "bytes": 3102770,
+      "sha256": "0c57734b37cd007851a16dd4b40324ee975593cc0ee4cf20f7c367f031f98636",
+      "relative": "data/geometry-blocked_part6.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_part7.json",
+      "bytes": 947069,
+      "sha256": "6e51a50e53ac2d404c5c00db0aa3f8129d7952fe54e6ea2b79503bf9d358af3a",
+      "relative": "data/geometry-blocked_part7.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-blocked_templates.json",
+      "bytes": 159382,
+      "sha256": "481d8e96f271e521b99442fb40dbdf88a5a73391239b65671857c91ef023b546",
+      "relative": "data/geometry-blocked_templates.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-partial_masks.json",
+      "bytes": 3221045,
+      "sha256": "223b8cbd2b63cb69668ed45423c96fac1e3a741637f67b358e33b24e0ab2a453",
+      "relative": "data/geometry-partial_masks.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part0.json",
+      "bytes": 2400718,
+      "sha256": "2af9a2a8da9dc5cc1abd76e5b8b011c06bd951f4881d57c7ba1687b6d3304283",
+      "relative": "data/geometry-material_part0.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part1.json",
+      "bytes": 2405625,
+      "sha256": "f319cdc2c4bc0a3ace7cc863024f92fab3a1e6a31c5eb247e6dec1c63584e4b0",
+      "relative": "data/geometry-material_part1.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part2.json",
+      "bytes": 2403054,
+      "sha256": "b7a983af1cc3008b4c0c58573b58664fc4c0df4369197ea0bb23c4119b6701ba",
+      "relative": "data/geometry-material_part2.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part3.json",
+      "bytes": 2405934,
+      "sha256": "7f6639f17421b5dad2525dcfd1e495ee39be9d4b258343c0c4aede678265500b",
+      "relative": "data/geometry-material_part3.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part4.json",
+      "bytes": 2401343,
+      "sha256": "c491215589b95085965887270d580eb3ad6e8a6b317a4b510a0e178a8e7175e4",
+      "relative": "data/geometry-material_part4.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part5.json",
+      "bytes": 2505788,
+      "sha256": "4c272b9870f2ec98de6171939f6def560e95a55eb9f4268711698d16bf6b9f33",
+      "relative": "data/geometry-material_part5.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part6.json",
+      "bytes": 2528944,
+      "sha256": "0e331eb797437cb8aa9ced63cd38acd1aa115c4c331330859e691f97e3603b65",
+      "relative": "data/geometry-material_part6.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part7.json",
+      "bytes": 2528873,
+      "sha256": "583e4a659f475175378bd3dd73c9f69803c53e91c7f9f9d9637104c47038322c",
+      "relative": "data/geometry-material_part7.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part8.json",
+      "bytes": 2527546,
+      "sha256": "8ec0dd2ef9a16238a81f454b6903103f779bc633a2d6066cd748223ec21cf798",
+      "relative": "data/geometry-material_part8.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part9.json",
+      "bytes": 2521585,
+      "sha256": "2a53711a17601415cbcbf04418986bbf73d15871b276466184fc658aa43903ef",
+      "relative": "data/geometry-material_part9.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part10.json",
+      "bytes": 2417951,
+      "sha256": "e8e74314da78dd80fd584cb250e1a4b5f97578f7956864d4587f0d09292f9d3b",
+      "relative": "data/geometry-material_part10.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part11.json",
+      "bytes": 2403647,
+      "sha256": "605bb187d3d56696d8ff8bbb169116c739d6feead054316d7daa1a5506d5bd74",
+      "relative": "data/geometry-material_part11.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part12.json",
+      "bytes": 2404858,
+      "sha256": "4c696d5b5c6b167652e276dd064f65e7db26362d7f22f45a3e63a02c79422c1d",
+      "relative": "data/geometry-material_part12.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part13.json",
+      "bytes": 2402970,
+      "sha256": "b1f1440ad6e74667c548a667941e6c4605942fdee195170efd4de5d3b0489fa9",
+      "relative": "data/geometry-material_part13.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part14.json",
+      "bytes": 2405896,
+      "sha256": "5b70f2fcf8fc7c27f3d6c44d0c1fab956cffda72d6a0a47ee689a7e1d7e0eaac",
+      "relative": "data/geometry-material_part14.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part15.json",
+      "bytes": 2406862,
+      "sha256": "b4fabfe0d0a02bcc3167359b659d69c956ad22c2e27dca58bdbf3d2a03f18384",
+      "relative": "data/geometry-material_part15.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part16.json",
+      "bytes": 2403473,
+      "sha256": "00decd0db5a53a92d45ecf178161e893f0f7604cce5341ea8303c0451f8eef47",
+      "relative": "data/geometry-material_part16.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part17.json",
+      "bytes": 2404692,
+      "sha256": "f3f8c9404b5e6f4d167514fbe5208fdb7a9afbce3df8e776e7930db3edf564cb",
+      "relative": "data/geometry-material_part17.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part18.json",
+      "bytes": 2409379,
+      "sha256": "60c05e9dcacd92b179d24640cd42bd08b395fe47d817dfe5349e5ee9b4f72864",
+      "relative": "data/geometry-material_part18.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part19.json",
+      "bytes": 2404150,
+      "sha256": "ee1b7d5e6d5546ae9a0d1015915caae63f3c5b6dd908ed433c3c54d11f4a9f62",
+      "relative": "data/geometry-material_part19.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part20.json",
+      "bytes": 2404645,
+      "sha256": "b296605209213edd726400fb00521f15b940d1f8fd1eb26c3da265a026fb6703",
+      "relative": "data/geometry-material_part20.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part21.json",
+      "bytes": 2396694,
+      "sha256": "13f81c80adc3bfb788898d6dee261aa638ee6d9ad0de2801191fce60855deb12",
+      "relative": "data/geometry-material_part21.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part22.json",
+      "bytes": 2412520,
+      "sha256": "614775adb67f463c8aaf0c3acab35e3e0c9cd969037fc9328ad36521ef764ce0",
+      "relative": "data/geometry-material_part22.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part23.json",
+      "bytes": 2396438,
+      "sha256": "e5fab8a13e611ff1b58eedec36e8ce37e3c15c69f1f954c12566b7cf6e125086",
+      "relative": "data/geometry-material_part23.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part24.json",
+      "bytes": 2477032,
+      "sha256": "23ac2f6dbf73ac0b0327e47aa3e398075a1d0dc04194855799213349f79aa295",
+      "relative": "data/geometry-material_part24.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part25.json",
+      "bytes": 2576922,
+      "sha256": "c443be75942794499bc43034fab3ce9f37fcc9c5b698ee06da8c31e16a2d7a97",
+      "relative": "data/geometry-material_part25.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part26.json",
+      "bytes": 2582048,
+      "sha256": "8b9f3eb6a6d518fe5115e4a3df9f83f7c1ace471f92220fafe6dc370cbea554f",
+      "relative": "data/geometry-material_part26.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part27.json",
+      "bytes": 2572291,
+      "sha256": "51201369a4898405b35cc6717562f4ad254b3b91f5c71b4778790463ca4dcaee",
+      "relative": "data/geometry-material_part27.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part28.json",
+      "bytes": 2570029,
+      "sha256": "c291549be58ede31df01fa236957a4301ec8325d23ea9f1b26f1b0cf8c9147fc",
+      "relative": "data/geometry-material_part28.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part29.json",
+      "bytes": 2574682,
+      "sha256": "f604cc660d651853622bd1fee2cfe4daeacec699075fa9b58b1df1af8662f172",
+      "relative": "data/geometry-material_part29.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part30.json",
+      "bytes": 2575111,
+      "sha256": "59130a0667272e4a8e4bf8584b032689120040d6e9cec0f243c3c8e742ff9423",
+      "relative": "data/geometry-material_part30.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part31.json",
+      "bytes": 2377598,
+      "sha256": "a13379b10122a625e52fb0f06d8dfb0fee5e5509b9b423f9d05e70266daab4de",
+      "relative": "data/geometry-material_part31.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part32.json",
+      "bytes": 1727743,
+      "sha256": "61007ee6bb88bdca510388ede8b96e339143bb31179bebc02f56b9db28e49a2c",
+      "relative": "data/geometry-material_part32.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part33.json",
+      "bytes": 1713726,
+      "sha256": "7c186ec9d1d6cdff9bc2aa471f848cc2ed8830360d490e093041b708ba410ca6",
+      "relative": "data/geometry-material_part33.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part34.json",
+      "bytes": 1888928,
+      "sha256": "6cbdff743b3d0543a3b11cfbf7a8685f8bc20136b7c343b650ce4dc462795620",
+      "relative": "data/geometry-material_part34.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part35.json",
+      "bytes": 1911085,
+      "sha256": "abd520435d7676599508d3742a07e2abde5f9761f9b0ef1d63b2cfe18fb4bb68",
+      "relative": "data/geometry-material_part35.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part36.json",
+      "bytes": 1783765,
+      "sha256": "a14505d707b877310d7e1210fc7783bc113bd227eff5cc51bd269abcba0f9121",
+      "relative": "data/geometry-material_part36.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part37.json",
+      "bytes": 1979429,
+      "sha256": "e870f3e873faf897381c617be4a5095773a6ccd4bd5bb11246a229afaf429154",
+      "relative": "data/geometry-material_part37.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part38.json",
+      "bytes": 1432414,
+      "sha256": "fd7eb7e115ca9a0bd6aac856da87fc049fb14e667ae6b210645aeb58a2b560e0",
+      "relative": "data/geometry-material_part38.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part39.json",
+      "bytes": 46,
+      "sha256": "9a74920dc2c154a3db990289a087d38bd1e59fb9c2bbb8f2eda36d4a015060cb",
+      "relative": "data/geometry-material_part39.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part40.json",
+      "bytes": 46,
+      "sha256": "f23c17f3326f344620fc3d07853d2bbaa4265ee7dd38758ae1a81767a5458b15",
+      "relative": "data/geometry-material_part40.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part41.json",
+      "bytes": 46,
+      "sha256": "eaa790ab8ad15b31093b1993bec61ada4c8bd1a8367b27b30be98dba65a6ec91",
+      "relative": "data/geometry-material_part41.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part42.json",
+      "bytes": 46,
+      "sha256": "b2ac60dcb078dc4bf24ac21e9cb3ea62137cd891f227dbc7f75d31dfd5a8742d",
+      "relative": "data/geometry-material_part42.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_part43.json",
+      "bytes": 46,
+      "sha256": "9d3ba35515a995a890adcc7e35b4876db0bddf06e0e3a4274430ac7aa3ebf4dc",
+      "relative": "data/geometry-material_part43.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-material_policy.json",
+      "bytes": 16086,
+      "sha256": "fa30ab22542e00305c4a91563f5d12b089685a0b337951147e6efb9654e497d7",
+      "relative": "data/geometry-material_policy.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-oriented.json",
+      "bytes": 2119822,
+      "sha256": "37c72369af0153a452e87047a27566890a33b2fe1558fa41dc9122a571ea6810",
+      "relative": "data/geometry-oriented.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-pixels.json",
+      "bytes": 11028,
+      "sha256": "e4a71d665a79cb6165da72e1e1ef20429711cfad8d015eb59fd20ee363fceabd",
+      "relative": "data/geometry-pixels.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-lighting.json",
+      "bytes": 35959,
+      "sha256": "da756a7f54665e563b4aee45281ac949bd76ccf7d88cff4c3ad8c841032b5ff6",
+      "relative": "data/geometry-lighting.json"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\data\\geometry-world.json",
+      "bytes": 3493936,
+      "sha256": "53d402031ad7abcd159df99189161621f8091117fc5218654ba3373366cc0b3c",
+      "relative": "data/geometry-world.json"
+    }
+  ],
+  "nativeCaptures": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-checker_min_x.png",
+      "bytes": 1339,
+      "sha256": "96f9a0e3ecf164cd80575a4f3bafc57b90b479b18dd840a81270d5a56b9251ad",
+      "relative": "screenshots/geometry-checker_min_x.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-checker_max_x.png",
+      "bytes": 1339,
+      "sha256": "39663321ed0b4585253867b5b5a02abc5a1e43efa61e972ad02d53fb1f3e594b",
+      "relative": "screenshots/geometry-checker_max_x.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-checker_min_y.png",
+      "bytes": 1339,
+      "sha256": "96f9a0e3ecf164cd80575a4f3bafc57b90b479b18dd840a81270d5a56b9251ad",
+      "relative": "screenshots/geometry-checker_min_y.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-checker_max_y.png",
+      "bytes": 1339,
+      "sha256": "96f9a0e3ecf164cd80575a4f3bafc57b90b479b18dd840a81270d5a56b9251ad",
+      "relative": "screenshots/geometry-checker_max_y.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-checker_min_z.png",
+      "bytes": 1339,
+      "sha256": "39663321ed0b4585253867b5b5a02abc5a1e43efa61e972ad02d53fb1f3e594b",
+      "relative": "screenshots/geometry-checker_min_z.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-checker_max_z.png",
+      "bytes": 1339,
+      "sha256": "96f9a0e3ecf164cd80575a4f3bafc57b90b479b18dd840a81270d5a56b9251ad",
+      "relative": "screenshots/geometry-checker_max_z.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-blend_0.png",
+      "bytes": 392,
+      "sha256": "9bc84b3c2cc1224246e78fc8aa5d5d916486bb8ed8d5fff0579cd6f3e8ea6916",
+      "relative": "screenshots/geometry-blend_0.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-blend_1.png",
+      "bytes": 676,
+      "sha256": "4f69b6406f0c26cdf15242c4b887b628d8f4196e92885515360cb83580d6eaf9",
+      "relative": "screenshots/geometry-blend_1.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-blend_127.png",
+      "bytes": 681,
+      "sha256": "a86e6ab3d1307d1b1cdd36a9189b37bee2930133d99158d233b5f7b1124af8ea",
+      "relative": "screenshots/geometry-blend_127.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-blend_128.png",
+      "bytes": 681,
+      "sha256": "a86e6ab3d1307d1b1cdd36a9189b37bee2930133d99158d233b5f7b1124af8ea",
+      "relative": "screenshots/geometry-blend_128.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-blend_254.png",
+      "bytes": 681,
+      "sha256": "7bb7bb1df2e412708ffb2f2d3b87aa5cfd5a33e1ac63fae260305a8cb4be443c",
+      "relative": "screenshots/geometry-blend_254.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-blend_255.png",
+      "bytes": 681,
+      "sha256": "f89ded9849e3a3f1fcdb4f339af020a0439137f2de5f8260329fc042c33eb2f9",
+      "relative": "screenshots/geometry-blend_255.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-world_north.png",
+      "bytes": 259309,
+      "sha256": "83bb29c7b0f9e848afc5d5da58883d94ff7b27379974123a4684b5f57de109ac",
+      "relative": "screenshots/geometry-world_north.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-world_south.png",
+      "bytes": 248453,
+      "sha256": "2ae8f7b8a7f2f4892a76523014c994793bf78cff436a89c1c65138d1cc801cb1",
+      "relative": "screenshots/geometry-world_south.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-world_west.png",
+      "bytes": 240273,
+      "sha256": "64a34b867bce17e290a65c6f63b722235275a22210c047415a57eee6e8dafbd9",
+      "relative": "screenshots/geometry-world_west.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-world_east.png",
+      "bytes": 223824,
+      "sha256": "304747aacdd3ae852d6ace55271c2a208e5eea0ba5d8c5fd3ae1c3a916c246af",
+      "relative": "screenshots/geometry-world_east.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-world_up.png",
+      "bytes": 88682,
+      "sha256": "41f21de7bda77f091831d3cb596e7ded59462f62eede4a2d1ff8b4dc8d07c8ed",
+      "relative": "screenshots/geometry-world_up.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\geometry-world_down.png",
+      "bytes": 46600,
+      "sha256": "a86ed6235e390d270d13e19569fefcab3b8505cb3db9499f1e2650a625230a10",
+      "relative": "screenshots/geometry-world_down.png",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-geometry-01\\evidence\\screenshots\\main-menu.png",
+      "bytes": 364630,
+      "sha256": "187523546449b57390186f87c41f0fe1b72f68827b1c82b99804a88fd9f64c4e",
+      "relative": "screenshots/main-menu.png",
+      "width": 960,
+      "height": 540
+    }
+  ]
+}

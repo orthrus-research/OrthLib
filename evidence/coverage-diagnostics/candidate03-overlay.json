@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "coverage-candidate03-collector-overlay",
+  "base": "<root>\\.worktrees\\qualification-coverage-02",
+  "files": {
+    "verification/coverage_native/support.py": {
+      "bytes": 50072,
+      "sha256": "17427bad970116847f60cc68c4762f1cbd1b1dd1328983ffa286baf1e137b643"
+    },
+    "verification/coverage_native/test_support.py": {
+      "bytes": 36215,
+      "sha256": "b3ce3fab5b7111f579fd13f778fe06d218a298c20fa63e42c6686d72046dad11"
+    },
+    "verification/coverage_native/surfaces.py": {
+      "bytes": 88381,
+      "sha256": "c95e6d817cc4eca9d4137e1cc5b75881875ddd12a53f55cc17642a9aafc47045"
+    },
+    "verification/coverage_native/test_surfaces.py": {
+      "bytes": 60953,
+      "sha256": "faf1e3fd248e317a9fff952c5b93fb92f38110a17aba91985df4fc70ab3d047b"
+    },
+    "verification/coverage_native/profiles/surfaces.json": {
+      "bytes": 81631,
+      "sha256": "c18ae1430edc5fe9592e7d8d2188c61487a9d2c2e09e537912d6dc836542e14b"
+    }
+  },
+  "focusedTests": {
+    "support": 40,
+    "surfaces": 35
+  },
+  "producerReadback": "passed; no findings",
+  "scope": "Only approved support camera/phase evidence and facade diagnostic framing; no numeric visibility or lifetime threshold relaxation",
+  "retainFromFrozenBase": [
+    "verification/coverage_native/runtime.py",
+    "verification/coverage_native/README.md",
+    "all unchanged helper collectors and profiles"
+  ],
+  "excludeResidentSupplements": [
+    "composition",
+    "nested_items",
+    "render_edges"
+  ],
+  "nativeQualification": false
+}

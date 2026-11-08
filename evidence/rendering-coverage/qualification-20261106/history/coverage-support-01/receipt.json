@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "runId": "coverage-support-01",
+  "scenario": "client",
+  "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+  "platform": {
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240",
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+  },
+  "inputFingerprint": "16e2a40acdbd3caf891cdda87eeb59a725c02712b262a8233ecca2511945a121",
+  "status": "failed",
+  "finishedAtUtc": "2026-11-06T23:52:42.994074200Z",
+  "java": "26.0.2.1",
+  "javaRuntimeVersion": "26.0.2.1+1",
+  "javaVendor": "Eclipse Adoptium",
+  "cleanroom": "0.7.14-alpha",
+  "lwjgl": "3.4.3",
+  "declarations": {
+    "mapping": "SRG",
+    "bootstrap": "official-cleanroom-foundation-client"
+  },
+  "observed": {
+    "workingDirectory": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-support-01\\client",
+    "pid": 58500,
+    "profile": "coverage-native",
+    "group": "support",
+    "scenario": {},
+    "deobfuscatedEnvironment": false,
+    "lwjglRuntimeVersion": "3.4.3-snapshot",
+    "graphics": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 610.88",
+      "OpenGL20": true,
+      "OpenGL30": true,
+      "OpenGL32": true,
+      "OpenGL40": true,
+      "OpenGL43": true,
+      "OpenGL45": true,
+      "profileMask": 2,
+      "contextFlags": 0
+    },
+    "codeSources": {
+      "probe": "jar:file:/<root>/.worktrees/qualification-coverage-01/run/coverage-native/coverage-support-01/client/mods/orthlib-0.5.0-dev-coverage-probe.jar!/dev/orthlib/verification/coverage/CoverageProbeMod.class",
+      "orthlib": "jar:file:/<root>/.worktrees/qualification-coverage-01/run/coverage-native/coverage-support-01/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "lwjgl": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class",
+      "minecraftClient": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
+      "minecraftServer": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "cleanroom": "jar:file:/<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class"
+    },
+    "modSources": {
+      "orthlib": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-support-01\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "probe": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-support-01\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar"
+    },
+    "javaFeature": 26,
+    "javaVersion": "26.0.2.1",
+    "clientThreadId": 3,
+    "worldDirectory": "<root>\\.worktrees\\qualification-coverage-01\\run\\coverage-native\\coverage-support-01\\client\\saves\\orthlib-coverage-coverage-support-01",
+    "worldLoaded": true,
+    "lastPhase": "PREPARED",
+    "renderedFrames": 6,
+    "clientTicks": 36
+  },
+  "checks": {
+    "coverage_root_loaded": {
+      "detail": "Root mod loaded in isolated native client",
+      "passed": true
+    },
+    "coverage_exact_java": {
+      "detail": "Exact pinned JDK runtime",
+      "passed": true
+    },
+    "coverage_exact_cleanroom": {
+      "detail": "Exact selected loader",
+      "passed": true
+    },
+    "coverage_mapping_srg": {
+      "detail": "Installed SRG scenario",
+      "passed": true
+    },
+    "coverage_optional_absent": {
+      "detail": "Optional MUI adapter absent",
+      "passed": true
+    },
+    "coverage_context": {
+      "detail": "Borrowed current native context on owner thread",
+      "passed": true
+    },
+    "coverage_lwjgl": {
+      "detail": "Pinned supplied LWJGL label",
+      "passed": true
+    },
+    "coverage_integrated_world": {
+      "detail": "Actual fresh integrated server",
+      "passed": true
+    },
+    "coverage_real_client_world": {
+      "detail": "Actual connected client world",
+      "passed": true
+    },
+    "coverage_support_effects_context": {
+      "detail": "Native program and framebuffer operations available",
+      "passed": true
+    },
+    "coverage_support_effects_failure_retains": {
+      "detail": "Failed graph-stage replacement retained the applied program",
+      "passed": true
+    },
+    "coverage_support_effects_callback_restore": {
+      "detail": "Exceptional composition callback released program binding",
+      "passed": true
+    },
+    "coverage_support_effects_reload": {
+      "detail": "Successful R1 stage replacement produced the independently expected post-reload output",
+      "passed": true
+    },
+    "coverage_support_effects_stage_outputs": {
+      "detail": "All pixels of fourteen native stage outputs matched independent integer CPU references within two channels",
+      "passed": true
+    },
+    "coverage_support_effects_stage_order": {
+      "detail": "Declared separable-blur and threshold-blur-combine graphs executed in exact order",
+      "passed": true
+    },
+    "coverage_support_effects_resize": {
+      "detail": "Both graph dimensions executed after owned-target recreation",
+      "passed": true
+    },
+    "coverage_support_effects_borrowed_inputs": {
+      "detail": "Composition preserved borrowed source attachments and input pixels",
+      "passed": true
+    },
+    "coverage_support_effects_owned_retirement": {
+      "detail": "All owned program generations and twelve framebuffer attachment sets retired",
+      "passed": false
+    },
+    "coverage_support_atlas_borrowed": {
+      "detail": "Support fixtures retired only owned objects and left native atlas ownership intact",
+      "passed": true
+    }
+  },
+  "errors": [
+    "java.lang.IllegalStateException: coverage_support_effects_owned_retirement: All owned program generations and twelve framebuffer attachment sets retired"
+  ],
+  "screenshots": [
+    "screenshots/support-blur_initial.png",
+    "screenshots/support-bloom_initial.png",
+    "screenshots/support-blur_resized.png",
+    "screenshots/support-bloom_resized.png"
+  ],
+  "artifacts": [],
+  "clientClassloadingProof": "external class-load log and artifact inspection required",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "runId": "coverage-effect-failures-03",
+  "profile": "coverage-effect_failures",
+  "group": "effect_failures",
+  "scenario": "client",
+  "status": "passed",
+  "collectedAtUtc": "2026-11-07T01:31:41.651866+00:00",
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "inputFingerprint": "2c8f3f1f22a9729a8e2bb010c6fe9a8640bf2746bfa4968f73719056e890402c",
+  "scope": "Consumer-owned swizzle/invert graph exception cleanup and immediate recovery; no donor effect parity",
+  "exercisedMatrixGroups": [
+    "R3-13",
+    "R3-14"
+  ],
+  "semantic": {
+    "cases": [
+      "after_bind_failure",
+      "after_bind_recovery",
+      "after_stage_failure",
+      "after_stage_recovery"
+    ],
+    "clientThreadId": 3,
+    "injectedFailures": 2,
+    "immediateRecoveryGraphs": 2,
+    "completedStages": 5,
+    "createdAndDeletedPrograms": 9,
+    "createdAndDeletedShaders": 18,
+    "createdAndDeletedTargets": 10,
+    "maximumChannelError": 0,
+    "borrowedInputsPreserved": true,
+    "donorEffectParityQualified": false,
+    "completeR3MatrixQualified": false
+  },
+  "launch": {
+    "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\launch.json",
+    "bytes": 794131,
+    "sha256": "d218e7dd98dd29f033ed92280ab1592b3e2ef1eba88b51e37e641640c4bbf403"
+  },
+  "receipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\receipt.json",
+    "bytes": 580201,
+    "sha256": "b321edb8ca039d22486ae983f24e4b83e3a2eff1aa334a57ce704b23c7f851ea"
+  },
+  "buildReceipt": {
+    "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\build-receipt.json",
+    "bytes": 146268,
+    "sha256": "38bec779203b4b539b95cf8880ac52fa4548549a8db3df90670b98d3c58eebf1"
+  },
+  "log": {
+    "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\process.log",
+    "bytes": 15244,
+    "sha256": "dea8927b7da106f03780a9ebe0743dd3f4c8d00d41b0ec12c4cad4acc6604d74",
+    "fatalFailureMarkers": 0
+  },
+  "sourceArchive": {
+    "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\source-snapshot.zip",
+    "bytes": 1375604,
+    "sha256": "ca81a69eb4814045bf7fa7a68319d2279ab1d53439439f9915f3d5adb9a9fb45"
+  },
+  "candidateArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\build\\libs\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 715698,
+      "sha256": "3187fa3f2ca4b7c2c3d7585dabd7a96387b8a5a6595d2ebb7120f2b3925167bc",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    }
+  ],
+  "installedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 354562,
+      "sha256": "8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390"
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\client\\mods\\orthlib-0.5.0-dev-coverage-probe.jar",
+      "bytes": 715698,
+      "sha256": "3187fa3f2ca4b7c2c3d7585dabd7a96387b8a5a6595d2ebb7120f2b3925167bc"
+    }
+  ],
+  "runtimeManifest": {
+    "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\runtime.json",
+    "bytes": 684590,
+    "sha256": "a3f6cf13cd9d0983d4c3639439a8dba30a5e6eb1d2d1ae6f51e5635bdd703503"
+  },
+  "runtimeInputCount": 1438,
+  "observedRuntimeSources": {
+    "cleanroom": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
+      "bytes": 12795007,
+      "sha256": "501971a551194469da102e43202d454cb80de954efd3f2915f37f43eb28c591d"
+    },
+    "lwjgl": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar",
+      "bytes": 1255440,
+      "sha256": "46eeca5471833c3cf5da3c1da015b41e3bb3eb16dd3da03f366886da10096751"
+    },
+    "minecraftClient": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    },
+    "minecraftServer": {
+      "path": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
+      "bytes": 10180113,
+      "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f"
+    }
+  },
+  "classLoads": {
+    "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\client\\class-load.log",
+    "bytes": 2858850,
+    "sha256": "1bc66e85372805b516a4ebca2181dc258eeb8f6b24a7983459ed91b8d2eb230a",
+    "loadedClassCount": 13779,
+    "requiredClasses": [
+      "dev.orthlib.OrthLib",
+      "dev.orthlib.verification.coverage.CoverageContext",
+      "dev.orthlib.verification.coverage.CoverageProbeMod",
+      "dev.orthlib.verification.coverage.edges.EffectFailureCases",
+      "dev.orthlib.verification.coverage.edges.EffectFailuresScenario"
+    ],
+    "optionalOwnerIntegrationsAbsent": true
+  },
+  "nativeLoads": {
+    "log": {
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\client\\native-libraries.log",
+      "bytes": 164922,
+      "sha256": "a1d490192de7e9b1157c8a5346ddeb92985f22e21068ccc2c39b3a8547721bfc"
+    },
+    "loadedLibraries": [
+      {
+        "path": "<jdk>\\bin\\awt.dll",
+        "bytes": 1428096,
+        "sha256": "aee8d15efe9367587bc54d708a29d0c5bf85e2d05b94d029b86f04c8afbda40f"
+      },
+      {
+        "path": "<jdk>\\bin\\extnet.dll",
+        "bytes": 24696,
+        "sha256": "3ce8c76c22f2b39a6d8840430d05efdacb9f3d5231c47dc2f08395344d006650"
+      },
+      {
+        "path": "<jdk>\\bin\\jimage.dll",
+        "bytes": 33408,
+        "sha256": "f284a53a9882dc486f0676f0c4c2b63c2afb0c74b0bd6a2f2df90b2cba9562ff"
+      },
+      {
+        "path": "<jdk>\\bin\\management.dll",
+        "bytes": 29816,
+        "sha256": "443f272c5fcd38491b6ac6309e8edeb74df5f149a5d9b29ba30f519924c3262c"
+      },
+      {
+        "path": "<jdk>\\bin\\management_ext.dll",
+        "bytes": 36472,
+        "sha256": "1835cdc2c9e9549ec94fc4b420806c763ad1f5606b515fcedf22e7acae02a579"
+      },
+      {
+        "path": "<jdk>\\bin\\net.dll",
+        "bytes": 61048,
+        "sha256": "21a264c641ac020d53a955a635b2468c15348f3b66959fec9e8b984aec21480e"
+      },
+      {
+        "path": "<jdk>\\bin\\nio.dll",
+        "bytes": 81536,
+        "sha256": "d7d105d665a5699b62a36c56bd25d77ac9531020a44b201fd78a3b129de48008"
+      },
+      {
+        "path": "<jdk>\\bin\\sunmscapi.dll",
+        "bytes": 49792,
+        "sha256": "6360aad459167b380605fe2220715a978cd3d934e0ab3cb518a7e21b77e95f77"
+      },
+      {
+        "path": "<jdk>\\bin\\syslookup.dll",
+        "bytes": 28800,
+        "sha256": "f19e2f0011be235f846bdfd947d985de39819b60ed6882c53ae00393e355a66c"
+      },
+      {
+        "path": "<jdk>\\bin\\zip.dll",
+        "bytes": 82048,
+        "sha256": "698b37f8e0dedb65fbe7ad79a8910bcda7b26187e5b86d679ceaf0f11506ccb3"
+      },
+      {
+        "path": "<windir>\\System32\\ucrtbase.dll",
+        "bytes": 1399656,
+        "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\tmp\\jna-110625440\\jna8221711070308518522.dll",
+        "bytes": 273408,
+        "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl.dll",
+        "bytes": 531456,
+        "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
+      },
+      {
+        "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\tmp\\lwjgl_user\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+        "bytes": 364032,
+        "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
+      }
+    ],
+    "unresolvedNames": [
+      "Advapi32",
+      "Kernel32",
+      "Ole32.dll",
+      "OleAut32.dll",
+      "PowrProf"
+    ],
+    "lwjglNativeCount": 2,
+    "scope": "JVM-reported library loads; not a complete operating-system module inventory"
+  },
+  "assertions": 35,
+  "nativeCases": 4,
+  "screenshots": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\screenshots\\effect_failures-effect_failure_after_bind_recovery.png",
+      "bytes": 1421,
+      "sha256": "468001c37106a5e586324ad348a9f69b10e2cd365dc8284108e05e3c6bd7c906",
+      "relative": "screenshots/effect_failures-effect_failure_after_bind_recovery.png",
+      "width": 24,
+      "height": 16
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\screenshots\\effect_failures-effect_failure_after_stage_recovery.png",
+      "bytes": 1421,
+      "sha256": "468001c37106a5e586324ad348a9f69b10e2cd365dc8284108e05e3c6bd7c906",
+      "relative": "screenshots/effect_failures-effect_failure_after_stage_recovery.png",
+      "width": 24,
+      "height": 16
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\screenshots\\main-menu.png",
+      "bytes": 364878,
+      "sha256": "4207281385564ed8509d864da162a2fd72ae1f4274bd102376258d3377d6b076",
+      "relative": "screenshots/main-menu.png",
+      "width": 960,
+      "height": 540
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\evidence\\data\\effect_failures-effect_failure_cases.json",
+      "bytes": 489922,
+      "sha256": "6fca4bea2cfc99ba36218f7b375a634b6868654d607832cdccf4d42a3f576ec1",
+      "relative": "data/effect_failures-effect_failure_cases.json"
+    }
+  ],
+  "savedWorld": {
+    "path": "<root>\\.worktrees\\qualification-coverage-11\\run\\coverage-native\\coverage-effect-failures-03\\client\\saves\\orthlib-coverage-coverage-effect-failures-03\\level.dat",
+    "bytes": 13223,
+    "sha256": "96fb0676b672b496cefd6363f18bd3bacd57b83320739a3f8609c372f15e3fd6"
+  },
+  "testedArtifactMapping": "Installed SRG artifacts via official Cleanroom Foundation bootstrap",
+  "installableArtifactRuntimeQualified": true,
+  "completeR3MatrixQualified": false,
+  "ownerMigrationQualified": false,
+  "cclRemovalQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

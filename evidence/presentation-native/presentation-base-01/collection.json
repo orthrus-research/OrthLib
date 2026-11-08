@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "runId": "presentation-base-01",
+  "scenario": "base",
+  "status": "passed",
+  "collectedAtUtc": "2026-10-29T15:18:17.848958+00:00",
+  "assertions": 5,
+  "launch": {
+    "path": "<root>\\run\\native\\presentation-base-01\\launch.json",
+    "bytes": 34258,
+    "sha256": "ab7a2c83b70770e818a4703ebb0b78c67b9a54ab64b90758e9cd57c196f40604"
+  },
+  "prelaunch": {
+    "path": "<root>\\run\\native\\presentation-base-01\\evidence\\prelaunch.json",
+    "bytes": 81845,
+    "sha256": "d4b390f24e6943eb36550d72debbb0b793bcc3cf706604b116ae53c82d0bfe1a"
+  },
+  "receipt": {
+    "path": "<root>\\run\\native\\presentation-base-01\\evidence\\receipt.json",
+    "bytes": 1046,
+    "sha256": "a7b7c10299edfb1e3b44e9d4c0562bc8799745a7cf848a35bb06641eff47d878"
+  },
+  "events": {
+    "path": "<root>\\run\\native\\presentation-base-01\\evidence\\events.jsonl",
+    "bytes": 984,
+    "sha256": "223d31c6f32a3c5410d00c0dea3b62699360aa2cdde4c5d203f979c550a1eb6b"
+  },
+  "screenshots": [
+    {
+      "path": "<root>\\run\\native\\presentation-base-01\\evidence\\screenshots\\01-base-menu.png",
+      "bytes": 460826,
+      "sha256": "9c38aa43e8435e46e151be3954b47200426f4ee649c56340aea0c4d3dfa9e29b",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "candidateArtifacts": [
+    {
+      "role": "main-development",
+      "path": "<root>\\run\\native\\presentation-base-01\\evidence\\candidate-artifacts\\main-development.jar",
+      "bytes": 207969,
+      "sha256": "9bbbbe2a1fba6e94687e3e2fe4e3033a4a9c79eeb9908836cec0f25488b21aa2"
+    },
+    {
+      "role": "main-installable",
+      "path": "<root>\\run\\native\\presentation-base-01\\evidence\\candidate-artifacts\\main-installable.jar",
+      "bytes": 211008,
+      "sha256": "5630deba2b8b9b512d9f930bd0c9264a68bb2ae10079d4c0c882b5b452c5fa5d"
+    },
+    {
+      "role": "native-probe",
+      "path": "<root>\\run\\native\\presentation-base-01\\evidence\\candidate-artifacts\\native-probe.jar",
+      "bytes": 24519,
+      "sha256": "d449ca8aea46762b09977e1e99b64fefcf4b3895f6220968d333d1a1d49736b9"
+    }
+  ],
+  "sourceInputCount": 145,
+  "resolvedRuntimeCount": 148,
+  "testedArtifactMapping": "MCP development JARs on Cleanroom userdev",
+  "installableArtifactRuntimeQualified": false,
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "physicalInput": false
+}

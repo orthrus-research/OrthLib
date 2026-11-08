@@ -1,0 +1,91 @@
+{
+  "cleanroom-release": {
+    "url": "https://api.github.com/repos/CleanroomMC/Cleanroom/releases/latest",
+    "sha256": "ccfec98e9d6c9a1884667adb632b62bc930e11e769a375a9a824ce0738256ee0",
+    "selected": {
+      "tag_name": "0.7.14-alpha",
+      "published_at": "2026-10-28T21:40:59Z",
+      "html_url": "https://github.com/CleanroomMC/Cleanroom/releases/tag/0.7.14-alpha"
+    }
+  },
+  "cg-release": {
+    "url": "https://api.github.com/repos/CleanroomMC/CleanroomGradle/releases/latest",
+    "sha256": "eba7367b73e003270639b616ec7b01ad8fb61c6e8363a81ae91b6052badda091",
+    "selected": {
+      "tag_name": "0.23.0",
+      "published_at": "2026-10-28T19:58:00Z",
+      "html_url": "https://github.com/CleanroomMC/CleanroomGradle/releases/tag/0.23.0"
+    }
+  },
+  "temurin26": {
+    "url": "https://api.adoptium.net/v3/assets/version/26.0.2.1%2B1?architecture=x64&heap_size=normal&image_type=jdk&jvm_impl=hotspot&os=windows&vendor=eclipse",
+    "sha256": "a5e0623ac539a3c90b8a358272b596c496c59c44b2f45cae127fb7e8e22fb593",
+    "selected": {
+      "binaries": [
+        {
+          "architecture": "x64",
+          "download_count": 324978,
+          "heap_size": "normal",
+          "image_type": "jdk",
+          "installer": {
+            "checksum": "7983e6655af9fd546d1f5d9f9aa9ef83d2b5b32b32c51c77c2d44266826f3f95",
+            "checksum_link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi.sha256.txt",
+            "download_count": 8115,
+            "link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi",
+            "metadata_link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi.json",
+            "name": "OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi",
+            "signature_link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi.sig",
+            "size": 118657024
+          },
+          "jvm_impl": "hotspot",
+          "os": "windows",
+          "package": {
+            "checksum": "cf914bf4cc6bf9cedcabec216165bafd10331c5b4d4f2e424b55f6a2e68a1cf5",
+            "checksum_link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.zip.sha256.txt",
+            "download_count": 316863,
+            "link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.zip",
+            "metadata_link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.zip.json",
+            "name": "OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.zip",
+            "signature_link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.zip.sig",
+            "size": 144393579
+          },
+          "project": "jdk",
+          "scm_ref": "jdk-26.0.2.1+1_adopt",
+          "updated_at": "2026-08-28T11:46:57Z"
+        }
+      ],
+      "download_count": 1335604,
+      "id": "RE_kwDOPdJyvs4WbQDI.YyHWrG54rwkbWg==",
+      "release_link": "https://github.com/adoptium/temurin26-binaries/releases/tag/jdk-26.0.2.1%2B1",
+      "release_name": "jdk-26.0.2.1+1",
+      "release_notes": {
+        "link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk-release-notes_26.0.2.1_01.json",
+        "name": "OpenJDK26U-jdk-release-notes_26.0.2.1_01.json",
+        "size": 1305
+      },
+      "release_type": "ga",
+      "source": {
+        "link": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk-sources_26.0.2.1_1.tar.gz",
+        "name": "OpenJDK26U-jdk-sources_26.0.2.1_1.tar.gz",
+        "size": 122612826
+      },
+      "timestamp": "2026-08-25T08:11:37Z",
+      "updated_at": "2026-09-01T08:16:19Z",
+      "vendor": "eclipse",
+      "version_data": {
+        "build": 1,
+        "major": 26,
+        "minor": 0,
+        "openjdk_version": "26.0.2.1+1",
+        "patch": 1,
+        "security": 2,
+        "semver": "26.0.2+101"
+      }
+    }
+  },
+  "installed-distribution": {
+    "path": "<downloads>\\OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.msi",
+    "bytes": 118657024,
+    "sha256": "7983e6655af9fd546d1f5d9f9aa9ef83d2b5b32b32c51c77c2d44266826f3f95"
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "kind": "orthlib-native-chunk-qualification",
+  "reviewedAtUtc": "2026-11-06T22:29:36.046961+00:00",
+  "status": "passed",
+  "buildRun": "chunk-build-02",
+  "nativeRun": "chunk-native-01",
+  "buildTests": 316,
+  "nativeChecks": 26,
+  "target": {
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+  },
+  "sourceDigest": "9c867eb7b0ce17d65a5fc3b0f1bae3bafad24efdde111db9f3a9858b6af6f4e9",
+  "inputFingerprint": "281549667775ca6770d89dcab9de65e846561ab8cf4d449543aabbd297211bd4",
+  "testedArtifacts": [
+    {
+      "role": "orthlib",
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\build\\libs\\orthlib-0.5.0-dev.jar",
+      "bytes": 324219,
+      "sha256": "6e2c838a6f18f8d39425438a9ed61c4bb0e8798a82ed0cc75d435f0dc1b6c838",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    },
+    {
+      "role": "probe",
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\build\\libs\\orthlib-0.5.0-dev-chunk-probe.jar",
+      "bytes": 29872,
+      "sha256": "fe2c4e195f4f775b87381711f0eb52ca514914df7bb0c6f012a45e96eab5e5d0",
+      "classfileMajor": 70,
+      "classfileMinor": 0
+    }
+  ],
+  "sourceAudit": {
+    "all238ArchiveEntriesMatchLaunchHashes": true,
+    "buildSourceEqualsNativeSource": true,
+    "fixtureAndHarness": [
+      {
+        "path": "src/chunkProbe/java/dev/orthlib/verification/chunk/ChunkProbeClient.java",
+        "sha256": "9104fc9b5f5a4d8230dc664ab59aaab0411e198bb280cc0546b71a77881ba400",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      },
+      {
+        "path": "src/chunkProbe/java/dev/orthlib/verification/chunk/ChunkProbeMod.java",
+        "sha256": "bd08ee7cf15702c588fa5106505e4b8b8e7acdf783c0fc33e68b9ba8d319d5ac",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      },
+      {
+        "path": "src/chunkProbe/java/dev/orthlib/verification/chunk/ChunkReceipt.java",
+        "sha256": "036f5220ebf8f3ecfe16f534652b8a8e900fccd69b2d8bf17a79644dea86c6f1",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      },
+      {
+        "path": "src/chunkProbe/java/dev/orthlib/verification/chunk/ObservedRenderChunk.java",
+        "sha256": "0f22fdf30c839ec666f05509a55fc83b29983f90696abe2d69da275932cb474c",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      },
+      {
+        "path": "src/chunkProbe/resources/mcmod.info",
+        "sha256": "7c5f3e2e7750d04211ea23bf100dacdb34c2f5526eed31789034d4d96121daf5",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      },
+      {
+        "path": "verification/chunk/README.md",
+        "sha256": "929ab7e320b67e71d84f4436ae9d854145b4f1bc3d5156ea58c27387971dbb90",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      },
+      {
+        "path": "verification/chunk/profile.json",
+        "sha256": "473ef6b62fe4c867f55aa988aa7e9f809b09a2f989539bab0db56764edc714fc",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      },
+      {
+        "path": "verification/chunk/runtime.py",
+        "sha256": "a2bab4f5e8dceba485506c2e40b4db2615873b20c294453ee55f3ec7596238ad",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      },
+      {
+        "path": "verification/chunk/test_chunk_tools.py",
+        "sha256": "63366bc82753501845d813a918788a9ee65d64902b1086a7fcc94087075f5c6d",
+        "residentMatches": true,
+        "frozenMatches": true,
+        "archiveMatches": true
+      }
+    ]
+  },
+  "lifecycle": {
+    "world": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\client\\saves\\orthlib-chunk-chunk-native-01",
+    "clientThreadId": 3,
+    "workerThreadId": 60,
+    "capturedRequestId": 2,
+    "currentRequestId": 5,
+    "publishedRequestId": 5,
+    "stalePreparations": 3,
+    "stalePublications": 0,
+    "createdVbos": 4,
+    "deletedVbos": 4,
+    "liveVbos": 0,
+    "atlasGenerationBefore": 1,
+    "atlasGenerationAfter": 2,
+    "liveBlockReads": 47392,
+    "liveLightReads": 13831,
+    "uploadedBytes": 29568
+  },
+  "attempts": [
+    {
+      "request": 1,
+      "worldIncarnation": 1,
+      "atlasGeneration": 1,
+      "captureThread": 3,
+      "workerThread": 60,
+      "publicationThread": 3,
+      "publicationRequest": 1,
+      "publicationIncarnation": 1,
+      "publicationGeneration": 1,
+      "held": false,
+      "cpuComplete": true,
+      "returned": true,
+      "published": true,
+      "blockReads": 47392,
+      "lightReads": 13831,
+      "ownerReads": 0,
+      "otherReads": 0
+    },
+    {
+      "request": 2,
+      "worldIncarnation": 1,
+      "atlasGeneration": 1,
+      "captureThread": 3,
+      "workerThread": 61,
+      "publicationThread": 0,
+      "publicationRequest": 0,
+      "publicationIncarnation": 0,
+      "publicationGeneration": 0,
+      "held": true,
+      "cpuComplete": true,
+      "returned": true,
+      "published": false,
+      "blockReads": 47392,
+      "lightReads": 13831,
+      "ownerReads": 0,
+      "otherReads": 0
+    },
+    {
+      "request": 3,
+      "worldIncarnation": 1,
+      "atlasGeneration": 1,
+      "captureThread": 3,
+      "workerThread": 60,
+      "publicationThread": 3,
+      "publicationRequest": 3,
+      "publicationIncarnation": 1,
+      "publicationGeneration": 1,
+      "held": false,
+      "cpuComplete": true,
+      "returned": true,
+      "published": true,
+      "blockReads": 47392,
+      "lightReads": 13831,
+      "ownerReads": 0,
+      "otherReads": 0
+    },
+    {
+      "request": 4,
+      "worldIncarnation": 1,
+      "atlasGeneration": 1,
+      "captureThread": 3,
+      "workerThread": 61,
+      "publicationThread": 0,
+      "publicationRequest": 0,
+      "publicationIncarnation": 0,
+      "publicationGeneration": 0,
+      "held": true,
+      "cpuComplete": true,
+      "returned": true,
+      "published": false,
+      "blockReads": 47392,
+      "lightReads": 13831,
+      "ownerReads": 0,
+      "otherReads": 0
+    },
+    {
+      "request": 5,
+      "worldIncarnation": 1,
+      "atlasGeneration": 2,
+      "captureThread": 3,
+      "workerThread": 60,
+      "publicationThread": 3,
+      "publicationRequest": 5,
+      "publicationIncarnation": 1,
+      "publicationGeneration": 2,
+      "held": false,
+      "cpuComplete": true,
+      "returned": true,
+      "published": true,
+      "blockReads": 47392,
+      "lightReads": 13831,
+      "ownerReads": 0,
+      "otherReads": 0
+    },
+    {
+      "request": 6,
+      "worldIncarnation": 1,
+      "atlasGeneration": 2,
+      "captureThread": 3,
+      "workerThread": 61,
+      "publicationThread": 0,
+      "publicationRequest": 0,
+      "publicationIncarnation": 0,
+      "publicationGeneration": 0,
+      "held": true,
+      "cpuComplete": true,
+      "returned": true,
+      "published": false,
+      "blockReads": 47392,
+      "lightReads": 13831,
+      "ownerReads": 0,
+      "otherReads": 0
+    }
+  ],
+  "copies": [
+    {
+      "copy": "native/receipt.json",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\evidence\\receipt.json",
+      "bytes": 10585,
+      "sha256": "5b35f72239a49be153e91b5ce907eb52faf71e6063001a395d6f7339d1f891c7"
+    },
+    {
+      "copy": "native/collection.json",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\evidence\\collection.json",
+      "bytes": 10168,
+      "sha256": "d377991b9de9376539ff8a6fb669c7a9131eead66ae2a1eb29840e9a9044dc2a"
+    },
+    {
+      "copy": "native/process.log",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\process.log",
+      "bytes": 17163,
+      "sha256": "64e29a71358592e51179baa606ea04bb5436a7a47d781313b154abddbc93695f"
+    },
+    {
+      "copy": "platform.json",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\verification\\platform.json",
+      "bytes": 576,
+      "sha256": "4548ee1a49364627e068ab2f1507a5bfd20bae342187f7f3d6bc2373be7e5240"
+    },
+    {
+      "copy": "profile.json",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\verification\\chunk\\profile.json",
+      "bytes": 1224,
+      "sha256": "473ef6b62fe4c867f55aa988aa7e9f809b09a2f989539bab0db56764edc714fc"
+    },
+    {
+      "copy": "native/screenshots/chunk-world.png",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\evidence\\screenshots\\chunk-world.png",
+      "bytes": 295878,
+      "sha256": "14f4f1953db80a92bfa6e5a56e084af9b8ef5ca802d52c34f8fc0f40a3a9f69f"
+    },
+    {
+      "copy": "native/screenshots/chunk-main-menu.png",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\evidence\\screenshots\\chunk-main-menu.png",
+      "bytes": 367317,
+      "sha256": "c21729462ef21d05ea6f6fc09deca5561e1145f3c71c8335a3dce11908685470"
+    },
+    {
+      "copy": "build-failed/build.json",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\evidence\\p0\\chunk-build-01\\build.json",
+      "bytes": 70406,
+      "sha256": "e01fd19fb363ac6d4fe3cfe0da3cb8d9fdff37d03b02f0932a7d220dbcf86e55"
+    },
+    {
+      "copy": "build-failed/build.log",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\evidence\\p0\\chunk-build-01\\build.log",
+      "bytes": 4146,
+      "sha256": "41b47d059bc2adacc1a469edc1d79311e4002aff303d4f073c326443f3aebaa8"
+    },
+    {
+      "copy": "build-passed/build.json",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\evidence\\p0\\chunk-build-02\\build.json",
+      "bytes": 83562,
+      "sha256": "21349d561f6eabf6dc0ebc90bef1e6942e8c027a8e80a85a74d588bd0896944d"
+    },
+    {
+      "copy": "build-passed/build.log",
+      "source": "<root>\\.worktrees\\qualification-chunk-01\\evidence\\p0\\chunk-build-02\\build.log",
+      "bytes": 3114,
+      "sha256": "78f2649d00ab1afa350afb8476b467836380685972997c2d67a93d2a803a1015"
+    }
+  ],
+  "retainedExternalEvidence": [
+    {
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\launch.json",
+      "bytes": 760663,
+      "sha256": "d852712ab39d2e8c1971cb4f2c6865c7e76564a8b7e4be1ed19d8bbad849548f"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\evidence\\source-snapshot.zip",
+      "bytes": 465522,
+      "sha256": "3ac36c6e97e1dbd09e7adc0c39d65e14097e2ad54d7d6bfd4d59821d02088666"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\client\\class-load.log",
+      "bytes": 2844440,
+      "sha256": "bd015c4b89a49c63317cc6a2966f1bea3bf77bd71f4d193106b0eddbd46fd6c4"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\client\\native-libraries.log",
+      "bytes": 146902,
+      "sha256": "e95a5c9adbb0a680d9aa69f95ab4dc4c10defdcb81c6381422ba1752dc5c95be"
+    },
+    {
+      "path": "<root>\\.worktrees\\qualification-chunk-01\\run\\chunk\\chunk-native-01\\client\\saves\\orthlib-chunk-chunk-native-01\\level.dat",
+      "bytes": 13209,
+      "sha256": "cd631db73286760ab6a099761cc185a945c3cc27871e8f5444f207b22e64d54a"
+    }
+  ],
+  "reviewScope": "Exact installed native nonempty chunk seam; observation delegates publication unconditionally. Native cancellation follows explicit host invalidation.",
+  "agentVisualReview": "World capture shows glass over gold replacement with adjacent glowstone on flat terrain; second capture shows disconnected native main menu. This is not human visual acceptance.",
+  "fullPackQualified": false,
+  "humanVisualAcceptance": false,
+  "consumerMigrationQualified": false,
+  "emptyChunkPublicationQualified": false,
+  "performanceClaim": false,
+  "priorFailure": {
+    "buildRun": "chunk-build-01",
+    "status": "failed",
+    "reason": "Renamer auto-attached optional Cubature remap to assemble; missing owner input correctly failed verification. Explicit production assemble dependencies repaired isolation; failed receipt retained."
+  },
+  "independentReview": {
+    "status": "no-blocking-defect",
+    "sourceAndArtifactHashesRechecked": true,
+    "allSixAttemptRecordsCheckedAgainstSource": true,
+    "nativeProcessExitCode": 0,
+    "publicationThreadScope": "nonempty solid-layer upload only",
+    "privateVboDrawn": false,
+    "collectorRecomputesDetailedAttemptConsistency": false,
+    "additionalBuildsOrLaunches": 0
+  }
+}

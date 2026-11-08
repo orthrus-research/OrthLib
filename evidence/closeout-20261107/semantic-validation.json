@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "mode": "read-only-bindings",
+  "semanticSufficiencyAutomaticallyProved": false,
+  "members": 611,
+  "sourceOccurrences": 4668,
+  "coverageGroups": 16,
+  "gapFamilies": 15,
+  "boundFiles": 654,
+  "pendingClaims": [],
+  "pendingFinalReview": [],
+  "libraryScopeComplete": true,
+  "errors": []
+}

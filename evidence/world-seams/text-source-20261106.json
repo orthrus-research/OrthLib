@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "capturedAtUtc": "2026-11-06T21:59:14.636800+00:00",
+  "scope": "Selected commit objects; historical worktree not repointed or modified",
+  "repository": {
+    "path": "<root>\\reference\\Cleanroom\\module\\kirino",
+    "head": "4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6",
+    "status": ""
+  },
+  "selectedCommit": "9d446db2deaa505d5dd66b488a1af8c385ff27de",
+  "comparisonCommit": "4f65c8c010c18c61e7f7ed3ae0fabdb909b77de6",
+  "sourceFiles": [
+    {
+      "path": "src/main/java/com/cleanroommc/kirino/ui/simpletext/SimpleTextRuntime.java",
+      "bytes": 31001,
+      "sha256": "f657d7f8da3bdf15de822081a9da654822f0c3d0a9143de85fae8590b2a8a16e",
+      "matchesHistoricalObjectExactly": true
+    },
+    {
+      "path": "src/main/java/com/cleanroommc/kirino/ui/font/McTtfFontManager.java",
+      "bytes": 11558,
+      "sha256": "6e7bff25fe1c9cdc03a2068e4c7668ab010413c2e8af6914ccc45caffebf3ff2",
+      "matchesHistoricalObjectExactly": true
+    },
+    {
+      "path": "docs/simpletext/simpletext_usage.md",
+      "bytes": 5504,
+      "sha256": "431499cf773ad569a210f3e29d4231266443224a9c82ecc78692292438521d7f",
+      "matchesHistoricalObjectExactly": true
+    },
+    {
+      "path": "src/main/java/com/cleanroommc/kirino/KirinoClientCore.java",
+      "bytes": 38017,
+      "sha256": "b889dd961fedbce45982d38084e6e47d2863116dff0fca0f3da72f7ea15ff966",
+      "matchesHistoricalObjectExactly": true
+    }
+  ],
+  "consumerGap": "not established",
+  "nativeQualification": false
+}
