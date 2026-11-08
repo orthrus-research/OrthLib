@@ -16,7 +16,8 @@ opened a PR or published artifacts. Existing retained auxiliary worktrees are:
 | `.worktrees/validation` | `contracts/validation` |
 
 The 6 November implementation also retains `.worktrees/world-compatibility`
-on `feat/world-compatibility` and detached qualification snapshots:
+on `feat/world-compatibility`. It was qualified through detached snapshots,
+listed here by name because evidence and docs cite them:
 
 | Snapshot | Recorded scope |
 | --- | --- |
@@ -32,11 +33,14 @@ on `feat/world-compatibility` and detached qualification snapshots:
 | `.worktrees/qualification-coverage-03` | Accepted surfaces profile; first build receipt rejects a changing tooling log, while the fresh build receipt passes. Support's native checks pass but collection rejects premature camera admission. |
 | `.worktrees/qualification-coverage-04` | Accepted support profile after exact initial pose admission; production artifacts remain unchanged. |
 
-These snapshots preserve copied uncommitted source and exact build receipts;
-their detached Git HEAD alone does not identify the tested source. Keep them
-unchanged while the resident checkout develops subsequent slices.
-The unbuilt `.worktrees/qualification-mesh-costs-01` snapshot is retained as a
-superseded fixture candidate; its cleanup/collector review fixes are in `-02`.
+The snapshot directories were retired on 8 November 2026 and no longer exist
+in the workspace; the copied uncommitted source they held was archived outside
+the repository. Source and artifact identities in the recorded evidence, not
+the directory names above, identify each tested candidate. The unbuilt
+`qualification-mesh-costs-01` snapshot was a superseded fixture candidate; its
+cleanup/collector review fixes are in `-02`. New qualification candidates are
+committed on named local branches under `.worktrees/`, based on the working
+branch tip, so a commit identifies the tested source.
 
 The current [master plan 2](master-plan-2.md) pins Java 26 and the latest released
 CleanroomMC. The build/harness now read the exact Java 26 target from
