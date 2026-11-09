@@ -39,6 +39,10 @@ ray-admission repair, current artifact identity, and fresh exported and installe
 regressions. The [implementation handoff](docs/master-plan-2-completion.md) maps
 the completed plan and its conditional boundaries.
 
+[World contracts](docs/world-contracts.md) provide explicit legal bounds,
+full-footprint containment and owner-supplied loaded-only block observations.
+Signal menus, MUI widgets, GTCEu machine behavior and renderers belong to future consumers.
+
 
 ## Build
 
@@ -91,6 +95,7 @@ ordinary JVM tests and tooling; it is not a promise of Java 8 or stock Forge sup
 | `core`, ownership/scheduling | Resource scopes with identity-safe early-release leases and reverse cleanup; latest-request admission and cooperative cancellation without an executor. |
 | `core`, change/quantity | Prepared reversible settings edits and exact partial-transfer remainders with explicit uncertain ownership. |
 | `core`, scheduling/rules/transform | Wake/retry gates, three-state rules and owned attempt-scoped transformations. |
+| `core`, world | Explicit vertical/horizontal bounds, complete XYZ keys and known/unavailable/outside block observations. |
 | `dev.orthlib.minecraft.nbt` | Exact-tag, versioned decoding of already-materialized native trees, validated before copying. |
 | `core`, document/persistence | Bounded original-byte loading, strict UTF-8, explicit forward migration and required-atomic single-file replacement. |
 | `core`, geometry | Bounded surface picking over ordered indexed boxes with explicit inside-origin, tie and affine-transform semantics. |
@@ -185,6 +190,10 @@ Evidence: [build log](evidence/reusable-contracts-build.log),
 [MUI compile probe](evidence/mui-compile-probe.json) and
 [dependency provenance](evidence/cleanroom-provenance.json).
 [verification/README.md](verification/README.md) reproduces them.
+
+The world-contract slice has its own [build and consumer receipt](evidence/world-contracts.json)
+and [reproduction instructions](docs/world-contracts.md). It adds no Minecraft or
+Cubature adapter and does not qualify gameplay on either runtime.
 
 ## Source provenance
 

@@ -1,6 +1,7 @@
 .gradle/
 .local/
 .worktrees/
+.local/
 **/build/
 reference/
 run/

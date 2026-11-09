@@ -1,10 +1,5 @@
 # World compatibility helper candidates
 
-The [master plan 2](master-plan-2.md#candidate-and-handoff-accounting) assigns every
-candidate below to a shared capability, owner follow-up or deferred consumer
-composition. This catalogue retains its original source and runtime boundaries;
-implementation requires refreshed sources on the selected latest CleanroomMC.
-
 This catalogue identifies **25 candidate groups** where ordinary Minecraft
 1.12.2 calls carry assumptions that consumers of tall, deep, sparsely resident
 cubic worlds must reconcile. The strongest first family is **bounds,
@@ -40,12 +35,9 @@ class probes are recorded in
 - The evidenced model is an expanded **Cartesian** vertical domain, cubic
   residency and deferred preparation/delivery. Wrapped coordinates, spherical
   topology and changed gravity are separate hypothetical extensions.
-- At the original catalogue checkpoint, OrthLib used Java 25/Cleanroom
-  0.7.12-alpha. Cubature/Riven's then-documented Cleanroom 0.7.9-alpha/Java 26
-  lane was not qualified by that audit. The current OrthLib target is the exact
-  Java 26 lock; subsequent [world qualification](world-native-validation.md) and
-  [final family dispositions](acceptance/r3-final-reconciliation.md#conditional-plan-decisions)
-  retain their own source and runtime identities. No Minecraft world,
+- OrthLib remains Java 25/Cleanroom 0.7.12-alpha. Cubature/Riven's distinct
+  documented Cleanroom 0.7.9-alpha/Java 26 runtime lane is not qualified by this
+  audit. No Minecraft world,
   client or server was launched for this catalogue, and no Cubature/Riven
   implementation was changed.
 
@@ -548,46 +540,46 @@ No production implementation is included by this catalogue. The source-backed
 owner follow-ups W11, W12, W16 and W22 are particularly useful targeted
 reproduction tasks; they are not authorization to patch the entire engine.
 
-[N-World-Bounds]: <root>/.local/world-candidates/native-out/net/minecraft/world/World.java:225
-[N-Border]: <root>/.local/world-candidates/native-out/net/minecraft/world/border/WorldBorder.java:26
-[N-Block-Read]: <root>/.local/world-candidates/native-out/net/minecraft/world/World.java:767
-[N-Loaded]: <root>/.local/world-candidates/native-out/net/minecraft/world/World.java:238
-[N-Collision]: <root>/.local/world-candidates/native-out/net/minecraft/world/World.java:1150
-[N-Teleport]: <root>/.local/world-candidates/native-out/net/minecraft/network/NetHandlerPlayServer.java:550
-[N-Teleport-ACK]: <root>/.local/world-candidates/native-out/net/minecraft/network/NetHandlerPlayServer.java:379
-[N-Respawn]: <root>/.local/world-candidates/native-out/net/minecraft/server/management/PlayerList.java:465
-[N-Transfer]: <root>/.local/world-candidates/native-out/net/minecraft/server/management/PlayerList.java:568
-[N-Change-Dimension]: <root>/.local/world-candidates/native-out/net/minecraft/entity/player/EntityPlayerMP.java:549
-[N-Attempt-Teleport]: <root>/.local/world-candidates/native-out/net/minecraft/entity/EntityLivingBase.java:2356
-[N-Chorus]: <root>/.local/world-candidates/native-out/net/minecraft/item/ItemChorusFruit.java:25
-[N-Pearl]: <root>/.local/world-candidates/native-out/net/minecraft/entity/item/EntityEnderPearl.java:106
-[N-Bed-Spawn]: <root>/.local/world-candidates/native-out/net/minecraft/entity/player/EntityPlayer.java:1452
-[N-Bed-Exit]: <root>/.local/world-candidates/native-out/net/minecraft/block/BlockBed.java:207
-[N-Command-TP]: <root>/.local/world-candidates/native-out/net/minecraft/command/CommandTP.java:55
-[N-Spread]: <root>/.local/world-candidates/native-out/net/minecraft/command/CommandSpreadPlayers.java:324
-[N-Gateway]: <root>/.local/world-candidates/native-out/net/minecraft/tileentity/TileEntityEndGateway.java:175
-[N-Portal]: <root>/.local/world-candidates/native-out/net/minecraft/world/Teleporter.java:82
-[N-Column-Height]: <root>/.local/world-candidates/native-out/net/minecraft/world/World.java:649
-[N-BlockPos]: <root>/.local/world-candidates/native-out/net/minecraft/util/math/BlockPos.java:154
-[N-ChunkPos]: <root>/.local/world-candidates/native-out/net/minecraft/util/math/ChunkPos.java:14
-[N-NBT-Pos]: <root>/.local/world-candidates/native-out/net/minecraft/nbt/NBTUtil.java:165
-[N-PathPoint]: <root>/.local/world-candidates/native-out/net/minecraft/pathfinding/PathPoint.java:46
-[N-NodeProcessor]: <root>/.local/world-candidates/native-out/net/minecraft/pathfinding/NodeProcessor.java:33
-[N-Chunk-Arrays]: <root>/.local/world-candidates/native-out/net/minecraft/world/chunk/Chunk.java:67
-[N-Entity-Lists]: <root>/.local/world-candidates/native-out/net/minecraft/world/chunk/Chunk.java:1161
-[N-Block-Iteration]: <root>/.local/world-candidates/native-out/net/minecraft/util/math/BlockPos.java:165
-[N-ChunkCache]: <root>/.local/world-candidates/native-out/net/minecraft/world/ChunkCache.java:22
-[N-Ray]: <root>/.local/world-candidates/native-out/net/minecraft/world/World.java:791
-[N-Path-Ground]: <root>/.local/world-candidates/native-out/net/minecraft/pathfinding/PathNavigateGround.java:38
-[N-Walk]: <root>/.local/world-candidates/native-out/net/minecraft/pathfinding/WalkNodeProcessor.java:40
-[N-Beacon]: <root>/.local/world-candidates/native-out/net/minecraft/tileentity/TileEntityBeacon.java:81
-[N-Beacon-Async]: <root>/.local/world-candidates/native-out/net/minecraft/block/BlockBeacon.java:114
-[N-Snowman]: <root>/.local/world-candidates/native-out/net/minecraft/entity/monster/EntitySnowman.java:97
-[N-Rain]: <root>/.local/world-candidates/native-out/net/minecraft/client/renderer/EntityRenderer.java:1432
-[N-Fog]: <root>/.local/world-candidates/native-out/net/minecraft/client/renderer/EntityRenderer.java:1642
-[N-Spawner]: <root>/.local/world-candidates/native-out/net/minecraft/world/WorldEntitySpawner.java:164
-[N-ViewFrustum]: <root>/.local/world-candidates/native-out/net/minecraft/client/renderer/ViewFrustum.java:53
-[N-Void]: <root>/.local/world-candidates/native-out/net/minecraft/entity/Entity.java:457
+[N-World-Bounds]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:225
+[N-Border]: ../.local/world-candidates/native-out/net/minecraft/world/border/WorldBorder.java:26
+[N-Block-Read]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:767
+[N-Loaded]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:238
+[N-Collision]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:1150
+[N-Teleport]: ../.local/world-candidates/native-out/net/minecraft/network/NetHandlerPlayServer.java:550
+[N-Teleport-ACK]: ../.local/world-candidates/native-out/net/minecraft/network/NetHandlerPlayServer.java:379
+[N-Respawn]: ../.local/world-candidates/native-out/net/minecraft/server/management/PlayerList.java:465
+[N-Transfer]: ../.local/world-candidates/native-out/net/minecraft/server/management/PlayerList.java:568
+[N-Change-Dimension]: ../.local/world-candidates/native-out/net/minecraft/entity/player/EntityPlayerMP.java:549
+[N-Attempt-Teleport]: ../.local/world-candidates/native-out/net/minecraft/entity/EntityLivingBase.java:2356
+[N-Chorus]: ../.local/world-candidates/native-out/net/minecraft/item/ItemChorusFruit.java:25
+[N-Pearl]: ../.local/world-candidates/native-out/net/minecraft/entity/item/EntityEnderPearl.java:106
+[N-Bed-Spawn]: ../.local/world-candidates/native-out/net/minecraft/entity/player/EntityPlayer.java:1452
+[N-Bed-Exit]: ../.local/world-candidates/native-out/net/minecraft/block/BlockBed.java:207
+[N-Command-TP]: ../.local/world-candidates/native-out/net/minecraft/command/CommandTP.java:55
+[N-Spread]: ../.local/world-candidates/native-out/net/minecraft/command/CommandSpreadPlayers.java:324
+[N-Gateway]: ../.local/world-candidates/native-out/net/minecraft/tileentity/TileEntityEndGateway.java:175
+[N-Portal]: ../.local/world-candidates/native-out/net/minecraft/world/Teleporter.java:82
+[N-Column-Height]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:649
+[N-BlockPos]: ../.local/world-candidates/native-out/net/minecraft/util/math/BlockPos.java:154
+[N-ChunkPos]: ../.local/world-candidates/native-out/net/minecraft/util/math/ChunkPos.java:14
+[N-NBT-Pos]: ../.local/world-candidates/native-out/net/minecraft/nbt/NBTUtil.java:165
+[N-PathPoint]: ../.local/world-candidates/native-out/net/minecraft/pathfinding/PathPoint.java:46
+[N-NodeProcessor]: ../.local/world-candidates/native-out/net/minecraft/pathfinding/NodeProcessor.java:33
+[N-Chunk-Arrays]: ../.local/world-candidates/native-out/net/minecraft/world/chunk/Chunk.java:67
+[N-Entity-Lists]: ../.local/world-candidates/native-out/net/minecraft/world/chunk/Chunk.java:1161
+[N-Block-Iteration]: ../.local/world-candidates/native-out/net/minecraft/util/math/BlockPos.java:165
+[N-ChunkCache]: ../.local/world-candidates/native-out/net/minecraft/world/ChunkCache.java:22
+[N-Ray]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:791
+[N-Path-Ground]: ../.local/world-candidates/native-out/net/minecraft/pathfinding/PathNavigateGround.java:38
+[N-Walk]: ../.local/world-candidates/native-out/net/minecraft/pathfinding/WalkNodeProcessor.java:40
+[N-Beacon]: ../.local/world-candidates/native-out/net/minecraft/tileentity/TileEntityBeacon.java:81
+[N-Beacon-Async]: ../.local/world-candidates/native-out/net/minecraft/block/BlockBeacon.java:114
+[N-Snowman]: ../.local/world-candidates/native-out/net/minecraft/entity/monster/EntitySnowman.java:97
+[N-Rain]: ../.local/world-candidates/native-out/net/minecraft/client/renderer/EntityRenderer.java:1432
+[N-Fog]: ../.local/world-candidates/native-out/net/minecraft/client/renderer/EntityRenderer.java:1642
+[N-Spawner]: ../.local/world-candidates/native-out/net/minecraft/world/WorldEntitySpawner.java:164
+[N-ViewFrustum]: ../.local/world-candidates/native-out/net/minecraft/client/renderer/ViewFrustum.java:53
+[N-Void]: ../.local/world-candidates/native-out/net/minecraft/entity/Entity.java:457
 [C-MinMax]: <riven>/dev/CubicChunks/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IMinMaxHeight.java:39
 [C-Cube-Provider]: <riven>/dev/CubicChunks/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubeProvider.java:38
 [C-Force-Cube]: <riven>/dev/CubicChunks/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorldServer.java:69
@@ -630,8 +622,8 @@ reproduction tasks; they are not authorization to patch the entire engine.
 [C-Ticks]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldServer.java:276
 [C-ViewFrustum]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinViewFrustum_RenderHeightFix.java:48
 [C-RenderGlobal]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinRenderGlobal.java:198
-[N-Fill-Volume]: <root>/.local/world-candidates/native-out/net/minecraft/command/CommandFill.java:58
-[N-Clone-Volume]: <root>/.local/world-candidates/native-out/net/minecraft/command/CommandClone.java:49
+[N-Fill-Volume]: ../.local/world-candidates/native-out/net/minecraft/command/CommandFill.java:58
+[N-Clone-Volume]: ../.local/world-candidates/native-out/net/minecraft/command/CommandClone.java:49
 [C-Fill]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandFill.java:73
 [C-Clone]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandsHeightLimits.java:45
 [C-Void]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntity_DeathFix.java:48
