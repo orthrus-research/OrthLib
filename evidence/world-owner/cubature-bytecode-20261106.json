@@ -1,9 +1,16 @@
 {
-  "schema": 1,
-  "artifact": "<root>/.local/owner-qualification/cubature-70ed8b1/Cubature-cleanroom.jar",
-  "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826",
-  "tool": "<jdk>\\bin\\javap.exe",
-  "javaVersion": "openjdk version \"26.0.2.1\" 2026-08-18\nOpenJDK Runtime Environment Temurin-26.0.2.1+1 (build 26.0.2.1+1)\nOpenJDK 64-Bit Server VM Temurin-26.0.2.1+1 (build 26.0.2.1+1, mixed mode, sharing)\n",
+  "schema": 2,
+  "artifact": {
+    "repository": "orthrus-research/Riven",
+    "commit": "6be08046b6111ba2bb0295f3e98b50d1eb5f39f7",
+    "path": "dev/pins/Cubature-cleanroom.jar",
+    "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826"
+  },
+  "tool": "javap",
+  "jdk": {
+    "runtimeVersion": "26.0.2.1+1",
+    "vendor": "Eclipse Adoptium"
+  },
   "scope": "Selected installed owner methods; static disassembly is not native execution evidence",
   "methods": [
     {

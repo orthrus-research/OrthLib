@@ -1,14 +1,14 @@
 {
   "prepared_at_utc": "2026-10-29T16:31:59.572705+00:00",
-  "revised_at_utc": "2026-11-08T23:10:02.006424+00:00",
+  "revised_at_utc": "2026-11-09T22:22:28.165088+00:00",
   "first_slice_commit": "2282e70fe80e0148a0afbd10e9561bca2129c786",
   "status": "Prepared input and design only; no adapter implemented or compiled",
   "brief": {
     "path": "docs/world-next-bundle.md",
-    "sha256": "8cb5c79c9ed9283796ed2649853c7fb6ca75e41e0e8a316dd85c6b96a290e059"
+    "sha256": "9db30f957412b3bf95c46234b72765aa4da6bcd1499aadb21df6652c56380ed9"
   },
   "cubature": {
-    "root": "<cubature>",
+    "repository": "orthrus-research/Cubature",
     "compile_input_candidate_commit": "9e45a6fa67de7d363146f01625ddfd6ec0a6354b",
     "inspected_head": "7c43f694f7e8bc374fb2d2975e1d08f96f6b8346",
     "working_tree_status": [
@@ -17,14 +17,18 @@
     ],
     "artifacts": [
       {
-        "path": "<riven>/dev/pins/Cubature-cleanroom.jar",
+        "path": "dev/pins/Cubature-cleanroom.jar",
         "bytes": 1064007,
-        "sha256": "8447ad306330f053338c5c0dd6f20846dc2ebdfeb6d36a1a9dce93c86f1f46ee"
+        "sha256": "8447ad306330f053338c5c0dd6f20846dc2ebdfeb6d36a1a9dce93c86f1f46ee",
+        "repository": "orthrus-research/Riven",
+        "commit": "b8ffcfd06e724ff11d7b2ff467c612bfbadef322"
       },
       {
-        "path": "<riven>/dev/pins/Cubature-cleanroom-sources.jar",
+        "path": "dev/pins/Cubature-cleanroom-sources.jar",
         "bytes": 872206,
-        "sha256": "290f76f6f95254418b5aeed15d6adb40ae17bbdde0a95a430211d880e2b0d4e3"
+        "sha256": "290f76f6f95254418b5aeed15d6adb40ae17bbdde0a95a430211d880e2b0d4e3",
+        "repository": "orthrus-research/Riven",
+        "commit": "b8ffcfd06e724ff11d7b2ff467c612bfbadef322"
       }
     ],
     "source_matches": {
@@ -142,5 +146,5 @@
     "native_runtime_support_qualified": false
   },
   "runtime_boundary": "OrthLib targets its platform lock (Cleanroom 0.7.14-alpha/Java 26); Riven runtime Cleanroom0.7.9-alpha/Java26 is separate",
-  "path_redaction": "Absolute machine paths are replaced with placeholders: <riven> is the Riven repository root; <cubature> is the Cubature checkout (inspected at <riven>/dev/CubicChunks). Source paths are relative to the Cubature repository root."
+  "path_redaction": "No machine path is recorded: Cubature source paths are relative to orthrus-research/Cubature, and each pinned artifact is a path in orthrus-research/Riven at the commit named with it (a build output there, identified by its SHA-256)."
 }

@@ -17,11 +17,14 @@ capture on 6 November 2026.
 
 | Input | Identity |
 | --- | --- |
-| Riven checkout | `<riven>`, `6be08046b6111ba2bb0295f3e98b50d1eb5f39f7` |
-| Cubature checkout | `<riven>\dev\CubicChunks`, `70ed8b18022f34476678f4222ec7b8a85a31bc01` |
-| Owner lock | `<riven>\dev\cc.lock.json`; SHA-256 `9e1a9f772af239fdb0a15446d95d6ffc57c8a4042f5429cd0622a7bd80cc5e38` |
-| Cubature binary | `<riven>\dev\pins\Cubature-cleanroom.jar`; 1,125,087 bytes; SHA-256 `8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826` |
-| Cubature sources | `<riven>\dev\pins\Cubature-cleanroom-sources.jar`; SHA-256 `97f56d6c752dc2e8e57aaebd1f9541fa1048fd7f56e89d8279e50ab346d93063` |
+| Riven | [`6be08046`](https://github.com/orthrus-research/Riven/tree/6be08046b6111ba2bb0295f3e98b50d1eb5f39f7) of orthrus-research/Riven |
+| Cubature | [`70ed8b18`](https://github.com/orthrus-research/Cubature/tree/70ed8b18022f34476678f4222ec7b8a85a31bc01) of orthrus-research/Cubature |
+| Owner lock | Riven [`dev/cc.lock.json`](https://github.com/orthrus-research/Riven/blob/6be08046b6111ba2bb0295f3e98b50d1eb5f39f7/dev/cc.lock.json); SHA-256 `9e1a9f772af239fdb0a15446d95d6ffc57c8a4042f5429cd0622a7bd80cc5e38` |
+| Cubature binary | Riven `dev/pins/Cubature-cleanroom.jar` (a build output); 1,125,087 bytes; SHA-256 `8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826` |
+| Cubature sources | Riven `dev/pins/Cubature-cleanroom-sources.jar`; SHA-256 `97f56d6c752dc2e8e57aaebd1f9541fa1048fd7f56e89d8279e50ab346d93063` |
+
+`evidence/world-seams/capture.py --check` regenerates this record from those
+commits (read with `git show` from sibling checkouts) and the pinned JARs.
 
 All 16 selected Cubature Java files match the pinned sources archive after line
 ending normalization. The binary declares `ModType: CRL` and implementation

@@ -23,12 +23,14 @@ and all native collision callbacks remain with their owners.
 ## Exact candidate input, already checked
 
 Use Cubature commit `9e45a6fa67de7d363146f01625ddfd6ec0a6354b` as the initial
-compile-input candidate, with Riven's existing verified artifacts:
+compile-input candidate, with the artifacts Riven pinned for it (Riven
+`b8ffcfd0`, [`dev/cc.lock.json`](https://github.com/orthrus-research/Riven/blob/b8ffcfd06e724ff11d7b2ff467c612bfbadef322/dev/cc.lock.json); the JARs are build outputs, identified
+by hash):
 
-| Artifact | SHA-256 |
+| Artifact (path in Riven) | SHA-256 |
 | --- | --- |
-| `<riven>/dev/pins/Cubature-cleanroom.jar` | `8447ad306330f053338c5c0dd6f20846dc2ebdfeb6d36a1a9dce93c86f1f46ee` |
-| `<riven>/dev/pins/Cubature-cleanroom-sources.jar` | `290f76f6f95254418b5aeed15d6adb40ae17bbdde0a95a430211d880e2b0d4e3` |
+| `dev/pins/Cubature-cleanroom.jar` | `8447ad306330f053338c5c0dd6f20846dc2ebdfeb6d36a1a9dce93c86f1f46ee` |
+| `dev/pins/Cubature-cleanroom-sources.jar` | `290f76f6f95254418b5aeed15d6adb40ae17bbdde0a95a430211d880e2b0d4e3` |
 
 All 83 API class files in that runtime JAR target Java 25. The seven selected
 public API/util sources and five relevant implementations match the source
@@ -52,9 +54,8 @@ another Cubature baseline becomes necessary, record the exact new input first.
 
 Use the following public owner contracts. Source references are paths relative
 to the Cubature repository root at candidate `9e45a6fa`, except DeferredArrivals
-below; their blob identities are in the receipt. In this brief `<riven>` stands
-for the Riven repository root and `<cubature>` for the Cubature checkout
-(inspected at `<riven>/dev/CubicChunks`).
+below; their blob identities are in the receipt. Every path is relative to its
+repository (orthrus-research/Cubature or orthrus-research/Riven).
 
 1. Bind access to the actual world lifetime and owner thread. Verify
    `ICubicWorld.isCubicWorld/getCubeCache` (`CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorld.java:46`).
