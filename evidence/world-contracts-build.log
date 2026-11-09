@@ -1,37 +1,48 @@
 > Task :testkit:processResources NO-SOURCE
 > Task :generateModConstants
-> Task :processResources
-> Task :extractUserdevMcpToSrg
 > Task :testkit:sourcesJar
 > Task :testkit:processTestResources NO-SOURCE
+> Task :processResources
+> Task :muiSourcesJar
+> Task :extractUserdevMcpToSrg
+> Task :verifyMuiIdentity
+> Task :processMuiResources NO-SOURCE
 > Task :sourcesJar
+> Task :processMuiTestResources NO-SOURCE
 > Task :processTestResources NO-SOURCE
 > Task :core:compileJava
 > Task :core:processResources NO-SOURCE
 > Task :core:classes
-> Task :core:jar
 > Task :testkit:compileJava
 > Task :testkit:classes
+> Task :core:jar
+> Task :core:sourcesJar
+> Task :core:assemble
 > Task :testkit:jar
 > Task :testkit:assemble
 > Task :testkit:compileTestJava
 > Task :testkit:testClasses
-> Task :core:sourcesJar
-> Task :core:assemble
 > Task :compileJava
 > Task :classes
-> Task :jar
 > Task :core:compileTestJava
 > Task :core:processTestResources NO-SOURCE
 > Task :core:testClasses
+> Task :jar
 > Task :testkit:test
 > Task :testkit:check
 > Task :testkit:build
 > Task :reobfJar
-> Task :assemble
+> Task :compileMuiJava
+> Task :muiClasses
+> Task :muiJar
 > Task :core:test
 > Task :core:check
 > Task :core:build
+> Task :reobfMuiJar
+> Task :assemble
+> Task :compileMuiTestJava
+> Task :muiTestClasses
+> Task :muiTest
 > Task :compileTestJava
 > Task :testClasses
 > Task :test
@@ -46,5 +57,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4s
-19 actionable tasks: 19 executed
+BUILD SUCCESSFUL in 6s
+26 actionable tasks: 26 executed
