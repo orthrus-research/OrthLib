@@ -27,7 +27,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "verification"))
 from evidence_inputs import source_inputs, source_digest
-from platform_target import load_target, target_identity, verify_jdk, validate_classfile, validate_receipt_platform, validate_client_graphics
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk, validate_classfile, validate_receipt_platform, validate_client_graphics
 
 RUNS = ROOT / "run/installed"
 CACHES = ROOT / ".local/installed-runtime"
@@ -316,7 +316,7 @@ def prepare(args: argparse.Namespace) -> None:
         raise ValueError("Unknown installed bootstrap route")
     for record in immutable_runtime_inputs(runtime, args.scenario):
         verify_record(record)
-    jdk = verify_jdk(args.java_home or Path(target["java"]["defaultHome"]), target)
+    jdk = resolve_jdk(target, args.java_home)
     candidates = [inspect_candidate(args.candidate.resolve(), "orthlib", target),
                   inspect_candidate(args.probe.resolve(), "probe", target)]
     game, evidence = run / args.scenario, run / "evidence"

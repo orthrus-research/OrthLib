@@ -14,7 +14,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "verification"))
 from evidence_inputs import source_inputs, source_digest
-from platform_target import load_target, target_identity, verify_jdk
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk
 
 POLICIES = {"core", "testkit", "root", "adapter", "inspect"}
 
@@ -74,7 +74,7 @@ def main() -> int:
             os.environ.pop(name, None)
         target = load_target(ROOT)
         receipt["target"] = target_identity(ROOT, target)
-        jdk = verify_jdk(args.java_home or Path(target["java"]["defaultHome"]), target)
+        jdk = resolve_jdk(target, args.java_home)
         receipt["jdk"] = jdk
         before = source_inputs(ROOT)
         receipt["source"] = {"files": before, "digest": source_digest(before)}

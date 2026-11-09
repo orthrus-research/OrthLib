@@ -18,7 +18,7 @@ import urllib.request
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / 'verification'))
-from platform_target import load_target, target_identity, verify_jdk
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk
 
 DEPENDENCIES = [
     ('org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar', 'jmh-core'),
@@ -80,7 +80,7 @@ def prepare(args, run):
     (run / 'deps').mkdir()
     (run / 'classes').mkdir()
     target = load_target(ROOT)
-    jdk = verify_jdk(Path(target['java']['defaultHome']), target)
+    jdk = resolve_jdk(target)
     core = args.core_jar.resolve(strict=True)
     shutil.copyfile(core, run / 'deps' / core.name)
     core_copy = run / 'deps' / core.name

@@ -13,7 +13,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "verification"))
-from platform_target import load_target, verify_jdk
+from platform_target import load_target, resolve_jdk, verify_jdk
 
 
 def constant_pool_end(data: bytes):
@@ -73,7 +73,7 @@ class ClassFileAuditTest(unittest.TestCase):
         cls.addClassCleanup(cls.temporary.cleanup)
         cls.work = Path(cls.temporary.name)
         target = load_target(ROOT)
-        jdk = verify_jdk(Path(target["java"]["defaultHome"]), target)
+        jdk = resolve_jdk(target)
         cls.java = Path(jdk["home"]) / "bin/java.exe"
         javac = Path(jdk["home"]) / "bin/javac.exe"
         cls.scanner = cls.work / "scanner"

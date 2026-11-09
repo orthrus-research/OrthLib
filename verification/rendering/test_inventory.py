@@ -8,7 +8,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'verification'))
-from platform_target import load_target, verify_jdk
+from platform_target import load_target, resolve_jdk, verify_jdk
 
 
 class SourceBoundaryTest(unittest.TestCase):
@@ -36,7 +36,7 @@ public class Fixture {
 }
 ''', encoding='utf-8')
         target = load_target(ROOT)
-        jdk = verify_jdk(Path(target['java']['defaultHome']), target)
+        jdk = resolve_jdk(target)
         handoff = json.loads((ROOT / '.local/handoffs/ccl-replacement-20261106/inventory.json').read_text())
         output = cls.root / 'result.json'
         subprocess.run([str(Path(jdk['home']) / 'bin/java.exe'), '--source', '26',

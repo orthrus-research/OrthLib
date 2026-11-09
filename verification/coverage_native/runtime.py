@@ -200,7 +200,7 @@ def prepare(args: argparse.Namespace) -> None:
     receipt_path = args.build_receipt.resolve(strict=True)
     receipt = read_json(receipt_path, 32 * 1024 * 1024)
     target = base.load_target(ROOT)
-    jdk = base.verify_jdk(args.java_home or Path(target['java']['defaultHome']), target)
+    jdk = base.resolve_jdk(target, args.java_home)
     candidates = [inspect_candidate(args.candidate.resolve(), 'orthlib', target),
                   inspect_candidate(args.probe.resolve(), 'probe', target)]
     validate_build(receipt, base.target_identity(ROOT, target), jdk, base.source_inputs(ROOT), candidates)

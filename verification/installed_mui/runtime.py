@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "verification"))
 sys.path.insert(0, str(ROOT / "verification/native"))
 from evidence_inputs import source_inputs, source_digest
-from platform_target import load_target, target_identity, verify_jdk, validate_classfile, validate_receipt_platform, validate_client_graphics
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk, validate_classfile, validate_receipt_platform, validate_client_graphics
 from installed import runtime as platform_runtime
 from collect import BASE_CHECKS, MUI_CHECKS, MUI_SHOTS, screenshot_shape
 
@@ -104,7 +104,7 @@ def prepare(args: argparse.Namespace) -> None:
     runtime_inputs = platform_runtime.immutable_runtime_inputs(runtime, "client")
     for row in runtime_inputs:
         verify_record(row)
-    jdk = verify_jdk(args.java_home or Path(target["java"]["defaultHome"]), target)
+    jdk = resolve_jdk(target, args.java_home)
     version = next(line.split("=", 1)[1] for line in (ROOT / "gradle.properties").read_text().splitlines()
                    if line.startswith("mod_version="))
     candidates = [inspect_artifact(args.candidate, "orthlib", target, version),

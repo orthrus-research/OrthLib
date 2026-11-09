@@ -48,7 +48,6 @@ def target_fixture() -> dict:
             "classfileMinor": 0,
             "runtimeVersion": "26.0.2.1+1",
             "vendor": "Eclipse Adoptium",
-            "defaultHome": "C:/jdk26",
         },
         "cleanroom": {
             "version": "0.7.14-alpha",
@@ -96,6 +95,7 @@ class PlatformTargetTest(unittest.TestCase):
             "missing_runtime": lambda t: t["java"].pop("runtimeVersion"),
             "missing_vendor": lambda t: t["java"].pop("vendor"),
             "wrong_schema": lambda t: t.update(schema=2),
+            "machine_jdk_location": lambda t: t["java"].update(defaultHome="C:/jdk26"),
         }
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

@@ -18,7 +18,7 @@ import zipfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "verification"))
-from platform_target import load_target, verify_jdk, validate_classfile
+from platform_target import load_target, resolve_jdk, verify_jdk, validate_classfile
 
 
 def read(path):
@@ -176,7 +176,7 @@ def main():
     try:
         target = load_target(ROOT)
         receipt["platform"] = {"target": target, **record(ROOT / "verification/platform.json")}
-        receipt["jdk"] = verify_jdk(Path(target["java"]["defaultHome"]), target)
+        receipt["jdk"] = resolve_jdk(target)
         jdk = Path(receipt["jdk"]["home"])
         jdk_inputs = [jdk / "bin/java.exe", jdk / "bin/javac.exe", jdk / "release", jdk / "lib/modules", jdk / "bin/server/jvm.dll"]
         receipt["jdkFiles"] = [record(path) for path in jdk_inputs]

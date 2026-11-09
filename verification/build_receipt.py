@@ -13,7 +13,7 @@ import time
 import xml.etree.ElementTree as ET
 
 from evidence_inputs import source_digest, source_inputs
-from platform_target import load_target, target_identity, verify_jdk
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk
 
 ROOT = Path(__file__).resolve().parents[1]
 TASKS = {"root": ["rootBuild"], "all": ["build", "reobfPlatformProbeJar", "reobfNativeProbeJar",
@@ -183,7 +183,7 @@ def main() -> int:
             target = load_target(ROOT)
             platform = target_identity(ROOT, target)
             result.update(target=target, platform=platform)
-            jdk = verify_jdk(args.java_home or Path(target["java"]["defaultHome"]), target)
+            jdk = resolve_jdk(target, args.java_home)
             result["jdk"] = jdk
             inputs = source_inputs(ROOT)
             result["source"] = {"files": inputs, "digest": source_digest(inputs)}

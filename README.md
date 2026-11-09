@@ -50,7 +50,8 @@ Use the exact Temurin JDK recorded in the platform manifest. The build rejects
 a different runtime vendor/build and compiles production classes with `--release 26`:
 
 ```powershell
-$env:JAVA_HOME = '<jdk>'
+$env:ORTHLIB_JAVA_HOME = '<your Temurin 26.0.2.1+1 home>'   # tools read it; --java-home overrides
+$env:JAVA_HOME = $env:ORTHLIB_JAVA_HOME
 $env:PATH = "$env:JAVA_HOME\bin;$env:PATH"
 .\gradlew.bat build
 ```

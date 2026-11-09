@@ -21,7 +21,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'verification'))
 from evidence_inputs import source_digest, source_inputs
-from platform_target import load_target, validate_classfile, validate_runtime_properties
+from platform_target import load_target, resolve_jdk, validate_classfile, validate_runtime_properties
 
 INJECTIONS = ('JAVA_TOOL_OPTIONS', '_JAVA_OPTIONS', 'JDK_JAVA_OPTIONS', 'JDK_AOT_VM_OPTIONS', 'CLASSPATH')
 PROBES = {'geometry': 'GeometryConsumerProbe', 'ray': 'RayAdmissionProbe'}
@@ -204,7 +204,7 @@ def main():
         result['mappingBoundary'] = ('Core and development embedded classes have identical bytes. '
             'The installable SRG artifact is remapped; its separately executed lane and '
             'per-mapping baseline delta establish its qualification.')
-        jdk = Path(target['java']['defaultHome']).resolve(strict=True)
+        jdk = Path(resolve_jdk(target)['home'])
         java, javac = jdk / 'bin/java.exe', jdk / 'bin/javac.exe'
         result['jdkExecutables'] = {'java': describe(java), 'javac': describe(javac)}
         require(result['jdkExecutables']['java']['sha256'] == build['jdk']['javaExecutableSha256']

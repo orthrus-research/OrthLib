@@ -14,7 +14,7 @@ from urllib.request import url2pathname
 import zipfile
 
 from evidence_inputs import source_digest, source_inputs
-from platform_target import load_target, target_identity, validate_classfile, verify_jdk
+from platform_target import load_target, resolve_jdk, target_identity, validate_classfile, verify_jdk
 
 ROOT = Path(__file__).resolve().parents[1]
 CORE_CHECKS = (
@@ -311,7 +311,7 @@ def main() -> int:
     try:
         target = load_target(ROOT)
         identity = target_identity(ROOT, target)
-        jdk = verify_jdk(args.java_home or Path(target["java"]["defaultHome"]), target)
+        jdk = resolve_jdk(target, args.java_home)
         java_home = Path(jdk["home"])
         core, artifact = args.core_artifact.resolve(strict=True), args.artifact.resolve(strict=True)
         native_jars = [path.resolve(strict=True) for path in args.native_compile_jar]

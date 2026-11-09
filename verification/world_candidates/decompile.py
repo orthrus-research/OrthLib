@@ -17,7 +17,7 @@ import tempfile
 import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from platform_target import java_home, load_target  # noqa: E402
+from platform_target import load_target, resolve_jdk  # noqa: E402
 from workspace import NATIVE_OUT, ROOT, cached, sha256  # noqa: E402
 
 MANIFEST = ROOT / "evidence/world-compatibility-candidates.json"
@@ -35,7 +35,7 @@ def main() -> int:
     vineflower = args.vineflower or cached("vineflower-1.11.2.jar", decompilation["decompiler"]["sha256"])
     if sha256(vineflower.read_bytes()) != decompilation["decompiler"]["sha256"]:
         raise SystemExit("Vineflower differs from the recorded decompiler")
-    java = Path(java_home(load_target(ROOT), args.java_home)["home"]) / "bin" / "java"
+    java = Path(resolve_jdk(load_target(ROOT), args.java_home)["home"]) / "bin" / "java"
     with tempfile.TemporaryDirectory() as scratch:
         subset, out = Path(scratch) / "subset.jar", Path(scratch) / "out"
         with zipfile.ZipFile(native) as original, zipfile.ZipFile(subset, "w") as selected:

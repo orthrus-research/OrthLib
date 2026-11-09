@@ -17,7 +17,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from platform_target import java_home, load_target  # noqa: E402
+from platform_target import load_target, resolve_jdk  # noqa: E402
 from workspace import ROOT, gradle_file, sha256  # noqa: E402
 
 RECEIPT = "evidence/presentation-native/presentation-base-01/prelaunch.json"
@@ -46,7 +46,7 @@ def main() -> int:
     parser.add_argument("--java-home", type=Path, help="the platform JDK (default $ORTHLIB_JAVA_HOME, else $JAVA_HOME)")
     args = parser.parse_args()
     target = load_target(ROOT)
-    jdk = java_home(target, args.java_home)
+    jdk = resolve_jdk(target, args.java_home)
     bin_dir = Path(jdk["home"]) / "bin"
     receipt_bytes = (ROOT / RECEIPT).read_bytes()
     receipt = json.loads(receipt_bytes)

@@ -28,8 +28,8 @@ def load_target(root: Path) -> dict:
             raise ValueError("An exact Java 26 runtime build is required")
         if not isinstance(java["vendor"], str) or not java["vendor"].strip():
             raise ValueError("Java vendor is required")
-        if not isinstance(java["defaultHome"], str) or not java["defaultHome"].strip():
-            raise ValueError("A default Java home is required")
+        if "defaultHome" in java:
+            raise ValueError("The platform target names no JDK location; use --java-home or ORTHLIB_JAVA_HOME")
         for key in ("cleanroom", "cleanroomGradle"):
             value = target[key]
             if not isinstance(value["version"], str) or not re.fullmatch(r"\d+\.\d+\.\d+(?:-[A-Za-z0-9.]+)?", value["version"]):
@@ -84,13 +84,11 @@ def verify_jdk(home: Path, target: dict) -> dict:
 
 
 
-def java_home(target: dict, explicit: Path | None = None) -> dict:
+def resolve_jdk(target: dict, explicit: Path | None = None) -> dict:
     """The exact platform JDK, verified: --java-home, else $ORTHLIB_JAVA_HOME, else $JAVA_HOME.
 
-    The first one named is used and must be the target's exact build. The target's defaultHome is the last
-    resort while the lock still carries one."""
-    for value in (explicit, os.environ.get("ORTHLIB_JAVA_HOME"), os.environ.get("JAVA_HOME"),
-                  target["java"].get("defaultHome")):
+    The first one named is used and must be the target's exact build; the target names no location."""
+    for value in (explicit, os.environ.get("ORTHLIB_JAVA_HOME"), os.environ.get("JAVA_HOME")):
         if value:
             return verify_jdk(Path(value), target)
     raise ValueError(f"No JDK named: pass --java-home or set ORTHLIB_JAVA_HOME to {target['java']['vendor']} "

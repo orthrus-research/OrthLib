@@ -563,7 +563,7 @@ class PreparedBindingTests(SafeTest):
         jdk = self.root / "jdk"
         for name in ("release", "bin/java.exe", "bin/javac.exe", "bin/server/jvm.dll", "lib/modules", "bin/server/classes.jsa"):
             path = jdk / name; path.parent.mkdir(parents=True, exist_ok=True); path.write_bytes(name.encode())
-        self.target = {"java": {"runtimeVersion": PROFILE["runtimeVersion"], "defaultHome": str(jdk)}}
+        self.target = {"java": {"runtimeVersion": PROFILE["runtimeVersion"]}}
         (self.root / "verification").mkdir()
         (self.root / "verification/platform.json").write_text(json.dumps(self.target), encoding="utf-8")
         for name, entry in (("orthlib-core.jar", "dev/orthlib/api/Example.class"), ("x5-consumers.jar", "RuntimeStartupProbe.class")):

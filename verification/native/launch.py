@@ -15,7 +15,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "verification"))
-from platform_target import load_target, target_identity, verify_jdk, validate_classfile
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk, validate_classfile
 INPUT_TREES = ("src", "core/src", "testkit/src", "verification", "gradle")
 INPUT_FILES = ("build.gradle", "settings.gradle", "gradle.properties", "core/build.gradle",
                "testkit/build.gradle", "gradlew", "gradlew.bat")
@@ -89,7 +89,7 @@ def main() -> int:
     try:
         target = load_target(ROOT)
         platform = target_identity(ROOT, target)
-        jdk = verify_jdk(args.java_home or Path(target["java"]["defaultHome"]), target)
+        jdk = resolve_jdk(target, args.java_home)
     except (OSError, ValueError, subprocess.SubprocessError) as error:
         parser.error(str(error))
     java_home = Path(jdk["home"])

@@ -36,7 +36,7 @@ CCL and Signal compatibility facades are outside scope.
 
 | Component | Selected target | Qualification status |
 | --- | --- | --- |
-| JDK | **Eclipse Temurin 26.0.2.1+1**, Windows x86-64; installed under `<jdk>` | Distribution/runtime identity and build verified; native status in the P0 report. |
+| JDK | **Eclipse Temurin 26.0.2.1+1**, Windows x86-64; tools find it through `--java-home` or `ORTHLIB_JAVA_HOME` (the lock records no location) | Distribution/runtime identity and build verified; native status in the P0 report. |
 | CleanroomMC | **0.7.14-alpha**, commit `a2d896c13355371b8f7c9b6ed807166cc4b1b3a2` | Latest official release rechecked; build migrated, installed qualification tracked separately. |
 | CleanroomGradle | **0.23.0**, commit `02fa296bd5efe96139f0dc0ff30e092348b7dabb` | Latest official release rechecked; compilation and remapping pass. |
 | Gradle | Existing exact **9.8.1** wrapper | Actual Java 26 build/plugin/remapping chain passes. |

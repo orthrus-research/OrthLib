@@ -20,7 +20,7 @@ import zipfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "verification"))
-from platform_target import load_target, verify_jdk, validate_classfile
+from platform_target import load_target, resolve_jdk, verify_jdk, validate_classfile
 
 BENCHMARK = "dev.orthlib.verification.meshnative.NativePlanBenchmark"
 MAX_CLASSPATH_ENTRIES = 512
@@ -359,7 +359,7 @@ def prepare(args, directory: Path):
         raise ValueError("Preparation requires --classpath-manifest, --candidate and --build-receipt")
     directory.mkdir(parents=True, exist_ok=False)
     target, registration = load_target(ROOT), profile()
-    jdk = verify_jdk(Path(target["java"]["defaultHome"]), target)
+    jdk = resolve_jdk(target)
     sources = source_hashes()
     candidate = inspect_candidate(args.candidate.resolve(strict=True), target)
     build = bind_build(args.build_receipt.resolve(strict=True), candidate, target, sources)

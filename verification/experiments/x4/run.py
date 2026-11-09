@@ -14,7 +14,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[3]
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "verification"))
-from platform_target import load_target, target_identity, verify_jdk
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk
 
 GROUPS = {"g1-coordinate", "g1-fraction", "g1-interpolation", "g1-reach", "g1-difference",
           "double-int", "bounded-count", "double-float", "finite-float", "long-int",
@@ -111,7 +111,7 @@ def main() -> int:
             os.environ.pop(name, None)
         target = load_target(ROOT)
         receipt["target"] = target_identity(ROOT, target)
-        receipt["jdk"] = jdk = verify_jdk(args.java_home or Path(target["java"]["defaultHome"]), target)
+        receipt["jdk"] = jdk = resolve_jdk(target, args.java_home)
         before = inventory()
         receipt["source"] = {"files": before,
             "sha256": hashlib.sha256(json.dumps(before, sort_keys=True, separators=(",", ":")).encode()).hexdigest()}

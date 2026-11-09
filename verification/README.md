@@ -40,8 +40,7 @@ The reference fixture is independent of build qualification. From the pinned JDK
 compile it against the exported core and Gson:
 
 ```powershell
-$orthJavaHome = (Get-Content verification/platform.json -Raw | ConvertFrom-Json).java.defaultHome
-$env:JAVA_HOME = $orthJavaHome
+$env:JAVA_HOME = $env:ORTHLIB_JAVA_HOME   # the exact JDK verification/platform.json names
 .\gradlew.bat :core:jar :core:writeVerificationClasspath
 $orthVersion = (Get-Content gradle.properties -Raw | ConvertFrom-StringData).mod_version
 $orthCoreJar = Join-Path 'core\build\libs' ('orthlib-core-' + $orthVersion + '.jar')

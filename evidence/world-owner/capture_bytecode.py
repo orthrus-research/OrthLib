@@ -14,7 +14,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verification"))
-from platform_target import java_home, load_target  # noqa: E402
+from platform_target import load_target, resolve_jdk  # noqa: E402
 from repositories import ROOT, hashed_input, refuse_machine_paths  # noqa: E402
 
 PIN = {"repository": "orthrus-research/Riven", "commit": "6be08046b6111ba2bb0295f3e98b50d1eb5f39f7",
@@ -40,7 +40,7 @@ def main() -> int:
     parser.add_argument("--check", action="store_true", help="compare with the committed record instead of writing")
     args = parser.parse_args()
     target = load_target(ROOT)
-    jdk = java_home(target, args.java_home)
+    jdk = resolve_jdk(target, args.java_home)
     javap = Path(jdk["home"]) / "bin" / "javap"
     artifact = hashed_input(args.artifacts, Path(PIN["path"]).name, PIN["sha256"])
     excerpts = []

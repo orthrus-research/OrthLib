@@ -20,7 +20,7 @@ class MeasurementAdmissionTest(unittest.TestCase):
         self.cases = self.registration["suites"]["calibration"]["cases"]
         self.config = {**self.registration["jmh"], **{key: value for key, value in self.registration["suites"]["calibration"].items() if key != "cases"}}
         self.target = RUNNER.load_target(RUNNER.ROOT)
-        self.java = Path(self.target["java"]["defaultHome"]) / "bin/java.exe"
+        self.java = Path(RUNNER.resolve_jdk(self.target)["home"]) / "bin/java.exe"
         self.rows = [self.row(case) for case in self.cases]
 
     def row(self, case):

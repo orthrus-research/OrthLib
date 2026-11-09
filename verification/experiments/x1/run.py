@@ -13,7 +13,7 @@ import time
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / 'verification'))
-from platform_target import load_target, target_identity, verify_jdk
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk
 
 def sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -27,7 +27,7 @@ def main() -> None:
     work = HERE / '.work' / args.run_id
     work.mkdir(parents=True, exist_ok=False)
     target = load_target(ROOT)
-    jdk = verify_jdk(Path(target['java']['defaultHome']), target)
+    jdk = resolve_jdk(target)
     executable = Path(jdk['home']) / 'bin'
     inputs = {p.name: sha(p) for p in sorted(HERE.glob('*.java'))} | {'run.py': sha(Path(__file__))}
     stable, preview = work / 'stable', work / 'preview'

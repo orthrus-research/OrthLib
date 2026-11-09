@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 from evidence_inputs import source_inputs, source_digest
-from platform_target import load_target, target_identity, verify_jdk, validate_classfile
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk, validate_classfile
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -45,8 +45,7 @@ def main() -> int:
         parser.error("Use a simple fresh consumer run identifier")
     platform = load_target(ROOT)
     platform_identity = target_identity(ROOT, platform)
-    java_home = args.java_home or Path(platform["java"]["defaultHome"])
-    jdk = verify_jdk(java_home, platform)
+    jdk = resolve_jdk(platform, args.java_home)
     java_home = Path(jdk["home"])
     inputs = source_inputs(ROOT)
     # Fresh directories preserve earlier qualification, including failed attempts.

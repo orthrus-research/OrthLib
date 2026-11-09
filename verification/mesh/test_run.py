@@ -15,7 +15,7 @@ class MeasurementAdmissionTest(unittest.TestCase):
         registration = RUNNER.read(RUNNER.HERE / "profile.json")
         self.config = {**registration["jmh"], **registration["calibration"]}
         self.target = RUNNER.load_target(RUNNER.ROOT)
-        self.java = Path(self.target["java"]["defaultHome"]) / "bin/java.exe"
+        self.java = Path(RUNNER.resolve_jdk(self.target)["home"]) / "bin/java.exe"
         self.rows = [self.row(faces) for faces in ("1", "7", "4096")]
 
     def row(self, faces):

@@ -17,7 +17,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'verification'))
-from platform_target import load_target, target_identity, verify_jdk
+from platform_target import load_target, resolve_jdk, target_identity, verify_jdk
 
 
 def sha(path: Path) -> str:
@@ -103,7 +103,7 @@ def main() -> int:
     handoff = json.loads(handoff_path.read_text())
     consumer = args.consumer.resolve(strict=True)
     target = load_target(ROOT)
-    jdk = verify_jdk(Path(target['java']['defaultHome']), target)
+    jdk = resolve_jdk(target)
     before = sources(consumer)
     head = git(consumer, 'rev-parse', 'HEAD')
     status = git(consumer, 'status', '--porcelain=v1')

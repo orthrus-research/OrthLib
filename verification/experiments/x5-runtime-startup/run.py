@@ -24,6 +24,8 @@ import zipfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT / 'verification'))
+from platform_target import resolve_jdk  # noqa: E402
 PROFILE_PATH = HERE / 'profile.json'
 INJECTIONS = ('JAVA_TOOL_OPTIONS', '_JAVA_OPTIONS', 'JDK_JAVA_OPTIONS', 'JDK_AOT_VM_OPTIONS', 'CLASSPATH')
 MAIN = 'RuntimeStartupProbe'
@@ -457,7 +459,7 @@ def verify_prepared(prepared, full=False):
     require(prepared['target'] == read_json(ROOT / 'verification/platform.json'), 'Prepared target differs')
     require(prepared['host'] == host_identity(), 'Measurement host changed')
     require(prepared['schedule'] == make_schedule(prepared['profile']), 'Prepared order differs')
-    jdk = Path(prepared['target']['java']['defaultHome']).resolve(strict=True)
+    jdk = Path(prepared['java']).resolve().parents[1]  # the prepared run's JDK; jdkInputs binds its bytes
     require(Path(prepared['java']).resolve() == jdk / 'bin/java.exe', 'Prepared executable differs')
     require(prepared['jdkInputs'] == jdk_inventory(jdk), 'Prepared JDK inventory differs')
     build = HERE / 'evidence' / prepared['run'] / 'build'
@@ -505,7 +507,7 @@ def prepare(args):
     for probe in probes:
         shutil.copyfile(probe, sources / probe.name)
     shutil.copyfile(HERE / 'src/RuntimeStartupProbe.java', sources / 'RuntimeStartupProbe.java')
-    jdk = Path(target['java']['defaultHome']).resolve(strict=True)
+    jdk = Path(resolve_jdk(target)['home'])
     jdk_inputs = jdk_inventory(jdk)
     require(bound_file(jdk / 'bin/java.exe')['sha256'] == receipt['jdk']['javaExecutableSha256']
             and bound_file(jdk / 'bin/javac.exe')['sha256'] == receipt['jdk']['javacExecutableSha256'], 'JDK differs from build')

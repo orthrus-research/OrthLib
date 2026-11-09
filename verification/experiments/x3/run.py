@@ -14,7 +14,18 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 PLATFORM = json.loads((ROOT / 'verification/platform.json').read_text())
 PROFILE = json.loads((HERE / 'profile.json').read_text())
-JDK = Path(PLATFORM['java']['defaultHome'])
+sys.path.insert(0, str(HERE.parents[1]))
+from platform_target import resolve_jdk  # noqa: E402
+_JDK = []
+
+
+def jdk() -> Path:
+    """The platform JDK (resolve_jdk: set ORTHLIB_JAVA_HOME), resolved on first use."""
+    if not _JDK:
+        _JDK.append(Path(resolve_jdk(PLATFORM)['home']))
+    return _JDK[0]
+
+
 CACHE = Path.home() / '.gradle/caches/modules-2/files-2.1'
 DEPENDENCIES = [
     ('org.openjdk.jmh', 'jmh-core', '1.37'),
@@ -68,8 +79,8 @@ def prepare(run):
     generated = build / 'generated'
     classes.mkdir()
     generated.mkdir()
-    java = JDK / 'bin/java.exe'
-    javac = JDK / 'bin/javac.exe'
+    java = jdk() / 'bin/java.exe'
+    javac = jdk() / 'bin/javac.exe'
     commands = [command([java, '-version'], evidence / 'java-version.log')]
     version = (evidence / 'java-version.log').read_text()
     assert PLATFORM['java']['runtimeVersion'] in version and 'Temurin' in version, version
@@ -84,7 +95,7 @@ def prepare(run):
                              '-processor', 'org.openjdk.jmh.generators.BenchmarkProcessor',
                              '-s', generated, '-d', classes, *preview_sources], evidence / 'compile-preview.log'))
     artifact = build / 'x3-lazy-data.jar'
-    commands.append(command([JDK / 'bin/jar.exe', '--create', '--file', artifact, '-C', classes, '.'],
+    commands.append(command([jdk() / 'bin/jar.exe', '--create', '--file', artifact, '-C', classes, '.'],
                             evidence / 'package.log'))
     runtime_cp = os.pathsep.join(map(str, [artifact, *deps]))
     flags = ['--enable-preview', '-Xms512m', '-Xmx512m', '-XX:+UseG1GC']
@@ -103,9 +114,9 @@ def prepare(run):
     assert versions['x3/LazyGeneration.class']['minor'] == 65535
     assert sources == inputs(), 'Experiment inputs changed during preparation'
     receipt = {'schema': 1, 'run': run, 'preparedAtUtc': datetime.now(timezone.utc).isoformat(),
-               'sourceInputs': sources, 'javaHome': str(JDK), 'javaVersion': version,
+               'sourceInputs': sources, 'javaHome': str(jdk()), 'javaVersion': version,
                'javaExecutableSha256': sha(java), 'javacExecutableSha256': sha(javac),
-               'jdkReleaseSha256': sha(JDK / 'release'),
+               'jdkReleaseSha256': sha(jdk() / 'release'),
                'host': {'system': platform.platform(), 'processor': platform.processor(),
                         'processorIdentifier': os.environ.get('PROCESSOR_IDENTIFIER'),
                         'logicalProcessors': os.cpu_count()},
@@ -131,7 +142,7 @@ def measure(run, quiet):
     result = evidence / 'jmh.json'
     assert not result.exists(), 'Never overwrite benchmark evidence'
     flags = receipt['runtimeFlags']
-    args = [JDK / 'bin/java.exe', *flags, '-cp', cp, 'org.openjdk.jmh.Main', 'x3.LazyDataBenchmark',
+    args = [jdk() / 'bin/java.exe', *flags, '-cp', cp, 'org.openjdk.jmh.Main', 'x3.LazyDataBenchmark',
             '-wi', '3', '-i', '5', '-w', '200ms', '-r', '300ms', '-f', '3', '-t', '1',
             '-bm', 'avgt', '-tu', 'ns', '-prof', 'gc', '-rf', 'json', '-rff', result,
             '-foe', 'true', '-jvmArgsAppend', ' '.join(flags)]

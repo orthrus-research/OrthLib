@@ -6,8 +6,7 @@
     "classfileMajor": 70,
     "classfileMinor": 0,
     "runtimeVersion": "26.0.2.1+1",
-    "vendor": "Eclipse Adoptium",
-    "defaultHome": "C:/Program Files/Eclipse Adoptium/jdk-26.0.2.101-hotspot"
+    "vendor": "Eclipse Adoptium"
   },
   "cleanroom": {
     "version": "0.7.14-alpha",

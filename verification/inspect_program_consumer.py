@@ -11,7 +11,7 @@ import re
 import subprocess
 import zipfile
 
-from platform_target import load_target, target_identity, validate_classfile, verify_jdk
+from platform_target import load_target, resolve_jdk, target_identity, validate_classfile, verify_jdk
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -33,7 +33,7 @@ def main() -> int:
         parser.error("Use a fresh simple run identifier")
     target = load_target(ROOT)
     identity = target_identity(ROOT, target)
-    jdk = verify_jdk(args.java_home or Path(target["java"]["defaultHome"]), target)
+    jdk = resolve_jdk(target, args.java_home)
     artifact = args.artifact.resolve(strict=True)
     if not artifact.name.endswith("-mcp.jar"):
         parser.error("Select the actual exported root MCP JAR")

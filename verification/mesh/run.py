@@ -18,7 +18,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "verification"))
-from platform_target import load_target, verify_jdk
+from platform_target import load_target, resolve_jdk, verify_jdk
 
 
 def digest(path: Path) -> str:
@@ -97,7 +97,7 @@ def compiled_inputs(directory):
 def prepare(args, directory):
     directory.mkdir(parents=True, exist_ok=False)
     target = load_target(ROOT)
-    jdk = verify_jdk(Path(target["java"]["defaultHome"]), target)
+    jdk = resolve_jdk(target)
     deps = dependencies(args.cache)
     before = source_hashes()
     classes = directory / "classes"
