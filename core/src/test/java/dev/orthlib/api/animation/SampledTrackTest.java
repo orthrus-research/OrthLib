@@ -26,16 +26,55 @@ class SampledTrackTest {
             assertEquals(expected, track.sample(t), 1e-10);
         }
         assertEquals(2.5, track.sample(5), 1e-12);
+        // Reverse sweep: strictly descending times, compared with a fresh forward evaluation.
+        var forward = new double[161];
+        for (int i = 0; i <= 160; i++) forward[i] = track.sample(i * 0.25);
+        for (int i = 160; i >= 0; i--) {
+            double t = i * 0.25;
+            double expected = t < 20 ? 40 * (t / 20) * (t / 20) : 40 - (t - 20);
+            assertEquals(expected, track.sample(t), 1e-10, "reverse t=" + t);
+            assertEquals(forward[i], track.sample(t), 0d, "reverse equals forward t=" + t);
+        }
+        assertEquals(0d, track.sample(0), 0d);
+        assertEquals(20d, track.sample(40), 0d);
+    }
+
+    @Test void keyEqualityIsComponentWiseWithCurveIdentity() {
+        assertEquals(new SampledTrack.Key<>(1, 2d), new SampledTrack.Key<>(1, 2d));
+        assertEquals(new SampledTrack.Key<>(1, 2d).hashCode(), new SampledTrack.Key<>(1, 2d).hashCode());
+        assertNotEquals(new SampledTrack.Key<>(1, 2d), new SampledTrack.Key<>(1, 3d));
+        java.util.function.DoubleUnaryOperator curve = t -> t * t;
+        assertEquals(new SampledTrack.Key<>(1, 2d, curve), new SampledTrack.Key<>(1, 2d, curve));
+        assertNotEquals(new SampledTrack.Key<>(1, 2d, t -> t * t), new SampledTrack.Key<>(1, 2d, t -> t * t));
+    }
+
+    @Test void firstKeyCurveIsIgnored() {
+        var track = track(List.of(new SampledTrack.Key<>(0, 0d, t -> { throw new AssertionError("first curve"); }),
+                new SampledTrack.Key<>(10, 10d)));
+        assertEquals(0d, track.sample(0));
+        assertEquals(5d, track.sample(5), 1e-12);
     }
 
     @Test void endpointsHoldAndEqualTimeKeysResolveInInputOrder() {
         var track = track(List.of(new SampledTrack.Key<>(0, 1d), new SampledTrack.Key<>(0, 2d),
                 new SampledTrack.Key<>(10, 3d), new SampledTrack.Key<>(10, 4d),
                 new SampledTrack.Key<>(20, 5d)));
-        assertEquals(2d, track.sample(-100));
+        assertEquals(1d, track.sample(-100));
+        assertEquals(2d, track.sample(0));
+        assertEquals(2.95d, track.sample(9.5), 1e-12);
         assertEquals(4d, track.sample(10));
         assertEquals(5d, track.sample(100));
-        assertEquals(3, track.keys().size());
+        assertEquals(5, track.keys().size());
+    }
+
+    @Test void equalTimeKeysFormAStep() {
+        var track = track(List.of(new SampledTrack.Key<>(0, 0d), new SampledTrack.Key<>(10, 100d),
+                new SampledTrack.Key<>(10, 0d), new SampledTrack.Key<>(20, 0d)));
+        assertEquals(95d, track.sample(9.5), 1e-9);
+        assertEquals(99.9d, track.sample(9.99), 1e-9);
+        assertEquals(0d, track.sample(10));
+        assertEquals(0d, track.sample(15), 1e-12);
+        assertEquals(4, track.keys().size());
     }
 
     @Test void callerCollectionsAreDetachedAndViewsAreImmutable() {
