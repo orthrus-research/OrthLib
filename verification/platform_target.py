@@ -83,6 +83,19 @@ def verify_jdk(home: Path, target: dict) -> dict:
             "javacExecutableSha256": hashlib.sha256(javac.read_bytes()).hexdigest()}
 
 
+
+def java_home(target: dict, explicit: Path | None = None) -> dict:
+    """The exact platform JDK, verified: --java-home, else $ORTHLIB_JAVA_HOME, else $JAVA_HOME.
+
+    The first one named is used and must be the target's exact build. The target's defaultHome is the last
+    resort while the lock still carries one."""
+    for value in (explicit, os.environ.get("ORTHLIB_JAVA_HOME"), os.environ.get("JAVA_HOME"),
+                  target["java"].get("defaultHome")):
+        if value:
+            return verify_jdk(Path(value), target)
+    raise ValueError(f"No JDK named: pass --java-home or set ORTHLIB_JAVA_HOME to {target['java']['vendor']} "
+                     f"{target['java']['runtimeVersion']}")
+
 def validate_classfile(code: bytes, target: dict) -> tuple[int, int]:
     if len(code) < 10 or code[:4] != b"\xca\xfe\xba\xbe":
         raise ValueError("Invalid or truncated Java classfile")

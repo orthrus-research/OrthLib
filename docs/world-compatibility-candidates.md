@@ -23,11 +23,16 @@ class probes are recorded in
 - Native evidence is the exact Cleanroom **0.7.12-alpha** MCP archive used by
   OrthLib's earlier isolated client, SHA-256
   `9af97174609a856c93f98edb3dbeba481d2442c9ecb37fe2f6b05503c659e206`.
-  Its private decompiled sources are under `.local/world-candidates/native-out`.
-  These show native code **before Cubature transformations**. They are not
-  redistributed with this document.
-- The final Cubature source snapshot is local commit
-  `7c43f694f7e8bc374fb2d2975e1d08f96f6b8346`, with a clean working tree.
+  It is decompiled with Vineflower 1.11.2; the derived sources are not
+  redistributed. `verification/world_candidates/decompile.py` regenerates them
+  byte for byte from the archive and decompiler the evidence manifest
+  identifies, and [the native source citations](#native-source-citations) give
+  each one's class file, line and enclosing member. These show native code
+  **before Cubature transformations**.
+- The final Cubature source snapshot is commit
+  [`7c43f694`](https://github.com/orthrus-research/Cubature/tree/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346)
+  of orthrus-research/Cubature, with a clean working tree; each Cubature
+  citation is a permalink into that commit.
   `DeferredArrivals` and its callers are newly committed development code,
   not a stable addon-facing API or a released behavior guarantee. Their actual
   contents were rechecked after the concurrent commit. Exact inspected file
@@ -540,91 +545,142 @@ No production implementation is included by this catalogue. The source-backed
 owner follow-ups W11, W12, W16 and W22 are particularly useful targeted
 reproduction tasks; they are not authorization to patch the entire engine.
 
-[N-World-Bounds]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:225
-[N-Border]: ../.local/world-candidates/native-out/net/minecraft/world/border/WorldBorder.java:26
-[N-Block-Read]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:767
-[N-Loaded]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:238
-[N-Collision]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:1150
-[N-Teleport]: ../.local/world-candidates/native-out/net/minecraft/network/NetHandlerPlayServer.java:550
-[N-Teleport-ACK]: ../.local/world-candidates/native-out/net/minecraft/network/NetHandlerPlayServer.java:379
-[N-Respawn]: ../.local/world-candidates/native-out/net/minecraft/server/management/PlayerList.java:465
-[N-Transfer]: ../.local/world-candidates/native-out/net/minecraft/server/management/PlayerList.java:568
-[N-Change-Dimension]: ../.local/world-candidates/native-out/net/minecraft/entity/player/EntityPlayerMP.java:549
-[N-Attempt-Teleport]: ../.local/world-candidates/native-out/net/minecraft/entity/EntityLivingBase.java:2356
-[N-Chorus]: ../.local/world-candidates/native-out/net/minecraft/item/ItemChorusFruit.java:25
-[N-Pearl]: ../.local/world-candidates/native-out/net/minecraft/entity/item/EntityEnderPearl.java:106
-[N-Bed-Spawn]: ../.local/world-candidates/native-out/net/minecraft/entity/player/EntityPlayer.java:1452
-[N-Bed-Exit]: ../.local/world-candidates/native-out/net/minecraft/block/BlockBed.java:207
-[N-Command-TP]: ../.local/world-candidates/native-out/net/minecraft/command/CommandTP.java:55
-[N-Spread]: ../.local/world-candidates/native-out/net/minecraft/command/CommandSpreadPlayers.java:324
-[N-Gateway]: ../.local/world-candidates/native-out/net/minecraft/tileentity/TileEntityEndGateway.java:175
-[N-Portal]: ../.local/world-candidates/native-out/net/minecraft/world/Teleporter.java:82
-[N-Column-Height]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:649
-[N-BlockPos]: ../.local/world-candidates/native-out/net/minecraft/util/math/BlockPos.java:154
-[N-ChunkPos]: ../.local/world-candidates/native-out/net/minecraft/util/math/ChunkPos.java:14
-[N-NBT-Pos]: ../.local/world-candidates/native-out/net/minecraft/nbt/NBTUtil.java:165
-[N-PathPoint]: ../.local/world-candidates/native-out/net/minecraft/pathfinding/PathPoint.java:46
-[N-NodeProcessor]: ../.local/world-candidates/native-out/net/minecraft/pathfinding/NodeProcessor.java:33
-[N-Chunk-Arrays]: ../.local/world-candidates/native-out/net/minecraft/world/chunk/Chunk.java:67
-[N-Entity-Lists]: ../.local/world-candidates/native-out/net/minecraft/world/chunk/Chunk.java:1161
-[N-Block-Iteration]: ../.local/world-candidates/native-out/net/minecraft/util/math/BlockPos.java:165
-[N-ChunkCache]: ../.local/world-candidates/native-out/net/minecraft/world/ChunkCache.java:22
-[N-Ray]: ../.local/world-candidates/native-out/net/minecraft/world/World.java:791
-[N-Path-Ground]: ../.local/world-candidates/native-out/net/minecraft/pathfinding/PathNavigateGround.java:38
-[N-Walk]: ../.local/world-candidates/native-out/net/minecraft/pathfinding/WalkNodeProcessor.java:40
-[N-Beacon]: ../.local/world-candidates/native-out/net/minecraft/tileentity/TileEntityBeacon.java:81
-[N-Beacon-Async]: ../.local/world-candidates/native-out/net/minecraft/block/BlockBeacon.java:114
-[N-Snowman]: ../.local/world-candidates/native-out/net/minecraft/entity/monster/EntitySnowman.java:97
-[N-Rain]: ../.local/world-candidates/native-out/net/minecraft/client/renderer/EntityRenderer.java:1432
-[N-Fog]: ../.local/world-candidates/native-out/net/minecraft/client/renderer/EntityRenderer.java:1642
-[N-Spawner]: ../.local/world-candidates/native-out/net/minecraft/world/WorldEntitySpawner.java:164
-[N-ViewFrustum]: ../.local/world-candidates/native-out/net/minecraft/client/renderer/ViewFrustum.java:53
-[N-Void]: ../.local/world-candidates/native-out/net/minecraft/entity/Entity.java:457
-[C-MinMax]: <riven>/dev/CubicChunks/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IMinMaxHeight.java:39
-[C-Cube-Provider]: <riven>/dev/CubicChunks/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubeProvider.java:38
-[C-Force-Cube]: <riven>/dev/CubicChunks/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorldServer.java:69
-[C-Column-API]: <riven>/dev/CubicChunks/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IColumn.java:60
-[C-World-Bounds]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java:97
-[C-World-Height]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java:242
-[C-Provider]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldProvider.java:75
-[C-Block-Read]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java:313
-[C-Loaded]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java:180
-[C-Collision]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_SlowCollisionCheck.java:58
-[C-Deferred-Mixin]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinNetHandlerPlayServer_DeferredArrival.java:32
-[C-Deferred]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/server/DeferredArrivals.java:53
-[C-Attempt-Teleport]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityLivingBase.java:59
-[C-Chorus]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinItemChorusFruit.java:43
-[C-Respawn]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core_sided/vanilla/common/MixinPlayerList_Vanilla_Sided.java:62
-[C-Command-TP]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandTP.java:83
-[C-Command-Teleport]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandTeleport.java:67
-[C-Gateway]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinTileEntityEndGateway.java:49
-[C-Portal]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinTeleporter.java:71
-[C-Portal-Frame]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockPortal_Size_HeightLimits.java:45
-[C-Surface]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java:327
-[C-Column-Height]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Column.java:180
-[C-Position-Packet]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPacketBufferBlockPosWrite.java:48
-[C-Chunk-Storage]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Cubes.java:151
-[C-Set-Storage]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Cubes.java:942
-[C-Entity-Queries]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Cubes.java:803
-[C-ChunkCache]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinChunkCache.java:70
-[C-Cube-Iteration]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java:201
-[C-Path-Ground]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPathNavigateGround.java:55
-[C-Walk]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinWalkNodeProcessor_HeightLimit.java:49
-[C-PathNavigate]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinPathNavigate.java:61
-[C-Path-Config]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/CubicChunksMixinConfig.java:236
-[C-Beacon]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/MixinTileEntityBeacon.java:37
-[C-Beacon-Async]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockBeaconAsyncUpdate.java:69
-[C-Snowman]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntitySnowman_MeltBiome.java:24
-[C-Rain]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/MixinEntityRenderer_RainBiome.java:24
-[C-Fog]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinWorldProvider.java:57
-[C-Spawner]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldEntitySpawner.java:50
-[C-Cube-Spawner]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/world/CubeWorldEntitySpawner.java:248
-[C-Ticks]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldServer.java:276
-[C-ViewFrustum]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinViewFrustum_RenderHeightFix.java:48
-[C-RenderGlobal]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinRenderGlobal.java:198
-[N-Fill-Volume]: ../.local/world-candidates/native-out/net/minecraft/command/CommandFill.java:58
-[N-Clone-Volume]: ../.local/world-candidates/native-out/net/minecraft/command/CommandClone.java:49
-[C-Fill]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandFill.java:73
-[C-Clone]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandsHeightLimits.java:45
-[C-Void]: <riven>/dev/CubicChunks/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntity_DeathFix.java:48
-[R-Runtime-Bounds]: <riven>/docs/RUNTIME.md:24
+## Native source citations
+
+Lines in the Vineflower 1.11.2 decompilation of the Cleanroom 0.7.12-alpha
+MCP archive above; `verification/world_candidates/decompile.py` regenerates
+it and `catalogue.py` checks every row.
+
+| Citation | Class file | Line | Member |
+| --- | --- | --- | --- |
+| N-Attempt-Teleport | `net/minecraft/entity/EntityLivingBase.java` | 2356 | `EntityLivingBase#attemptTeleport(double, double, double)` |
+| N-Beacon | `net/minecraft/tileentity/TileEntityBeacon.java` | 81 | `TileEntityBeacon#addEffectsToPlayers()` |
+| N-Beacon-Async | `net/minecraft/block/BlockBeacon.java` | 114 | `BlockBeacon#updateColorAsync(World, BlockPos)` |
+| N-Bed-Exit | `net/minecraft/block/BlockBed.java` | 207 | `BlockBed#getSafeExitLocation(World, BlockPos, int)` |
+| N-Bed-Spawn | `net/minecraft/entity/player/EntityPlayer.java` | 1452 | `EntityPlayer#getBedSpawnLocation(World, BlockPos, boolean)` |
+| N-Block-Iteration | `net/minecraft/util/math/BlockPos.java` | 165 | `BlockPos#getAllInBox(BlockPos, BlockPos)` |
+| N-Block-Read | `net/minecraft/world/World.java` | 767 | `World#getBlockState(BlockPos)` |
+| N-BlockPos | `net/minecraft/util/math/BlockPos.java` | 154 | `BlockPos#toLong()` |
+| N-Border | `net/minecraft/world/border/WorldBorder.java` | 26 | `WorldBorder#contains(BlockPos)` |
+| N-Change-Dimension | `net/minecraft/entity/player/EntityPlayerMP.java` | 549 | `EntityPlayerMP#changeDimension(int, ITeleporter)` |
+| N-Chorus | `net/minecraft/item/ItemChorusFruit.java` | 25 | `ItemChorusFruit#onItemUseFinish(ItemStack, World, EntityLivingBase)` |
+| N-Chunk-Arrays | `net/minecraft/world/chunk/Chunk.java` | 67 | `Chunk#storageArrays` |
+| N-ChunkCache | `net/minecraft/world/ChunkCache.java` | 22 | `ChunkCache#<init>(World, BlockPos, BlockPos, int)` |
+| N-ChunkPos | `net/minecraft/util/math/ChunkPos.java` | 14 | `ChunkPos#<init>(BlockPos)` |
+| N-Clone-Volume | `net/minecraft/command/CommandClone.java` | 49 | `CommandClone#execute(MinecraftServer, ICommandSender, String[])` |
+| N-Collision | `net/minecraft/world/World.java` | 1150 | `World#getCollisionBoxes(Entity, AxisAlignedBB, boolean, List<AxisAlignedBB>)` |
+| N-Column-Height | `net/minecraft/world/World.java` | 649 | `World#getHeight(int, int)` |
+| N-Command-TP | `net/minecraft/command/CommandTP.java` | 55 | `CommandTP#execute(MinecraftServer, ICommandSender, String[])` |
+| N-Entity-Lists | `net/minecraft/world/chunk/Chunk.java` | 1161 | `Chunk#getEntityLists()` |
+| N-Fill-Volume | `net/minecraft/command/CommandFill.java` | 58 | `CommandFill#execute(MinecraftServer, ICommandSender, String[])` |
+| N-Fog | `net/minecraft/client/renderer/EntityRenderer.java` | 1642 | `EntityRenderer#updateFogColor(float)` |
+| N-Gateway | `net/minecraft/tileentity/TileEntityEndGateway.java` | 175 | `TileEntityEndGateway#findExitPortal()` |
+| N-Loaded | `net/minecraft/world/World.java` | 238 | `World#isBlockLoaded(BlockPos, boolean)` |
+| N-NBT-Pos | `net/minecraft/nbt/NBTUtil.java` | 165 | `NBTUtil#getPosFromTag(NBTTagCompound)` |
+| N-NodeProcessor | `net/minecraft/pathfinding/NodeProcessor.java` | 33 | `NodeProcessor#openPoint(int, int, int)` |
+| N-Path-Ground | `net/minecraft/pathfinding/PathNavigateGround.java` | 38 | `PathNavigateGround#getPathToPos(BlockPos)` |
+| N-PathPoint | `net/minecraft/pathfinding/PathPoint.java` | 46 | `PathPoint#makeHash(int, int, int)` |
+| N-Pearl | `net/minecraft/entity/item/EntityEnderPearl.java` | 106 | `EntityEnderPearl#onImpact(RayTraceResult)` |
+| N-Portal | `net/minecraft/world/Teleporter.java` | 82 | `Teleporter#placeInExistingPortal(Entity, float)` |
+| N-Rain | `net/minecraft/client/renderer/EntityRenderer.java` | 1432 | `EntityRenderer#renderRainSnow(float)` |
+| N-Ray | `net/minecraft/world/World.java` | 791 | `World#rayTraceBlocks(Vec3d, Vec3d, boolean, boolean, boolean)` |
+| N-Respawn | `net/minecraft/server/management/PlayerList.java` | 465 | `PlayerList#recreatePlayerEntity(EntityPlayerMP, int, boolean)` |
+| N-Snowman | `net/minecraft/entity/monster/EntitySnowman.java` | 97 | `EntitySnowman#onLivingUpdate()` |
+| N-Spawner | `net/minecraft/world/WorldEntitySpawner.java` | 164 | `WorldEntitySpawner#getRandomChunkPosition(World, int, int)` |
+| N-Spread | `net/minecraft/command/CommandSpreadPlayers.java` | 324 | `CommandSpreadPlayers#getSpawnY(World)` |
+| N-Teleport | `net/minecraft/network/NetHandlerPlayServer.java` | 550 | `NetHandlerPlayServer#setPlayerLocation(double, double, double, float, float)` |
+| N-Teleport-ACK | `net/minecraft/network/NetHandlerPlayServer.java` | 379 | `NetHandlerPlayServer#processConfirmTeleport(CPacketConfirmTeleport)` |
+| N-Transfer | `net/minecraft/server/management/PlayerList.java` | 568 | `PlayerList#transferPlayerToDimension(EntityPlayerMP, int, ITeleporter)` |
+| N-ViewFrustum | `net/minecraft/client/renderer/ViewFrustum.java` | 53 | `ViewFrustum#setCountChunksXYZ(int)` |
+| N-Void | `net/minecraft/entity/Entity.java` | 457 | `Entity#onEntityUpdate()` |
+| N-Walk | `net/minecraft/pathfinding/WalkNodeProcessor.java` | 40 | `WalkNodeProcessor#getStart()` |
+| N-World-Bounds | `net/minecraft/world/World.java` | 225 | `World#isOutsideBuildHeight(BlockPos)` |
+
+[N-World-Bounds]: #native-source-citations
+[N-Border]: #native-source-citations
+[N-Block-Read]: #native-source-citations
+[N-Loaded]: #native-source-citations
+[N-Collision]: #native-source-citations
+[N-Teleport]: #native-source-citations
+[N-Teleport-ACK]: #native-source-citations
+[N-Respawn]: #native-source-citations
+[N-Transfer]: #native-source-citations
+[N-Change-Dimension]: #native-source-citations
+[N-Attempt-Teleport]: #native-source-citations
+[N-Chorus]: #native-source-citations
+[N-Pearl]: #native-source-citations
+[N-Bed-Spawn]: #native-source-citations
+[N-Bed-Exit]: #native-source-citations
+[N-Command-TP]: #native-source-citations
+[N-Spread]: #native-source-citations
+[N-Gateway]: #native-source-citations
+[N-Portal]: #native-source-citations
+[N-Column-Height]: #native-source-citations
+[N-BlockPos]: #native-source-citations
+[N-ChunkPos]: #native-source-citations
+[N-NBT-Pos]: #native-source-citations
+[N-PathPoint]: #native-source-citations
+[N-NodeProcessor]: #native-source-citations
+[N-Chunk-Arrays]: #native-source-citations
+[N-Entity-Lists]: #native-source-citations
+[N-Block-Iteration]: #native-source-citations
+[N-ChunkCache]: #native-source-citations
+[N-Ray]: #native-source-citations
+[N-Path-Ground]: #native-source-citations
+[N-Walk]: #native-source-citations
+[N-Beacon]: #native-source-citations
+[N-Beacon-Async]: #native-source-citations
+[N-Snowman]: #native-source-citations
+[N-Rain]: #native-source-citations
+[N-Fog]: #native-source-citations
+[N-Spawner]: #native-source-citations
+[N-ViewFrustum]: #native-source-citations
+[N-Void]: #native-source-citations
+[C-MinMax]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IMinMaxHeight.java#L39
+[C-Cube-Provider]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubeProvider.java#L38
+[C-Force-Cube]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorldServer.java#L69
+[C-Column-API]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IColumn.java#L60
+[C-World-Bounds]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java#L97
+[C-World-Height]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java#L242
+[C-Provider]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldProvider.java#L75
+[C-Block-Read]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java#L313
+[C-Loaded]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java#L180
+[C-Collision]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_SlowCollisionCheck.java#L58
+[C-Deferred-Mixin]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinNetHandlerPlayServer_DeferredArrival.java#L32
+[C-Deferred]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/server/DeferredArrivals.java#L53
+[C-Attempt-Teleport]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityLivingBase.java#L59
+[C-Chorus]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinItemChorusFruit.java#L43
+[C-Respawn]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core_sided/vanilla/common/MixinPlayerList_Vanilla_Sided.java#L62
+[C-Command-TP]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandTP.java#L83
+[C-Command-Teleport]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandTeleport.java#L67
+[C-Gateway]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinTileEntityEndGateway.java#L49
+[C-Portal]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinTeleporter.java#L71
+[C-Portal-Frame]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockPortal_Size_HeightLimits.java#L45
+[C-Surface]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java#L327
+[C-Column-Height]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Column.java#L180
+[C-Position-Packet]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPacketBufferBlockPosWrite.java#L48
+[C-Chunk-Storage]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Cubes.java#L151
+[C-Set-Storage]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Cubes.java#L942
+[C-Entity-Queries]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Cubes.java#L803
+[C-ChunkCache]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinChunkCache.java#L70
+[C-Cube-Iteration]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java#L201
+[C-Path-Ground]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPathNavigateGround.java#L55
+[C-Walk]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinWalkNodeProcessor_HeightLimit.java#L49
+[C-PathNavigate]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinPathNavigate.java#L61
+[C-Path-Config]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/CubicChunksMixinConfig.java#L236
+[C-Beacon]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/MixinTileEntityBeacon.java#L37
+[C-Beacon-Async]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockBeaconAsyncUpdate.java#L69
+[C-Snowman]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntitySnowman_MeltBiome.java#L24
+[C-Rain]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/MixinEntityRenderer_RainBiome.java#L24
+[C-Fog]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinWorldProvider.java#L57
+[C-Spawner]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldEntitySpawner.java#L50
+[C-Cube-Spawner]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/world/CubeWorldEntitySpawner.java#L248
+[C-Ticks]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldServer.java#L276
+[C-ViewFrustum]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinViewFrustum_RenderHeightFix.java#L48
+[C-RenderGlobal]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinRenderGlobal.java#L198
+[N-Fill-Volume]: #native-source-citations
+[N-Clone-Volume]: #native-source-citations
+[C-Fill]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandFill.java#L73
+[C-Clone]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandsHeightLimits.java#L45
+[C-Void]: https://github.com/orthrus-research/Cubature/blob/7c43f694f7e8bc374fb2d2975e1d08f96f6b8346/src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntity_DeathFix.java#L48
+[R-Runtime-Bounds]: https://github.com/orthrus-research/Riven/blob/b8ffcfd06e724ff11d7b2ff467c612bfbadef322/docs/RUNTIME.md#L24
