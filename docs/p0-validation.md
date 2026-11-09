@@ -16,7 +16,9 @@ and still match both selected pins.
 
 ## Preserved baseline
 
-Before implementation, `.local/p0-20261106/baseline/pre-p0-worktree.zip` preserved
+Before implementation, a baseline archive (`pre-p0-worktree.zip`, kept locally and
+not published; [the completion summary](../evidence/p0/completion-20261106/summary.json)
+records it) preserved
 235 source, documentation, evidence and artifact files (5,094,073 bytes).
 SHA-256: `21cdeae96f7eb3b317c148e4b93cb44016cd7c5475db57046489a6b71b5937d3`.
 The sibling `manifest.json` records individual hashes, HEAD and Git status.
@@ -121,8 +123,8 @@ Its static Applet/reflective-write candidates do not establish executed failures
 The installed Temurin distribution matches the official Adoptium Windows x64
 MSI: 118,657,024 bytes, SHA-256
 `7983e6655af9fd546d1f5d9f9aa9ef83d2b5b32b32c51c77c2d44266826f3f95`.
-Official release responses and the exact version API response are retained under
-`.local/p0-20261106/upstream/`. Runtime and compiler executable identities are
+Official release responses and the exact version API response were retained
+locally and are not published. Runtime and compiler executable identities are
 recorded by each qualification tool.
 
 ## Reproduction

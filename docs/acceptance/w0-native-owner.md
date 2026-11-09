@@ -14,8 +14,11 @@ Root/core builds, proxy tests and source correspondence remain separate gates.
 | Cubature sources | 915,214 bytes; SHA-256 `97f56d6c752dc2e8e57aaebd1f9541fa1048fd7f56e89d8279e50ab346d93063`; all 422 Java entries match the checkout byte for byte |
 | Source consumer reference | Riven `6be08046b6111ba2bb0295f3e98b50d1eb5f39f7`, clean; loaded-tree diagnostic's 52-cell footprint |
 
-The binary, source JAR, owner lock and retained notices are copied under
-`.local/owner-qualification/cubature-70ed8b1/`. The machine lock is
+The binary, source JAR, owner lock and retained notices form the local input
+cache `.local/owner-qualification/cubature-70ed8b1/` (not published: fill it with
+Riven 6be08046's pinned Cubature JARs and lock and Cubature 70ed8b18's
+`NOTICE.md` and `MODIFICATIONS.md`). Every tool that reads it accepts each file
+only by the hashes the machine lock records. The machine lock is
 [`evidence/world-owner/cubature-inputs-20261106.json`](../../evidence/world-owner/cubature-inputs-20261106.json).
 The copied owner lock records its existing build and earlier native evidence.
 This capture is not a new reproducible build receipt. The owner's present

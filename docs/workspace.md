@@ -1,23 +1,15 @@
 # Resident workspace
 
-OrthLib resides at `<root>`, owned by Orthrus Research and managed by
-Zestehl. `origin` is `https://github.com/orthrus-research/OrthLib`. Auxiliary
-worktrees stay under `.worktrees/`.
+OrthLib is owned by Orthrus Research and managed by Zestehl. `origin` is
+`https://github.com/orthrus-research/OrthLib`. Auxiliary worktrees stay under
+`.worktrees/`.
 
-Observed on 29 October 2026: the resident checkout starts from local `main`
-commit `a835d5e` and the consumer-infrastructure work is on
-`feat/consumer-infrastructure`. The changes are local; this task has not pushed,
-opened a PR or published artifacts. Existing retained auxiliary worktrees are:
-
-| Path | Branch |
-| --- | --- |
-| `.worktrees/control` | `contracts/control` |
-| `.worktrees/presentation` | `contracts/presentation` |
-| `.worktrees/validation` | `contracts/validation` |
-
-The 6 November implementation also retains `.worktrees/world-compatibility`
-on `feat/world-compatibility`. It was qualified through detached snapshots,
-listed here by name because evidence and docs cite them:
+As of 9 November 2026 work happens on `main` with no retained auxiliary
+worktree: the October contracts branches were retired, and
+`feat/world-compatibility` and `feat/sampledtrack-nits` landed on `main`; their
+histories are archived outside the repository. The 6 November implementation
+was qualified through detached snapshots, listed here by name because evidence
+and docs cite them:
 
 | Snapshot | Recorded scope |
 | --- | --- |

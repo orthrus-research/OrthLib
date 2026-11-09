@@ -129,7 +129,8 @@ including complete vertex-word parity, native-input conversion bounds, hostile
 collection admission and concurrent distinct sinks. Its three DIRECT calibration
 rows passed: relative confidence errors were 0.42%, 0.38% and 2.40%, with maximum
 per-fork drift 0.38%, 0.68% and 3.93% for 1, 7 and 4096 faces. The exact source
-archive and raw JMH results remain under `.local/mesh/r2-kernels-001`. These are
+archive and raw JMH results (run `r2-kernels-001`) were kept locally and are not
+published. These are
 calibration observations only, not a comparison or an optimization claim.
 
 JMH's official [constant-folding example](https://github.com/openjdk/jmh/blob/1.37/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_10_ConstantFold.java),
@@ -159,7 +160,8 @@ pure checks per core/embedded artifact and 12 root capture/result checks. Those
 receipts establish their respective build, API and installed-native boundaries;
 they are not full-pack or human acceptance.
 
-The actual native-plan run is `.local/mesh-native/native-plan-002`, with exact
+The actual native-plan run is `native-plan-002`
+([record](../../evidence/mesh/qualification-20261106/cpu/native-plan-002.json)), with exact
 source, dependency, compiled-class, platform and exported-artifact identities.
 Its preparation passed 434,224 oracle assertions and 22 runner admission tests.
 Calibration passed all three registered rows. All 16 packing rows and both

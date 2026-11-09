@@ -9,8 +9,9 @@ executor or owner repository change is involved.
 The selected external input is Cubature commit
 `70ed8b18022f34476678f4222ec7b8a85a31bc01`, runtime SHA-256
 `8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826`.
-The local copy is
-`.local/owner-qualification/cubature-70ed8b1/Cubature-cleanroom.jar`.
+The build reads it from the local input cache
+`.local/owner-qualification/cubature-70ed8b1/` ([W0 native owner](acceptance/w0-native-owner.md)
+says how to fill it).
 The exact sources JAR has SHA-256
 `97f56d6c752dc2e8e57aaebd1f9541fa1048fd7f56e89d8279e50ab346d93063`;
 all 422 Java entries match the clean owner checkout byte for byte. See

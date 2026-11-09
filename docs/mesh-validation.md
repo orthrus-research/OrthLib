@@ -12,10 +12,12 @@ closure and exact current qualification boundaries.
 The [summary](../evidence/mesh/qualification-20261106/summary.json) and
 [file index](../evidence/mesh/qualification-20261106/index.json) retain copied
 receipts, logs and captures with their original paths and hashes. Full source
-archives, launch inputs, class/native-load logs, native save and artifacts remain
-under `<root>/.worktrees/qualification-mesh-01` and the separate instrumentation
-snapshot `<root>/.worktrees/qualification-mesh-costs-02`. Raw CPU measurements
-and their source archive remain under `.local/mesh-native/native-plan-002`.
+archives, launch inputs, class/native-load logs, native save and artifacts were
+kept in the qualification snapshot `qualification-mesh-01` and the separate
+instrumentation snapshot `qualification-mesh-costs-02`, both retired on 8 November 2026 and archived outside the repository ([workspace notes](workspace.md)).
+Raw CPU measurements and their source archive were kept locally and are not
+published; [native-plan-002](../evidence/mesh/qualification-20261106/cpu/native-plan-002.json)
+records their identities.
 No earlier `0.5.0-dev` artifact's native qualification is transferred by its
 version label.
 

@@ -85,9 +85,8 @@ packaged classes referencing 42 CCL types. Render state, vertex operations,
 transforms, cuboids and picking dominate. Its conservative closure of 258 CCL
 classes overestimates implementation needs. Behavior fixtures and reusable
 semantics determine scope, not the closure or donor class names. The transferred
-[handoff](../.local/handoffs/ccl-replacement-20261106/HANDOFF.txt) and
-[inventory](../.local/handoffs/ccl-replacement-20261106/inventory.json) remain
-read-only reference inputs; reruns use new evidence directories.
+handoff and inventory (`ccl-replacement-20261106`, kept locally and not
+published) remain read-only reference inputs; reruns use new evidence directories.
 
 ## Architecture and ownership
 

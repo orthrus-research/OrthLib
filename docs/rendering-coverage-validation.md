@@ -18,20 +18,16 @@ The [summary](../evidence/rendering-coverage/qualification-20261106/summary.json
 and [file index](../evidence/rendering-coverage/qualification-20261106/index.json)
 bind copied receipts, logs and captures to their original absolute paths and
 SHA-256 hashes. Full launch inputs, source archive, class/native-load logs,
-artifacts and isolated saves remain in
-`<root>/.worktrees/qualification-coverage-lifetime-02` for lifetime and
-`<root>/.worktrees/qualification-coverage-01` for items, and
-`<root>/.worktrees/qualification-coverage-02` for geometry,
-`<root>/.worktrees/qualification-coverage-03` for surfaces and
-`<root>/.worktrees/qualification-coverage-04` for support and
-`<root>/.worktrees/qualification-coverage-06` for nested items and
-`<root>/.worktrees/qualification-coverage-07` for item transparency and
-`<root>/.worktrees/qualification-coverage-08` for geometry composition and
-`<root>/.worktrees/qualification-coverage-11` for effect failures and
-`<root>/.worktrees/qualification-coverage-13` for actual-world lighting and
-`<root>/.worktrees/qualification-coverage-14` for tile failures and surface lifecycle. The earlier failed
-lifetime snapshot and unqualified geometry, support and surfaces runs remain
-separately preserved. Each accepted profile has its own source and probe binding.
+artifacts and isolated saves were kept in the qualification snapshots
+`qualification-coverage-lifetime-02` for lifetime, `qualification-coverage-01`
+for items, `qualification-coverage-02` for geometry, `qualification-coverage-03`
+for surfaces, `qualification-coverage-04` for support, `qualification-coverage-06`
+for nested items, `qualification-coverage-07` for item transparency,
+`qualification-coverage-08` for geometry composition, `qualification-coverage-11`
+for effect failures, `qualification-coverage-13` for actual-world lighting and
+`qualification-coverage-14` for tile failures and surface lifecycle; the earlier
+failed lifetime snapshot and the unqualified geometry, support and surfaces runs
+were kept the same way. The snapshots were retired on 8 November 2026 and archived outside the repository ([workspace notes](workspace.md)). Each accepted profile has its own source and probe binding.
 
 ## Exact candidate
 

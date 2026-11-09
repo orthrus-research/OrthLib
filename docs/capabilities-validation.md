@@ -10,8 +10,8 @@ Master Plan 2 or qualify a full pack.
 The [summary](../evidence/capabilities/qualification-20261106/summary.json) and
 [file index](../evidence/capabilities/qualification-20261106/index.json) retain
 the exact receipts, hashes and original paths. Full source archives, class-load
-logs, native-load logs, launch inputs and artifacts remain in the preserved
-`<root>/.worktrees/qualification-0.5-01` worktree. The later exported-program
+logs, native-load logs, launch inputs and artifacts were kept in the
+qualification snapshot `qualification-0.5-01`, retired on 8 November 2026 and archived outside the repository ([workspace notes](workspace.md)). The later exported-program
 consumer keeps its logs under resident `evidence/program-consumer/` and generated
 classes under `build/verification/program-consumer/`; the index records their
 exact locations. Copied receipts retain their original paths and bytes. Later
