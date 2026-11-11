@@ -31,7 +31,7 @@ participant's positions. Passes, streams and statistics are confined to the serv
 
 ## Adapters
 
-- **Vanilla (root mod).** OrthLib's one Mixin, registered by its coremod, wraps three calls inside
+- **Vanilla (root mod).** OrthLib's one Mixin, registered by its CleanMix connector, wraps three calls inside
   `WorldServer.updateBlocks`: `ExtendedBlockStorage.needsRandomTick` (the section), `get(III)` (each draw)
   and `Block.randomTick` (suppression). It never changes which sections vanilla visits or what it draws.
   A cubic world never reaches these points; its owner reports instead.

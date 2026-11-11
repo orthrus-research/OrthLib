@@ -113,9 +113,8 @@ jar {
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib',
         'Implementation-Version': project.version, 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
         'OrthLib-Platform': orthlibPlatform.id,
-        // Registers the vanilla random-tick adapter's Mixin configuration before world classes load.
-        'FMLCorePlugin': 'dev.orthlib.coremod.OrthLibLoadingPlugin', 'FMLCorePluginContainsFMLMod': 'true',
-        'ForceLoadAsMod': 'true')
+        // CleanMix registers the vanilla random-tick adapter's Mixin configuration before world classes load.
+        'MixinConnector': 'dev.orthlib.mixin.OrthLibMixinConnector')
     from('NOTICE') { into 'META-INF' }
 }
 
