@@ -1,26 +1,33 @@
-# Optional Cubature observations
+# Optional Cubature integration
 
 `CubatureObservations.create(identity, world, requireThread, currentWorld)` binds
 the pure `WorldObservations<IBlockState>` service to one actual Cubature world.
 The adapter is a separate artifact. Cubature types and its dependency stay out
-of OrthLib core and the root mod. No new Mixin, ticket, generation request,
-executor or owner repository change is involved.
+of OrthLib core and the root mod. Observations involve no Mixin, ticket, generation
+request or executor.
+
+The same artifact drives [random-tick participation](random-ticks.md) in cubic
+worlds through Cubature's public `ICubicRandomTickListener`. Its mod,
+`orthlib_cubature`, binds one listener to each cubic server world only while a
+participant is registered.
 
 The selected external input is Cubature commit
-`70ed8b18022f34476678f4222ec7b8a85a31bc01`, runtime SHA-256
-`8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826`.
+`c3e240d12da170d3e3df33fa0644828d40d0b6f5`, runtime SHA-256
+`a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18`.
 The build reads it from the local input cache
-`.local/owner-qualification/cubature-70ed8b1/` ([W0 native owner](acceptance/w0-native-owner.md)
+`.local/owner-qualification/cubature-c3e240d/` ([T1 random-tick owners](acceptance/t1-random-tick-owners.md)
 says how to fill it).
 The exact sources JAR has SHA-256
-`97f56d6c752dc2e8e57aaebd1f9541fa1048fd7f56e89d8279e50ab346d93063`;
-all 422 Java entries match the clean owner checkout byte for byte. See
-[`cubature-inputs-20261106.json`](../evidence/world-owner/cubature-inputs-20261106.json)
+`5b1b62002a49b45b5a2e22ead1d36f53b79e0236a67695a4cb7fc1297f1ca234`;
+all 416 Java entries match the clean owner checkout byte for byte. See
+[`cubature-inputs-20261111.json`](../evidence/world-owner/cubature-inputs-20261111.json)
 for copied inputs, notices, source hashes, metadata and target identity. The
 capture script reads the owner repositories and writes only OrthLib evidence.
-[`cubature-bytecode-20261106.json`](../evidence/world-owner/cubature-bytecode-20261106.json)
-records the actual installed JAR's selected provider, cube, placeholder and
-coordinate/map helper disassembly using the locked Java 26 `javap` tool.
+[`cubature-bytecode-20261111.json`](../evidence/world-owner/cubature-bytecode-20261111.json)
+records the actual installed JAR's selected provider, cube, placeholder,
+coordinate/map helper and random-tick listener disassembly using the locked Java 26
+`javap` tool. The 6 November records for Cubature `70ed8b18` remain as W0's
+historical evidence.
 
 ## Read and lifetime contract
 
@@ -85,7 +92,10 @@ load/generation changes in every observation window. The final scoped build
 passed 318 tests, including the 11 adapter tests. See
 [`world-native-validation.md`](world-native-validation.md) for exact artifact
 hashes, independent receipt review, source binding and the separately preserved
-316-test aggregate build.
+316-test aggregate build. [T1](acceptance/t1-random-tick-owners.md) requalified the
+same observations on Cubature `c3e240d1` together with random-tick participation:
+50 server assertions and 43 client assertions, with the adapter's 14 tests in a
+389-test scoped build.
 
 The owner's missing `MixinItemMap` declaration remains a known nonfatal ERROR
 in both successful native logs; held-map behavior is outside this qualification.

@@ -7,7 +7,11 @@
     "world_negative_seam", "world_y4096_distinct", "world_missing_cube", "world_complete_52",
     "world_middle_gap", "world_lower_gap", "world_min_height", "world_max_height",
     "world_outside_zero_calls", "world_budget_zero_calls", "world_same_world_edit", "world_wrong_thread",
-    "world_retired_world", "world_no_load_generation", "world_query_up_gap", "world_query_down_gap", "world_public_seam_counts"
+    "world_retired_world", "world_no_load_generation", "world_query_up_gap", "world_query_down_gap", "world_public_seam_counts",
+    "world_ticks_cubic_driven", "world_ticks_cubic_draw_count", "world_ticks_cubic_suppression", "world_ticks_cubic_denied",
+    "world_ticks_cubic_work", "world_ticks_cubic_streams",
+    "world_ticks_vanilla_driven", "world_ticks_vanilla_draw_count", "world_ticks_vanilla_suppression", "world_ticks_vanilla_denied",
+    "world_ticks_vanilla_work", "world_ticks_vanilla_streams"
   ],
   "clientChecks": [
     "world_detached_boundary", "world_native_provider", "world_known_air", "world_negative_seam",

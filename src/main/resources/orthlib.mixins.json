@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.orthlib.minecraft.ticks.mixin",
+  "refmap": "orthlib.mixins.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["MixinWorldServerRandomTicks"],
+  "injectors": {"defaultRequire": 1}
+}

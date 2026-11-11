@@ -54,6 +54,7 @@ class InstalledWorldTests(unittest.TestCase):
         observed = {"pid": 42, "workingDirectory": plan["gameDirectory"], "deobfuscatedEnvironment": False,
             "codeSources": {role: sources[role] for role in ("orthlib", "adapter", "cubature", "worldProbe")},
             "modSources": {"orthlib": str(self.root / "orthlib.jar"), "cubicchunks": str(self.root / "cubature.jar"),
+                "orthlib_cubature": str(self.root / "adapter.jar"),
                 "orthlib_world_probe": str(self.root / "worldProbe.jar")}, "cubicWorld": True,
             "providerClass": "io.github.opencubicchunks.cubicchunks.core." + ("server.CubeProviderServer" if side == "server" else "client.CubeProviderClient"),
             "domainMin": -(1 << 30), "domainMax": 1 << 30, "counterWindows": windows, "countingStorageInstances": 1,

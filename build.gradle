@@ -81,8 +81,9 @@ tasks.register('generateModConstants') {
         destination.parentFile.mkdirs()
         destination.setText("""package dev.orthlib;
 
-final class OrthLibBuild {
-    static final String VERSION = \"${project.version}\";
+/** Build constants. VERSION is public so OrthLib's separately packaged adapters declare the same version. */
+public final class OrthLibBuild {
+    public static final String VERSION = \"${project.version}\";
     static final String CLEANROOM = \"${cleanroom_version}\";
     private OrthLibBuild() {}
 }
@@ -111,7 +112,10 @@ jar {
     from(project(':core').sourceSets.main.output)
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib',
         'Implementation-Version': project.version, 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id)
+        'OrthLib-Platform': orthlibPlatform.id,
+        // Registers the vanilla random-tick adapter's Mixin configuration before world classes load.
+        'FMLCorePlugin': 'dev.orthlib.coremod.OrthLibLoadingPlugin', 'FMLCorePluginContainsFMLMod': 'true',
+        'ForceLoadAsMod': 'true')
     from('NOTICE') { into 'META-INF' }
 }
 
@@ -193,7 +197,7 @@ dependencies {
 // Optional owner integration is explicitly requested via cubatureBuild. Its exact
 // external artifact is independently qualified; the regular/root builds do not require it.
 def cubatureInput = providers.gradleProperty('orthlibCubatureJar').orElse(
-    layout.projectDirectory.file('.local/owner-qualification/cubature-70ed8b1/Cubature-cleanroom.jar').asFile.absolutePath)
+    layout.projectDirectory.file('.local/owner-qualification/cubature-c3e240d/Cubature-cleanroom.jar').asFile.absolutePath)
 dependencies {
     cubatureCompileOnly files(cubatureInput)
     cubatureTestImplementation files(cubatureInput)
@@ -206,7 +210,7 @@ tasks.register('verifyCubatureIdentity') {
     doLast {
         def input = file(cubatureInput.get())
         def actual = java.security.MessageDigest.getInstance('SHA-256').digest(input.bytes).encodeHex().toString()
-        if (actual != '8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826') {
+        if (actual != 'a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18') {
             throw new GradleException('Cubature input differs from the qualified owner artifact lock.')
         }
     }

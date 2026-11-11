@@ -19,8 +19,8 @@ from platform_target import load_target, resolve_jdk, target_identity, verify_jd
 from installed import runtime as base
 
 RUNS = ROOT / "run/installed-world"
-CUBATURE_SHA256 = "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826"
-CUBATURE_COMMIT = "70ed8b18022f34476678f4222ec7b8a85a31bc01"
+CUBATURE_SHA256 = "a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18"
+CUBATURE_COMMIT = "c3e240d12da170d3e3df33fa0644828d40d0b6f5"
 ROLES = {"orthlib", "probe", "worldProbe", "adapter", "cubature"}
 read, write, digest, describe = base.read, base.write, base.digest, base.describe
 verify_record, source_path = base.verify_record, base.source_path
@@ -294,7 +294,8 @@ def validate_world_observations(plan: dict, observed: dict) -> None:
     for role in ("orthlib", "adapter", "cubature", "worldProbe"):
         if source_path(observed.get("codeSources", {}).get(role)) != installed[role]:
             raise ValueError("World observation has an incorrect actual class source: " + role)
-    for role, modid in (("orthlib", "orthlib"), ("cubature", "cubicchunks"), ("worldProbe", "orthlib_world_probe")):
+    for role, modid in (("orthlib", "orthlib"), ("adapter", "orthlib_cubature"), ("cubature", "cubicchunks"),
+                        ("worldProbe", "orthlib_world_probe")):
         if source_path(observed.get("modSources", {}).get(modid)) != installed[role]:
             raise ValueError("World observation has an incorrect actual mod source: " + modid)
     windows = observed.get("counterWindows")

@@ -11,7 +11,7 @@ until collection. These example names must match the actual build output:
 
 ```powershell
 $runtime = '.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/runtime.json'
-$owner = '.local/owner-qualification/cubature-70ed8b1/Cubature-cleanroom.jar'
+$owner = '.local/owner-qualification/cubature-c3e240d/Cubature-cleanroom.jar'
 python verification/installed_world/runtime.py prepare w0-server-001 --scenario server `
   --runtime $runtime --candidate build/libs/orthlib-0.5.0-dev.jar `
   --probe build/libs/orthlib-0.5.0-dev-platform-probe.jar `
@@ -40,8 +40,11 @@ factory before world creation, with world bounds `[-1073741824,1073741824)`,
 generation-height range `[0,256)`, zero spawn cube radii, and vanilla chunk-world
 generators disabled. This is a disposable
 fixture, never a retained save. Server networking is loopback only on an ephemeral
-port. The existing platform probe performs the orderly shutdown after the world
-probe writes its separate receipt.
+port. After the observation checks the server also runs the random-tick fixture of
+[T1](../../docs/acceptance/t1-random-tick-owners.md): forced, probe-filled sections in
+the cubic overworld and the vanilla End, with `allow-nether` enabled for that run so
+the End ticks. The world probe writes its receipt after two server ticks, and the
+existing platform probe performs the orderly shutdown on the third.
 
 The client remains at the main menu. Its extension creates and disposes a detached
 native `WorldClient` and exact Cubature provider on the real client thread. This

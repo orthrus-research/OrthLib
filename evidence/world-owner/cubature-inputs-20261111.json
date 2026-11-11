@@ -1,0 +1,2216 @@
+{
+  "schema": 2,
+  "scope": "External owner input identity and source correspondence; not native qualification or a fresh build receipt",
+  "capturedDate": "2026-11-11",
+  "owner": {
+    "repository": "orthrus-research/Cubature",
+    "commit": "c3e240d12da170d3e3df33fa0644828d40d0b6f5"
+  },
+  "consumerContext": {
+    "repository": "orthrus-research/Riven",
+    "commit": "d6407939ed94940d8d180822edd868915793bd83"
+  },
+  "ownerLock": {
+    "repository": "orthrus-research/Riven",
+    "commit": "d6407939ed94940d8d180822edd868915793bd83",
+    "path": "dev/cc.lock.json",
+    "bytes": 3788,
+    "sha256": "cd0684833ffa3cc9f89f8b5c9bc6fc5b99b0c3a965c6a8d7ecce2a819fc8f436"
+  },
+  "artifacts": [
+    {
+      "role": "artifact",
+      "pinned": {
+        "repository": "orthrus-research/Riven",
+        "commit": "d6407939ed94940d8d180822edd868915793bd83",
+        "path": "dev/pins/Cubature-cleanroom.jar",
+        "bytes": 1157449,
+        "sha256": "a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18"
+      }
+    },
+    {
+      "role": "sourcesArtifact",
+      "pinned": {
+        "repository": "orthrus-research/Riven",
+        "commit": "d6407939ed94940d8d180822edd868915793bd83",
+        "path": "dev/pins/Cubature-cleanroom-sources.jar",
+        "bytes": 910704,
+        "sha256": "5b1b62002a49b45b5a2e22ead1d36f53b79e0236a67695a4cb7fc1297f1ca234"
+      }
+    }
+  ],
+  "sourceCorrespondence": {
+    "comparison": "byte-for-byte",
+    "matchedJavaEntries": 416,
+    "entries": [
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/Bits.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/Bits.java",
+        "sha256": "69a6763021e4052beb78a359a606ac6078062a6eff9c568d8989e6324ecae8ed"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/Box.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/Box.java",
+        "sha256": "cf682a254b27b26f40b11c12056883444f255b357dd16696db6d40b787ba339f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/Coords.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/Coords.java",
+        "sha256": "7f2148ca2888f24323b32b8a85dfa1cb6413bb8659861766897f58b9a4fda086"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/CubePos.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/CubePos.java",
+        "sha256": "ec38680701e6226f59418bab55fad8e9b5185f1ba4fe2b7d4e02c5ef9c160631"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/IntRange.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/IntRange.java",
+        "sha256": "1ce1af4834311ee7b7a9020dac539af8cf3771b4b56e45b6e14dee99f3a78795"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/MathUtil.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/MathUtil.java",
+        "sha256": "72e1c9dbc00bb9fc1ab805a3a9a8824ea82da9387585b073f77d70a4348e8156"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/NotCubicChunksWorldException.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/NotCubicChunksWorldException.java",
+        "sha256": "c72ad8fdee8a73b83df57e1b1c0ae65e7ef4f5dda603959648bfdea8b8f33ddf"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/XYZAddressable.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/XYZAddressable.java",
+        "sha256": "ea55d18fe52fbad2f2e0895bf32e6978a279c6fa1c094abcb6ccad675ac9dfdf"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/XYZMap.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/XYZMap.java",
+        "sha256": "e1e1c4bb6826ece6aa1a320d3cef454ed46340001aa1e14dc575e63806dc58e6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/XZAddressable.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/XZAddressable.java",
+        "sha256": "705b95f7d33faef82c7abbdb9686a40917a9da94ee7d45e4c33da28acd26f538"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/util/XZMap.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/util/XZMap.java",
+        "sha256": "39f845595b6a5d00a5141a89173fa41a056f5498c1b618c4b196be28a10614ec"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/CubeDataEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/CubeDataEvent.java",
+        "sha256": "1a7305c9c936c4d94deb0b3b957e92d5256330d4e00b5c7897140d10abf8827e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/CubeEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/CubeEvent.java",
+        "sha256": "c51b2fa670fba9577ac497571196512f039443f3029de514a1ad19673af10436"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/CubeUnWatchEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/CubeUnWatchEvent.java",
+        "sha256": "463f74b5d969aca4055cb2116b82f8e4f1f2be5f3a53e9027e0a67da2f009d18"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/CubeWatchEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/CubeWatchEvent.java",
+        "sha256": "d74785bd2ae819aa0e74bacc7f65fb2f08ef150525aeb536f79a9f96a71ebd85"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/IColumn.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IColumn.java",
+        "sha256": "d6d55024eacfc136e19cef9c2c1dd185adea2594583b524e64ebe6a007270058"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICube.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICube.java",
+        "sha256": "5e5def2684f13cf2e1c0c42a75708989daa2fc34d7ee7fdd9602571c1979cc6d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICubeProvider.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubeProvider.java",
+        "sha256": "1c91ebf21a9c82c082d1eecaa0ccec927cec3a98c4f7e62dc8636059c05b1c63"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICubeProviderServer.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubeProviderServer.java",
+        "sha256": "f07feebcced64f0b56cce5328881996381fca7d0ad247cbf527dd3be26f884be"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICubeWatcher.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubeWatcher.java",
+        "sha256": "1e8ebed3ef09c2aeab5952b81fe04109b7dda88327e2fcc1cd72af68879e767f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICubicRandomTickListener.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicRandomTickListener.java",
+        "sha256": "b37b31ac8722e78e207ae2d3eed3c3274972de5a933ef241f735aa473d43e2fc"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICubicTicket.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicTicket.java",
+        "sha256": "5f78589e305bfe5fc02c45d4192a72a17afdef48a96640a92872fd1aa13567c4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICubicWorld.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorld.java",
+        "sha256": "006c99c16b3e69a0d81fcaa64937b168f7182f4119f62880ccd4ebfb09ba53f4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICubicWorldServer.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorldServer.java",
+        "sha256": "01a037606b7b7cf0ec70e5e2a2f98419597a172d40021309bbb119a5dc8dc9ca"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/ICubicWorldType.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorldType.java",
+        "sha256": "4762bd394b526b97ea8410aa403c865cb1d24cdb4f609d16fcb0f71d45a9375a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/IHeightMap.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IHeightMap.java",
+        "sha256": "de9d39520e841e8f77eadfc4d742f8c1e03fe43374c95f1811d17553e62104ca"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/IMinMaxHeight.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/IMinMaxHeight.java",
+        "sha256": "b597624aad7ba120ef51928879432bf986e1d62e692f3d84e422490aaebe0ee7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/storage/ICubicStorage.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/storage/ICubicStorage.java",
+        "sha256": "863d207f78c47ebb039662e1a7d341de2de9ca50a45fe07e7def5e845bcd5197"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/storage/IRetryableCloseStorage.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/storage/IRetryableCloseStorage.java",
+        "sha256": "6e57164c54c145f2da5be91131ae3e4b6986c63a68fc384d9902694f7df7b44c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/world/storage/StorageFormatProviderBase.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/world/storage/StorageFormatProviderBase.java",
+        "sha256": "e19523d354fecaebb2c82ebde6af03190b471224e3fe92c043ce67df076370ca"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/CubeGeneratorsRegistry.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/CubeGeneratorsRegistry.java",
+        "sha256": "3ce10efae732a8094c4b467beaba0e8093b6bfe0e6178873075a8d59582f140a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/CubePrimer.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/CubePrimer.java",
+        "sha256": "490aa6b13012c00966fdac99c2e8943a3b3bcfd1e3ad9de502209694135e82b8"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/ICubeClassification.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/ICubeClassification.java",
+        "sha256": "ba672ad9e4658d11193103bb612e5c0c7fd56b664e18fdcc33c8de97c986b937"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/ICubeGenerator.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/ICubeGenerator.java",
+        "sha256": "6eca6d145772e7a23cf96d801f54cc16d68fc1b8291ef76e3d1dcff37abd4281"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/ICubicTerrainPreview.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/ICubicTerrainPreview.java",
+        "sha256": "463f4e588cd9b216fc66b9c8f479edbb44e0d494a7d4fc448780199b84b3a4f3"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/IRetainedColumnPreparation.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/IRetainedColumnPreparation.java",
+        "sha256": "078bb84df51e860356f60debf0ab9794ee983eaf56fa38d6cbd4b03f51829dbc"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/LoadingData.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/LoadingData.java",
+        "sha256": "78f539b91de0bb59755b1e02232498429a56c59f5dc06afade4d860027bcc59d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/VanillaCompatibilityGeneratorProviderBase.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/VanillaCompatibilityGeneratorProviderBase.java",
+        "sha256": "275c1cf56517473c7aa08aaf5a732315705dbf28999de8a18d6e70cbaa4a84c7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/WorldBuildPool.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/WorldBuildPool.java",
+        "sha256": "9ee97a07b5c8f7714bcfb2bb54293518ae9c4f1aacb98240a464738ca848ae8b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/WorldDerivedDataDirectory.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/WorldDerivedDataDirectory.java",
+        "sha256": "d02ec509b42086ebfe7f87944918fb15c211f669a71d46c3f621aa9a22bf0958"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/populator/CubePopulatorEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/populator/CubePopulatorEvent.java",
+        "sha256": "be713fd9e7f9e5048c2d8432a40e40f79d88537a21b6f4cc55262cb8a0004186"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/populator/CubicPopulatorList.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/populator/CubicPopulatorList.java",
+        "sha256": "1c01e836e6b2edd482f0722a997cecc6961dc339c05486893e9e720c6867314d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/populator/ICubicPopulator.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/populator/ICubicPopulator.java",
+        "sha256": "3d6ebbc58e1953861cad9d8d3192b2250a2022d3f53d3f35f7e40ef051ec02fe"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/populator/WorldGenEntitySpawner.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/populator/WorldGenEntitySpawner.java",
+        "sha256": "159e7f18c3091a139bfc38c405e2abfed639bec35297bdc779d4cf387a66ee8b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/populator/event/CubeGeneratorEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/populator/event/CubeGeneratorEvent.java",
+        "sha256": "3083e732e4bcd4976505204301e3274e836c061bb9980e914d943a348e900dd8"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/populator/event/CubicOreGenEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/populator/event/CubicOreGenEvent.java",
+        "sha256": "9b856336805ec273ea8bf041ad069dfb710111d3860e37340f3648d0cf406693"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/populator/event/DecorateCubeBiomeEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/populator/event/DecorateCubeBiomeEvent.java",
+        "sha256": "15b90c6d542fe2ee2c2a236bc5f77b684163f3f5b1487ec64061c439ca3f068a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/populator/event/PopulateCubeEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/populator/event/PopulateCubeEvent.java",
+        "sha256": "04cb7c2d49898be078a2fea80c81b4d5936049416da9dbdd0ee8384304a9aa36"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/structure/ICubicStructureGenerator.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/structure/ICubicStructureGenerator.java",
+        "sha256": "be0c19ccf8efde03838eb1ae7d5816c568ce5816fa6090d12bb0b275981c7d2e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/structure/event/InitCubicStructureGeneratorEvent.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/structure/event/InitCubicStructureGeneratorEvent.java",
+        "sha256": "a543c0feffe60f9be99120f02123b245d0421530709a0b9f9c5f82b412d542fd"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/structure/feature/CubicFeatureData.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/structure/feature/CubicFeatureData.java",
+        "sha256": "0d3c8470f4d72f977b73e3615ab8c6e5b8f96471d37f2a1f2bed5159c909cd49"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/structure/feature/CubicFeatureGenerator.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/structure/feature/CubicFeatureGenerator.java",
+        "sha256": "72f07974d695a7258f483a8c277a9db8f772a6f5137074173a77be2dfa7af606"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/structure/feature/ICubicFeatureGenerator.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/structure/feature/ICubicFeatureGenerator.java",
+        "sha256": "945d7650fa0961aaede34dbb33ba495b8ad375985d44703d19080314e623585c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/api/worldgen/structure/feature/ICubicFeatureStart.java",
+        "source": "CubicChunksAPI/src/main/java/io/github/opencubicchunks/cubicchunks/api/worldgen/structure/feature/ICubicFeatureStart.java",
+        "sha256": "7d5dd626f6f6debc3f4da1e0fe894c27d05ab0b3d813b3dc3705e5c9bd21de43"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/CommonEventHandler.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/CommonEventHandler.java",
+        "sha256": "fbc30a6c5ad98d84998f596479c50a415e3e91b4615cfcf2e2e94b1dc7c072ba"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/CubicChunks.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/CubicChunks.java",
+        "sha256": "1ff2a276c071b4b2d3a90153ddc4d06c42014fa46334fbe428a6091080a01016"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/CubicChunksConfig.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/CubicChunksConfig.java",
+        "sha256": "75f3b254fd15885341bceea03b9b97c2a7c4d1334091ba3e4a71e538084bdbf1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/DerivedDataDirectory.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/DerivedDataDirectory.java",
+        "sha256": "de3d0f606500389bd41eeca325daee43d60e8ef5c8888ec808d57b477f6d8853"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/CubicChunksCoreContainer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/CubicChunksCoreContainer.java",
+        "sha256": "b4616a5e5b187dc5470993fb8e97151d88592a9ba245142f8df6d40a586cc58b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/CubicChunksMixinConfig.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/CubicChunksMixinConfig.java",
+        "sha256": "714a2c22122c47123658bd3400e7747780f999d67cfe89e34ecb9e5253bcec80"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/MixinUtils.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/MixinUtils.java",
+        "sha256": "553ce65af2e754eb05d430ea9d06d13056a3018a39801e58bd2ac185e403974f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/coremod/CubicChunksCoreMod.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/coremod/CubicChunksCoreMod.java",
+        "sha256": "76ae6a594873543580c9624df5e1874e7b26f14ac5916e3160facff5b12372ed"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/ICubicWorldInternal.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/ICubicWorldInternal.java",
+        "sha256": "c0b99f6728871d774e3fbb8ef43ecebb16ecabc6e3acda72129a2147c1cc61ae"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/ICubicWorldSettings.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/ICubicWorldSettings.java",
+        "sha256": "4880b9c4f3cb9a47727c3e5ddfa718918f537f5ea655bc598662fd0e5817ddac"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IChunkProviderClient.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IChunkProviderClient.java",
+        "sha256": "387441e20436d356f8b2881761d36493d4a8911c7292404abd2aa1e53f4f0364"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IContainerLocalRenderInformation.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IContainerLocalRenderInformation.java",
+        "sha256": "44f335f88dadb0e2385f086b30b724cfd8976e6c1c25c42f548cc96f4a93aed8"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IGuiCreateWorld.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IGuiCreateWorld.java",
+        "sha256": "242578f2ff1dd0db22ad55df0be908b94fa6c035049e4a3abeb1cb8fdf619244"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IGuiOptionsRowList.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IGuiOptionsRowList.java",
+        "sha256": "47bf8cf752d9fb42b0fdc0cb6c14920e18670e42116b1e2330d7c9a9af116fb3"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IGuiScreen.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IGuiScreen.java",
+        "sha256": "b2ebc4de1bb5edb5d3fec555127f2ac1f2f00141b7e8c576b854023ae38d9335"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/INetHandlerPlayClient.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/INetHandlerPlayClient.java",
+        "sha256": "5478efe22925c4f3386e522f08b18f8f95de65b5e0752ff92a77645f2c847e8b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IViewFrustum.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/IViewFrustum.java",
+        "sha256": "0b58d39adef954f81ef306b3523a71667d0b14596a9afd91c3eaa95c9b042546"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinChunkCache_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinChunkCache_HeightLimits.java",
+        "sha256": "70359f1e3b60cc018d6b88c0f0fe5427399f90eb22a85c206d40c46233466ee0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinChunk_Cubes.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinChunk_Cubes.java",
+        "sha256": "200fd1ef2ca8bc6a85348bbf7f62202b0c65d584fe497002abe7539a3067576d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinDebugRenderChunkBorder.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinDebugRenderChunkBorder.java",
+        "sha256": "b7ab6128fa6a2798bcc71d996fbd9b6c8bd67b06521098a03bed65f7d2db4bd9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinEmptyChunk.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinEmptyChunk.java",
+        "sha256": "ff1dec1067821eed862921484f1888c3859f0e17835118b627f715c28e3eb85c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinRenderGlobal.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinRenderGlobal.java",
+        "sha256": "52e503d94425a22fe3c52e74cb0105b5f3e1e5c2eb74210331f123d29b84292b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinViewFrustum_RenderHeightFix.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinViewFrustum_RenderHeightFix.java",
+        "sha256": "4390b357b360459b9114f5f9764350851abfe39c6402e07f1686eb9a34104b51"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinWorldClient.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinWorldClient.java",
+        "sha256": "719653116eab0011dc88a570d288d227655c6ccb2a26b305e5cfb3f6bb68d8d5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinWorldProvider.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinWorldProvider.java",
+        "sha256": "93303cf66da785e41aeb8f76330dd2722f50459f47afdee937754fc6339c3b28"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinWorld_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/client/MixinWorld_HeightLimits.java",
+        "sha256": "75f36479a86ca61a2bea43e227dcbb1440a2ac5c4c1e08bd7fbc31b12f875c09"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IBlockStateContainer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IBlockStateContainer.java",
+        "sha256": "0c568794eef4f1c01f01a6b90202c8b02cf031cd84f81a1212c6767eb8ad14a5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IForgeChunkManager.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IForgeChunkManager.java",
+        "sha256": "e579a7ee6881d262e9e641f2be2ccb4887d5dec734c8cb6af936af4db0b04fb2"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IGameRegistry.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IGameRegistry.java",
+        "sha256": "6b66db046b9d77f7a8b89cd962c6746e27dbe764f8950f2e98d2a7ad77508b12"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IIntegratedServer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IIntegratedServer.java",
+        "sha256": "daf6c16df8a5596670f20c133ff55a04761069e2f444e2cfdcb67671c740f511"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IPlayerChunkMapEntry.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/IPlayerChunkMapEntry.java",
+        "sha256": "d38d48596ab021098b214378526f76ca93f725320cfd4a35e1844279fead6507"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinAnvilSaveHandler.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinAnvilSaveHandler.java",
+        "sha256": "9d35eb44a05cbbb4e445cae05e5ac4175ed9f990245fcd63b4dddfd40171d917"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunkCache_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunkCache_HeightLimits.java",
+        "sha256": "1bf3f933203cd0eabe81ed5eb8dfd4b9f20308644a9fb1e22ae6ca5b23146167"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Column.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Column.java",
+        "sha256": "2895e20b2f0a112b353f1a44aae322c290454c14f126098a9e31f2fc84167456"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Cubes.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_Cubes.java",
+        "sha256": "bfea99b762a48d15d2f6a168102ba644ef111fbd9d3c5770fcf69ae657ae9df0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_SectionArray.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinChunk_SectionArray.java",
+        "sha256": "e27f918db8df16ddc2cd1b472c8587472ea91dd9b973b0a979284528e14c0e60"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinDerivedWorldInfo.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinDerivedWorldInfo.java",
+        "sha256": "c9e70bd505acc508499fb1a4761b78e20e7b41db490557fac8ac2464dbb9246d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntityTracker.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntityTracker.java",
+        "sha256": "f786bfc262777ba26feb29328c12e5cf2673e4bbddb398c98f7afc611e8170c0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntityTrackerEntry.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntityTrackerEntry.java",
+        "sha256": "084caad831f381f10caeecb5c101d8e57669005e8621350641236f6b4db513b2"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntity_DeathFix.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinEntity_DeathFix.java",
+        "sha256": "25cceb0dfd1ca47c66462be20f92def7d0395f96fcf66847bdc908767cfa93bd"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinIBlockAccess_MinMaxHeight.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinIBlockAccess_MinMaxHeight.java",
+        "sha256": "3aec2881d69acfcd91a646b7c913b7e0bf727b1c79ab32c5378bd654a3b6e144"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinMinecraftServer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinMinecraftServer.java",
+        "sha256": "6ffd0980877d63282c99d030bc201bb4bdf967b04a54a49b6c60ff6f759da544"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinNetHandlerPlayServer_DeferredArrival.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinNetHandlerPlayServer_DeferredArrival.java",
+        "sha256": "823c6d08a83e66100261f872b8b9788cc67143d124d13c8d0ae170f9a2b6555e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinPlayerList.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinPlayerList.java",
+        "sha256": "1dc69be286dda0a2b71008f8b3c7ffb6a5c02d1899c024f42249fb56e08919cd"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinPlayerList_LogoutAndRespawn.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinPlayerList_LogoutAndRespawn.java",
+        "sha256": "c1561d52a679a41c819ef5133c760c29fd65ee750c2df539d3ea4e45eecd2945"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinServerTickCosts.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinServerTickCosts.java",
+        "sha256": "870e8dda5ebb4ff32931c6d1c6f917cfca9ff7573511df112134ba4241b93d91"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinStructureStart.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinStructureStart.java",
+        "sha256": "998718c7e1cf98688be7409f347dd1d9767cfe1622513e5e376aa0a80f0c749d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld.java",
+        "sha256": "e3b3459157217a5f859c5eb7f204dceba485917971da8cd0199ac559f698ef93"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldEntitySpawner.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldEntitySpawner.java",
+        "sha256": "d697f3024c3c924bbe4a87792d4dd1ef4b56cf9c961d1508a548569f8d0f01b9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldInfo.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldInfo.java",
+        "sha256": "cf2bdb50ffa409cc0ea07ab81c533750b4434de35ebf3760090976321b7ed86f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldProvider.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldProvider.java",
+        "sha256": "6c8dfb81f779af96ec2c5ef280fa7608d528919a7a4e2675a98b43eee4dfff43"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldServer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldServer.java",
+        "sha256": "239cf5cfd920e96cfcf9a7133504057f98f0f17a5099388bcd99897db7174e1d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldServer_PeriodicAutosave.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldServer_PeriodicAutosave.java",
+        "sha256": "93db0483d63e5bd54e5497d027af43c6171b0fea7509b7cf8a13d7af4386edd5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldSettings.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorldSettings.java",
+        "sha256": "39b4b0f2215172144c0ea632a32d1c3656c83f365f8a67d586d2d1e081b11b5d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_HeightLimits.java",
+        "sha256": "bcc0517b66270dd067b9cd92817ee658714c772422dddbcffdbd52ce286a3618"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_SpawnEntity.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_SpawnEntity.java",
+        "sha256": "3a3956f5fd414e667bfd7b024942e8b4a57e7c8081c05a70a63782c4f27fa09c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_Tick.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/MixinWorld_Tick.java",
+        "sha256": "6ec7c1ecea281a60e07d61c2e8daa096c4728bd06abe37804053fd7c5e4c767e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/forge/MixinForgeChunkManager.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/forge/MixinForgeChunkManager.java",
+        "sha256": "c49d54646c534134d2eed0a4dd7653de47fb3dd4429df94fab8680237707b82d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/forge/MixinTicket.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/forge/MixinTicket.java",
+        "sha256": "b7801c2e16ef6c58ea6d992020e0c1ae816032fe98825e2b8feb624aa6bafc15"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketPlayer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketPlayer.java",
+        "sha256": "f42b56f79986fa7b908db578fd98929101ca7bbc6635c12f72910b55731b97f2"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketPlayerDigging.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketPlayerDigging.java",
+        "sha256": "8347415f1de81181bfaad8dc70e50a93fdc7487a9d2f0c442c5489ae73ea7f11"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketPlayerTryUseItemOnBlock.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketPlayerTryUseItemOnBlock.java",
+        "sha256": "0119e6986cb31e3716ae703ebf1220a5148d6130503e245a2f5ccc6e8ad45638"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketTabComplete.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketTabComplete.java",
+        "sha256": "70ba7ea39bd5c2752f7e5a863ce3dc793ba586c4dc0c07c262607b84c06c2593"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketUpdateSign.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketUpdateSign.java",
+        "sha256": "8f8581a4d9a3c1b8a27e4ac2b2380e671a30b00670b52fd6afa67bab0bd25aac"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketVehicleMove.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ICPacketVehicleMove.java",
+        "sha256": "06d18eec52478c71703d0078b87b0f1bfcfd2fa4efff1cc90ab3fec3b7576e12"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ISPacketChunkData.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ISPacketChunkData.java",
+        "sha256": "d81484eb82f1e37eb610eee3c375bd8ec9a61a9654e9a4fef52c1e98b89197d6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ISPacketMultiBlockChange.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/common/vanillaclient/ISPacketMultiBlockChange.java",
+        "sha256": "58e173f9d34c0d2d8d9a524fe760c9e07a0118ff6f14fff34f59f2a008627723"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/server/MixinDedicatedPlayerList.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/server/MixinDedicatedPlayerList.java",
+        "sha256": "88f90bf086f99142eb0a8256dcc684eeb1ce9c2a0e59b8383dbd06b00b7b7b0c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/server/MixinDedicatedServer_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/core/server/MixinDedicatedServer_HeightLimits.java",
+        "sha256": "16f71f9f7aad35ec17ce619afe63ee46987287c4f6435b1ae3ff4e3cb47148de"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/MixinEntityPlayerSP.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/MixinEntityPlayerSP.java",
+        "sha256": "9f3a81230e55308787b421ed93174d4dc832da5a1bafbeaa987be4b11a148d9a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/MixinEntityRenderer_RainBiome.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/MixinEntityRenderer_RainBiome.java",
+        "sha256": "ffc9117af59dbc7888f40dc61c479dde0ba1e3544b7b90676c47be5ab8ac671f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/MixinEntity_PrepareSpawn.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/MixinEntity_PrepareSpawn.java",
+        "sha256": "998b1f14cf10c089a2e8f93056b50a912009f739c0b06674a805845c24dd34f4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/isblockloaded/MixinEntity.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/client/isblockloaded/MixinEntity.java",
+        "sha256": "8cc0055d37525684f9895fddfa199ba0c8d939ee453333bb70b49ef999c05bca"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/EntityBat_AiHeightLimit.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/EntityBat_AiHeightLimit.java",
+        "sha256": "2fdb13479736e44c19e5cb89fb01b656a18916410331ef40e6139d4a33c61a4c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBiomeTemperatureConfig.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBiomeTemperatureConfig.java",
+        "sha256": "6d5998646f2192db98617f3fccdffd0577f5d12bfb7d03675a28cc868226f84d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockBeaconAsyncUpdate.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockBeaconAsyncUpdate.java",
+        "sha256": "a8943949401ff46bf0c5e12c70530e36119f50b743bd568bb93f7223d4fa9696"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockChorusFlower.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockChorusFlower.java",
+        "sha256": "892345fb9d34a1264917191fde53387aa1795b91c23cc7e45cf6e592b3131b41"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockFalling_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockFalling_HeightLimits.java",
+        "sha256": "52e9d3f0dae3ace56a5badd0c932705e2d53a8b7dfa5d3f36ff9d372d3355cd8"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockGrass.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockGrass.java",
+        "sha256": "fecf2dc6c2f213be0070331481b6c529d75ff323eb12f9bfef84885cc822166c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockLilyPad_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockLilyPad_HeightLimits.java",
+        "sha256": "7136cdbcce7fecc8d227dd4b45660bad4cfb9ae1181deb59183c3c77b76c22e3"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockMushroom.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockMushroom.java",
+        "sha256": "89296d87be2a263a6e609eeb50080c64aea8745106fc92be3f9e0ccfc4d844f6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockPortal_Size_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockPortal_Size_HeightLimits.java",
+        "sha256": "d669fcfc7404e044d2f3d9fb90d823b1c44e591e83a91af33db42b4867396fe4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockSkull_WitherSpawnLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockSkull_WitherSpawnLimits.java",
+        "sha256": "9056365ce9c9e6acc720f2229e5b389312f08771302c1e363abc1a169594dd10"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockStaticLiquid.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinBlockStaticLiquid.java",
+        "sha256": "13f6c220c7ae2ca34b06373f0f4b655b7d5a5bf2edaba504abb0e071f8c7fdb1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinCubicEndWorkaround.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinCubicEndWorkaround.java",
+        "sha256": "0cf3a78d910464cc44cf40f0b6e76e45af37fd85a404232a5880e09f3f3613fc"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityBoat.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityBoat.java",
+        "sha256": "7c3a9f83b854fcbc89d64cffa4c2efe9a460229032771dfcf545054eaa1c0c89"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityFallingBlock_HeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityFallingBlock_HeightLimits.java",
+        "sha256": "127db7fef18affac83082b714d09568845f85cf4e88c0422ba1c0cd9d46da084"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityLivingBase.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityLivingBase.java",
+        "sha256": "4b6df8a041ac14cf4c427d5489ea56b92894d6f3c6ad38f9b0c6320338f70c50"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityMinecart_KillFix.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntityMinecart_KillFix.java",
+        "sha256": "c6acc11b31373ebd506a66002091615bb637c8722febe7093a200bdad071217e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntitySnowman_MeltBiome.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinEntitySnowman_MeltBiome.java",
+        "sha256": "0fc7086257234db2bcba163f61ed1b2a54692f45abe993ff82aef906599875fb"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinItemChorusFruit.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinItemChorusFruit.java",
+        "sha256": "b963e8b8ae465801a5f28efce4af8fcf73174e86c95c8230ad6c1dfa176477f4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinNetHandlerPlayServer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinNetHandlerPlayServer.java",
+        "sha256": "bc90a6449ed04a4927d8aeac24b27c3bbb25f737af00f29068caa021de8c20e1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPacketBufferBlockPosWrite.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPacketBufferBlockPosWrite.java",
+        "sha256": "0662d2b759d63fcba22660b3abf426fb9c2eb3ab99f856432f42059f1f4ee238"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPathNavigateGround.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinPathNavigateGround.java",
+        "sha256": "0994d8f467e56094f98fe8e456618ecfed8252453e33bd3b4f85da8bb48511b6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinRandomPositionGenerator.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinRandomPositionGenerator.java",
+        "sha256": "65618ac0832f6ae5963ad8d7cfd113f9bbed1c188965972d1821ba974cbcc28e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinTeleporter.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinTeleporter.java",
+        "sha256": "009a3e4fc48dfad8ba218502019582bec29ca9c541a54aaa8c2e89f3dcd4d9e6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinTileEntityEndGateway.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinTileEntityEndGateway.java",
+        "sha256": "00d24e4b20a613a0d6453c62126214b601cff4c1e34ef7206140c263b0c1c9c5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinWalkNodeProcessor_HeightLimit.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinWalkNodeProcessor_HeightLimit.java",
+        "sha256": "da007023059c5cc3e68cc06bfecfef2433a0a01597f5ba43a1d64975a69c8e67"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinWorld.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/MixinWorld.java",
+        "sha256": "9aa6d7e00c8c5da5234af093223630e4c686d384122644cdeba2a47801bc097e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/isblockloaded/MixinEntity.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/isblockloaded/MixinEntity.java",
+        "sha256": "a6e77765651102183b33fd1500531c3a0f3a6cca5b925642f5fc285012a35c61"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/INetHandlerPlayServer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/INetHandlerPlayServer.java",
+        "sha256": "3cc39bda11fda15d0497d0a110c24e02fcd42f734bb7cab70c0c71d25b72963b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinNetHandlerPlayServer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinNetHandlerPlayServer.java",
+        "sha256": "65231bfc2bc6c33cc454977b02c87bd17b6fbad030df41a3e69a3e8c200642b9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketBlockAction.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketBlockAction.java",
+        "sha256": "36925c809a3cc8376821e53a14a70454280bf4098377da40f99f82cfe89b3339"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketBlockBreakAnim.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketBlockBreakAnim.java",
+        "sha256": "92d45359aef97fbe8da91a2fd8206edf0e434c7ab7fc3e8af1beaa4e9baac732"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketBlockChange.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketBlockChange.java",
+        "sha256": "0012c01e605ce1bfef5c65297f5df9a73a99841519fe30db3643f53946bcf9b7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketCustomSound.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketCustomSound.java",
+        "sha256": "0b255194365fb49fa88ae07298182e5c40e7f1c2115206ccf823f6981bccaea8"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketEffect.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketEffect.java",
+        "sha256": "eb6b409c67699aa8f5c451dec30d73ccf412488e9c810885d37d25d5f54c49f3"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketEntityLookMove.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketEntityLookMove.java",
+        "sha256": "9f2255fce9241a2ec4566ebb28f1cb5974bb6adab43c0e3a5eaa2d8f29190a77"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketEntityTeleport.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketEntityTeleport.java",
+        "sha256": "8ba1d2779d148f6c0d2f7e351d46b4d0dacdea9411abc30c0949d46b2ca543ca"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketExplosion.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketExplosion.java",
+        "sha256": "79cd87320b1f901bddfeeb8379953ae82991cb5c710ffad4b3c912894d43e974"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketMoveVehicle.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketMoveVehicle.java",
+        "sha256": "599848b9c51550d7797ac9fa38b4a7790e359496636cadda7072faf7ff00f900"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketParticles.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketParticles.java",
+        "sha256": "4fcfcc8876b313ce5f9de5caab7bb974f0dfba01d033fa31b05e0cf0104fc3a5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketPlayerPosLook.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketPlayerPosLook.java",
+        "sha256": "3d30e5533ffd60da9eebd2933a7945425ed18c885261b7795e018f05699b04f1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSignEditorOpen.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSignEditorOpen.java",
+        "sha256": "8312b1747a351a76e2cc6fbd7933d3d5b4d0c3ab1990c6d35301c68e14daed49"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSoundEffect.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSoundEffect.java",
+        "sha256": "1266b1faf87bb2f86d83604dd683dc7cc38ebaddec38ad9ab0e0275d02b83fff"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnExperienceOrb.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnExperienceOrb.java",
+        "sha256": "6ea7511037f9ef526e7dfb578ed82c48b75fb24682193abb7278837cb0c7ba91"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnGlobalEntity.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnGlobalEntity.java",
+        "sha256": "9d07211c8a76d119035144079540529bf886fdcb6aade29b12e76f9baa4753f2"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnMob.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnMob.java",
+        "sha256": "cf4e920ca8db6a59a3ac483c24daad81cc20f2b960c0ae1c5c84b6b0f6ade014"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnObject.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnObject.java",
+        "sha256": "8e1271cb1ff9148d42662034bb6e112180a2afb917bbdfebae5d6aae108545b0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnPainting.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnPainting.java",
+        "sha256": "f1b80c7c5feda912b05a8eb13c1780f02a4522960473605b6056bc8ec12c8bb5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnPlayer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnPlayer.java",
+        "sha256": "3e067453dba8e09bd568b55d08e2df96a34038b4175aa393a0f3dee3d0bbaa60"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnPosition.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketSpawnPosition.java",
+        "sha256": "3da5dc28d7396e4cee643fadf0c9bf6575c0a9c15d401b4472a6d26cbb0eef5e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketUpdateTileEntity.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketUpdateTileEntity.java",
+        "sha256": "7c7e5186da0b6b56389d0bb5f46cebb10f23eabc6ba8363c679d663f07632b92"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketUseBed.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/vanillaclient/MixinSPacketUseBed.java",
+        "sha256": "69066a0428eeb1eea470bcc8d97949cecff118961abf3ae7da023d177a82d5de"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenBigMushroom.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenBigMushroom.java",
+        "sha256": "f616369651a4e3bba7c7877140f62019adfe1c9012a09a3b7798407764ac835c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenBlockBlob.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenBlockBlob.java",
+        "sha256": "270776f2720c31a866afffb1f1ad2a96a1fa53befa1c817e9194d3c96b0f0d1c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenBonusChest.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenBonusChest.java",
+        "sha256": "e0d77cf8c003a94ec893c56f582ac29b736ad9036cc8b4e21c6a5ae6de08fe8e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenDeadBush.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenDeadBush.java",
+        "sha256": "daefd3555ea8ee80347823aed7d108991fb2304295bc75a9e558b782f22213dd"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenDesertWells.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenDesertWells.java",
+        "sha256": "b5fe1a314038006efc194515504421565d17ed339889e7f7e3841e715678b620"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenDoublePlants.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenDoublePlants.java",
+        "sha256": "8119b9432d2467ddf8861b924bd8a11febf9be5226282b0c7e7aab2c7544cfb2"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenDungeons.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenDungeons.java",
+        "sha256": "ce64236103cf959af584ce4e1c5247d83bd20c92722262d890136f97d74ee3e6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenFlowers.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenFlowers.java",
+        "sha256": "42d989f5dd4768f4a46446b93fd75484006f6a64f4e622ccbdc4dc24b92a0c8f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenFossils.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenFossils.java",
+        "sha256": "dfed0d27d11c8ae7743e4217cec303ff331b72153f011e0af2a9632483f42437"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenIcePath.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenIcePath.java",
+        "sha256": "7980b4992f50df96fb58a440fad8be00b8aa82f1383fba3b9de51bebcd69beb4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenIceSpike.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenIceSpike.java",
+        "sha256": "f21089edc4e2d0fe3b378f875d7a130a09c4da3e0c17f3550154c2d5b9e4d88d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenLakes.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenLakes.java",
+        "sha256": "f17e5971a206053307e09ce6a227eda49e9d8d01dadf0e70877ae29834ba8e32"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenSpikes.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenSpikes.java",
+        "sha256": "ceea01bf5a387e428a8eff182f88f77d6b29307a764e5451e7efcaa931091fe0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenTallGrass.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenTallGrass.java",
+        "sha256": "ccc7123015b22fd0136a49d2075615b0557d75f3c465b514f2fce070ee576e21"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenVines.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/MixinWorldGenVines.java",
+        "sha256": "eae0b21f71604cf50af45f77a6537c7b29447bcbecf847144c1cdf7c6e44b349"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenCanopyTree.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenCanopyTree.java",
+        "sha256": "f150026b06f57052b8c5bbc324ee81c4172ce8b823bc19f5957e213b6c55f339"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenHugeTrees.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenHugeTrees.java",
+        "sha256": "340e894dacce3b000645db806acb91e4ac044d62ca81cbbbb4b39af3814a72bd"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenShrub.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenShrub.java",
+        "sha256": "38e20e0636305e44eb12784e5192a784abf1a511237064e7371d980ad8ca6f7e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenSwamp.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenSwamp.java",
+        "sha256": "519132b99487d88289a69c924896968f6966f358c5f3b7c01c0ab2486f747a57"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenTaiga1.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenTaiga1.java",
+        "sha256": "1589d85520f27fc6f365742220747db2d607d6d2d1e42755407ccd8ff55fa8fc"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenTaiga2.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenTaiga2.java",
+        "sha256": "90d0fbd4fb9f05b1485e6d0c4acf5321efee0cb6e38d2a98c7ca6ac1f376103e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenTree_BirchSavanna.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenTree_BirchSavanna.java",
+        "sha256": "18368c2b9969c79d5d6ae0e00558fff41144a33e4e0cc421a848aea7dda52b49"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenTrees.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/common/worldgen/tree/MixinWorldGenTrees.java",
+        "sha256": "f9c896cf17a681377aecb5df50fd0f54f3e88175bfbe5ed70658cb830967ec83"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/package-info.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/fixes/package-info.java",
+        "sha256": "1b5f15dfd9b73092a8bb40e91db67df2fa7e846f785c6c8e1a33cab60f6716a6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinGuiOverlayDebug.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinGuiOverlayDebug.java",
+        "sha256": "739d622a36a466a8510a07335b7d3650fa2c1c71422f5110cfa8c814e0a827f4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinRegionRenderCacheBuilder.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinRegionRenderCacheBuilder.java",
+        "sha256": "e360fa2d3047b2f3392d1bb78eaccddd03ca4112ee2db4123510eabfd6f4ba10"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinRenderChunk.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinRenderChunk.java",
+        "sha256": "352e241637f1ffa4ed108d8220134671105c0e16380aa919098c8cfb0005c3e6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinRenderWorker.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinRenderWorker.java",
+        "sha256": "2f72b0567e777c014ec6e95b51a46614baada6b7370a27e8db8126d0d0c78110"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinViewFrustum_VertViewDistance.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/client/MixinViewFrustum_VertViewDistance.java",
+        "sha256": "86cbb7fac12e59b08432a7a10c2fd48a68bebab7f6d5e2900193cbd3e7444ee0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/MixinBlockPistonBase_HeightFix.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/MixinBlockPistonBase_HeightFix.java",
+        "sha256": "01a07532bdbf12df2745228f9d15265e482cca1210146c1d62ff2c1acd3a2692"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/MixinTileEntityBeacon.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/MixinTileEntityBeacon.java",
+        "sha256": "87ae765df8da6855f71d3681e11a8e5ba3990f1c50850ad5007a27539234b832"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandBase.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandBase.java",
+        "sha256": "307b041ddfdbaa7041bc9af36adfd64fc03f31ac755a773451ea0b47f924dcdd"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandFill.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandFill.java",
+        "sha256": "2339adefdc5803d9680d96a95ff66b18f6943f15f23dcbe3fbf3619c22325432"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandTP.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandTP.java",
+        "sha256": "775ce01bc66705c176828e6a15b2cfbef4202ce1e20b03646a53155ba93d894a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandTeleport.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandTeleport.java",
+        "sha256": "150da0e1ea6a9bc7507e76013a2b1ad48544e40aefc34c52fc3b224ccec9a9ea"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandsHeightLimits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/common/command/MixinCommandsHeightLimits.java",
+        "sha256": "8048aea601b664260789f0fab621e38bad7b02346949499fff13dccadae01486"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/package-info.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/noncritical/package-info.java",
+        "sha256": "b31e93ba63a7c0896bb9b5a0bc02ad1a5cd4a86df9ed3e95def4a6b91d1090bf"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/IGuiVideoSettings.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/IGuiVideoSettings.java",
+        "sha256": "a49c9b5d1ade93f1b8d7babd55ca7fbe458352f39ceca43608299ef5eab17a80"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinChunkCache_Cubic.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinChunkCache_Cubic.java",
+        "sha256": "43bc4f5fc98fddda14e3ea01709b43804a51e6eae69f8d7f8cdf020705b5713d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinChunkCache_Vanilla.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinChunkCache_Vanilla.java",
+        "sha256": "f83539d22734bc66c3d5ebe04de45a88b5431ba065587f560894706b0a57531a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinDistantHorizonsArrivalRequests.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinDistantHorizonsArrivalRequests.java",
+        "sha256": "c38ff8c0b691453f66503c19d3e8b6b6dbeac7e82fafde200f3e1b9b9e366fb6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinDistantHorizonsArrivalTree.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinDistantHorizonsArrivalTree.java",
+        "sha256": "52962ee87cfe21967354ce10bfb3c2783a0bbb1b65de9c963747b5eca73a83c6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinDistantHorizonsCullingBounds.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinDistantHorizonsCullingBounds.java",
+        "sha256": "7a8849a131125bd13bf16ae52fe24efb1ed80dfc661d9d8b9fc0e54a4a80da47"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinRenderGlobalVanillaTerrain.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/MixinRenderGlobalVanillaTerrain.java",
+        "sha256": "5ef0cbc90e0cea548b853ddf4bf1b85fc10fd27741c737445cc76a8d94a4bc64"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasChunkEvents.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasChunkEvents.java",
+        "sha256": "e2e87cb1791ea699ace3e318cd70d273b4e33f9f77cfdfe7b308f693d955c45e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasClonedSection.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasClonedSection.java",
+        "sha256": "3459137ebdcc1f6a1206b3dba3a89f721e7df94da918b26384afe1ec6587943d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasEntityGatherer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasEntityGatherer.java",
+        "sha256": "b35fc91a59ecd64c02515fa961874f119ba0aa1c22762375790e8d69cb451449"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasRenderSectionManager.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasRenderSectionManager.java",
+        "sha256": "b09b804b1ca95466007f79b6f46ff1346cca122a99f7bd380219a9cbd0de53b4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasSectionManager.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasSectionManager.java",
+        "sha256": "6a2f5733b6fc089075902d08912bded039390472cf9ad6a18c45d502e842b609"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasWorldRenderer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasWorldRenderer.java",
+        "sha256": "686f5751bb964a0950930d095de8d0874b9c8d3d306a5b85df1bc7b2139439be"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasWorldSlice.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/celeritas/MixinCeleritasWorldSlice.java",
+        "sha256": "5b477b0804fa5f579191658e3afd2af5f4df970f738486bad953c4072579ec2f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/demonica/MixinDemonicaBiomeUniforms.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/demonica/MixinDemonicaBiomeUniforms.java",
+        "sha256": "57cb9175852b369400c7b27bb61ee75b991d4a9d99497e55226fe58604cc6865"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/demonica/MixinDemonicaIncludeGraph.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/demonica/MixinDemonicaIncludeGraph.java",
+        "sha256": "91b32e9b458defe0b820edb5bf736a480e7a0261e6b84c451a4110a0745162d9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/demonica/MixinDemonicaWorldInfo.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/demonica/MixinDemonicaWorldInfo.java",
+        "sha256": "e4c565a0b8f792afe9e709539eb621c13f7a0cd25334d08fabee86d22407a5f4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/vertviewdist/MixinEntityRenderer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/vertviewdist/MixinEntityRenderer.java",
+        "sha256": "91cded8ada3c8dfe515006e4e630f608574f2005243d14176e6cdc51a7a65588"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/vertviewdist/MixinRenderGlobal.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/vertviewdist/MixinRenderGlobal.java",
+        "sha256": "c69b3d150f301e1cdf44754dd5f56f64b6d363632d178e0cb2a5a118f8013d52"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/vertviewdist/MixinRenderGlobalVanillaTerrain.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/client/vertviewdist/MixinRenderGlobalVanillaTerrain.java",
+        "sha256": "1f33e5c1cb892398112a4a791ecc27d681bfa94b3c14f2626b183ed5a2b53141"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/IDistantHorizonsProvider.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/IDistantHorizonsProvider.java",
+        "sha256": "eb2b39f9eccc97495759440beb841e02551dfed5d3f1044e6876ffcfd5ab2501"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinChunkCache.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinChunkCache.java",
+        "sha256": "77f97943221a396d446249c4c3d48f1fa87a999d7afd5352b0d10e5d7df96213"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsLevel.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsLevel.java",
+        "sha256": "26171d3a1812cb60d6c0717d7838b2311183380b4135ba7b77b99dabb34371a6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsLighting.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsLighting.java",
+        "sha256": "ab5fbadf7d2eb8df28e2d65c6a873cf08b0430ff736b5cb214c9df0ab3d1f6a6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsMaterials.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsMaterials.java",
+        "sha256": "dcd6176cbd945c116ae4845cda44ab88dfba41cfb250c56cd115b2613e8b8e37"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsNativeFirst.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsNativeFirst.java",
+        "sha256": "56e4326f605ab9a6cc17e83324ac2bddb64883cc13103ce298918d2cf63376cc"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsNoWorldMessages.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsNoWorldMessages.java",
+        "sha256": "473ddd4d90de398d8f7acec0c1303ef0ed0908e2a6b65d76c31bd236916d5505"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsPlan.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsPlan.java",
+        "sha256": "66545ebe6ff084cab784380d3e847730e77d1f34484ea193a7cbf5b091fd1b10"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsPropertyNames.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsPropertyNames.java",
+        "sha256": "cffe9cd966fcfc1ad5c58e79cc76fa9cc6f6cf4990cdf5f879128be1d6c2cbf1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsQueueBackoff.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsQueueBackoff.java",
+        "sha256": "10e811272ca3ea041d5efc4b970bd39a4ec8e551c4213ad84f506df890c67ef3"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsRequestDetail.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsRequestDetail.java",
+        "sha256": "cc68fd2abd4ea8bf7b542e20b6350cc78f64ee40ae161dc547e587c95a50e2f1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsRequests.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsRequests.java",
+        "sha256": "0200ed6b73e0ff1d27a4ec73e1a5147402ab5eb0679a1c3b9c200f4c7438cd1f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsServeInOrder.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsServeInOrder.java",
+        "sha256": "e9d52f4ad2988bb285aecf5026c8ac7fd4139f43dc5edc538b140d5abd1efa94"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsUpdates.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinDistantHorizonsUpdates.java",
+        "sha256": "2b69a6080ef63c77d9a92afb0ab571c60855f9fac6c841d07125ffaa0114db10"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinPathNavigate.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinPathNavigate.java",
+        "sha256": "bcf15c513e6679119ba097342e2d171244255befc14718affab63312e606ffef"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWalkNodeProcessor.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWalkNodeProcessor.java",
+        "sha256": "0136087e336c4f7149df5895ded5cc251b1ed3254b6cd6e6f84686cc4835d695"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorldServer_UpdateBlocks.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorldServer_UpdateBlocks.java",
+        "sha256": "759c172624ae0c250c7b55e2e37307124f4278699c55df244663efa9f2c7c7ba"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_CollisionCheck.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_CollisionCheck.java",
+        "sha256": "561e034246ab55ab71e65f599529e2cef314dd239f3f0ece269659b8d31b7991"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_SlowCollisionCheck.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/asm/mixin/selectable/common/MixinWorld_SlowCollisionCheck.java",
+        "sha256": "5587d33f8b0f65436cf1bea12a25dda801379278800a6e072729224f42b842d9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/block/state/BlockStairsFieldBasedBlockStateContainer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/block/state/BlockStairsFieldBasedBlockStateContainer.java",
+        "sha256": "78976518b0c1a8d79a47b88159763b41afca76cfb4971be39b42ccbb544eab2c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/block/state/BlockStairsFieldBasedStateImplementation.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/block/state/BlockStairsFieldBasedStateImplementation.java",
+        "sha256": "52dde162ca1e4072230f41f4f177ec5bf5dd5f88341517b0468dad821ce0a653"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/block/state/FullBlockBlockStateContainer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/block/state/FullBlockBlockStateContainer.java",
+        "sha256": "df1ed59482a1faed5b37a86f8640b6d79940e15d95bb76a44a91c176faab8a17"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/block/state/FullBlockStateImplementation.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/block/state/FullBlockStateImplementation.java",
+        "sha256": "1a5a1a3e1b409b0f44ac51eddc2741d260cee063f1d6a9cb0d1d20e2f49c9ab7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/block/state/NonCollidingBlockStateContainer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/block/state/NonCollidingBlockStateContainer.java",
+        "sha256": "33249402236e1359a96f83a43dadea1d01b32c1ca420f4f68ecb193dbff9d70a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/block/state/NonCollidingBlockStateImplementation.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/block/state/NonCollidingBlockStateImplementation.java",
+        "sha256": "be6847447b377d23d8b3107f901998a326c0c9fd72466858749abcc7655b7202"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/client/ClientEventHandler.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/client/ClientEventHandler.java",
+        "sha256": "522860cb18881014abd8e27fca1956c213999193f4ead5c71e30181300a96be7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/client/CubeProviderClient.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/client/CubeProviderClient.java",
+        "sha256": "471781bb7242a5cd05a3831f04c770d06c3b1b2166e0f8661012c91bee9f76e7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/client/RenderCubeCache.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/client/RenderCubeCache.java",
+        "sha256": "fe562f6e5668e3dae9d1780f50c9b97a389c9dfa7359086470eb8b82d239a862"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/celeritas/CeleritasCompat.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/celeritas/CeleritasCompat.java",
+        "sha256": "d1feebc506f18fb2af5af837ffccdc6f868a528068e431a54301bc70ddbe47d9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/celeritas/EmptyCubeSection.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/celeritas/EmptyCubeSection.java",
+        "sha256": "bed303640f02c79b4cd6e793acd43d9095ed320335042148e5e701c9bdf0d411"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/demonica/DemonicaCompat.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/demonica/DemonicaCompat.java",
+        "sha256": "66d5a3426376542a62240f419491a68767f1a731a40593fbf935154ed0244efe"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/ArrivalOrder.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/ArrivalOrder.java",
+        "sha256": "9b76936773373a9c26159a50186ac87399f433113df024ab8154cfa210e5601c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/ArrivalPlan.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/ArrivalPlan.java",
+        "sha256": "052355ab9a0e44aa279b956f94226272606c3a4cde4d5b604013cce90ffd5193"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicChunkSnapshot.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicChunkSnapshot.java",
+        "sha256": "aea28e24226824cbbce5e4e7ef74ba6f265e1b510de21971a94c22457ddc678b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicDistantMaterials.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicDistantMaterials.java",
+        "sha256": "93aadc294d933e299fdfa5c9b306e6f5e8431061193980906748e76023957a79"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicTerrainPreviewGenerator.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/CubicTerrainPreviewGenerator.java",
+        "sha256": "135eb7f64beb5842fc2223aeb5776970ee3f94ac52a1568213c127d7b39eb180"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/DistantHorizonsClient.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/DistantHorizonsClient.java",
+        "sha256": "3806ff332439c61d2554115dc969aa4139a369d1498099845b6b1021a4d476bc"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/DistantHorizonsCompat.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/DistantHorizonsCompat.java",
+        "sha256": "1f4281d9cbd882448b27c91c0d68d7c9578a6bf02e6072bdf0ae89a014d0b5ca"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/DistantHorizonsServer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/DistantHorizonsServer.java",
+        "sha256": "35bcfa400769293752677466b79e7b708ce3146d0b42766af2ad0c593025282d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/DistantPropertyNames.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/DistantPropertyNames.java",
+        "sha256": "3e910f65de4eb36b65eb49bb6e8f8b5a2378902a4a0defefdd921eb9587448c5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/NativeCaptureStats.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/NativeCaptureStats.java",
+        "sha256": "30de7141a415e220802861a0f2a158bb26750a24672c162d7d744284b6a7149f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/NativeGround.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/NativeGround.java",
+        "sha256": "7c9d6d4e1e2bf4cf2b354c27318cb066f41b3ca644dc40c5ec787cf88c41cf0a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/PreviewAdmission.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/compat/distanthorizons/PreviewAdmission.java",
+        "sha256": "86e70f2bead93e8aa1a8c0d4f629a94c2460ba523a77c17697573a273769351a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/debug/Dbg.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/debug/Dbg.java",
+        "sha256": "d90dc306b277f7bf6c5594d6830c98b8c6d8bfa8665e9da0a20cd61108d4f248"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/entity/ICubicEntityTracker.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/entity/ICubicEntityTracker.java",
+        "sha256": "6c200c738456c930d3920ec89a1953c0ebbe14295b39d82979b5911e1b40a735"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/FirstLightProcessor.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/FirstLightProcessor.java",
+        "sha256": "5f859f72c846a7e040086fd89bd249b43831658235b91a0aad90dcd7930ba442"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/FirstLightUpdateRanges.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/FirstLightUpdateRanges.java",
+        "sha256": "9a8bb8a77a4ad708c34002fa59862be94b0779f6385b4d767600d73d89e3945f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/ILightBlockAccess.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/ILightBlockAccess.java",
+        "sha256": "a7df30aa3bf74ed3e20c3bb0955fe4f78b761c206a975c0345f46beb0a8d7315"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/ILightingManager.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/ILightingManager.java",
+        "sha256": "4ebc04be1efd0713ce81ae44eac1ea07c80cfa93170b44e07f8abe3f5ef7ab88"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/LightUpdateQueue.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/LightUpdateQueue.java",
+        "sha256": "b58af28ef0a385bd9796513bfae57edd85b1e418f0f7141f268615bde81a8756"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/LightingManager.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/LightingManager.java",
+        "sha256": "060981cc9802583f0f07c1b04f2ea71bc7e5567c78856400c67e391bab199b71"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/LightingRules.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/LightingRules.java",
+        "sha256": "8b0dfcce2e195cce7555d75b1d511476e51b7d898b44c8539701e58600d9cbe1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/SkyLightUpdateCubeSelector.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/SkyLightUpdateCubeSelector.java",
+        "sha256": "26d6a2a07f538d68ef550b47c858b0a4e415479f1d8a10e1d107bcdda3bff346"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/SurfaceHeightListener.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/SurfaceHeightListener.java",
+        "sha256": "6a4b0275f6906543235a6495af289447ce5fc9428261a781b706a40001396ffe"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/SurfaceHeightUpdates.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/SurfaceHeightUpdates.java",
+        "sha256": "8da57ba6d2b76ee4bceb964314d1a6704c086e5b5aa5f836315ae22f45dcdf9b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/phosphor/LightingEngineHelpers.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/phosphor/LightingEngineHelpers.java",
+        "sha256": "dd3bb35cdda6a0b0e72aa6031001726f899d06d2dc38f3c63f1b63f8252d30b2"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/phosphor/LightingHooks.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/phosphor/LightingHooks.java",
+        "sha256": "d8f3eec8b34a951bd38d671ac93421e19903ce9473e0d7413fb387f3c67956be"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/phosphor/PhosphorLightEngine.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/phosphor/PhosphorLightEngine.java",
+        "sha256": "bf8059c88320a052d0718cb3d16ef5583caa0afcfd2f76498104d5873b007c4e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/lighting/phosphor/PooledLightUpdateQueue.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/lighting/phosphor/PooledLightUpdateQueue.java",
+        "sha256": "a5c79142809dc41c8052d0188ddde0277bd3258f3b1f498fb4753445ba9ad153"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/AbstractClientMessageHandler.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/AbstractClientMessageHandler.java",
+        "sha256": "7b9b25c03800de526ae12d4d170be30332808deb5647a6d24c097d8e4b78f75e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/AbstractMessageHandler.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/AbstractMessageHandler.java",
+        "sha256": "1eed9823a60901c09445839e76f90ec9f5e9356c8617e64371877a5342a3fd39"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/AbstractServerMessageHandler.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/AbstractServerMessageHandler.java",
+        "sha256": "56c605449e21b7da36be6a8924504b3c6ac4a1c4a7a2126929c66e03606135a9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/CubeSendDiagnostics.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/CubeSendDiagnostics.java",
+        "sha256": "383c1afd498b8bcd9f5edb51a6ac0c11530035c13b6b8634e1ad94d5adddf063"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketColumn.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketColumn.java",
+        "sha256": "67a482736fba39c63da85c4a74b9c30d27d7fca4de1a2551b65cdbeea2cb00b2"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketCubeBlockChange.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketCubeBlockChange.java",
+        "sha256": "afe2f6e6ffdbdb657a39dd3d6128d0e17a8b1b8fecb81976495d2323ba1825f7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketCubeSkyLightUpdates.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketCubeSkyLightUpdates.java",
+        "sha256": "a2c0b6618aba6f85cc3cef550ad02ae086ce1cfc445682cadb9bce4ede29a589"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketCubes.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketCubes.java",
+        "sha256": "baa6ead5a0ba76950b111a6f61b3d4a7c7d0bb3df1749bea7e2b512516ee8deb"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketCubicWorldData.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketCubicWorldData.java",
+        "sha256": "f0054bad3858e427ce1b86bcd2ee9e63d697edbea16fa65597a1aafa2bddf69c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketDispatcher.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketDispatcher.java",
+        "sha256": "a26e9595b5c8a7c612325ed9c2b8f26cdfe87659103e6a243e35fb8a6408c351"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketHeightMapUpdate.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketHeightMapUpdate.java",
+        "sha256": "75e4cc8a14fa9f3e02563127207a04728605d55581df6cd29bca5d7ab4f2c767"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketUnloadColumn.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketUnloadColumn.java",
+        "sha256": "9437c92d60dec1b6b4cfcb6159be6dba858a456f2e478bf6a3bd3e46aa170378"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/PacketUnloadCube.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/PacketUnloadCube.java",
+        "sha256": "a825966c9521637f0fbe43136de2809223a5e90442b03df69f254fafa22fd468"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/network/WorldEncoder.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/network/WorldEncoder.java",
+        "sha256": "bdd9ee9316d29984745bc6d8d144b87551cb2c1844f9e6735dd431b39b6297ea"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/ChunkGc.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/ChunkGc.java",
+        "sha256": "4fdb315dfd46b285d14a97e90cc835be15282a6fd27aeb2ee42a9c3259ae4942"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/ColumnWatcher.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/ColumnWatcher.java",
+        "sha256": "ca9d4838b6d1089081d4621d01d1c6191e807c218c6fb41b27e20c73638c7c0c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/CubeDemand.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/CubeDemand.java",
+        "sha256": "fc4266aae2fafe4cd25ded256abc2a5365084215ec1e3e9569edf323f12e1a26"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/CubeProviderServer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/CubeProviderServer.java",
+        "sha256": "b2eaac35232b6c7a4fec148aaaa16be0a40ad4275431e8240fd14cdc2ef2a34d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/CubeWatcher.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/CubeWatcher.java",
+        "sha256": "aa98c682883aa584257b74f73bb8606de8f935bbaa59e02bbf058f1c52153c4a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/CubicAnvilChunkLoader.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/CubicAnvilChunkLoader.java",
+        "sha256": "e5a47316bb85f537a55e8b55be0b55ab266075d5a6ff5b78853ea5fb60f6d569"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/EmptyColumn.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/EmptyColumn.java",
+        "sha256": "e4414bd3a60739dc43b54c0fbdfcc07097c130d8501530cb5175c08757b24a08"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/ICubicPlayerList.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/ICubicPlayerList.java",
+        "sha256": "8cb83a22899a6f56e2bda0ec67ce962408f436b4b5f9cb7d0fc49002903035f8"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/LoadingColumnContext.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/LoadingColumnContext.java",
+        "sha256": "fb3a105e641b7bb51cc621b37f9e36035e2b336f54f070f0285743826df8903f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/PlayerCubeMap.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/PlayerCubeMap.java",
+        "sha256": "0ad20c400973490aeecc159ed05bace073062414895d711241073107cc6f9458"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/SpawnCubes.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/SpawnCubes.java",
+        "sha256": "c98ae364e56f5250c61541805e6c6c92b0f36087f1734e7eea76e00bb6cfebee"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/SurfaceBands.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/SurfaceBands.java",
+        "sha256": "d1ceb26857280a686ba3c5b9e89bcfe7da82113c1d88a1aa546a1102c73228d4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/TickDiagnostics.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/TickDiagnostics.java",
+        "sha256": "44ede4884704b56103549abc04dcbe8544301018b39806e033a15572095ad60d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/VanillaNetworkHandler.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/VanillaNetworkHandler.java",
+        "sha256": "32deb80a2dabe38bb5e9d71b70a36d8450a5ebc6d8435ca22e68f6133a0f2239"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/WatcherPlayerEntry.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/WatcherPlayerEntry.java",
+        "sha256": "aa633d41354ab524c8a482304670e0c3dfc71fc93bed2a238e446cb3e7fdcf32"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/AsyncBatchingCubeIO.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/AsyncBatchingCubeIO.java",
+        "sha256": "3fcb45840863baa39f3109edaebfb07bf91cffb52b7362afa7f9a752d7108d52"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/ICubeIO.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/ICubeIO.java",
+        "sha256": "3bb48940e114dc30c1b445e9bb89c4782d1976fa2478b4d8f8260799bbdf2f71"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/IONbtReader.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/IONbtReader.java",
+        "sha256": "fd68507cccf8ead168af0f434d2a98a5d28575c1438f2a455fdc0cc19d13e69f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/IONbtWriter.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/IONbtWriter.java",
+        "sha256": "ef9312022fc08137576f04585da0236578ef3553a35d9f6e6deb7b5ae3d0c35b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/PendingCubeWrites.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/PendingCubeWrites.java",
+        "sha256": "f3a48e074c390fd1fa23b924a4658515af20fed03d98171a52a8effbdf76f0ee"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/RegionCubeStorage.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/RegionCubeStorage.java",
+        "sha256": "e8c7b6bcf440775677431820f9bc9799c02acef192d0c109632657b3ba8f36b5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/StorageCloseState.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/StorageCloseState.java",
+        "sha256": "8d2007493eb7ebb6d67a3e1accaac3e2a77733d0e7918f99c7ab115b3df025c1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncColumnIOProvider.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncColumnIOProvider.java",
+        "sha256": "d446868abe3e0e88dc18ad90a9f5f2e0d219bd0aac86a2ce2b8850abbc1b1b57"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncCompletionQueue.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncCompletionQueue.java",
+        "sha256": "f916a269e856f6336ee05c33d84ef4a4e4f555cfdf10a0c4a7a971db1bbe800a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncCubeIOProvider.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncCubeIOProvider.java",
+        "sha256": "9672160c491286c2e461e041da388c200088695b8cf9941f4eeea0eb7590adde"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncIOProvider.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncIOProvider.java",
+        "sha256": "c85c3f192f9cc12a5c07a36878e1fcbf7d0ca2f2af38d2d5c2fac2c606188337"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncTaskCompletion.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncTaskCompletion.java",
+        "sha256": "03097b0716c0c7a0db4709c0aa2111ef372420a4705ab328805414d61cdd39e8"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncTaskExecution.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncTaskExecution.java",
+        "sha256": "d85c965181ba1873de4b4260309ce16fcb8bd52baa04a7f6ba9e478067aed2e0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncTaskQuiescence.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncTaskQuiescence.java",
+        "sha256": "a863789be30c905a30679a9af0b63635bb0d40ac7a5b3ce530fcf3192608f093"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncTaskRetirement.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncTaskRetirement.java",
+        "sha256": "732511926aa885c12c316bdf2eca8d4f176bbb6f218ee469a2c7e82870f5785d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncWorldIOExecutor.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/AsyncWorldIOExecutor.java",
+        "sha256": "59235bfced9b816bd47427a12b22832b053d10d295bd4878919afda889ced9f1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/QueuedColumn.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/QueuedColumn.java",
+        "sha256": "c6af6d7094549b1f72265986dbc1fcbd58d7f00ad4d69bb7764fb26e80d31874"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/QueuedCube.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/QueuedCube.java",
+        "sha256": "b8db678f3e9bc1145fd6bcf5059b1ebad0d4796474e757273a14bbdb0bb1c0f5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/WeakWorldClosures.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/async/forge/WeakWorldClosures.java",
+        "sha256": "5435a8199a8fac5c5e36eab2ecf50f05286d89ab54850ba837ae32cde4e5eaa5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/region/LegacyRegionFactory.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/region/LegacyRegionFactory.java",
+        "sha256": "bd4af12d523cca1617771d11ef8ed6e30f46db046b6d171237709d95e007b2b9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/region/RegionHandleCache.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/region/RegionHandleCache.java",
+        "sha256": "de5c976082da4695a46af594d3af523d4ae088a420f412bc0668f5ca679b22e0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/chunkio/region/ShadowPagingRegion.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/chunkio/region/ShadowPagingRegion.java",
+        "sha256": "3c04161a8b0d82603a2203c5cf4076b0ec5c0a31476033246a50006a27197bf9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/AheadCubePreparation.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/AheadCubePreparation.java",
+        "sha256": "3e5d34737a90d896c9a760fe07ee456251f32bdd63b7dbb460ba5db1269b664f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/ArrivalColumnPreparation.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/ArrivalColumnPreparation.java",
+        "sha256": "9bd698b9ddfc59e440e3457ec5c906d6e164127196036a5a0df8ac34dad861ba"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/AutosaveScope.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/AutosaveScope.java",
+        "sha256": "b6e6908faf1265b8f96e10867deb9ba18e9fea92efaa2a1eb6cb8d4a9c81d783"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/ConcurrentGeneration.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/ConcurrentGeneration.java",
+        "sha256": "abe618fa006844c0737ab72d5631ef255f2371bb9bd341adc7094a771ec9b7bd"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/CubeSendBudget.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/CubeSendBudget.java",
+        "sha256": "7b5d3907f8eab6b4279a0c1aabaa4f6feb2ed72929b1097bc2a27233f0eb737f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/CubeSender.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/CubeSender.java",
+        "sha256": "1bf518d2779acc1d50f0ab3b5d4b1fd57e2df3d084f80be088b903bdf745d1e7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/DeferredArrivals.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/DeferredArrivals.java",
+        "sha256": "d36fecc339ca7529052792818303dd7ceaac48b2f8547aa297f8668e9c7af5ea"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/GenerationBudget.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/GenerationBudget.java",
+        "sha256": "9d2435b30fae9ac9ee1516599e84c3a1e29684865d3f7efba91505378ae869fc"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/GenerationQueue.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/GenerationQueue.java",
+        "sha256": "834884504e4fe1d43ff2faa486a5ec9c7bbd3d50a569a562b378f59354d77308"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/GeneratorBuildPool.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/GeneratorBuildPool.java",
+        "sha256": "d8dfc4e130b9da8e01f697cf48af41beadc996744dcf0e38ba902703c1bc318a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/LeadingFace.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/LeadingFace.java",
+        "sha256": "8274d6ec64af6fa694a415dc3845a958ef183cbac5d6a70484103c59b76558a3"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/LivePermits.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/LivePermits.java",
+        "sha256": "b5574b88552e25710a2b09fc67337d6911d84c8cc08410adf2743f9f63ada6bb"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/MaintenanceIndex.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/MaintenanceIndex.java",
+        "sha256": "c3a0803ae8caa81b3bdf2f3a20526282a4b6ad22cd7fc7f54049dac4661fb242"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/MaintenanceState.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/MaintenanceState.java",
+        "sha256": "3dad11024bf2b6cffea1e9741dc3e5a9f3e493f52935a440f48989336a9d304a"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/PacedAutosave.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/PacedAutosave.java",
+        "sha256": "4aa7af72c49448f58aee0bde4e3e264e8d6dc7fe6ee009d2b51fcf3d516c565b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/PendingCubeSends.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/PendingCubeSends.java",
+        "sha256": "8739b880eeb20c401fc5c0856764df240a74b22c8e201876fc7a12d82f4b88c0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/PeriodicAutosave.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/PeriodicAutosave.java",
+        "sha256": "c07d1027c882484a042c7f902b88ccef931c41acfdbebdb0b41d479c4e8b4552"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/PlayerCubeDelivery.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/PlayerCubeDelivery.java",
+        "sha256": "2bf906af7917d0d6d3dbec0357c8172ec3155af890a39b990057e3ee646ab691"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/PreparationGovernor.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/PreparationGovernor.java",
+        "sha256": "723fce5e8b397d32b2adb5090d399a85d94ae5b1f874e18e2882b171487fcbd0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/PreviewGovernor.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/PreviewGovernor.java",
+        "sha256": "169f306005000dc35afd94219b5a794c4e159b5c869d8a994d830b1d0e403856"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/PreviewPool.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/PreviewPool.java",
+        "sha256": "432ed35817f2229684e1c22305a54d11f81f245dd0075ad37488fd51c5537e5f"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/RegionalPreparation.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/RegionalPreparation.java",
+        "sha256": "e5db3f08c0eefe28354185998102f3998837af263575f83dcc1bb0dc7a8d6086"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/delivery/ServerDeliveryMode.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/delivery/ServerDeliveryMode.java",
+        "sha256": "c17dde3f84eec9c853bd8df47558f0e86793ec241bf83551e32f97e0bc3c97bb"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/server/vanillaproxy/IPositionPacket.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/server/vanillaproxy/IPositionPacket.java",
+        "sha256": "94528defd6b9ef094ecbe2545b0f6716881210edc67652786d609ed1468c6c3b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/AddressTools.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/AddressTools.java",
+        "sha256": "80de8fc7a4ce04d81648167f69867598a1b08e2d3ec67d061369af9002fa3c59"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/BucketSorterEntry.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/BucketSorterEntry.java",
+        "sha256": "52e5e609239eeb022d8625f208f378518a8c562845d27fd1c09083b065d7f880"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/Mappings.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/Mappings.java",
+        "sha256": "be8bff7ae72fe6f64389f2899d41dc4c4c6d0e1954a1f8acd925dac2797c1913"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/ModAttribution.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/ModAttribution.java",
+        "sha256": "71dda331dae91f66e7aef8535d4f18ac281fe0631bab691ab3cc8ca9d19bd70c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/PacketUtils.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/PacketUtils.java",
+        "sha256": "d5798e35cb8c1d3661b1dcb7ade7fcc4ed3a89b6ac2e9059b99a03b6990370e9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/ReflectionUtil.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/ReflectionUtil.java",
+        "sha256": "c7bcb8c4a176bb840df2a24684460fce63597ceb08c9f75f5f0e16eb4f4bce1d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/SideUtils.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/SideUtils.java",
+        "sha256": "ea9c8419b2acb3366ec90eed898697f35fae6babd7ac98c5f60e534367f93ca9"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/SpatialWatchersSortingList.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/SpatialWatchersSortingList.java",
+        "sha256": "fdd6bcfab72f73471dc26ddce903daef937259fe208abb965cf9d2dd3ff9ea07"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/VisibleWatchersSortingList3D.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/VisibleWatchersSortingList3D.java",
+        "sha256": "4f0d2f0530302a7b426f0a66b8947169629a564c37346514fbf6507b8649f101"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/WatchersSortingList.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/WatchersSortingList.java",
+        "sha256": "a8bcdf50d48fa437d5b6a18590b62db659251a334b484d774afdd13cc3367a88"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/WatchersSortingList2D.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/WatchersSortingList2D.java",
+        "sha256": "7c34d4911171b372b9ad1723e25db1f802d366f332e76978e2571461d07c53b4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/WatchersSortingList3D.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/WatchersSortingList3D.java",
+        "sha256": "0d9b9aeb7807cd7f98f0566d98a3b070bf17c8238ddebce6a6013a441f3acedd"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/ticket/ITicket.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/ticket/ITicket.java",
+        "sha256": "d653c4575236a94c8d5427dcd5f64a54934eca8bd61d2f1f66a90cb8a86992df"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/ticket/TicketList.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/ticket/TicketList.java",
+        "sha256": "05a14d8e200930aab93452ceff85cdbe4f8bd11a516482a58536b292f3f5d016"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/world/CubeSplitTickList.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/world/CubeSplitTickList.java",
+        "sha256": "59612a5413f51f7f40fa44d477f605ffd46a19ba0ae54203a51883ae90711884"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/util/world/CubeSplitTickSet.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/util/world/CubeSplitTickSet.java",
+        "sha256": "860ddb129529658a61c0643f35023eedd25cd28170f7e257f26a0dfa20cbcfc4"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/visibility/CubeSelector.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/visibility/CubeSelector.java",
+        "sha256": "e09bafc4288091b370202449cbba6b619606a764eb7ed95f8f682e48285f4e5d"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/visibility/CuboidalCubeSelector.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/visibility/CuboidalCubeSelector.java",
+        "sha256": "0c66c4dae6a7c87570e2012fa72ac170a88bc29970b1d2de520c8a6c375b8548"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/BlankEntityContainer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/BlankEntityContainer.java",
+        "sha256": "ff457ce6bb65b027e54fe245652f7fbe8d390902eeda4df6520aca926be6aa84"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/ClientHeightMap.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/ClientHeightMap.java",
+        "sha256": "03dee9b0e1a2fdf715135b5c2567411bc8f9d239820fb924f21e869d248a8e7e"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/CubeWorldEntitySpawner.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/CubeWorldEntitySpawner.java",
+        "sha256": "a772311d44220b9e282dd9bff94f3f3426d692f725ef989002ec8317ba5cbd15"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/EntityContainer.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/EntityContainer.java",
+        "sha256": "e20ad78d094ff9a0835fcc2e3288998baa313cbc5af1db85ab1311fd2b3fe9ac"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/IColumnInternal.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/IColumnInternal.java",
+        "sha256": "7e01220b0e3df35c47f043c94e45485e3defffaf5b3d1f9e74f695aca78e0047"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/ICubeProviderInternal.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/ICubeProviderInternal.java",
+        "sha256": "72b17c74b98eacacf9c7673693634118f1d39cf03ef9f5dcd47ad9efde9e4cf5"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/ICubicChunkCache.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/ICubicChunkCache.java",
+        "sha256": "b17ea2e22e8ef20b5371fbdf2ef6858355876b9009c7df46eb4d40d7a7d22ea6"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/IWorldEntitySpawner.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/IWorldEntitySpawner.java",
+        "sha256": "5f7a115c391defbd2052c0853533f02197f0fa162d9d24f4f299a127255a7f9c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/NewServerHeightMap.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/NewServerHeightMap.java",
+        "sha256": "19cf7488cbc60cc2b73080cafe0c3754f8e71c737377fd53bd60a329deb39a51"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/RandomTickListeners.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/RandomTickListeners.java",
+        "sha256": "2baa6556073a3b73caf2e546b77ccf394574cc0af970a39d623e83658d3d3f80"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/ServerHeightMap.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/ServerHeightMap.java",
+        "sha256": "fd9150a2887f172d8a1501a146fdeafab128d25bf5836c03bba9b7a8e345a1ae"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/SpawnPlaceFinder.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/SpawnPlaceFinder.java",
+        "sha256": "f1614280d64e2b84a3dff7c54c19cc50897c1542a0d97c5b3708f3c48d3b39c0"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/StagingHeightMap.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/StagingHeightMap.java",
+        "sha256": "6eee119f2635cd55bc8ba228b3914a7d945bb04992bd08f9510e2941accf2563"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/WorldSavedCubicChunksData.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/WorldSavedCubicChunksData.java",
+        "sha256": "552b7dec7ae210cda1fbc53623475769c9123e96a01ee86d47483b64584105d1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/chunkloader/CubicChunkManager.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/chunkloader/CubicChunkManager.java",
+        "sha256": "4f917526abd12a91c4bee302e92c20f1d769e8419aa6eaacead7f8b931e25d74"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/chunkloader/ForceCubeEvent.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/chunkloader/ForceCubeEvent.java",
+        "sha256": "ce9d812b0868598d17ad9b064859203b860a5bd20a77690a19fc8bb97827a887"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/chunkloader/ICubicTicketInternal.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/chunkloader/ICubicTicketInternal.java",
+        "sha256": "a2f7d54764234d6103dc7ce7229306b57d09f638d891ba31b09f2832fe4b4baf"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/chunkloader/UnforceCubeEvent.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/chunkloader/UnforceCubeEvent.java",
+        "sha256": "2b156cfade9c5c4cfd8a16b532e9c7fe4ca4ec8fa97bcf06df9abbe75385175c"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/column/ColumnTileEntityMap.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/column/ColumnTileEntityMap.java",
+        "sha256": "86058fb0162780e04ca3d76a1fef50d6819113178348fad3caf658df0cb0bf52"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/column/CubeMap.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/column/CubeMap.java",
+        "sha256": "2a8b20e11f2f20901b80fae53d0cc701105f6e45ad8f08f9ee1ba527a42a07f1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/cube/BlankCube.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/cube/BlankCube.java",
+        "sha256": "b34c819d9a1636c00f2948b2fcdfcf5b3347bec1a2a308004cf3fc4faabc2f80"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/cube/Cube.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/cube/Cube.java",
+        "sha256": "2768abff7923c9f89b92e00fa9563c5eaa4e1da3c263c8fb79181671211aff32"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/provider/ICubicWorldProvider.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/provider/ICubicWorldProvider.java",
+        "sha256": "e7a494461da109e90ab3762745a9c7650938581b7378754ee63a3a0e18925ffb"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/world/type/VanillaCubicWorldType.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/world/type/VanillaCubicWorldType.java",
+        "sha256": "d39dc3652f00c10b9b45f845f390161b6d76bb97ff275c00927762a8d3222d1b"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/worldgen/WorldgenHangWatchdog.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/worldgen/WorldgenHangWatchdog.java",
+        "sha256": "e38f1587b6dc49ba3a0c13745b761b03217679ec3cf71ca641c6129323b6f9d7"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/worldgen/WorldgenWatchdogEntry.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/worldgen/WorldgenWatchdogEntry.java",
+        "sha256": "c40123e6329ad0d0177936e6847c956730a4f85ce2293ee47aab49254a8722b1"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/worldgen/generator/GlobalGeneratorConfig.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/worldgen/generator/GlobalGeneratorConfig.java",
+        "sha256": "b57f426b67fda54c436a272ac29764f532de5d1d7abb6c609b5009193797cace"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/worldgen/generator/WorldGenUtils.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/worldgen/generator/WorldGenUtils.java",
+        "sha256": "3055d3f504d8d5fc0eaa64a7b5032af78ca1aa3703fa1d6fb77b8c8eb8b35307"
+      },
+      {
+        "entry": "io/github/opencubicchunks/cubicchunks/core/worldgen/generator/vanilla/VanillaCompatibilityGenerator.java",
+        "source": "src/main/java/io/github/opencubicchunks/cubicchunks/core/worldgen/generator/vanilla/VanillaCompatibilityGenerator.java",
+        "sha256": "2cc52eb039cf51c599832e628397bba36521e619c7e585329d99781cd49adfd7"
+      }
+    ]
+  },
+  "binary": {
+    "classfileMajorCounts": {
+      "52": 48,
+      "69": 568
+    },
+    "ownerClassfileMajorCounts": {
+      "69": 568
+    },
+    "manifest": "Manifest-Version: 1.0\r\nImplementation-Title: Cubature\r\nImplementation-Version: 1.12.2-0.1.4.0\r\nImplementation-Vendor: OpenCubicChunks contributors and Orthrus Research\r\nFMLCorePlugin: io.github.opencubicchunks.cubicchunks.core.asm.coremod.Cu\r\n bicChunksCoreMod\r\nFMLCorePluginContainsFMLMod: true\r\nForceLoadAsMod: true\r\nModType: CRL\r\nFabric-Loom-Mixin-Remap-Type: mixin\r\n\r\n",
+    "modMetadata": [
+      {
+        "modid": "cubicchunks",
+        "name": "Cubature",
+        "description": "Cubic world infrastructure for Minecraft 1.12.2 and Cleanroom, derived from OpenCubicChunks/CubicChunks and maintained by Orthrus Research. Not an official upstream CubicChunks release.",
+        "version": "1.12.2-0.1.4.0",
+        "mcversion": "1.12.2",
+        "url": "https://orthrus.cc/cubature",
+        "updateUrl": "",
+        "authorList": [
+          "Barteks2x",
+          "Cuchaz",
+          "Razaekel"
+        ],
+        "credits": "Cubature fork maintained by Orthrus Research. Upstream CubicChunks authorship and credits: Based on Cuchaz's TWM mod, initial idea and first implementation by Robinton. Notable contributors: Cyclonit, xcube16, Boreeas, Foghrye4. Special thanks to: jellusquid3 for allowinf Phosphor light engine to be used under the MIT license. MineCrak for help with 1.6.* CubicChunks. Calacbolg - the CubicChunks suggestion inspired me to start working on CubicChunks mod, and made the idea more well known",
+        "logoFile": "",
+        "screenshots": [],
+        "dependencies": [
+          "after:forge@[14.23.5.2859,]"
+        ]
+      }
+    ]
+  },
+  "notices": [
+    {
+      "repository": "orthrus-research/Cubature",
+      "commit": "c3e240d12da170d3e3df33fa0644828d40d0b6f5",
+      "path": "NOTICE.md",
+      "bytes": 6324,
+      "sha256": "01921ff77b2f8b7f04f112ccb4e6e70e58f62014d862c1f627912d62dc9f83a0"
+    },
+    {
+      "repository": "orthrus-research/Cubature",
+      "commit": "c3e240d12da170d3e3df33fa0644828d40d0b6f5",
+      "path": "MODIFICATIONS.md",
+      "bytes": 23146,
+      "sha256": "ad537789003d53e9d684c8a61d97661db8d67072bc14dff24fb1fd6a89c4e723"
+    }
+  ],
+  "orthlibTarget": {
+    "lock": {
+      "repository": "orthrus-research/OrthLib",
+      "commit": "3421984204d4d2db75da2ef31b8fee8906cfab6b",
+      "path": "verification/platform.json",
+      "bytes": 497,
+      "sha256": "a485b99d7f8874abc6e9c8fee217411ded395e521faa376e7d2682e20b59ba62"
+    },
+    "platform": {
+      "schema": 1,
+      "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+      "java": {
+        "major": 26,
+        "classfileMajor": 70,
+        "classfileMinor": 0,
+        "runtimeVersion": "26.0.2.1+1",
+        "vendor": "Eclipse Adoptium"
+      },
+      "cleanroom": {
+        "version": "0.7.14-alpha",
+        "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2"
+      },
+      "cleanroomGradle": {
+        "version": "0.23.0",
+        "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb"
+      },
+      "lwjgl": {
+        "version": "3.4.3"
+      },
+      "preview": false
+    }
+  },
+  "qualification": {
+    "nativeOnOrthlibTarget": false,
+    "freshOwnerBuildPerformed": false,
+    "historicalRuntimeTarget": "Cleanroom 0.7.9-alpha",
+    "historicalClaims": "Read the owner lock; no historical owner receipt closes the OrthLib target gate.",
+    "knownOwnerWarning": "Mixin configuration names absent common.MixinItemMap; held-map behavior remains unqualified.",
+    "doNotSubstitute": "Cubature's own cleanroom/build/cleanroom/libs artifacts and later builds describe other bytes/commits."
+  }
+}

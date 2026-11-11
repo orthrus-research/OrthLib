@@ -11,6 +11,9 @@ import io.github.opencubicchunks.cubicchunks.api.world.storage.StorageFormatProv
 import io.github.opencubicchunks.cubicchunks.api.worldgen.ICubeGenerator;
 import io.github.opencubicchunks.cubicchunks.core.CubicChunksConfig;
 import io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer;
+import net.minecraft.block.Block;
+import net.minecraftforge.common.ForgeChunkManager;
+import net.minecraftforge.fml.common.gameevent.TickEvent;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.World;
 import net.minecraft.world.WorldServer;
@@ -46,6 +49,24 @@ public final class WorldProbeMod {
 
     static boolean enabled() { return Boolean.getBoolean("orthlib.world.enabled"); }
 
+    private static int ticksSinceSetup = -1;
+    private static Runnable finishReceipt;
+
+    @SubscribeEvent
+    public static void registerBlocks(RegistryEvent.Register<Block> event) {
+        if (enabled()) event.getRegistry().register(WorldProbeRandomTicks.BLOCK);
+    }
+
+    /** After the random-tick fixture's ticks, its checks run and the deferred receipt is written. */
+    @SubscribeEvent
+    public static void serverTick(TickEvent.ServerTickEvent event) {
+        if (event.phase != TickEvent.Phase.END || ticksSinceSetup < 0 || ++ticksSinceSetup < WorldProbeRandomTicks.TICKS) return;
+        ticksSinceSetup = -1;
+        var finish = finishReceipt;
+        finishReceipt = null;
+        if (finish != null) finish.run();
+    }
+
     @SubscribeEvent
     public static void registerStorage(RegistryEvent.Register<StorageFormatProviderBase> event) {
         if (!enabled()) return;
@@ -61,7 +82,9 @@ public final class WorldProbeMod {
 
     @Mod.EventHandler
     public void preInitialize(FMLPreInitializationEvent event) {
-        if (enabled()) new ProbeWorldType();
+        if (!enabled()) return;
+        new ProbeWorldType();
+        ForgeChunkManager.setForcedChunkLoadingCallback(this, (tickets, world) -> {});
     }
 
     @Mod.EventHandler
@@ -126,18 +149,39 @@ public final class WorldProbeMod {
                         CubeProviderServer.Requirement.GENERATE),
                     loads::count, provider::getLoadedCubeCount, sink, "server");
             }
+            WorldProbeRandomTicks.setup(server, this);
         } catch (Exception | LinkageError | AssertionError failure) {
             errors.add(failure.toString());
-        } finally {
-            receipt.put("status", errors.isEmpty() ? "passed" : "failed");
-            receipt.put("finishedAtUtc", Instant.now().toString());
-            receipt.put("observed", observed);
-            receipt.put("checks", checks);
-            receipt.put("errors", errors);
-            receipt.put("fullPackQualified", false);
-            Files.writeString(receiptPath, new GsonBuilder().setPrettyPrinting().create().toJson(receipt) + "\n",
-                StandardCharsets.UTF_8, StandardOpenOption.CREATE_NEW);
         }
+        Runnable write = () -> {
+            try {
+                receipt.put("status", errors.isEmpty() ? "passed" : "failed");
+                receipt.put("finishedAtUtc", Instant.now().toString());
+                receipt.put("observed", observed);
+                receipt.put("checks", checks);
+                receipt.put("errors", errors);
+                receipt.put("fullPackQualified", false);
+                Files.writeString(receiptPath, new GsonBuilder().setPrettyPrinting().create().toJson(receipt) + "\n",
+                    StandardCharsets.UTF_8, StandardOpenOption.CREATE_NEW);
+            } catch (Exception failure) {
+                throw new IllegalStateException("Cannot write the world receipt", failure);
+            }
+        };
+        if (!errors.isEmpty()) {
+            write.run();
+            return;
+        }
+        // The platform probe stops the server three ticks after start; these checks finish on the second.
+        finishReceipt = () -> {
+            try {
+                WorldProbeRandomTicks.check(sink, FMLCommonHandler.instance().getMinecraftServerInstance());
+            } catch (Exception | LinkageError | AssertionError failure) {
+                errors.add(failure.toString());
+            } finally {
+                write.run();
+            }
+        };
+        ticksSinceSetup = 0;
     }
 
     static Map<String, String> codeSources() throws Exception {
@@ -149,6 +193,7 @@ public final class WorldProbeMod {
         var mods = Loader.instance().getIndexedModList();
         return Map.of("orthlib", mods.get("orthlib").getSource().getCanonicalPath(),
             "cubicchunks", mods.get("cubicchunks").getSource().getCanonicalPath(),
+            "orthlib_cubature", mods.get("orthlib_cubature").getSource().getCanonicalPath(),
             MOD_ID, mods.get(MOD_ID).getSource().getCanonicalPath());
     }
 
@@ -157,8 +202,11 @@ public final class WorldProbeMod {
         var location = source == null ? null : source.getLocation();
         if (location == null) location = type.getResource("/" + type.getName().replace('.', '/') + ".class");
         if (location == null) return "unavailable";
-        return location.getProtocol().equals("file") ? Path.of(location.toURI()).toRealPath().toString()
-            : location.toExternalForm();
+        var uri = location.toURI();
+        if ("file".equals(uri.getScheme())) return Path.of(uri).toRealPath().toString();
+        // A mod JAR's classes report a jar: location; name the class entry, a single local JAR source.
+        var entry = type.getResource("/" + type.getName().replace('.', '/') + ".class");
+        return entry == null ? location.toExternalForm() : entry.toExternalForm();
     }
 
     private static Path output() throws Exception {

@@ -1,7 +1,7 @@
 """Disassemble selected pinned dependency methods using the locked JDK; executes no owner class.
 
-The JAR is Riven 6be08046's pinned Cubature 70ed8b18 build, passed in with --artifacts (default
-.local/owner-qualification/cubature-70ed8b1) and accepted only by its SHA-256; the JDK is the platform JDK
+The JAR is Riven d6407939's pinned Cubature c3e240d1 build, passed in with --artifacts (default
+.local/owner-qualification/cubature-c3e240d) and accepted only by its SHA-256; the JDK is the platform JDK
 (platform_target.java_home). --check regenerates the record and compares it with the committed one.
 """
 from __future__ import annotations
@@ -17,10 +17,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verification"))
 from platform_target import load_target, resolve_jdk  # noqa: E402
 from repositories import ROOT, hashed_input, refuse_machine_paths  # noqa: E402
 
-PIN = {"repository": "orthrus-research/Riven", "commit": "6be08046b6111ba2bb0295f3e98b50d1eb5f39f7",
+PIN = {"repository": "orthrus-research/Riven", "commit": "d6407939ed94940d8d180822edd868915793bd83",
        "path": "dev/pins/Cubature-cleanroom.jar",
-       "sha256": "8d8d56b1e04f957488f50c9c68d6952f01a04531c94c662a0f1742f83939a826"}
-OUTPUT = Path(__file__).with_name("cubature-bytecode-20261106.json")
+       "sha256": "a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18"}
+OUTPUT = Path(__file__).with_name("cubature-bytecode-20261111.json")
 METHODS = {
     "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer": {"getLoadedCube"},
     "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient": {"getLoadedCube", "getCube"},
@@ -30,12 +30,13 @@ METHODS = {
     "io.github.opencubicchunks.cubicchunks.api.util.XYZMap": {"get", "getPointerIndex", "getNextPointerIndex"},
     "io.github.opencubicchunks.cubicchunks.api.util.CubePos": {"getX", "getY", "getZ"},
     "io.github.opencubicchunks.cubicchunks.api.util.Coords": {"blockToCube", "blockToLocal"},
+    "io.github.opencubicchunks.cubicchunks.core.world.RandomTickListeners": {"add", "remove", "admit", "draw"},
 }
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--artifacts", type=Path, default=ROOT / ".local/owner-qualification/cubature-70ed8b1")
+    parser.add_argument("--artifacts", type=Path, default=ROOT / ".local/owner-qualification/cubature-c3e240d")
     parser.add_argument("--java-home", type=Path, help="the platform JDK (default $ORTHLIB_JAVA_HOME, else $JAVA_HOME)")
     parser.add_argument("--check", action="store_true", help="compare with the committed record instead of writing")
     args = parser.parse_args()

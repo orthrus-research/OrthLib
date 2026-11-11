@@ -1,8 +1,8 @@
 """Read-only capture of exact external owner pins; no owner build or runtime launch.
 
-Reads Cubature 70ed8b18 and Riven 6be08046 (whose dev/cc.lock.json pins it) with `git show` from sibling
+Reads Cubature c3e240d1 and Riven d6407939 (whose dev/cc.lock.json pins it) with `git show` from sibling
 checkouts (verification/repositories.py). The pinned JARs, the copied lock and the notices are not in any
-repository; pass their directory with --artifacts (default .local/owner-qualification/cubature-70ed8b1) and each
+repository; pass their directory with --artifacts (default .local/owner-qualification/cubature-c3e240d) and each
 is accepted only if it hashes as the lock pins it or as Cubature holds it. --check regenerates the record and
 compares it with the committed one.
 """
@@ -18,10 +18,10 @@ import zipfile
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "verification"))
 from repositories import ROOT, file_record, hashed_input, refuse_machine_paths, sha256, show  # noqa: E402
 
-OWNER = ("orthrus-research/Cubature", "70ed8b18022f34476678f4222ec7b8a85a31bc01")
-CONSUMER = ("orthrus-research/Riven", "6be08046b6111ba2bb0295f3e98b50d1eb5f39f7")
-ORTHLIB = ("orthrus-research/OrthLib", "dc0fdde2204832f8ab720c5824b36ce0b5c311fc")
-OUTPUT = Path(__file__).with_name("cubature-inputs-20261106.json")
+OWNER = ("orthrus-research/Cubature", "c3e240d12da170d3e3df33fa0644828d40d0b6f5")
+CONSUMER = ("orthrus-research/Riven", "d6407939ed94940d8d180822edd868915793bd83")
+ORTHLIB = ("orthrus-research/OrthLib", "3421984204d4d2db75da2ef31b8fee8906cfab6b")
+OUTPUT = Path(__file__).with_name("cubature-inputs-20261111.json")
 
 
 def pinned(path: Path, riven_path: str) -> dict:
@@ -51,7 +51,7 @@ def capture(copies: Path) -> dict:
                     pass
             assert len(present) == 1 and present[0][1] == data, name
             matches.append({"entry": name, "source": present[0][0], "sha256": sha256(data)})
-    assert len(matches) == 422
+    assert len(matches) == 416
     with zipfile.ZipFile(copies / Path(lock["artifact"]).name) as archive:
         versions: dict[str, int] = {}
         own_versions: dict[str, int] = {}
@@ -74,7 +74,7 @@ def capture(copies: Path) -> dict:
     return {
         "schema": 2,
         "scope": "External owner input identity and source correspondence; not native qualification or a fresh build receipt",
-        "capturedDate": "2026-11-06",
+        "capturedDate": "2026-11-11",
         "owner": {"repository": OWNER[0], "commit": OWNER[1]},
         "consumerContext": {"repository": CONSUMER[0], "commit": CONSUMER[1]},
         "ownerLock": lock_record,
@@ -97,7 +97,7 @@ def capture(copies: Path) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--artifacts", type=Path, default=ROOT / ".local/owner-qualification/cubature-70ed8b1")
+    parser.add_argument("--artifacts", type=Path, default=ROOT / ".local/owner-qualification/cubature-c3e240d")
     parser.add_argument("--check", action="store_true", help="compare with the committed record instead of writing")
     args = parser.parse_args()
     text = refuse_machine_paths(json.dumps(capture(args.artifacts), indent=2) + "\n")
