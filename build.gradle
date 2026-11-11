@@ -130,8 +130,8 @@ test {
     testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
 }
 
-tasks.named('check') { dependsOn ':core:check', ':testkit:check' }
-tasks.named('assemble') { dependsOn ':core:assemble', ':testkit:assemble' }
+tasks.named('check') { dependsOn ':core:check', ':testkit:check', ':mixinkit:check' }
+tasks.named('assemble') { dependsOn ':core:assemble', ':testkit:assemble', ':mixinkit:assemble' }
 
 // Optional integration: none of these dependencies enter the root mod or core JAR.
 sourceSets {
@@ -408,13 +408,13 @@ extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
 
 tasks.register('rootCheck') {
     group = 'verification'
-    description = 'Checks root, core and testkit independently of the optional MUI adapter.'
-    dependsOn 'test', ':core:check', ':testkit:check'
+    description = 'Checks root, core, testkit and mixinkit independently of the optional MUI adapter.'
+    dependsOn 'test', ':core:check', ':testkit:check', ':mixinkit:check'
 }
 tasks.register('rootAssemble') {
     group = 'build'
-    description = 'Assembles root, core and testkit without optional adapters or fixtures.'
-    dependsOn 'jar', 'reobfJar', 'sourcesJar', ':core:assemble', ':testkit:assemble'
+    description = 'Assembles root, core, testkit and mixinkit without optional adapters or fixtures.'
+    dependsOn 'jar', 'reobfJar', 'sourcesJar', ':core:assemble', ':testkit:assemble', ':mixinkit:assemble'
 }
 tasks.register('rootBuild') {
     group = 'build'
@@ -423,10 +423,10 @@ tasks.register('rootBuild') {
 
 tasks.named('check') { dependsOn 'muiTest' }
 // Renamer registers every remapped archive with assemble. Keep the normal build
-// limited to shipped root/core/testkit and MUI; owner adapters and native fixtures
+// limited to shipped root/core/testkit/mixinkit and MUI; owner adapters and native fixtures
 // have explicit build/qualification tasks and must not become mandatory inputs.
 tasks.named('assemble') {
-    setDependsOn(['jar', 'reobfJar', 'sourcesJar', ':core:assemble', ':testkit:assemble',
+    setDependsOn(['jar', 'reobfJar', 'sourcesJar', ':core:assemble', ':testkit:assemble', ':mixinkit:assemble',
                   reobfMuiJar, 'muiSourcesJar'])
 }
 

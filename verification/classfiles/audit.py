@@ -44,6 +44,7 @@ def default_artifacts(profile: str) -> list[tuple[str, Path]]:
                    if line.startswith("mod_version="))
     result = [("core", ROOT / f"core/build/libs/orthlib-core-{version}.jar"),
               ("testkit", ROOT / f"testkit/build/libs/orthlib-testkit-{version}.jar"),
+              ("testkit", ROOT / f"mixinkit/build/libs/orthlib-mixinkit-{version}.jar"),
               ("root", ROOT / f"build/libs/orthlib-{version}.jar")]
     if profile == "all":
         result.append(("adapter", ROOT / f"build/libs/orthlib-{version}-mui.jar"))

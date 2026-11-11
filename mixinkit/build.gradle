@@ -1,0 +1,51 @@
+plugins { id 'java-library' }
+
+group = rootProject.group
+version = rootProject.version
+base.archivesName = 'orthlib-mixinkit'
+
+java {
+    withSourcesJar()
+}
+
+repositories {
+    maven {
+        url = 'https://maven.cleanroommc.com'
+        content {
+            includeModule('com.cleanroommc', 'cleanmix')
+            includeModule('com.cleanroommc', 'mixinextras-common')
+        }
+    }
+}
+
+dependencies {
+    // The Mixin and MixinExtras builds the pinned Cleanroom release supplies, and the libraries it runs them on.
+    implementation 'com.cleanroommc:cleanmix:0.9.0'
+    implementation 'com.cleanroommc:mixinextras-common:0.5.6'
+    implementation 'org.ow2.asm:asm:9.10.1'
+    implementation 'org.ow2.asm:asm-tree:9.10.1'
+    implementation 'org.ow2.asm:asm-commons:9.10.1'
+    implementation 'org.ow2.asm:asm-util:9.10.1'
+    implementation 'org.ow2.asm:asm-analysis:9.10.1'
+    implementation 'com.google.code.gson:gson:2.14.0'
+    implementation 'com.google.guava:guava:33.6.0-jre'
+    testImplementation 'org.junit.jupiter:junit-jupiter:6.0.3'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = rootProject.orthlibPlatform.java.major as int
+    options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
+}
+
+test {
+    useJUnitPlatform()
+    def temporaryDirectory = layout.buildDirectory.dir('test-tmp')
+    systemProperty 'java.io.tmpdir', temporaryDirectory.get().asFile.absolutePath
+    doFirst { temporaryDirectory.get().asFile.mkdirs() }
+    // Mixin reads a refmap by letting Gson write the reader's final fields. The root build denies such
+    // writes to keep its own fixtures honest; this module must allow them for the library it hosts.
+    jvmArgs '--enable-final-field-mutation=ALL-UNNAMED'
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}

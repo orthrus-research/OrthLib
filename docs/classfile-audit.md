@@ -82,8 +82,8 @@ Run after building and freezing the source/artifact inputs:
 python verification/classfiles/audit.py --run-id classfiles-001 --profile all
 ```
 
-`--profile root` audits root/core/testkit. `all` additionally audits the optional
-MUI adapter. An explicit list is available for diagnostic use:
+`--profile root` audits root/core/testkit and, under the `testkit` policy, mixinkit.
+`all` additionally audits the optional MUI adapter. An explicit list is available for diagnostic use:
 
 ```powershell
 python verification/classfiles/audit.py --run-id classfiles-explicit-001 `

@@ -16,3 +16,4 @@ plugins {
 rootProject.name = 'OrthLib'
 include 'core'
 include 'testkit'
+include 'mixinkit'

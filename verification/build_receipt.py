@@ -27,6 +27,7 @@ ARTIFACT_TASKS = {
     "runtime": ":reobfJar", "development": ":jar", "sources": ":sourcesJar",
     "core": ":core:jar", "core_sources": ":core:sourcesJar",
     "testkit": ":testkit:jar", "testkit_sources": ":testkit:sourcesJar",
+    "mixinkit": ":mixinkit:jar", "mixinkit_sources": ":mixinkit:sourcesJar",
     "mui": ":reobfMuiJar", "mui_development": ":muiJar", "mui_sources": ":muiSourcesJar",
     "platform_probe": ":reobfPlatformProbeJar", "platform_probe_development": ":platformProbeJar",
     "native_probe": ":nativeProbeJar",
@@ -66,6 +67,8 @@ def artifact_paths(version: str, profile: str) -> dict[str, Path]:
         "core_sources": ROOT / f"core/build/libs/orthlib-core-{version}-sources.jar",
         "testkit": ROOT / f"testkit/build/libs/orthlib-testkit-{version}.jar",
         "testkit_sources": ROOT / f"testkit/build/libs/orthlib-testkit-{version}-sources.jar",
+        "mixinkit": ROOT / f"mixinkit/build/libs/orthlib-mixinkit-{version}.jar",
+        "mixinkit_sources": ROOT / f"mixinkit/build/libs/orthlib-mixinkit-{version}-sources.jar",
     }
     if profile in ("all", "mesh"):
         paths.update({
@@ -127,6 +130,7 @@ def test_inventory(profile: str, started_ns: int, log: str) -> tuple[dict, list[
         "core": (":core:test", ROOT / "core/build/test-results/test"),
         "common_client": (":test", ROOT / "build/test-results/test"),
         "testkit": (":testkit:test", ROOT / "testkit/build/test-results/test"),
+        "mixinkit": (":mixinkit:test", ROOT / "mixinkit/build/test-results/test"),
     }
     if profile in ("all", "chunk", "mesh", "coverage"):
         directories["mui"] = (":muiTest", ROOT / "build/test-results/muiTest")

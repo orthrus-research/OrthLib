@@ -56,7 +56,7 @@ $env:PATH = "$env:JAVA_HOME\bin;$env:PATH"
 .\gradlew.bat build
 ```
 
-`rootBuild` builds and tests root/core/testkit independently of optional MUI.
+`rootBuild` builds and tests root/core/testkit/mixinkit independently of optional MUI.
 The aggregate `build` also compiles and tests the MUI adapter. For a fresh build
 receipt binding sources, target, artifacts and test reports, use
 `python verification/build_receipt.py --run-id <fresh-run-id> --profile all`.
@@ -66,8 +66,9 @@ classes; install only that JAR for the mod. `core/build/libs/orthlib-core-0.5.0-
 is the separately testable data library, not an additional mod to install beside
 OrthLib. A matching sources JAR is produced. Dependencies are resolved through
 the declared repositories; no local Signal/MUI/GTCEu binary is required to build.
-`testkit/build/libs/orthlib-testkit-0.5.0-dev.jar` is a separate development library;
-it is excluded from both runtime artifacts.
+`testkit/build/libs/orthlib-testkit-0.5.0-dev.jar` and
+`mixinkit/build/libs/orthlib-mixinkit-0.5.0-dev.jar` are separate development libraries;
+they are excluded from both runtime artifacts.
 
 Consumers using the optional MUI bridge also install
 `build/libs/orthlib-0.5.0-dev-mui.jar` and exact external CleanroomMC MUI 3.1.6.
@@ -107,10 +108,12 @@ ordinary JVM tests and tooling; it is not a promise of Java 8 or stock Forge sup
 | Optional `mui` artifact | Dynamic approved image/region/color bindings, explicit native theme selection and native fallbacks; no widget or texture ownership. |
 | Optional `cubature` artifact | Loaded-only block-state observations through the exact qualified owner's public provider APIs. |
 | `testkit` | Parity-before-timing, fresh-process checkpoints, conservation and region visibility checks. |
+| `mixinkit` | Offline Mixin application on CleanMix and MixinExtras: which injectors apply, where they hook, and whether the shipped jar hooks the same places. |
 
 API boundaries and examples: [validation and NBT](docs/validation-and-nbt.md),
 [state and editing](docs/core-state-contracts.md), [changes and quantities](docs/changes-and-quantities.md),
-[execution contracts](docs/core-execution-contracts.md), and [development test kit](docs/testkit.md).
+[execution contracts](docs/core-execution-contracts.md), [development test kit](docs/testkit.md),
+and [offline Mixin check](docs/mixinkit.md).
 New consumer examples: [resource/task lifetimes](docs/resource-task-lifetimes.md),
 [documents and persistence](docs/documents-and-persistence.md), and
 [MUI integration](docs/mui-integration.md). Capability examples cover
@@ -162,7 +165,7 @@ APIs before adding another implementation. See [the current API audit](docs/p0-a
 ## Validation
 
 Root/core/testkit and exported core consumers run with final-field mutation
-denied. Artifact inspection requires ordinary
+denied; mixinkit's tests allow it for the Mixin library they host. Artifact inspection requires ordinary
 classfiles **70.0**, exact loader metadata, embedded core identity and no platform
 or optional-adapter linkage in core.
 
