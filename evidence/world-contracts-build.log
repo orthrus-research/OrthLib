@@ -1,10 +1,10 @@
 > Task :testkit:processResources NO-SOURCE
-> Task :generateModConstants
 > Task :testkit:sourcesJar
 > Task :testkit:processTestResources NO-SOURCE
+> Task :extractUserdevMcpToSrg
+> Task :generateModConstants
 > Task :processResources
 > Task :muiSourcesJar
-> Task :extractUserdevMcpToSrg
 > Task :verifyMuiIdentity
 > Task :processMuiResources NO-SOURCE
 > Task :sourcesJar
@@ -22,11 +22,13 @@
 > Task :testkit:assemble
 > Task :testkit:compileTestJava
 > Task :testkit:testClasses
-> Task :compileJava
-> Task :classes
 > Task :core:compileTestJava
 > Task :core:processTestResources NO-SOURCE
 > Task :core:testClasses
+
+> Task :compileJava
+
+> Task :classes
 > Task :jar
 > Task :testkit:test
 > Task :testkit:check
@@ -57,5 +59,12 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 6s
+BUILD SUCCESSFUL in 5s
 26 actionable tasks: 26 executed
+Note: SpongePowered MIXIN Annotation Processor Version=0.8.7
+Note: Supported obfuscation types: ObfuscationServiceMCP supports [notch] ObfuscationServiceFG3 supports [searge]
+Note: Loading searge mappings from <root>\build\cleanroom_gradle\userdev\mcp2srg.tsrg
+Note: Writing refmap to <root>\build\classes\java\main\orthlib.mixins.refmap.json
+Note: Writing refmap to <root>\build\classes\java\main\orthlib.mixins.refmap.json
+Note: Writing refmap to <root>\build\classes\java\main\orthlib.mixins.refmap.json
+Note: Writing refmap to <root>\build\classes\java\main\orthlib.mixins.refmap.json
