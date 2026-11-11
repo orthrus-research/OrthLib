@@ -5,8 +5,6 @@ import dev.orthlib.api.ticks.RandomTickParticipant;
 import dev.orthlib.api.ticks.RandomTickPass;
 import dev.orthlib.api.ticks.RandomTickRegistry;
 import java.util.List;
-import java.util.Map;
-import java.util.WeakHashMap;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.world.WorldServer;
 
@@ -18,11 +16,13 @@ import net.minecraft.world.WorldServer;
 public final class RandomTicks {
 
     private static final RandomTickRegistry<WorldServer, IBlockState> REGISTRY = new RandomTickRegistry<>();
-    private static final Map<WorldServer, RandomTickPass<WorldServer, IBlockState>> PASSES = new WeakHashMap<>();
 
     private RandomTicks() {}
 
-    /** Registers a participant for every server world; the lease removes it. Takes effect from the next world tick. */
+    /**
+     * Registers a participant for every server world; the lease removes it. A world's pass keeps the participants
+     * it opened with, so a change reaches each world by its next world tick.
+     */
     public static RandomTickRegistry<WorldServer, IBlockState>.Registration register(
             RandomTickParticipant<WorldServer, IBlockState> participant) {
         return REGISTRY.register(participant);
@@ -40,11 +40,12 @@ public final class RandomTicks {
     public static RandomTickPass<WorldServer, IBlockState> ownerPass(WorldServer world) {
         requireServerThread(world);
         long tick = world.getTotalWorldTime();
-        var pass = PASSES.get(world);
+        var holder = (RandomTickPassHolder) world;
+        var pass = holder.orthlib$randomTickPass();
         if (pass == null || pass.identity().worldTick() != tick) {
             pass = RandomTickPass.open(REGISTRY, world, new PassIdentity(world.getSeed(), world.provider.getDimension(), tick),
                 () -> requireServerThread(world));
-            PASSES.put(world, pass);
+            holder.orthlib$randomTickPass(pass);
         }
         return pass;
     }
@@ -52,7 +53,7 @@ public final class RandomTicks {
     /** The counts of this world's latest pass, or an empty list before its first. */
     public static List<RandomTickPass.Statistics> latestStatistics(WorldServer world) {
         requireServerThread(world);
-        var pass = PASSES.get(world);
+        var pass = ((RandomTickPassHolder) world).orthlib$randomTickPass();
         return pass == null ? List.of() : pass.statistics();
     }
 

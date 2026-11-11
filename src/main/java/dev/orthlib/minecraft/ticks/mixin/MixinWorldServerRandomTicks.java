@@ -4,8 +4,10 @@ import com.llamalad7.mixinextras.injector.v2.WrapWithCondition;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
+import dev.orthlib.api.ticks.RandomTickPass;
 import dev.orthlib.api.ticks.SectionPosition;
 import dev.orthlib.api.world.BlockPosition;
+import dev.orthlib.minecraft.ticks.RandomTickPassHolder;
 import dev.orthlib.minecraft.ticks.RandomTicks;
 import java.util.Random;
 import net.minecraft.block.Block;
@@ -15,6 +17,7 @@ import net.minecraft.world.World;
 import net.minecraft.world.WorldServer;
 import net.minecraft.world.chunk.Chunk;
 import net.minecraft.world.chunk.storage.ExtendedBlockStorage;
+import org.jspecify.annotations.Nullable;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
@@ -25,10 +28,21 @@ import org.spongepowered.asm.mixin.injection.At;
  * that replaces this method (a cubic world) never reaches these points; its own adapter reports instead.
  */
 @Mixin(WorldServer.class)
-public abstract class MixinWorldServerRandomTicks {
+public abstract class MixinWorldServerRandomTicks implements RandomTickPassHolder {
 
+    @Unique private @Nullable RandomTickPass<WorldServer, IBlockState> orthlib$pass;
     @Unique private boolean orthlib$sectionAdmitted;
     @Unique private boolean orthlib$suppressTick;
+
+    @Override
+    public @Nullable RandomTickPass<WorldServer, IBlockState> orthlib$randomTickPass() {
+        return orthlib$pass;
+    }
+
+    @Override
+    public void orthlib$randomTickPass(RandomTickPass<WorldServer, IBlockState> pass) {
+        orthlib$pass = pass;
+    }
 
     @WrapOperation(method = "updateBlocks", at = @At(value = "INVOKE",
         target = "Lnet/minecraft/world/chunk/storage/ExtendedBlockStorage;needsRandomTick()Z"))

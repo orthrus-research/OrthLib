@@ -7,7 +7,6 @@ import io.github.opencubicchunks.cubicchunks.api.world.ICubicWorldServer;
 import java.util.Map;
 import java.util.WeakHashMap;
 import net.minecraft.world.WorldServer;
-import net.minecraftforge.event.world.WorldEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.gameevent.TickEvent;
@@ -22,6 +21,8 @@ import net.minecraftforge.fml.common.gameevent.TickEvent;
 public final class OrthLibCubatureMod {
     public static final String MOD_ID = "orthlib_cubature";
 
+    // Weak: a listener never reaches its world, so an unloaded world's entry lapses on its own. Nothing is
+    // removed at unload, which can run on the dedicated server's shutdown thread, off the server thread.
     private static final Map<WorldServer, CubatureRandomTicks<WorldServer>> BOUND = new WeakHashMap<>();
 
     /** Before the world's tick, so a change applies to that tick's pass. */
@@ -41,10 +42,4 @@ public final class OrthLibCubatureMod {
         }
     }
 
-    @SubscribeEvent
-    public static void worldUnload(WorldEvent.Unload event) {
-        if (!(event.getWorld() instanceof WorldServer world)) return;
-        var bound = BOUND.remove(world);
-        if (bound != null) ((ICubicWorldServer) world).removeRandomTickListener(bound);
-    }
 }

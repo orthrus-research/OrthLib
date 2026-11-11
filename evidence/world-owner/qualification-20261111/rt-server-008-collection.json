@@ -2,40 +2,40 @@
   "schema": 1,
   "profile": "W0-installed",
   "status": "passed",
-  "runId": "rt-server-007",
+  "runId": "rt-server-008",
   "scenario": "server",
-  "collectedAtUtc": "2026-11-11T01:09:44.823002+00:00",
+  "collectedAtUtc": "2026-11-11T01:41:12.353198+00:00",
   "target": {
     "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
     "sha256": "a485b99d7f8874abc6e9c8fee217411ded395e521faa376e7d2682e20b59ba62"
   },
-  "inputFingerprint": "4c1b88d3d4568f9adcb213812e3ab6daf6ab4a5e35e287d453a79abfbd9ccefc",
+  "inputFingerprint": "23b8c51f3447a0207763e915672410e642130e9975cf031b43c31d55f92d996a",
   "launch": {
-    "path": "<root>\\run\\installed-world\\rt-server-007\\launch.json",
-    "bytes": 259521,
-    "sha256": "4cb25d64a9dab8956290b989ea86b15033e7caafbb7d75f18b58296a9a5664f8"
+    "path": "<root>\\run\\installed-world\\rt-server-008\\launch.json",
+    "bytes": 259665,
+    "sha256": "7447717100c62b66907d6027b25cc1c23e8918e28e4014315850b0c6dea12dee"
   },
   "receipt": {
-    "path": "<root>\\run\\installed-world\\rt-server-007\\evidence\\receipt.json",
-    "bytes": 3948,
-    "sha256": "2007429faf007a75d8c88ab1418d3401649ed408121f804b419e8fa3d6df6a3b"
+    "path": "<root>\\run\\installed-world\\rt-server-008\\evidence\\receipt.json",
+    "bytes": 3945,
+    "sha256": "92c4222dc6458e858f6f3c9c1a6ba02848731297d153ce961ffad1304e983c60"
   },
   "worldReceipt": {
-    "path": "<root>\\run\\installed-world\\rt-server-007\\evidence\\world-receipt.json",
-    "bytes": 18284,
-    "sha256": "95c7b1cbddeae1c3ea74ccb6efb792f7aa12d62edbde1b5efe50e494555c349b"
+    "path": "<root>\\run\\installed-world\\rt-server-008\\evidence\\world-receipt.json",
+    "bytes": 18287,
+    "sha256": "a696c06c5b872f51deb94a539647beb03cc6664cade46d529d48396b865d4ceb"
   },
   "log": {
-    "path": "<root>\\run\\installed-world\\rt-server-007\\process.log",
+    "path": "<root>\\run\\installed-world\\rt-server-008\\process.log",
     "bytes": 23878,
-    "sha256": "3ca4906e0039d6302c572144fd837a71f807b55adf322b3b47936bcaac772f19",
+    "sha256": "5bdac9dd3f334dc95669e35f4cac4822d8156b9ae0387ea6b18ba983ecc249ec",
     "fatalFailureMarkers": 0,
     "knownOwnerMixinItemMapWarningPresent": false
   },
   "sourceArchive": {
-    "path": "<root>\\run\\installed-world\\rt-server-007\\evidence\\source-snapshot.zip",
-    "bytes": 2393059,
-    "sha256": "97121c603d4641de36c38634149f7c7bea7229aedc3bf243cda287e0492164e6"
+    "path": "<root>\\run\\installed-world\\rt-server-008\\evidence\\source-snapshot.zip",
+    "bytes": 2393928,
+    "sha256": "6602e15604d3d3bcceb43a697180492013e43a2064c7c6608519d3615aa876e7"
   },
   "candidateArtifacts": [
     {
@@ -43,8 +43,8 @@
       "classfileMajor": 70,
       "classfileMinor": 0,
       "path": "<root>\\build\\libs\\orthlib-0.5.0-dev.jar",
-      "bytes": 386656,
-      "sha256": "f8129381ed99f4dcc586f88c9c6c4dc6d51b506e5f6772a611a214a86e22c79c"
+      "bytes": 387317,
+      "sha256": "432c7fb329a2fc7c3848d7f73f116f89e11e68f075dabfabf720d6a58b6f63e2"
     },
     {
       "role": "probe",
@@ -67,8 +67,8 @@
       "classfileMajor": 70,
       "classfileMinor": 0,
       "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-cubature.jar",
-      "bytes": 7579,
-      "sha256": "c673dc0910386c03c42361f83a576e2905a0852cdc9f08bb968b19396ccb943b"
+      "bytes": 7327,
+      "sha256": "a15dd81a3a0285fce22301fe6c7b325ca578abd56cebf17a7841a192e274273a"
     },
     {
       "role": "cubature",
@@ -81,31 +81,31 @@
   "installedArtifacts": [
     {
       "role": "orthlib",
-      "path": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\orthlib-0.5.0-dev.jar",
-      "bytes": 386656,
-      "sha256": "f8129381ed99f4dcc586f88c9c6c4dc6d51b506e5f6772a611a214a86e22c79c"
+      "path": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 387317,
+      "sha256": "432c7fb329a2fc7c3848d7f73f116f89e11e68f075dabfabf720d6a58b6f63e2"
     },
     {
       "role": "probe",
-      "path": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "path": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
       "bytes": 22576,
       "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
     },
     {
       "role": "worldProbe",
-      "path": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\orthlib-0.5.0-dev-world-probe.jar",
+      "path": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev-world-probe.jar",
       "bytes": 48236,
       "sha256": "e4e4a77dca8d607423d55d3100a5447fc69e7f68b25d186bed64a4a32bbfbe90"
     },
     {
       "role": "adapter",
-      "path": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\orthlib-0.5.0-dev-cubature.jar",
-      "bytes": 7579,
-      "sha256": "c673dc0910386c03c42361f83a576e2905a0852cdc9f08bb968b19396ccb943b"
+      "path": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev-cubature.jar",
+      "bytes": 7327,
+      "sha256": "a15dd81a3a0285fce22301fe6c7b325ca578abd56cebf17a7841a192e274273a"
     },
     {
       "role": "cubature",
-      "path": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\Cubature-cleanroom.jar",
+      "path": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\Cubature-cleanroom.jar",
       "bytes": 1157449,
       "sha256": "a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18"
     }
@@ -129,27 +129,27 @@
   },
   "classLoads": {
     "log": {
-      "path": "<root>\\run\\installed-world\\rt-server-007\\server\\class-load.log",
-      "bytes": 2135742,
-      "sha256": "3d19aabb7ffe4095f6fc6dc413bf675b38921f4c5f8d8695bd75743576f45455"
+      "path": "<root>\\run\\installed-world\\rt-server-008\\server\\class-load.log",
+      "bytes": 2135836,
+      "sha256": "a6a4c5d3637928e773a769e069fc0df781861e46257574ae6fe45f1d71c67f13"
     },
-    "loadedClassCount": 10406,
+    "loadedClassCount": 10407,
     "actualSources": {
-      "dev.orthlib.OrthLib": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\orthlib-0.5.0-dev.jar",
-      "dev.orthlib.verification.platform.PlatformProbeMod": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
-      "dev.orthlib.verification.world.WorldProbeMod": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\orthlib-0.5.0-dev-world-probe.jar",
-      "dev.orthlib.integration.cubature.CubatureObservations": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\orthlib-0.5.0-dev-cubature.jar",
-      "io.github.opencubicchunks.cubicchunks.api.world.ICubicWorld": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\Cubature-cleanroom.jar",
-      "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer": "<root>\\run\\installed-world\\rt-server-007\\server\\mods\\Cubature-cleanroom.jar",
+      "dev.orthlib.OrthLib": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev.jar",
+      "dev.orthlib.verification.platform.PlatformProbeMod": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "dev.orthlib.verification.world.WorldProbeMod": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev-world-probe.jar",
+      "dev.orthlib.integration.cubature.CubatureObservations": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev-cubature.jar",
+      "io.github.opencubicchunks.cubicchunks.api.world.ICubicWorld": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\Cubature-cleanroom.jar",
+      "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\Cubature-cleanroom.jar",
       "net.minecraftforge.fml.common.Loader": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar"
     },
     "serverClientIsolation": true
   },
   "nativeLoads": {
     "log": {
-      "path": "<root>\\run\\installed-world\\rt-server-007\\server\\native-libraries.log",
-      "bytes": 82625,
-      "sha256": "5d3d151163f0916b5e3e36f4ff310c5e0abf6543cb311d76f858e2fcb4679d1e"
+      "path": "<root>\\run\\installed-world\\rt-server-008\\server\\native-libraries.log",
+      "bytes": 81374,
+      "sha256": "c58c43c236c5d6a791a78b51f0590d360a1283d99cc8718ccfe1b46c566fadcd"
     },
     "loadedLibraries": [
       {

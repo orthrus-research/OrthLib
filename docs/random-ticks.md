@@ -21,8 +21,8 @@ roles:
   positions (`SectionDraws`).
 
 Participants run in key order (`ParticipantKey`, namespaced), so registration order never changes
-outcomes. A pass keeps the registry snapshot it opened with; registrations take effect from the next world
-tick. `RandomTickPass.statistics()` reports per-participant counts.
+outcomes. A pass keeps the registry snapshot it opened with, so a registration reaches each world by its
+next world tick. `RandomTickPass.statistics()` reports per-participant counts.
 
 Each participant draws from its own `TickStream`: SplitMix64 seeded by the world seed, dimension, world
 tick, section, participant key and a role salt. It never reads the owner's `updateLCG` or `world.rand`,
@@ -39,6 +39,16 @@ participant's positions. Passes, streams and statistics are confined to the serv
   (Cubature `c3e240d1`). The adapter's mod, `orthlib_cubature`, adds one `CubatureRandomTicks` listener to
   each cubic server world while any participant is registered and removes it when none is, so the
   cubic pass keeps its listener-free path otherwise. Cubes map to sections and Cubature's draws to draws.
+
+Each world keeps its latest pass on itself (the Mixin's `RandomTickPassHolder`), and the adapter's
+binding is weak and never reaches the world, so nothing OrthLib holds outlives an unloaded world and no
+unload handler runs off the server thread.
+
+Random ticks that leave the owner's loop are not reported. StellarCore's `ParallelRandomBlockTicker`
+(off by default) empties vanilla's section array and ticks sections itself, so with it on, vanilla
+dimensions report no sections. Fluidlogged API ticks its fluids beside the loop. If another Cubature
+listener refuses a cube that OrthLib admitted, the cube gets no draws, but participants' section work for
+it has already run.
 
 ## Qualification
 

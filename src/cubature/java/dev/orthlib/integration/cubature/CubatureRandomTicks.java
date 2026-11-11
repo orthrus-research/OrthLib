@@ -12,7 +12,6 @@ import net.minecraft.block.state.IBlockState;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.minecraft.world.WorldServer;
-import org.jspecify.annotations.Nullable;
 
 /**
  * Drives OrthLib's random-tick participation in one cubic world through Cubature's public listener API: each
@@ -22,7 +21,8 @@ import org.jspecify.annotations.Nullable;
 public final class CubatureRandomTicks<W> implements ICubicRandomTickListener {
 
     private final Function<World, RandomTickPass<W, IBlockState>> passes;
-    private @Nullable RandomTickPass<W, IBlockState> admitted;
+    // A flag, not the pass: the listener must not reach its world, so the adapter's weak binding can lapse.
+    private boolean admitted;
 
     CubatureRandomTicks(Function<World, RandomTickPass<W, IBlockState>> passes) {
         this.passes = Objects.requireNonNull(passes);
@@ -35,17 +35,16 @@ public final class CubatureRandomTicks<W> implements ICubicRandomTickListener {
 
     @Override
     public boolean admitCube(World world, ICube cube) {
-        admitted = null;
+        admitted = false;
         var pass = passes.apply(world);
         if (!pass.active()) return true;
         if (!pass.section(new SectionPosition(cube.getX(), cube.getY(), cube.getZ()))) return false;
-        admitted = pass;
+        admitted = true;
         return true;
     }
 
     @Override
     public boolean onDraw(World world, ICube cube, BlockPos pos, IBlockState state) {
-        var pass = admitted;
-        return pass == null || pass.draw(new BlockPosition(pos.getX(), pos.getY(), pos.getZ()), state);
+        return !admitted || passes.apply(world).draw(new BlockPosition(pos.getX(), pos.getY(), pos.getZ()), state);
     }
 }

@@ -2,36 +2,36 @@
   "schema": 1,
   "profile": "W0-installed",
   "status": "passed",
-  "runId": "rt-client-002",
+  "runId": "rt-client-003",
   "scenario": "client",
-  "collectedAtUtc": "2026-11-11T01:10:05.678831+00:00",
+  "collectedAtUtc": "2026-11-11T01:41:41.336300+00:00",
   "target": {
     "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
     "sha256": "a485b99d7f8874abc6e9c8fee217411ded395e521faa376e7d2682e20b59ba62"
   },
-  "inputFingerprint": "50fea9a84155aa27065dcfe4dc3fe4580202d10ef115bd95c576b1841726e0f7",
+  "inputFingerprint": "1bc1c41a0e0c2b67f038bc44f45f31a0fa304a9bcdf7985fc69adc795e75d686",
   "launch": {
-    "path": "<root>\\run\\installed-world\\rt-client-002\\launch.json",
-    "bytes": 842945,
-    "sha256": "79699744119f601f015a825b4406683049ea5ae63132903c8833bd0a96b69b7c"
+    "path": "<root>\\run\\installed-world\\rt-client-003\\launch.json",
+    "bytes": 843089,
+    "sha256": "219a426932a7392d95eff731bd14c99f807e3c85baa3a3f192a63a727d3aa0c7"
   },
   "receipt": {
-    "path": "<root>\\run\\installed-world\\rt-client-002\\evidence\\receipt.json",
-    "bytes": 22940,
-    "sha256": "66037ba11066753eac2b3c48a8170f7e40d2dfd819b6a3d35139b6de3c8243b9"
+    "path": "<root>\\run\\installed-world\\rt-client-003\\evidence\\receipt.json",
+    "bytes": 22937,
+    "sha256": "ed255a0aaa10e048ec383720d5fc206904dce8c0964bf349b2001f03efc8bdb2"
   },
   "worldReceipt": null,
   "log": {
-    "path": "<root>\\run\\installed-world\\rt-client-002\\process.log",
-    "bytes": 27844,
-    "sha256": "f0d12db2f39a0426998991b107503c4e35db5c4f6db2e3d68ed29f4fe48f0921",
+    "path": "<root>\\run\\installed-world\\rt-client-003\\process.log",
+    "bytes": 27842,
+    "sha256": "2055758b0693b6af1c25247ecfdab17e75b4f54e8e78fc6b8cce8fb80afeacca",
     "fatalFailureMarkers": 0,
     "knownOwnerMixinItemMapWarningPresent": false
   },
   "sourceArchive": {
-    "path": "<root>\\run\\installed-world\\rt-client-002\\evidence\\source-snapshot.zip",
-    "bytes": 2393059,
-    "sha256": "4150f1e6de3f458a63757bde5967c11b751313f1c978555257f3990ed8d1c606"
+    "path": "<root>\\run\\installed-world\\rt-client-003\\evidence\\source-snapshot.zip",
+    "bytes": 2393928,
+    "sha256": "f245f2f9fb6bdd50b1a12b13d5432dd08cf2075f97f0cc4b99de2b66dd0f3242"
   },
   "candidateArtifacts": [
     {
@@ -39,8 +39,8 @@
       "classfileMajor": 70,
       "classfileMinor": 0,
       "path": "<root>\\build\\libs\\orthlib-0.5.0-dev.jar",
-      "bytes": 386656,
-      "sha256": "f8129381ed99f4dcc586f88c9c6c4dc6d51b506e5f6772a611a214a86e22c79c"
+      "bytes": 387317,
+      "sha256": "432c7fb329a2fc7c3848d7f73f116f89e11e68f075dabfabf720d6a58b6f63e2"
     },
     {
       "role": "probe",
@@ -63,8 +63,8 @@
       "classfileMajor": 70,
       "classfileMinor": 0,
       "path": "<root>\\build\\libs\\orthlib-0.5.0-dev-cubature.jar",
-      "bytes": 7579,
-      "sha256": "c673dc0910386c03c42361f83a576e2905a0852cdc9f08bb968b19396ccb943b"
+      "bytes": 7327,
+      "sha256": "a15dd81a3a0285fce22301fe6c7b325ca578abd56cebf17a7841a192e274273a"
     },
     {
       "role": "cubature",
@@ -77,31 +77,31 @@
   "installedArtifacts": [
     {
       "role": "orthlib",
-      "path": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev.jar",
-      "bytes": 386656,
-      "sha256": "f8129381ed99f4dcc586f88c9c6c4dc6d51b506e5f6772a611a214a86e22c79c"
+      "path": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "bytes": 387317,
+      "sha256": "432c7fb329a2fc7c3848d7f73f116f89e11e68f075dabfabf720d6a58b6f63e2"
     },
     {
       "role": "probe",
-      "path": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "path": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
       "bytes": 22576,
       "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826"
     },
     {
       "role": "worldProbe",
-      "path": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-world-probe.jar",
+      "path": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-world-probe.jar",
       "bytes": 48236,
       "sha256": "e4e4a77dca8d607423d55d3100a5447fc69e7f68b25d186bed64a4a32bbfbe90"
     },
     {
       "role": "adapter",
-      "path": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-cubature.jar",
-      "bytes": 7579,
-      "sha256": "c673dc0910386c03c42361f83a576e2905a0852cdc9f08bb968b19396ccb943b"
+      "path": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-cubature.jar",
+      "bytes": 7327,
+      "sha256": "a15dd81a3a0285fce22301fe6c7b325ca578abd56cebf17a7841a192e274273a"
     },
     {
       "role": "cubature",
-      "path": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\Cubature-cleanroom.jar",
+      "path": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\Cubature-cleanroom.jar",
       "bytes": 1157449,
       "sha256": "a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18"
     }
@@ -135,18 +135,18 @@
   },
   "classLoads": {
     "log": {
-      "path": "<root>\\run\\installed-world\\rt-client-002\\client\\class-load.log",
-      "bytes": 2731859,
-      "sha256": "5cc9dfdeb4e60c0a59c622098ae9a7c325a25c282972261a0cabd5f30c8c5e54"
+      "path": "<root>\\run\\installed-world\\rt-client-003\\client\\class-load.log",
+      "bytes": 2731784,
+      "sha256": "c1694fcf6bae2c280bb9e7d09d1b3109619730075cc610dc72d90c486eb70856"
     },
-    "loadedClassCount": 13261,
+    "loadedClassCount": 13260,
     "actualSources": {
-      "dev.orthlib.OrthLib": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev.jar",
-      "dev.orthlib.verification.platform.PlatformProbeMod": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
-      "dev.orthlib.verification.world.WorldProbeMod": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-world-probe.jar",
-      "dev.orthlib.integration.cubature.CubatureObservations": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-cubature.jar",
-      "io.github.opencubicchunks.cubicchunks.api.world.ICubicWorld": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\Cubature-cleanroom.jar",
-      "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\Cubature-cleanroom.jar",
+      "dev.orthlib.OrthLib": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "dev.orthlib.verification.platform.PlatformProbeMod": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
+      "dev.orthlib.verification.world.WorldProbeMod": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-world-probe.jar",
+      "dev.orthlib.integration.cubature.CubatureObservations": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-cubature.jar",
+      "io.github.opencubicchunks.cubicchunks.api.world.ICubicWorld": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\Cubature-cleanroom.jar",
+      "io.github.opencubicchunks.cubicchunks.core.client.CubeProviderClient": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\Cubature-cleanroom.jar",
       "net.minecraftforge.fml.common.Loader": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\cleanroommc\\cleanroom\\0.7.14-alpha\\cleanroom-0.7.14-alpha-universal.jar",
       "net.minecraft.client.Minecraft": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\com\\mojang\\minecraft\\1.12.2\\minecraft-1.12.2-client.jar",
       "org.lwjgl.Version": "<root>\\.local\\installed-runtime\\orthlib-p0-java26-cleanroom-0.7.14-alpha\\libraries\\org\\lwjgl\\lwjgl\\3.4.3\\lwjgl-3.4.3.jar"
@@ -155,9 +155,9 @@
   },
   "nativeLoads": {
     "log": {
-      "path": "<root>\\run\\installed-world\\rt-client-002\\client\\native-libraries.log",
-      "bytes": 152567,
-      "sha256": "9dd5ea7cf913204ac6931758295ba48ee60146f6667a907844dda5a9dbb4e708"
+      "path": "<root>\\run\\installed-world\\rt-client-003\\client\\native-libraries.log",
+      "bytes": 152565,
+      "sha256": "d805ea7d82e64536b6575e949e9c94b3946f4931dca1ec40e092038512923ded"
     },
     "loadedLibraries": [
       {
@@ -216,17 +216,17 @@
         "sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
       },
       {
-        "path": "<root>\\run\\installed-world\\rt-client-002\\tmp\\jna-110625440\\jna3887338723834352200.dll",
+        "path": "<root>\\run\\installed-world\\rt-client-003\\tmp\\jna-110625440\\jna906373361686184504.dll",
         "bytes": 273408,
         "sha256": "5a7ff949f6d93d86491eb5b26b1cfc60051168a60622650224b89995ac420023"
       },
       {
-        "path": "<root>\\run\\installed-world\\rt-client-002\\tmp\\lwjgl_<user>\\3.4.3-snapshot\\x64\\lwjgl.dll",
+        "path": "<root>\\run\\installed-world\\rt-client-003\\tmp\\lwjgl_<user>\\3.4.3-snapshot\\x64\\lwjgl.dll",
         "bytes": 531456,
         "sha256": "15b82b77f3a584b8df9e95899a908fb825cfac80a3ebd78ace0eb473a1069121"
       },
       {
-        "path": "<root>\\run\\installed-world\\rt-client-002\\tmp\\lwjgl_<user>\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
+        "path": "<root>\\run\\installed-world\\rt-client-003\\tmp\\lwjgl_<user>\\3.4.3-snapshot\\x64\\lwjgl_opengl.dll",
         "bytes": 364032,
         "sha256": "834013019ef4fc203243a7c1d4e0b8c2c49d134ce156780a6d2af424da49d2f1"
       }
@@ -243,9 +243,9 @@
   },
   "screenshots": [
     {
-      "path": "<root>\\run\\installed-world\\rt-client-002\\evidence\\screenshots\\main-menu.png",
-      "bytes": 335190,
-      "sha256": "5c3c4d9ec8a07b6213fe4ccb27ac7bb3e05b281f40decad7a0c746b6ad5f6c98"
+      "path": "<root>\\run\\installed-world\\rt-client-003\\evidence\\screenshots\\main-menu.png",
+      "bytes": 334788,
+      "sha256": "d49aa362af4a3fe5f95bbc7667e246bc6e1168b8d3d0a9f4fe1e091c9cf87f6e"
     }
   ],
   "assertions": 43,

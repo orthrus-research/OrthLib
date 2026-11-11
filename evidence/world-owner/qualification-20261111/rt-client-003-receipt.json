@@ -1,31 +1,31 @@
 {
   "schema": 1,
-  "runId": "rt-client-002",
+  "runId": "rt-client-003",
   "scenario": "client",
   "targetId": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
   "platform": {
-    "sha256": "a485b99d7f8874abc6e9c8fee217411ded395e521faa376e7d2682e20b59ba62",
-    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha",
+    "sha256": "a485b99d7f8874abc6e9c8fee217411ded395e521faa376e7d2682e20b59ba62"
   },
-  "inputFingerprint": "50fea9a84155aa27065dcfe4dc3fe4580202d10ef115bd95c576b1841726e0f7",
+  "inputFingerprint": "1bc1c41a0e0c2b67f038bc44f45f31a0fa304a9bcdf7985fc69adc795e75d686",
   "status": "passed",
-  "finishedAtUtc": "2026-11-11T01:10:03.521510400Z",
+  "finishedAtUtc": "2026-11-11T01:41:39.142959Z",
   "java": "26.0.2.1",
   "javaRuntimeVersion": "26.0.2.1+1",
   "javaVendor": "Eclipse Adoptium",
   "cleanroom": "0.7.14-alpha",
   "lwjgl": "3.4.3",
   "declarations": {
-    "bootstrap": "official-cleanroom-foundation-client",
-    "mapping": "SRG"
+    "mapping": "SRG",
+    "bootstrap": "official-cleanroom-foundation-client"
   },
   "observed": {
-    "workingDirectory": "<root>\\run\\installed-world\\rt-client-002\\client",
-    "pid": 18796,
+    "workingDirectory": "<root>\\run\\installed-world\\rt-client-003\\client",
+    "pid": 42452,
     "deobfuscatedEnvironment": false,
     "modSources": {
-      "probe": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-platform-probe.jar",
-      "orthlib": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev.jar"
+      "orthlib": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev.jar",
+      "probe": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-platform-probe.jar"
     },
     "javaFeature": 26,
     "javaVersion": "26.0.2.1",
@@ -45,16 +45,16 @@
     },
     "extension_world": {
       "codeSources": {
-        "worldProbe": "jar:file:<root>/run/installed-world/rt-client-002/client/mods/orthlib-0.5.0-dev-world-probe.jar!/dev/orthlib/verification/world/WorldProbeMod.class",
-        "adapter": "jar:file:<root>/run/installed-world/rt-client-002/client/mods/orthlib-0.5.0-dev-cubature.jar!/dev/orthlib/integration/cubature/CubatureObservations.class",
-        "orthlib": "jar:file:<root>/run/installed-world/rt-client-002/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
-        "cubature": "jar:file:<root>/run/installed-world/rt-client-002/client/mods/Cubature-cleanroom.jar!/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorld.class"
+        "cubature": "jar:file:<root>/run/installed-world/rt-client-003/client/mods/Cubature-cleanroom.jar!/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorld.class",
+        "orthlib": "jar:file:<root>/run/installed-world/rt-client-003/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+        "adapter": "jar:file:<root>/run/installed-world/rt-client-003/client/mods/orthlib-0.5.0-dev-cubature.jar!/dev/orthlib/integration/cubature/CubatureObservations.class",
+        "worldProbe": "jar:file:<root>/run/installed-world/rt-client-003/client/mods/orthlib-0.5.0-dev-world-probe.jar!/dev/orthlib/verification/world/WorldProbeMod.class"
       },
       "modSources": {
-        "cubicchunks": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\Cubature-cleanroom.jar",
-        "orthlib_cubature": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-cubature.jar",
-        "orthlib": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev.jar",
-        "orthlib_world_probe": "<root>\\run\\installed-world\\rt-client-002\\client\\mods\\orthlib-0.5.0-dev-world-probe.jar"
+        "orthlib": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev.jar",
+        "orthlib_cubature": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-cubature.jar",
+        "cubicchunks": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\Cubature-cleanroom.jar",
+        "orthlib_world_probe": "<root>\\run\\installed-world\\rt-client-003\\client\\mods\\orthlib-0.5.0-dev-world-probe.jar"
       },
       "detachedWorldClient": true,
       "connectedWorld": false,
@@ -64,448 +64,448 @@
       "domainMin": -1073741824,
       "domainMax": 1073741824,
       "publicSeamCounts": {
-        "cells": 52,
-        "loadedLookups": 104,
         "forbiddenProviderCalls": 0,
+        "loadedLookups": 104,
+        "cells": 52,
         "boundary": "Separate ICubicWorld facade; actual owner remains unmodified"
       },
       "counterWindows": [
         {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
+          "name": "knownAir",
+          "after": {
             "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
             "generateCube": 0
           },
           "providerCalls": 1,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "knownAir"
-        },
-        {
           "before": {
-            "generateColumn": 0,
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
             "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 1,
-          "after": {
             "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "y4096"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 1,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "missing"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 52,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "complete52"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 5,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "middleGap"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 1,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "lowerGap"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 5,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "queryUpGap"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 33,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "queryDownGap"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 1,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "minHeight"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 1,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "maxHeight"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 0,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "outside"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 0,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "budget"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 1,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "sameWorldEdit"
-        },
-        {
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "providerCalls": 0,
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "name": "retiredWorld"
-        }
-      ],
-      "replacementCounterWindows": {
-        "replaced": {
-          "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 15,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
-            "generateCube": 0
-          },
-          "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 15,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
-            "readCube": 0,
             "generateCube": 0
           }
         },
-        "unloaded": {
+        {
+          "name": "y4096",
           "after": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
             "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
             "generateCube": 0
           },
+          "providerCalls": 1,
           "before": {
-            "generateColumn": 0,
-            "cubeLoadEvents": 14,
-            "readColumn": 0,
-            "existsCube": 0,
-            "existsColumn": 0,
-            "populate": 0,
-            "loadedCubeCount": -1,
             "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "missing",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 1,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "complete52",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 52,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "middleGap",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 5,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "lowerGap",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 1,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "queryUpGap",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 5,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "queryDownGap",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 33,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "minHeight",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 1,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "maxHeight",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 1,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "outside",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 0,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "budget",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 0,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "sameWorldEdit",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 1,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        {
+          "name": "retiredWorld",
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "providerCalls": 0,
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        }
+      ],
+      "replacementCounterWindows": {
+        "unloaded": {
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 14,
+            "generateColumn": 0,
+            "generateCube": 0
+          }
+        },
+        "replaced": {
+          "before": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 15,
+            "generateColumn": 0,
+            "generateCube": 0
+          },
+          "after": {
+            "readCube": 0,
+            "loadedCubeCount": -1,
+            "populate": 0,
+            "existsColumn": 0,
+            "existsCube": 0,
+            "readColumn": 0,
+            "cubeLoadEvents": 15,
+            "generateColumn": 0,
             "generateCube": 0
           }
         }
       },
       "placeholderCounterWindow": {
-        "after": {
-          "generateColumn": 0,
-          "cubeLoadEvents": 15,
-          "readColumn": 0,
-          "existsCube": 0,
-          "existsColumn": 0,
-          "populate": 0,
-          "loadedCubeCount": -1,
+        "before": {
           "readCube": 0,
+          "loadedCubeCount": -1,
+          "populate": 0,
+          "existsColumn": 0,
+          "existsCube": 0,
+          "readColumn": 0,
+          "cubeLoadEvents": 15,
+          "generateColumn": 0,
           "generateCube": 0
         },
-        "before": {
-          "generateColumn": 0,
-          "cubeLoadEvents": 15,
-          "readColumn": 0,
-          "existsCube": 0,
-          "existsColumn": 0,
-          "populate": 0,
-          "loadedCubeCount": -1,
+        "after": {
           "readCube": 0,
+          "loadedCubeCount": -1,
+          "populate": 0,
+          "existsColumn": 0,
+          "existsCube": 0,
+          "readColumn": 0,
+          "cubeLoadEvents": 15,
+          "generateColumn": 0,
           "generateCube": 0
         }
       }
@@ -514,15 +514,15 @@
       "world"
     ],
     "framebuffer": {
-      "height": 540,
-      "width": 960
+      "width": 960,
+      "height": 540
     },
     "codeSources": {
-      "minecraftClient": "jar:file:<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
-      "minecraftServer": "jar:file:<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "orthlib": "jar:file:<root>/run/installed-world/rt-client-003/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "probe": "jar:file:<root>/run/installed-world/rt-client-003/client/mods/orthlib-0.5.0-dev-platform-probe.jar!/dev/orthlib/verification/platform/PlatformProbeMod.class",
       "cleanroom": "jar:file:<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/cleanroommc/cleanroom/0.7.14-alpha/cleanroom-0.7.14-alpha-universal.jar!/net/minecraftforge/fml/common/Loader.class",
-      "probe": "jar:file:<root>/run/installed-world/rt-client-002/client/mods/orthlib-0.5.0-dev-platform-probe.jar!/dev/orthlib/verification/platform/PlatformProbeMod.class",
-      "orthlib": "jar:file:<root>/run/installed-world/rt-client-002/client/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "minecraftServer": "jar:file:<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/net/minecraft/server/MinecraftServer.class",
+      "minecraftClient": "jar:file:<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/com/mojang/minecraft/1.12.2/minecraft-1.12.2-client.jar!/bib.class",
       "lwjgl": "jar:file:<root>/.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/libraries/org/lwjgl/lwjgl/3.4.3/lwjgl-3.4.3.jar!/org/lwjgl/Version.class"
     }
   },

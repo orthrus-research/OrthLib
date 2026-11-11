@@ -46,4 +46,7 @@ client run 43. Both owners measured 2 passes, 128 draws, 10 work draws and 2 str
 or ticks in the denied sections. The aggregate `all` build also passed (core 290, root 74, testkit 11,
 MUI 9). Receipts are redacted to `<root>`, `<jdk>`, `<gradle-home>`, `<home>` and `<windows>`.
 
-Not qualified: multiplayer, live players, long runs, other mods' Mixins in the same method, and full packs.
+Not qualified: multiplayer, live players, long runs and full packs. Other mods' hooks in
+`updateBlocks` (StellarCore, Susy-Core, Fluidlogged API in Supersymmetry 0.2.0.1) were read from their
+bytecode, not run: none removes a call the adapter wraps, and the loops that bypass it are listed in
+[random-ticks.md](../random-ticks.md).

@@ -1,0 +1,603 @@
+{
+  "schema": 1,
+  "side": "server",
+  "runId": "rt-server-008",
+  "inputFingerprint": "23b8c51f3447a0207763e915672410e642130e9975cf031b43c31d55f92d996a",
+  "platform": {
+    "sha256": "a485b99d7f8874abc6e9c8fee217411ded395e521faa376e7d2682e20b59ba62",
+    "id": "orthlib-p0-java26-cleanroom-0.7.14-alpha"
+  },
+  "status": "passed",
+  "finishedAtUtc": "2026-11-11T01:41:11.051656400Z",
+  "observed": {
+    "pid": 49212,
+    "workingDirectory": "<root>\\run\\installed-world\\rt-server-008\\server",
+    "deobfuscatedEnvironment": false,
+    "codeSources": {
+      "worldProbe": "jar:file:<root>/run/installed-world/rt-server-008/server/mods/orthlib-0.5.0-dev-world-probe.jar!/dev/orthlib/verification/world/WorldProbeMod.class",
+      "adapter": "jar:file:<root>/run/installed-world/rt-server-008/server/mods/orthlib-0.5.0-dev-cubature.jar!/dev/orthlib/integration/cubature/CubatureObservations.class",
+      "orthlib": "jar:file:<root>/run/installed-world/rt-server-008/server/mods/orthlib-0.5.0-dev.jar!/dev/orthlib/OrthLib.class",
+      "cubature": "jar:file:<root>/run/installed-world/rt-server-008/server/mods/Cubature-cleanroom.jar!/io/github/opencubicchunks/cubicchunks/api/world/ICubicWorld.class"
+    },
+    "modSources": {
+      "orthlib_world_probe": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev-world-probe.jar",
+      "cubicchunks": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\Cubature-cleanroom.jar",
+      "orthlib_cubature": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev-cubature.jar",
+      "orthlib": "<root>\\run\\installed-world\\rt-server-008\\server\\mods\\orthlib-0.5.0-dev.jar"
+    },
+    "countingStorageInstances": 2,
+    "providerClass": "io.github.opencubicchunks.cubicchunks.core.server.CubeProviderServer",
+    "cubicWorld": true,
+    "domainMin": -1073741824,
+    "domainMax": 1073741824,
+    "preparationCounters": {
+      "after": {
+        "readColumn": 1367,
+        "existsCube": 0,
+        "generateColumn": 1367,
+        "populate": 5404,
+        "generateCube": 5419,
+        "existsColumn": 0,
+        "readCube": 5418
+      },
+      "before": {
+        "readColumn": 1363,
+        "existsCube": 0,
+        "generateColumn": 1363,
+        "populate": 5404,
+        "generateCube": 5405,
+        "existsColumn": 0,
+        "readCube": 5404
+      }
+    },
+    "publicSeamCounts": {
+      "boundary": "Separate ICubicWorld facade; actual owner remains unmodified",
+      "cells": 52,
+      "loadedLookups": 104,
+      "forbiddenProviderCalls": 0
+    },
+    "counterWindows": [
+      {
+        "before": {
+          "generateCube": 5419,
+          "generateColumn": 1367,
+          "cubeLoadEvents": 14,
+          "readColumn": 1367,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5419,
+          "readCube": 5418
+        },
+        "providerCalls": 1,
+        "after": {
+          "generateCube": 5419,
+          "generateColumn": 1367,
+          "cubeLoadEvents": 14,
+          "readColumn": 1367,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5419,
+          "readCube": 5418
+        },
+        "name": "knownAir"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 1,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "y4096"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 1,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "missing"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 52,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "complete52"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 5,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "middleGap"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 1,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "lowerGap"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 5,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "queryUpGap"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 33,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "queryDownGap"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 1,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "minHeight"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 1,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "maxHeight"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 0,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "outside"
+      },
+      {
+        "before": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "providerCalls": 0,
+        "after": {
+          "generateCube": 5422,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 17,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5422,
+          "readCube": 5421
+        },
+        "name": "budget"
+      },
+      {
+        "before": {
+          "generateCube": 5425,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 20,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5425,
+          "readCube": 5424
+        },
+        "providerCalls": 1,
+        "after": {
+          "generateCube": 5425,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 20,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5425,
+          "readCube": 5424
+        },
+        "name": "sameWorldEdit"
+      },
+      {
+        "before": {
+          "generateCube": 5425,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 20,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5425,
+          "readCube": 5424
+        },
+        "providerCalls": 0,
+        "after": {
+          "generateCube": 5425,
+          "generateColumn": 1369,
+          "cubeLoadEvents": 20,
+          "readColumn": 1369,
+          "existsCube": 0,
+          "existsColumn": 0,
+          "populate": 5404,
+          "loadedCubeCount": 5425,
+          "readCube": 5424
+        },
+        "name": "retiredWorld"
+      }
+    ],
+    "randomTicks": {
+      "vanillaFixture": {
+        "dimension": 1,
+        "randomTickSpeed": 64,
+        "chunkLoaded": true,
+        "persistentChunk": true,
+        "allowNetherEnabledByProbe": true
+      },
+      "cubic": {
+        "policyAny": 4,
+        "policyAdmitted": 2,
+        "policyDenied": 2,
+        "draws": 128,
+        "suppressed": 62,
+        "probeTicksAdmitted": 66,
+        "probeTicksDenied": 0,
+        "drawsInDenied": 0,
+        "workDraws": 10,
+        "streamChecks": 2
+      },
+      "vanilla": {
+        "policyAny": 4,
+        "policyAdmitted": 2,
+        "policyDenied": 2,
+        "draws": 128,
+        "suppressed": 67,
+        "probeTicksAdmitted": 61,
+        "probeTicksDenied": 0,
+        "drawsInDenied": 0,
+        "workDraws": 10,
+        "streamChecks": 2
+      }
+    }
+  },
+  "checks": {
+    "world_fixture_type": {
+      "passed": true,
+      "detail": "Fresh explicit orthlib_world world type"
+    },
+    "world_counting_generator": {
+      "passed": true,
+      "detail": "Actual owner provider uses the counting generator through its public factory"
+    },
+    "world_counting_storage": {
+      "passed": true,
+      "detail": "The native overworld identity was passed to the registered counting storage factory"
+    },
+    "world_native_provider": {
+      "passed": true,
+      "detail": "Actual pinned owner provider, initialized by the owner\u0027s native world path"
+    },
+    "world_counting_io_exercised": {
+      "passed": true,
+      "detail": "Controlled fresh native preparation exercised actual cube/column storage reads and generation before zero-delta windows"
+    },
+    "world_known_air": {
+      "passed": true,
+      "detail": "Resident air remains a known immutable state"
+    },
+    "world_negative_seam": {
+      "passed": true,
+      "detail": "Negative coordinates select the cube below each -16 seam"
+    },
+    "world_y4096_distinct": {
+      "passed": true,
+      "detail": "Y and Y+4096 use distinct native cubes and state"
+    },
+    "world_missing_cube": {
+      "passed": true,
+      "detail": "Absent owner cube is unavailable"
+    },
+    "world_complete_52": {
+      "passed": true,
+      "detail": "The complete 52-cell consumer footprint is resident"
+    },
+    "world_middle_gap": {
+      "passed": true,
+      "detail": "A missing middle cube prevents complete capture"
+    },
+    "world_lower_gap": {
+      "passed": true,
+      "detail": "The four cells below the consumer reference remain inside admission"
+    },
+    "world_query_up_gap": {
+      "passed": true,
+      "detail": "UP query stops at the missing middle cube after exactly four known nonmatching cells"
+    },
+    "world_query_down_gap": {
+      "passed": true,
+      "detail": "DOWN query stops at the same missing cube after its own ordered known prefix"
+    },
+    "world_public_seam_counts": {
+      "passed": true,
+      "detail": "Separate public facade delegates 104 loaded lookups to the actual provider for 52 cells; forbidden provider entry points throw"
+    },
+    "world_min_height": {
+      "passed": true,
+      "detail": "Minimum admitted Y is a native resident cell"
+    },
+    "world_max_height": {
+      "passed": true,
+      "detail": "Maximum admitted Y minus one is a native resident cell"
+    },
+    "world_outside_zero_calls": {
+      "passed": true,
+      "detail": "Exclusive upper bound rejects before any provider read"
+    },
+    "world_budget_zero_calls": {
+      "passed": true,
+      "detail": "Insufficient whole-volume budget performs zero provider reads"
+    },
+    "world_same_world_edit": {
+      "passed": true,
+      "detail": "Fresh observation sees an ordinary edit in the same cube; the earlier immutable snapshot stays historical"
+    },
+    "world_wrong_thread": {
+      "passed": true,
+      "detail": "Wrong-thread access is rejected by the actual host thread assertion"
+    },
+    "world_retired_world": {
+      "passed": true,
+      "detail": "Retiring the captured world rejects before owner reads"
+    },
+    "world_no_load_generation": {
+      "passed": true,
+      "detail": "Every observation window preserves storage/generation counters, cube-load events and loaded count where exposed"
+    },
+    "world_ticks_cubic_driven": {
+      "passed": true,
+      "detail": "The owner\u0027s pass reported the admitted section through OrthLib\u0027s adapter on 2 ticks"
+    },
+    "world_ticks_cubic_draw_count": {
+      "passed": true,
+      "detail": "Every pass drew exactly randomTickSpeed positions in the admitted section: 128"
+    },
+    "world_ticks_cubic_suppression": {
+      "passed": true,
+      "detail": "Probe ticks equal draws minus suppressions: 66"
+    },
+    "world_ticks_cubic_denied": {
+      "passed": true,
+      "detail": "A denied section got no draws and no random ticks"
+    },
+    "world_ticks_cubic_work": {
+      "passed": true,
+      "detail": "Section work drew its budget inside its section each pass: 10"
+    },
+    "world_ticks_cubic_streams": {
+      "passed": true,
+      "detail": "Each pass\u0027s draw stream equals TickStream.of(seed, dimension, tick, section, key)"
+    },
+    "world_ticks_vanilla_driven": {
+      "passed": true,
+      "detail": "The owner\u0027s pass reported the admitted section through OrthLib\u0027s adapter on 2 ticks"
+    },
+    "world_ticks_vanilla_draw_count": {
+      "passed": true,
+      "detail": "Every pass drew exactly randomTickSpeed positions in the admitted section: 128"
+    },
+    "world_ticks_vanilla_suppression": {
+      "passed": true,
+      "detail": "Probe ticks equal draws minus suppressions: 61"
+    },
+    "world_ticks_vanilla_denied": {
+      "passed": true,
+      "detail": "A denied section got no draws and no random ticks"
+    },
+    "world_ticks_vanilla_work": {
+      "passed": true,
+      "detail": "Section work drew its budget inside its section each pass: 10"
+    },
+    "world_ticks_vanilla_streams": {
+      "passed": true,
+      "detail": "Each pass\u0027s draw stream equals TickStream.of(seed, dimension, tick, section, key)"
+    }
+  },
+  "errors": [],
+  "fullPackQualified": false
+}

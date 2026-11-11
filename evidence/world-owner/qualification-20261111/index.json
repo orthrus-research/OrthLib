@@ -16,16 +16,16 @@
   },
   "ownerArtifactSha256": "a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18",
   "artifacts": {
-    "runtime": "f8129381ed99f4dcc586f88c9c6c4dc6d51b506e5f6772a611a214a86e22c79c",
-    "development": "9482c11bfb15d1a4b73bc4f2eb8c828ae7007f4bf3261e908d30d5a1b7c3dfe9",
-    "sources": "46d9d01c742400c975266900186a0013b078df31eca9813b3ded47d19cc91482",
+    "runtime": "432c7fb329a2fc7c3848d7f73f116f89e11e68f075dabfabf720d6a58b6f63e2",
+    "development": "cf64bdc2ecc9783b756c04400e5bc6bbb8cafb8317d57a0c5b75d3b6a04692d2",
+    "sources": "d93b906a237eab8cf06b5bea5030fb78291e911d30d66521080b19ec6e84fd5b",
     "core": "263bcce60ded5c26b2bf5ff649b98ee67b3a96766b4839554d570bf3202bcfba",
     "core_sources": "33865e790edb979b9e721de94182cc45120a0e649262a76bd2200401dee2f217",
     "testkit": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42",
     "testkit_sources": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db",
-    "cubature": "c673dc0910386c03c42361f83a576e2905a0852cdc9f08bb968b19396ccb943b",
-    "cubature_development": "0fc72622898985486051fb7d2b98645987cbe7ce2824c570f945611a78a8e2e8",
-    "cubature_sources": "13198fac8ace0976cd8c327ed242a6f7a2a821a2b0e9648930429d8969e1282c",
+    "cubature": "a15dd81a3a0285fce22301fe6c7b325ca578abd56cebf17a7841a192e274273a",
+    "cubature_development": "faf22e451ca5d181fa22cfb0bc13d3bc241629d0aed7035fd72d00e190d7e7d1",
+    "cubature_sources": "4f84e7ce3706b7620983184d1675379403aa8610241228a6afd8d970b0381b27",
     "world_probe": "e4e4a77dca8d607423d55d3100a5447fc69e7f68b25d186bed64a4a32bbfbe90",
     "world_probe_development": "1cd5d2861c065ad1a73e1f0a8769ff1e50dab6cb9fc51511f36483b115a164ce",
     "platform_probe": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826",
@@ -33,7 +33,7 @@
   },
   "builds": [
     {
-      "receipt": "world-build-01.json",
+      "receipt": "world-build-02.json",
       "profile": "world",
       "status": "passed",
       "tests": {
@@ -45,7 +45,7 @@
       "nativeRunsUseItsArtifacts": true
     },
     {
-      "receipt": "aggregate-01.json",
+      "receipt": "aggregate-02.json",
       "profile": "all",
       "status": "passed",
       "tests": {
@@ -58,13 +58,13 @@
   ],
   "runs": [
     {
-      "collection": "rt-server-007-collection.json",
+      "collection": "rt-server-008-collection.json",
       "scenario": "server",
       "status": "passed",
       "assertions": 50
     },
     {
-      "collection": "rt-client-002-collection.json",
+      "collection": "rt-client-003-collection.json",
       "scenario": "client",
       "status": "passed",
       "assertions": 43
@@ -86,19 +86,19 @@
   },
   "randomTickCounts": {
     "vanillaFixture": {
-      "persistentChunk": true,
-      "allowNetherEnabledByProbe": true,
       "dimension": 1,
       "randomTickSpeed": 64,
-      "chunkLoaded": true
+      "chunkLoaded": true,
+      "persistentChunk": true,
+      "allowNetherEnabledByProbe": true
     },
     "cubic": {
       "policyAny": 4,
       "policyAdmitted": 2,
       "policyDenied": 2,
       "draws": 128,
-      "suppressed": 52,
-      "probeTicksAdmitted": 76,
+      "suppressed": 62,
+      "probeTicksAdmitted": 66,
       "probeTicksDenied": 0,
       "drawsInDenied": 0,
       "workDraws": 10,
@@ -109,8 +109,8 @@
       "policyAdmitted": 2,
       "policyDenied": 2,
       "draws": 128,
-      "suppressed": 57,
-      "probeTicksAdmitted": 71,
+      "suppressed": 67,
+      "probeTicksAdmitted": 61,
       "probeTicksDenied": 0,
       "drawsInDenied": 0,
       "workDraws": 10,

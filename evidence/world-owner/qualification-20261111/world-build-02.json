@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "kind": "orthlib-build",
-  "runId": "rt-aggregate-01",
-  "profile": "all",
+  "runId": "rt-world-build-02",
+  "profile": "world",
   "status": "passed",
-  "startedAtUtc": "2026-11-11T01:10:13.488085+00:00",
+  "startedAtUtc": "2026-11-11T01:40:39.892265+00:00",
   "buildExitCode": 0,
   "tasks": [
-    "build",
+    "rootBuild",
+    "cubatureBuild",
     "reobfPlatformProbeJar",
-    "reobfNativeProbeJar",
-    "reobfProgramProbeJar",
-    "reobfRenderProbeJar"
+    "reobfWorldProbeJar"
   ],
   "forcedRerun": true,
   "buildCacheEnabled": false,
@@ -21,27 +20,27 @@
   "artifacts": {
     "runtime": {
       "path": "build/libs/orthlib-0.5.0-dev.jar",
-      "bytes": 386656,
-      "sha256": "f8129381ed99f4dcc586f88c9c6c4dc6d51b506e5f6772a611a214a86e22c79c",
-      "modifiedAtNs": 1794359422191474200,
+      "bytes": 387317,
+      "sha256": "432c7fb329a2fc7c3848d7f73f116f89e11e68f075dabfabf720d6a58b6f63e2",
+      "modifiedAtNs": 1794361248712868400,
       "task": ":reobfJar",
       "fresh": true,
       "executed": true
     },
     "development": {
       "path": "build/libs/orthlib-0.5.0-dev-mcp.jar",
-      "bytes": 381749,
-      "sha256": "9482c11bfb15d1a4b73bc4f2eb8c828ae7007f4bf3261e908d30d5a1b7c3dfe9",
-      "modifiedAtNs": 1794359421327306600,
+      "bytes": 382382,
+      "sha256": "cf64bdc2ecc9783b756c04400e5bc6bbb8cafb8317d57a0c5b75d3b6a04692d2",
+      "modifiedAtNs": 1794361247891745300,
       "task": ":jar",
       "fresh": true,
       "executed": true
     },
     "sources": {
       "path": "build/libs/orthlib-0.5.0-dev-sources.jar",
-      "bytes": 127278,
-      "sha256": "46d9d01c742400c975266900186a0013b078df31eca9813b3ded47d19cc91482",
-      "modifiedAtNs": 1794359418596844800,
+      "bytes": 127900,
+      "sha256": "d93b906a237eab8cf06b5bea5030fb78291e911d30d66521080b19ec6e84fd5b",
+      "modifiedAtNs": 1794361245105999500,
       "task": ":sourcesJar",
       "fresh": true,
       "executed": true
@@ -50,7 +49,7 @@
       "path": "core/build/libs/orthlib-core-0.5.0-dev.jar",
       "bytes": 260568,
       "sha256": "263bcce60ded5c26b2bf5ff649b98ee67b3a96766b4839554d570bf3202bcfba",
-      "modifiedAtNs": 1794359419622792300,
+      "modifiedAtNs": 1794361246176572200,
       "task": ":core:jar",
       "fresh": true,
       "executed": true
@@ -59,7 +58,7 @@
       "path": "core/build/libs/orthlib-core-0.5.0-dev-sources.jar",
       "bytes": 87869,
       "sha256": "33865e790edb979b9e721de94182cc45120a0e649262a76bd2200401dee2f217",
-      "modifiedAtNs": 1794359419657697800,
+      "modifiedAtNs": 1794361246214151600,
       "task": ":core:sourcesJar",
       "fresh": true,
       "executed": true
@@ -68,7 +67,7 @@
       "path": "testkit/build/libs/orthlib-testkit-0.5.0-dev.jar",
       "bytes": 21454,
       "sha256": "7b4fbfb20bf364aabe4e0973a3b4b49e8c90e30a69929cf1129e18c8e8eebc42",
-      "modifiedAtNs": 1794359419668835200,
+      "modifiedAtNs": 1794361246222787500,
       "task": ":testkit:jar",
       "fresh": true,
       "executed": true
@@ -77,35 +76,53 @@
       "path": "testkit/build/libs/orthlib-testkit-0.5.0-dev-sources.jar",
       "bytes": 6172,
       "sha256": "9a9ead50d0b30fe66a5d4ab2324b9dfd57813c63c0e8a7a22ad6c577cc4656db",
-      "modifiedAtNs": 1794359418267618200,
+      "modifiedAtNs": 1794361244841300200,
       "task": ":testkit:sourcesJar",
       "fresh": true,
       "executed": true
     },
-    "mui": {
-      "path": "build/libs/orthlib-0.5.0-dev-mui.jar",
-      "bytes": 9068,
-      "sha256": "1e1213821cc8d20435634a4b3466dae5754bf3b6db06fbe8a0a3adb8703f082e",
-      "modifiedAtNs": 1794359423215050200,
-      "task": ":reobfMuiJar",
+    "cubature": {
+      "path": "build/libs/orthlib-0.5.0-dev-cubature.jar",
+      "bytes": 7327,
+      "sha256": "a15dd81a3a0285fce22301fe6c7b325ca578abd56cebf17a7841a192e274273a",
+      "modifiedAtNs": 1794361253184645100,
+      "task": ":reobfCubatureJar",
       "fresh": true,
       "executed": true
     },
-    "mui_development": {
-      "path": "build/libs/orthlib-0.5.0-dev-mui-mcp.jar",
-      "bytes": 8841,
-      "sha256": "a535e4baf8a3a44242390bae06442502a2c151280a126aeab2c55daec5448d9f",
-      "modifiedAtNs": 1794359422661894900,
-      "task": ":muiJar",
+    "cubature_development": {
+      "path": "build/libs/orthlib-0.5.0-dev-cubature-mcp.jar",
+      "bytes": 7056,
+      "sha256": "faf22e451ca5d181fa22cfb0bc13d3bc241629d0aed7035fd72d00e190d7e7d1",
+      "modifiedAtNs": 1794361249199446700,
+      "task": ":cubatureJar",
       "fresh": true,
       "executed": true
     },
-    "mui_sources": {
-      "path": "build/libs/orthlib-0.5.0-dev-mui-sources.jar",
-      "bytes": 4748,
-      "sha256": "d4de356991dab02d9af38b746341d7a2f3de98cbc322e5bda7e6b33a94acd7be",
-      "modifiedAtNs": 1794359418492990700,
-      "task": ":muiSourcesJar",
+    "cubature_sources": {
+      "path": "build/libs/orthlib-0.5.0-dev-cubature-sources.jar",
+      "bytes": 5372,
+      "sha256": "4f84e7ce3706b7620983184d1675379403aa8610241228a6afd8d970b0381b27",
+      "modifiedAtNs": 1794361245165975800,
+      "task": ":cubatureSourcesJar",
+      "fresh": true,
+      "executed": true
+    },
+    "world_probe": {
+      "path": "build/libs/orthlib-0.5.0-dev-world-probe.jar",
+      "bytes": 48236,
+      "sha256": "e4e4a77dca8d607423d55d3100a5447fc69e7f68b25d186bed64a4a32bbfbe90",
+      "modifiedAtNs": 1794361254545481500,
+      "task": ":reobfWorldProbeJar",
+      "fresh": true,
+      "executed": true
+    },
+    "world_probe_development": {
+      "path": "build/libs/orthlib-0.5.0-dev-world-probe-mcp.jar",
+      "bytes": 47461,
+      "sha256": "1cd5d2861c065ad1a73e1f0a8769ff1e50dab6cb9fc51511f36483b115a164ce",
+      "modifiedAtNs": 1794361249906179600,
+      "task": ":worldProbeJar",
       "fresh": true,
       "executed": true
     },
@@ -113,7 +130,7 @@
       "path": "build/libs/orthlib-0.5.0-dev-platform-probe.jar",
       "bytes": 22576,
       "sha256": "839d0aecd0602ad35c1f9dd49f39947109582a32bb09cf044a88d22ab3f05826",
-      "modifiedAtNs": 1794359427578986800,
+      "modifiedAtNs": 1794361253839420100,
       "task": ":reobfPlatformProbeJar",
       "fresh": true,
       "executed": true
@@ -122,62 +139,8 @@
       "path": "build/libs/orthlib-0.5.0-dev-platform-probe-mcp.jar",
       "bytes": 21937,
       "sha256": "46e9db39b4039e3d0eb83ce30f4c77001aade342ed73433de53741fc819a4ba4",
-      "modifiedAtNs": 1794359423978594500,
+      "modifiedAtNs": 1794361249532471500,
       "task": ":platformProbeJar",
-      "fresh": true,
-      "executed": true
-    },
-    "native_probe": {
-      "path": "build/libs/orthlib-0.5.0-dev-native-probe.jar",
-      "bytes": 26151,
-      "sha256": "2c23da0a3f225348d46cf76a10010bba5f6d1120079ee30b04ac6a693de80641",
-      "modifiedAtNs": 1794359423671495100,
-      "task": ":nativeProbeJar",
-      "fresh": true,
-      "executed": true
-    },
-    "native_probe_installed": {
-      "path": "build/libs/orthlib-0.5.0-dev-native-probe-srg.jar",
-      "bytes": 26340,
-      "sha256": "aa92aca86c18fcf316cbd59995ccf2ba8036a0f44e79ed19e9360ebc313f1e6e",
-      "modifiedAtNs": 1794359428224901600,
-      "task": ":reobfNativeProbeJar",
-      "fresh": true,
-      "executed": true
-    },
-    "program_probe": {
-      "path": "build/libs/orthlib-0.5.0-dev-program-probe.jar",
-      "bytes": 44434,
-      "sha256": "e5ed39e73e1785aa47137870c6fb5c882f213f82b9bb1ed93b5e0408c701212f",
-      "modifiedAtNs": 1794359428996933600,
-      "task": ":reobfProgramProbeJar",
-      "fresh": true,
-      "executed": true
-    },
-    "program_probe_development": {
-      "path": "build/libs/orthlib-0.5.0-dev-program-probe-mcp.jar",
-      "bytes": 43782,
-      "sha256": "a5ce1cd95e63fc4999a2664b396d97e71f7d59749677bba50d330bfcde73f7d4",
-      "modifiedAtNs": 1794359424281949300,
-      "task": ":programProbeJar",
-      "fresh": true,
-      "executed": true
-    },
-    "render_probe": {
-      "path": "build/libs/orthlib-0.5.0-dev-render-probe.jar",
-      "bytes": 44204,
-      "sha256": "bfe601315fab1f716a5d3bb12b0878223498ff2180238f49774bb054c4b8c850",
-      "modifiedAtNs": 1794359429683093900,
-      "task": ":reobfRenderProbeJar",
-      "fresh": true,
-      "executed": true
-    },
-    "render_probe_development": {
-      "path": "build/libs/orthlib-0.5.0-dev-render-probe-mcp.jar",
-      "bytes": 43524,
-      "sha256": "52f57213de158bdbf22d368bc9e7523d29e375ae82df1f5dc54d619ea44599ce",
-      "modifiedAtNs": 1794359424621741300,
-      "task": ":renderProbeJar",
       "fresh": true,
       "executed": true
     }
@@ -193,247 +156,247 @@
       "reports": [
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.animation.SampledTrackTest.xml",
-          "bytes": 1403,
-          "sha256": "52367d08c81783f0d414b85fd5ab5fdb52b5324d062d25b5f420e17514426733",
-          "modifiedAtNs": 1794359422586876900,
+          "bytes": 1405,
+          "sha256": "3b314160a2c7421daf4e3dad95038b7036271a26a2f0f2053b5bb1f4fb9fb910",
+          "modifiedAtNs": 1794361249017238700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.change.ChangePlanTest.xml",
-          "bytes": 1404,
-          "sha256": "a43bd2f841b985ba8940f552b62b4f7b6bf964161eaceb50bb5a202f7111d7c9",
-          "modifiedAtNs": 1794359422586876900,
+          "bytes": 1406,
+          "sha256": "b1eb6e990a34f33fdc56b833e6db5bb868e79012966269700acc072ed50d3ef7",
+          "modifiedAtNs": 1794361249017238700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.diagnostics.StatusCaptureTest.xml",
-          "bytes": 1228,
-          "sha256": "4dc3005eab31640c676a969a63f4ece46a5af7a95c6d6b5fafd0e7daa223214e",
-          "modifiedAtNs": 1794359422586876900,
+          "bytes": 1229,
+          "sha256": "6f064c27d4615bc8b9882f549353b3bee42728cd3ae12fbecbcef636ce0d30ff",
+          "modifiedAtNs": 1794361249017238700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.diagnostics.StatusSnapshotTest.xml",
           "bytes": 1086,
-          "sha256": "46f194d5b4b514d9327ff64b53c64fc9c90a22630f28322861a822a6ed6d249d",
-          "modifiedAtNs": 1794359422587388000,
+          "sha256": "132bd5b86ee1f53b671e0e415d23b7f56b59729a59415ca24404b712dae2963f",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.document.DocumentLoaderTest.xml",
-          "bytes": 2484,
-          "sha256": "9cb2c05146667d1c0a22e7cf7a51f670d2abacf5ecebd1fea9b4e774bdee5553",
-          "modifiedAtNs": 1794359422587388000,
+          "bytes": 2483,
+          "sha256": "d872314320669bdd89f002a1f6a53ffab21555e17f34318c1273c9ea28c580bb",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.editing.SnapshotEditSessionTest.xml",
-          "bytes": 3055,
-          "sha256": "67ff484532c066a69c24a68bf6180f33bd3655221e97cd03a4a5ffd98caab463",
-          "modifiedAtNs": 1794359422587388000,
+          "bytes": 3060,
+          "sha256": "a04f7f87479ef4e8731c7f73d49219fafb5b02a6f9631e40c659b31406538cf9",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.geometry.PickingTest.xml",
-          "bytes": 2914,
-          "sha256": "6b1f9e1e61058086e240b8adabc80272ba8502c5e42cc47273febd73cf93a23e",
-          "modifiedAtNs": 1794359422587388000,
+          "bytes": 2909,
+          "sha256": "ab86ea378338849556a6a284ef742a04a36dfc4380739724a95218ceb3afed91",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.mesh.MeshContractsTest.xml",
-          "bytes": 2869,
-          "sha256": "a974de34371bdbe1d1101ee23cf5be4d21b6db24fb4541543a60d4f4eba26f62",
-          "modifiedAtNs": 1794359422587388000,
+          "bytes": 2871,
+          "sha256": "635ff38a50131b3b23ee4665a699293f422e26faf3957bcc32dafaa1d06d6921",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.ownership.GuardedOwnerTest.xml",
           "bytes": 1512,
-          "sha256": "0749dfe7f771b94ea563348a5eb77f30dbe6cad04a02ee915443ca69a80340d4",
-          "modifiedAtNs": 1794359422587388000,
+          "sha256": "b24d1ba8efa1d1a68f3fea3119583e45edbcb74365f7c7156b53897306bfc962",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.ownership.ResourceScopeTest.xml",
-          "bytes": 1855,
-          "sha256": "653a6de9b80cdf70875f032d6a0553219cf3cdb462fb26048cbc33d59e0434b9",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 1857,
+          "sha256": "41330120724f30c878a2b5c4e3cc6b00bd4ffc9dc01670f9e8aa54bc14496875",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.persistence.AtomicFilesTest.xml",
           "bytes": 2342,
-          "sha256": "d974910a013ec905ee9389dc9b7daa7f5217366ea0741054d16419d986ea040e",
-          "modifiedAtNs": 1794359422588902400,
+          "sha256": "631399b856e29a9e683a05ac93e34647c916154e03e24397efef2a11be6a3a7b",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.presentation.FaceAuthorizationTest.xml",
-          "bytes": 1236,
-          "sha256": "1959c22404d7b3b2e67f45a2d0f2472b89528d2b590d22f453b455be4c53c0ff",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 1237,
+          "sha256": "b0397e2a317dd005a9e9cb1c8f7486a0e08d494649116198eeedb6d77a2156c1",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.presentation.ManifestDiagnosticsTest.xml",
-          "bytes": 616,
-          "sha256": "261d7586862e3ebb4a9e405050067efd267698193894bf114c085c352be069d9",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 614,
+          "sha256": "8367b1ed729423f7d208436ca599296360c698a68b303ac271fc779d18bf9bef",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.presentation.RegistryIsolationTest.xml",
           "bytes": 786,
-          "sha256": "72ccc1a2d9d3eda951bfeda98f75a19b2c7dde145255e1367117ae4bc3581ca6",
-          "modifiedAtNs": 1794359422588902400,
+          "sha256": "f51602d38fbde932f604226b52e2d7f9e2a7d699dbf52d5715551665b41d23ea",
+          "modifiedAtNs": 1794361249018818500,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.presentation.StyleCatalogTest.xml",
           "bytes": 948,
-          "sha256": "714b4488f8477ac19b66ba4fa4a4ab693e5b38fd9191adce5307cb9883c70325",
-          "modifiedAtNs": 1794359422588902400,
+          "sha256": "7d674ea7811471aa19fe3612fdbb1881bbf65e568a6b1d129ea80944dab50407",
+          "modifiedAtNs": 1794361249020344600,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.presentation.VisualCatalogTest.xml",
-          "bytes": 1125,
-          "sha256": "f45edc2f6598b5b4ac060cc7b51827070c0de3a463d17266fd1309ed513a09f5",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 1127,
+          "sha256": "be99b5f011e21b9cdcbab074d75f753e7fcaccfd9d2029f95e5d4bd70e379ac0",
+          "modifiedAtNs": 1794361249020344600,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.presentation.VisualJsonBudgetTest.xml",
           "bytes": 1488,
-          "sha256": "2a1a012e1684b893bc2563e5834ce32ec7c91109678afc017eee40b63d119d71",
-          "modifiedAtNs": 1794359422588902400,
+          "sha256": "42acfa928898388374fae67c3c76ca8e8fdf041375aea8aa1407dd410c00d1b8",
+          "modifiedAtNs": 1794361249020344600,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.quantity.OwnedRemainderTest.xml",
-          "bytes": 1173,
-          "sha256": "36c84450beae4e18ebc6bbdc4da48e572500d3b1036f9866b113f1e0cf6e936c",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 1167,
+          "sha256": "ea7d5d6876e5c1303e3e6e6acbaaf3631fa6ef3e35e989a8d5b59f43cbedaa40",
+          "modifiedAtNs": 1794361249020344600,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.rules.RuleBoundsTest.xml",
-          "bytes": 1099,
-          "sha256": "fc20bb567cb2eb4f895fc361aaa52b41d0c57a7e75d835d02f85c3a7c45f6e21",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 1096,
+          "sha256": "e9b4e29ae0934dfb6e7719f61b96a53afe5dff9762da646cb773becdd39fc744",
+          "modifiedAtNs": 1794361249021350100,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.rules.RuleCompositionTest.xml",
-          "bytes": 1539,
-          "sha256": "6f18be8baa0bf747e0ac0f15259585f1ff7bebd0d60dab0e8e6f94244ced1440",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 1537,
+          "sha256": "1e1e6435973d88d3ab45465d5035ced5ed1b14c6486f801f4cd75c252ab38ea0",
+          "modifiedAtNs": 1794361249021350100,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.scheduling.LatestTaskGateTest.xml",
-          "bytes": 1859,
-          "sha256": "415be463bd72043ecc876ce0154792572111a5cc097878c3b0f1da2d7081fd0a",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 1857,
+          "sha256": "b036c1e6db7c86f047d02c669cfaf9564757e83e24b3fc3b0968a3e41e1c42ef",
+          "modifiedAtNs": 1794361249021350100,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.scheduling.WakeGateTest.xml",
-          "bytes": 2099,
-          "sha256": "abf6373ed181ae41dd0a2b64f16e0d006b320ae399fa30c7bfd68b1fc4b54a4e",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 2095,
+          "sha256": "0e0f9583fc6093fd0ca56d969743f1c7221b8ecaba0567f1d26bfaf91a6083d0",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.ticks.RandomTickPassTest.xml",
-          "bytes": 1419,
-          "sha256": "0bbb3d0e480c0701d88e785462059606f7af0891800b0615c8a696078d20ea51",
-          "modifiedAtNs": 1794359422588902400,
+          "bytes": 1425,
+          "sha256": "1029ddbb737c8a86e0594a0aad0246d16c8e9ed66754f454e55e1ac3d9b646ef",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.ticks.RandomTickRegistryTest.xml",
-          "bytes": 846,
-          "sha256": "438856974525bba9e2766dccb75b8d7a76bbe0a9745ecd7fdab96ba74d4575df",
-          "modifiedAtNs": 1794359422590413600,
+          "bytes": 848,
+          "sha256": "477dbabb84dd72d49976b2e5d38a3d94b8af24582245705897cbdb7cb357b8af",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.ticks.TickStreamTest.xml",
           "bytes": 1012,
-          "sha256": "cb5abeb098ea43470f5be569ebb01c1620a9262f3a2a9ec7d215fbc7c0820f7d",
-          "modifiedAtNs": 1794359422590413600,
+          "sha256": "ae6657dbfe034f9d3a13afff206893a38b309c35e0f70a95ecce83097ce201f4",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.transform.TransformAttemptTest.xml",
-          "bytes": 2084,
-          "sha256": "8dceca53dbd494041cf5a689d44ec6e4e6181f007b255fc86e01bd9c4c4668e5",
-          "modifiedAtNs": 1794359422590413600,
+          "bytes": 2090,
+          "sha256": "58b90d98279c33131b273fc1bce376116fb5cf77c9b0226725a15a84a4aa0bd3",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.transform.TransformOwnershipTest.xml",
           "bytes": 1412,
-          "sha256": "5792312f2fa33b3cb4667dd84b52bdfd1aa3785192185dfad2bde66dcb62dbc8",
-          "modifiedAtNs": 1794359422590413600,
+          "sha256": "df3fd28618692928bafb5725466dd82ca1e945be26dc1e516f1a94aafab9a1b4",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.transform.TransformPipelineTest.xml",
           "bytes": 1501,
-          "sha256": "a184f6f5c8d2106513c196aa5a39eca9b7c6eb07fbea98f92cf05dc2994830e1",
-          "modifiedAtNs": 1794359422590413600,
+          "sha256": "6279fbccc6650d3a3cddb35a9a8f0ee72f6a8667e96937042260d86a61fa02a0",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.validation.DecodeBudgetTest.xml",
-          "bytes": 1052,
-          "sha256": "08b9e778621220453fd7390f1b7e6d5527eb8e8e2af6d40953031631a4c1bba9",
-          "modifiedAtNs": 1794359422590413600,
+          "bytes": 1054,
+          "sha256": "aec6341036842353466473625bc319bbb206c038e601e04bfa15c4d92d347f27",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.world.NonLoadingBlockViewTest.xml",
-          "bytes": 919,
-          "sha256": "e729f7196a18e9b332755e509b2d88ceb60559234d69b83b98eaeaabdb483360",
-          "modifiedAtNs": 1794359422590413600,
+          "bytes": 917,
+          "sha256": "2a4fe64defc92b2bdd207ef7c33ee4e444420ecc239fcd238ea5fc772135062b",
+          "modifiedAtNs": 1794361249021852700,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.world.VerticalQueryTest.xml",
           "bytes": 2416,
-          "sha256": "8ad6b3b29c126649af9e454b56594f4414ef70d4ebaf2bd99d5b7f4998cd1a5e",
-          "modifiedAtNs": 1794359422590413600,
+          "sha256": "735de141981e089a64cdc879405fe03ed33602e2e88baa1a15b0b69365d44d1c",
+          "modifiedAtNs": 1794361249023375300,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.world.WorldBoundsTest.xml",
-          "bytes": 1401,
-          "sha256": "ec9e188a247039aa788ac3d688b1b2ac59a771bc96c599d3754ad26599499074",
-          "modifiedAtNs": 1794359422591418500,
+          "bytes": 1397,
+          "sha256": "f726e3e04a4fd3414da0184e661a5528a59953941414c6349d0f917d856fbbca",
+          "modifiedAtNs": 1794361249023375300,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.api.world.WorldObservationsTest.xml",
-          "bytes": 2265,
-          "sha256": "710fbc6cee6685237c14d92f9497f90cdffd0e370244394f9b5b4b4ebc4b4659",
-          "modifiedAtNs": 1794359422591418500,
+          "bytes": 2258,
+          "sha256": "47f1b4da6432c6f11f3c61972d035a6353983ffd5bda3bc18f4e166f34da17b7",
+          "modifiedAtNs": 1794361249023375300,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.internal.RegistrationHandleTest.xml",
-          "bytes": 581,
-          "sha256": "b9b0763edac8ce49e43a2c1a9a35ce40db5b749feba02ee4a8cf2e1e02386f13",
-          "modifiedAtNs": 1794359422591418500,
+          "bytes": 585,
+          "sha256": "22cd22079b5974a9e9c460a8c45e7806a388ef79941b6c17b0ceef6a0b886b15",
+          "modifiedAtNs": 1794361249023375300,
           "fresh": true
         },
         {
           "path": "core/build/test-results/test/TEST-dev.orthlib.internal.ReleaseBatchTest.xml",
-          "bytes": 620,
-          "sha256": "48d0b22cc1c8faacbc4ac79de9851d7630b3c6bae5f4464df7c011a514b0089d",
-          "modifiedAtNs": 1794359422591418500,
+          "bytes": 618,
+          "sha256": "eb2459643b4d3923b1b6d69ed15c7185a69981f95519c0e8a2011fa79a94219f",
+          "modifiedAtNs": 1794361249023375300,
           "fresh": true
         }
       ]
@@ -448,44 +411,44 @@
       "reports": [
         {
           "path": "build/test-results/test/TEST-dev.orthlib.client.mesh.MeshCaptureTest.xml",
-          "bytes": 1123,
-          "sha256": "a409ffb3c6b6799ba066d7865508c3a62fec12f64b926453605df0883b0100fa",
-          "modifiedAtNs": 1794359426968144000,
+          "bytes": 1121,
+          "sha256": "1b4caa25b134c151faa2f56286ddc0d913e167cd5e0a7a4b76acfd21bc74a798",
+          "modifiedAtNs": 1794361251420868700,
           "fresh": true
         },
         {
           "path": "build/test-results/test/TEST-dev.orthlib.client.mesh.MeshPlanTest.xml",
-          "bytes": 1546,
-          "sha256": "ddf769968491d7711f7903145f75eec520903ad6bc8123e76d5539f67493d873",
-          "modifiedAtNs": 1794359426968144000,
+          "bytes": 1551,
+          "sha256": "4dd2acbdb7a23cdbaa81f9ff82a095f9418cad258780271781acf9bbdd578cc6",
+          "modifiedAtNs": 1794361251422384500,
           "fresh": true
         },
         {
           "path": "build/test-results/test/TEST-dev.orthlib.client.presentation.MinecraftImagesTest.xml",
-          "bytes": 1972,
-          "sha256": "9ca72480705e63358738c2fb21919cbaf92426a5de3a5770be31acf37e27bc1e",
-          "modifiedAtNs": 1794359426968144000,
+          "bytes": 1973,
+          "sha256": "0c9a80529b8a3dbf545f0a8c402d230d6613b50bf1a1eb9e7b872b0223c31459",
+          "modifiedAtNs": 1794361251422384500,
           "fresh": true
         },
         {
           "path": "build/test-results/test/TEST-dev.orthlib.client.presentation.VisualResourceServiceTest.xml",
           "bytes": 2794,
-          "sha256": "2e68ebb238aae6b7a4e6e449dbe4584e4212f2deed6ad1121eedd0cf351724f1",
-          "modifiedAtNs": 1794359426968144000,
+          "sha256": "d4ed540c3c21ac2a3d2227959f1dbd15891412d0a53984386fa49eb2c413335a",
+          "modifiedAtNs": 1794361251422384500,
           "fresh": true
         },
         {
           "path": "build/test-results/test/TEST-dev.orthlib.client.program.ProgramResourceTest.xml",
-          "bytes": 3527,
-          "sha256": "2906a6a779ce1687256afcd94ae4e36ff78ae533549df14de0db94ddd3323efd",
-          "modifiedAtNs": 1794359426968144000,
+          "bytes": 3528,
+          "sha256": "54b943cc07b20daa106d5a44353ea0f6b5ea7c834ffdeaea59dbd1c5d2ba0e9e",
+          "modifiedAtNs": 1794361251422384500,
           "fresh": true
         },
         {
           "path": "build/test-results/test/TEST-dev.orthlib.minecraft.nbt.NbtDecoderTest.xml",
           "bytes": 2135,
-          "sha256": "ae858fb88b029a0fe31a71e6871eeaf12c17a2b672a46fabf1e481c8c39ab83a",
-          "modifiedAtNs": 1794359426968144000,
+          "sha256": "66345f152ad8eed26ddace2f448f3eac2118f27d8137b36837e1143dc1962f01",
+          "modifiedAtNs": 1794361251422384500,
           "fresh": true
         }
       ]
@@ -501,39 +464,46 @@
         {
           "path": "testkit/build/test-results/test/TEST-dev.orthlib.testkit.AssetAndConservationTest.xml",
           "bytes": 757,
-          "sha256": "4c8520f9e840e7bafd9e34aaf31c72d05b4e20c664b4e4a258eefc411a342152",
-          "modifiedAtNs": 1794359421598315300,
+          "sha256": "e86734f76f93032d658c7fc7e90473ac658fc45b0f1b330db2bd7c2355fb258f",
+          "modifiedAtNs": 1794361248129164700,
           "fresh": true
         },
         {
           "path": "testkit/build/test-results/test/TEST-dev.orthlib.testkit.ParityProbeTest.xml",
           "bytes": 960,
-          "sha256": "2057179af0566c72c8cd4aeed6069890d61d393d49d7e69c22eeff4cfbb4ade2",
-          "modifiedAtNs": 1794359421598315300,
+          "sha256": "017fd066236efb61c4de0f8dec9185e91176898bb48710ce0faf5333b70f04b2",
+          "modifiedAtNs": 1794361248129164700,
           "fresh": true
         },
         {
           "path": "testkit/build/test-results/test/TEST-dev.orthlib.testkit.ProcessCheckpointTest.xml",
           "bytes": 718,
-          "sha256": "fc5c75fee32cadd05de92ba886cced5e3f131af85f3f6e1137c27ad896d14c24",
-          "modifiedAtNs": 1794359421599828000,
+          "sha256": "9fe9692b966da77eec9d519c8ebb5921dab2e9f32a219ab102b714d56147eb31",
+          "modifiedAtNs": 1794361248130190800,
           "fresh": true
         }
       ]
     },
-    "mui": {
-      "task": ":muiTest",
+    "cubature": {
+      "task": ":cubatureTest",
       "executed": true,
-      "tests": 9,
+      "tests": 14,
       "failures": 0,
       "errors": 0,
       "skipped": 0,
       "reports": [
         {
-          "path": "build/test-results/muiTest/TEST-dev.orthlib.integration.mui.MuiPresentationTest.xml",
-          "bytes": 1765,
-          "sha256": "b24a502c923353909cddc7741c04eb87d7354f5b45b60a64ff20352916c5abd1",
-          "modifiedAtNs": 1794359425608841800,
+          "path": "build/test-results/cubatureTest/TEST-dev.orthlib.integration.cubature.CubatureObservationsTest.xml",
+          "bytes": 2198,
+          "sha256": "440651d245ac3a82ab29629b7538fcc74fe343c1a8b688d809367ff457b93f5e",
+          "modifiedAtNs": 1794361252611375300,
+          "fresh": true
+        },
+        {
+          "path": "build/test-results/cubatureTest/TEST-dev.orthlib.integration.cubature.CubatureRandomTicksTest.xml",
+          "bytes": 784,
+          "sha256": "db998b613d1b91a1638bffc0a3248c922851693720bb2dd85e8171af325e9742",
+          "modifiedAtNs": 1794361252611375300,
           "fresh": true
         }
       ]
@@ -856,8 +826,8 @@
       "src/coverageProbe/resources/assets/orthlib_coverage_probe/textures/blocks/surfaces_white.png": "ee8c21056b1fbf335d1dfa1429a8e3bef11b7fb8e3aeb04c190b4c05b7cf8bef",
       "src/coverageProbe/resources/mcmod.info": "6c22cc5e173d7e241917c1a0252c09b1e640862026bdf5716f8500102c9e303e",
       "src/cubature/java/dev/orthlib/integration/cubature/CubatureObservations.java": "1b7be811753391ee08ae744cf706f03c01ae08db5b71d9c2ec2fce2522372bc1",
-      "src/cubature/java/dev/orthlib/integration/cubature/CubatureRandomTicks.java": "f24294dca98c080345b413de7f85ac7e46a2602fe9a8655863161de2c2f6fc2d",
-      "src/cubature/java/dev/orthlib/integration/cubature/OrthLibCubatureMod.java": "094e561fb6b3b642dfe4cfc2599d73548503e44cca09d63f7d516ebbd7a4442c",
+      "src/cubature/java/dev/orthlib/integration/cubature/CubatureRandomTicks.java": "9c584c7517dc4fddf7dd498df9a31834cee5f21d3812a9f0178b382353fb75f0",
+      "src/cubature/java/dev/orthlib/integration/cubature/OrthLibCubatureMod.java": "81ece0817d9a669c3e5b67e97db95223c58da833a1d5ddc0e6a4f7bd56fe9b77",
       "src/cubature/java/dev/orthlib/integration/cubature/package-info.java": "7e02a40e357df956c68cc1890fb65c51babd84142aed0f382e7c745281e0b3a5",
       "src/cubatureTest/java/dev/orthlib/integration/cubature/CubatureObservationsTest.java": "3e7696fec08fffc01fc1a62fb76adbbcfc79f8ae32b1b3cb7afaaa0ada0e3051",
       "src/cubatureTest/java/dev/orthlib/integration/cubature/CubatureRandomTicksTest.java": "ff290a40c1bd42a8a2f204f654fc47d6392c632dc42e08b94ef1c20dce6a91eb",
@@ -884,8 +854,9 @@
       "src/main/java/dev/orthlib/minecraft/nbt/NbtType.java": "cfc7e6e4f2e9d2c1c06b98cbef5341045093c52f69c3518e8e4aedc582823e9c",
       "src/main/java/dev/orthlib/minecraft/nbt/NbtValidation.java": "3125b8ca410571681c69e78677e35822a1093ef9b3a30edfcab17a2a3e9cf45b",
       "src/main/java/dev/orthlib/minecraft/nbt/package-info.java": "e2dae7dbc8331e4f3c66ab949ec5b98822c0fccd07d9adfec1ea947d8195d570",
-      "src/main/java/dev/orthlib/minecraft/ticks/RandomTicks.java": "756f74381aeb900bf74668f87f7aaaf1f74a0cc3aacca8bf64bad8a5064c3414",
-      "src/main/java/dev/orthlib/minecraft/ticks/mixin/MixinWorldServerRandomTicks.java": "efaa8915a10700efd73d1960bcb34c8ec58199aba326c5aafe4f38c6d17aa92e",
+      "src/main/java/dev/orthlib/minecraft/ticks/RandomTickPassHolder.java": "00afd617ebb77cff9480e7c8762eb2d7e72c25bf38aa66f3738d92badf7147ca",
+      "src/main/java/dev/orthlib/minecraft/ticks/RandomTicks.java": "eafe907ce57253b385e03a0781ab6d32392fcc04b9ac05fe8f302ce99885aad3",
+      "src/main/java/dev/orthlib/minecraft/ticks/mixin/MixinWorldServerRandomTicks.java": "9f47ef3d85e62f51defcaf8f19318df6759ca94ed3d09d23996789a1a36c1b3d",
       "src/main/java/dev/orthlib/minecraft/ticks/package-info.java": "bf7a81188220b11f37079f2c0f87491c97880f353cb50497d22e2277a8b5d1b5",
       "src/main/resources/mcmod.info": "d682b29fe18e82400a1aefef322988d4ed3351897522ca19c0dbaea058f32cc9",
       "src/main/resources/orthlib.mixins.json": "0dc440e14a14a554016412e2a937d61ba3f0ee995be01e3cb9ab5ffc9d0b3d8f",
@@ -1223,7 +1194,7 @@
       "verification/installed_mui/README.md": "7160d773bc880c0c6950d7425d584bf881e5eb7c93a95922bbfdf4d8676e851a",
       "verification/installed_mui/runtime.py": "2817a0c55355e4c6b4048b68fb6cfebca67e44708c854669b0a1fc06d797db0a",
       "verification/installed_mui/test_installed_mui.py": "89c84d6854e7071b99d6123a04ddf2820dd61abaad2dd62efe4e6271ce72239a",
-      "verification/installed_world/README.md": "d9652cbd2408be3b2c2c83e8c462c1ac83a3f0b3b2466ae5f70673efa48c8191",
+      "verification/installed_world/README.md": "fb252a9c5098d6a9770b248a795d92301acdbd3927a7e66a33a0611a74393731",
       "verification/installed_world/profile.json": "6cac8113c08be8d8f32ff1967ad1af53af7b19feefde0469ffdd95127bd43097",
       "verification/installed_world/runtime.py": "f9779cebee335da25f548c738ddaacef9f2c9162d6e74e1ecb2859774558e94f",
       "verification/installed_world/test_installed_world.py": "3209e26a273637656aa425a32c87fd27acf6a886e58711288bcdfc90a9f7fcd5",
@@ -1337,7 +1308,7 @@
       "verification/world_candidates/test_world_candidates.py": "67a680bc3d09dadb95cc3d8e63c99211876a22b9dc777e9263aab6b9a9b1e8a7",
       "verification/world_candidates/workspace.py": "eb767a5873f9b77525a46128f6ac6565f850d11510df9e69c8b29e694738ee7b"
     },
-    "digest": "47eb8716243d1451d67e919ecd7c0196e25187955ab3d5ff787d1d777b961917"
+    "digest": "1266f09c5eb0e1884972bb8dcf07b6f697bb900bcbe42d2d79257ac1a60ca04b"
   },
   "version": "0.5.0-dev",
   "argv": [
@@ -1351,16 +1322,15 @@
     "--max-workers=4",
     "--rerun-tasks",
     "--no-build-cache",
-    "build",
+    "rootBuild",
+    "cubatureBuild",
     "reobfPlatformProbeJar",
-    "reobfNativeProbeJar",
-    "reobfProgramProbeJar",
-    "reobfRenderProbeJar"
+    "reobfWorldProbeJar"
   ],
   "workingDirectory": "<root>",
-  "buildStartedAtUtc": "2026-11-11T01:10:13.706029+00:00",
-  "buildStartedAtNs": 1794359413706027200,
-  "buildFinishedAtUtc": "2026-11-11T01:10:29.899590+00:00",
+  "buildStartedAtUtc": "2026-11-11T01:40:40.151359+00:00",
+  "buildStartedAtNs": 1794361240151357000,
+  "buildFinishedAtUtc": "2026-11-11T01:40:54.763406+00:00",
   "sourceAfter": {
     "files": {
       ".gitattributes": "2d43022bafc256b87082f0156c6afe34700bfd4f3b51bc909f1e7b6052cb5501",
@@ -1639,8 +1609,8 @@
       "src/coverageProbe/resources/assets/orthlib_coverage_probe/textures/blocks/surfaces_white.png": "ee8c21056b1fbf335d1dfa1429a8e3bef11b7fb8e3aeb04c190b4c05b7cf8bef",
       "src/coverageProbe/resources/mcmod.info": "6c22cc5e173d7e241917c1a0252c09b1e640862026bdf5716f8500102c9e303e",
       "src/cubature/java/dev/orthlib/integration/cubature/CubatureObservations.java": "1b7be811753391ee08ae744cf706f03c01ae08db5b71d9c2ec2fce2522372bc1",
-      "src/cubature/java/dev/orthlib/integration/cubature/CubatureRandomTicks.java": "f24294dca98c080345b413de7f85ac7e46a2602fe9a8655863161de2c2f6fc2d",
-      "src/cubature/java/dev/orthlib/integration/cubature/OrthLibCubatureMod.java": "094e561fb6b3b642dfe4cfc2599d73548503e44cca09d63f7d516ebbd7a4442c",
+      "src/cubature/java/dev/orthlib/integration/cubature/CubatureRandomTicks.java": "9c584c7517dc4fddf7dd498df9a31834cee5f21d3812a9f0178b382353fb75f0",
+      "src/cubature/java/dev/orthlib/integration/cubature/OrthLibCubatureMod.java": "81ece0817d9a669c3e5b67e97db95223c58da833a1d5ddc0e6a4f7bd56fe9b77",
       "src/cubature/java/dev/orthlib/integration/cubature/package-info.java": "7e02a40e357df956c68cc1890fb65c51babd84142aed0f382e7c745281e0b3a5",
       "src/cubatureTest/java/dev/orthlib/integration/cubature/CubatureObservationsTest.java": "3e7696fec08fffc01fc1a62fb76adbbcfc79f8ae32b1b3cb7afaaa0ada0e3051",
       "src/cubatureTest/java/dev/orthlib/integration/cubature/CubatureRandomTicksTest.java": "ff290a40c1bd42a8a2f204f654fc47d6392c632dc42e08b94ef1c20dce6a91eb",
@@ -1667,8 +1637,9 @@
       "src/main/java/dev/orthlib/minecraft/nbt/NbtType.java": "cfc7e6e4f2e9d2c1c06b98cbef5341045093c52f69c3518e8e4aedc582823e9c",
       "src/main/java/dev/orthlib/minecraft/nbt/NbtValidation.java": "3125b8ca410571681c69e78677e35822a1093ef9b3a30edfcab17a2a3e9cf45b",
       "src/main/java/dev/orthlib/minecraft/nbt/package-info.java": "e2dae7dbc8331e4f3c66ab949ec5b98822c0fccd07d9adfec1ea947d8195d570",
-      "src/main/java/dev/orthlib/minecraft/ticks/RandomTicks.java": "756f74381aeb900bf74668f87f7aaaf1f74a0cc3aacca8bf64bad8a5064c3414",
-      "src/main/java/dev/orthlib/minecraft/ticks/mixin/MixinWorldServerRandomTicks.java": "efaa8915a10700efd73d1960bcb34c8ec58199aba326c5aafe4f38c6d17aa92e",
+      "src/main/java/dev/orthlib/minecraft/ticks/RandomTickPassHolder.java": "00afd617ebb77cff9480e7c8762eb2d7e72c25bf38aa66f3738d92badf7147ca",
+      "src/main/java/dev/orthlib/minecraft/ticks/RandomTicks.java": "eafe907ce57253b385e03a0781ab6d32392fcc04b9ac05fe8f302ce99885aad3",
+      "src/main/java/dev/orthlib/minecraft/ticks/mixin/MixinWorldServerRandomTicks.java": "9f47ef3d85e62f51defcaf8f19318df6759ca94ed3d09d23996789a1a36c1b3d",
       "src/main/java/dev/orthlib/minecraft/ticks/package-info.java": "bf7a81188220b11f37079f2c0f87491c97880f353cb50497d22e2277a8b5d1b5",
       "src/main/resources/mcmod.info": "d682b29fe18e82400a1aefef322988d4ed3351897522ca19c0dbaea058f32cc9",
       "src/main/resources/orthlib.mixins.json": "0dc440e14a14a554016412e2a937d61ba3f0ee995be01e3cb9ab5ffc9d0b3d8f",
@@ -2006,7 +1977,7 @@
       "verification/installed_mui/README.md": "7160d773bc880c0c6950d7425d584bf881e5eb7c93a95922bbfdf4d8676e851a",
       "verification/installed_mui/runtime.py": "2817a0c55355e4c6b4048b68fb6cfebca67e44708c854669b0a1fc06d797db0a",
       "verification/installed_mui/test_installed_mui.py": "89c84d6854e7071b99d6123a04ddf2820dd61abaad2dd62efe4e6271ce72239a",
-      "verification/installed_world/README.md": "d9652cbd2408be3b2c2c83e8c462c1ac83a3f0b3b2466ae5f70673efa48c8191",
+      "verification/installed_world/README.md": "fb252a9c5098d6a9770b248a795d92301acdbd3927a7e66a33a0611a74393731",
       "verification/installed_world/profile.json": "6cac8113c08be8d8f32ff1967ad1af53af7b19feefde0469ffdd95127bd43097",
       "verification/installed_world/runtime.py": "f9779cebee335da25f548c738ddaacef9f2c9162d6e74e1ecb2859774558e94f",
       "verification/installed_world/test_installed_world.py": "3209e26a273637656aa425a32c87fd27acf6a886e58711288bcdfc90a9f7fcd5",
@@ -2120,13 +2091,13 @@
       "verification/world_candidates/test_world_candidates.py": "67a680bc3d09dadb95cc3d8e63c99211876a22b9dc777e9263aab6b9a9b1e8a7",
       "verification/world_candidates/workspace.py": "eb767a5873f9b77525a46128f6ac6565f850d11510df9e69c8b29e694738ee7b"
     },
-    "digest": "47eb8716243d1451d67e919ecd7c0196e25187955ab3d5ff787d1d777b961917"
+    "digest": "1266f09c5eb0e1884972bb8dcf07b6f697bb900bcbe42d2d79257ac1a60ca04b"
   },
-  "finishedAtUtc": "2026-11-11T01:10:30.176700+00:00",
+  "finishedAtUtc": "2026-11-11T01:40:55.056612+00:00",
   "log": {
-    "path": "evidence/p0/rt-aggregate-01/build.log",
-    "bytes": 3909,
-    "sha256": "9e6c8deb67a4e947f8cebf1dbb30c2ce775ee086bd696beaefc3ca9d97c127ec",
-    "modifiedAtNs": 1794359429888865400
+    "path": "evidence/p0/rt-world-build-02/build.log",
+    "bytes": 4233,
+    "sha256": "71635f87b48637cb6555c542fc436283d9de3d291cbd62bed7da7bfc8231024f",
+    "modifiedAtNs": 1794361254751162000
   }
 }
