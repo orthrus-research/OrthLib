@@ -1,13 +1,13 @@
 {
   "passed": true,
-  "head_commit": "070c8687f152bd31386dccf970ac4f659b2868f6",
+  "head_commit": "95eac8637075ce3ca46f423a856bd1f4e767406a",
   "working_tree": {
     "state": "clean",
     "changed_paths": []
   },
-  "branch": "delivery/random-tick-contract",
+  "branch": "main",
   "source": {
-    "digest": "3def85543d61fad5586b033292d5cfc435256f41575e365bb6863aaa109e014e",
+    "digest": "1266f09c5eb0e1884972bb8dcf07b6f697bb900bcbe42d2d79257ac1a60ca04b",
     "files": {
       ".gitattributes": "2d43022bafc256b87082f0156c6afe34700bfd4f3b51bc909f1e7b6052cb5501",
       ".github/assets/banner.svg": "c6af72ae1de489885502ad84f2fd682b17943aff7558b575c72ddc1a82704883",
@@ -285,8 +285,8 @@
       "src/coverageProbe/resources/assets/orthlib_coverage_probe/textures/blocks/surfaces_white.png": "ee8c21056b1fbf335d1dfa1429a8e3bef11b7fb8e3aeb04c190b4c05b7cf8bef",
       "src/coverageProbe/resources/mcmod.info": "6c22cc5e173d7e241917c1a0252c09b1e640862026bdf5716f8500102c9e303e",
       "src/cubature/java/dev/orthlib/integration/cubature/CubatureObservations.java": "1b7be811753391ee08ae744cf706f03c01ae08db5b71d9c2ec2fce2522372bc1",
-      "src/cubature/java/dev/orthlib/integration/cubature/CubatureRandomTicks.java": "f24294dca98c080345b413de7f85ac7e46a2602fe9a8655863161de2c2f6fc2d",
-      "src/cubature/java/dev/orthlib/integration/cubature/OrthLibCubatureMod.java": "094e561fb6b3b642dfe4cfc2599d73548503e44cca09d63f7d516ebbd7a4442c",
+      "src/cubature/java/dev/orthlib/integration/cubature/CubatureRandomTicks.java": "9c584c7517dc4fddf7dd498df9a31834cee5f21d3812a9f0178b382353fb75f0",
+      "src/cubature/java/dev/orthlib/integration/cubature/OrthLibCubatureMod.java": "81ece0817d9a669c3e5b67e97db95223c58da833a1d5ddc0e6a4f7bd56fe9b77",
       "src/cubature/java/dev/orthlib/integration/cubature/package-info.java": "7e02a40e357df956c68cc1890fb65c51babd84142aed0f382e7c745281e0b3a5",
       "src/cubatureTest/java/dev/orthlib/integration/cubature/CubatureObservationsTest.java": "3e7696fec08fffc01fc1a62fb76adbbcfc79f8ae32b1b3cb7afaaa0ada0e3051",
       "src/cubatureTest/java/dev/orthlib/integration/cubature/CubatureRandomTicksTest.java": "ff290a40c1bd42a8a2f204f654fc47d6392c632dc42e08b94ef1c20dce6a91eb",
@@ -313,8 +313,9 @@
       "src/main/java/dev/orthlib/minecraft/nbt/NbtType.java": "cfc7e6e4f2e9d2c1c06b98cbef5341045093c52f69c3518e8e4aedc582823e9c",
       "src/main/java/dev/orthlib/minecraft/nbt/NbtValidation.java": "3125b8ca410571681c69e78677e35822a1093ef9b3a30edfcab17a2a3e9cf45b",
       "src/main/java/dev/orthlib/minecraft/nbt/package-info.java": "e2dae7dbc8331e4f3c66ab949ec5b98822c0fccd07d9adfec1ea947d8195d570",
-      "src/main/java/dev/orthlib/minecraft/ticks/RandomTicks.java": "756f74381aeb900bf74668f87f7aaaf1f74a0cc3aacca8bf64bad8a5064c3414",
-      "src/main/java/dev/orthlib/minecraft/ticks/mixin/MixinWorldServerRandomTicks.java": "efaa8915a10700efd73d1960bcb34c8ec58199aba326c5aafe4f38c6d17aa92e",
+      "src/main/java/dev/orthlib/minecraft/ticks/RandomTickPassHolder.java": "00afd617ebb77cff9480e7c8762eb2d7e72c25bf38aa66f3738d92badf7147ca",
+      "src/main/java/dev/orthlib/minecraft/ticks/RandomTicks.java": "eafe907ce57253b385e03a0781ab6d32392fcc04b9ac05fe8f302ce99885aad3",
+      "src/main/java/dev/orthlib/minecraft/ticks/mixin/MixinWorldServerRandomTicks.java": "9f47ef3d85e62f51defcaf8f19318df6759ca94ed3d09d23996789a1a36c1b3d",
       "src/main/java/dev/orthlib/minecraft/ticks/package-info.java": "bf7a81188220b11f37079f2c0f87491c97880f353cb50497d22e2277a8b5d1b5",
       "src/main/resources/mcmod.info": "d682b29fe18e82400a1aefef322988d4ed3351897522ca19c0dbaea058f32cc9",
       "src/main/resources/orthlib.mixins.json": "0dc440e14a14a554016412e2a937d61ba3f0ee995be01e3cb9ab5ffc9d0b3d8f",
@@ -781,7 +782,7 @@
     "--max-workers=4"
   ],
   "build_log_redaction": "checkout root replaced with <root> before writing and hashing",
-  "build_log_sha256": "0119c16de98b11c365da5e8ea7a76939e8f227553ab4f0bcffa0d4f255b64a5c",
+  "build_log_sha256": "f53c9602391f76d1bf84773e97a911bc288c0200db94c5c56c0207a08b0d200e",
   "tests": {
     "total": 375,
     "world": 39,
@@ -1019,7 +1020,7 @@
     },
     "runtime": {
       "path": "build/libs/orthlib-0.5.0-dev.jar",
-      "sha256": "f8129381ed99f4dcc586f88c9c6c4dc6d51b506e5f6772a611a214a86e22c79c",
+      "sha256": "432c7fb329a2fc7c3848d7f73f116f89e11e68f075dabfabf720d6a58b6f63e2",
       "world_class_count": 40
     }
   },
