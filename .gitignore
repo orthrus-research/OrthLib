@@ -21,7 +21,6 @@ GEMINI.md
 .codex/
 .cursor/
 .agents/
-.brvspace
 
 # Raw run output: kept locally, not committed (summaries are)
 evidence/**/*.log
