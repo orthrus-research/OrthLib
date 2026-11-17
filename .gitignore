@@ -11,17 +11,6 @@ runs/
 __pycache__/
 logs/
 
-# Agent tooling: local only, never committed
-AGENTS.md
-CLAUDE.md
-CLAUDE.local.md
-GEMINI.md
-.mcp.json
-.claude/
-.codex/
-.cursor/
-.agents/
-
 # Raw run output: kept locally, not committed (summaries are)
 evidence/**/*.log
 evidence/**/*.png
