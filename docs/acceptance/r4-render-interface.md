@@ -2,8 +2,13 @@
 
 Registered before implementation, 21 November 2026, and amended the same day, before the implementation was
 committed, with the design changes of research P3-R2: currentness by thread and provider scope, the provider's
-handle, exactly one provider, typed limits and binary stability. Platform: `verification/platform.json`; ordinary
-Java 26 bytecode, no preview flags. Design: [render interface](../render-interface.md), version 1.0.
+handle, exactly one provider, typed limits and binary stability. Amended again the same day, after the implementation
+was committed and before any release, by the decision that contributions are drawn plainly, without glow, wherever
+no provider draws them, so that a consumer's reactor ring and particles still appear without a provider: the
+provider marks the frames in which it draws them, and OrthLib draws every other frame's. Oracles 10 to 12 are
+revised and oracle 13 is added; the interface stays version 1.0. The registered text and the first amendment are in
+this file's history. Platform: `verification/platform.json`; ordinary Java 26 bytecode, no preview flags. Design:
+[render interface](../render-interface.md), version 1.0.
 
 ## Consumer obligations
 
@@ -28,7 +33,8 @@ emissive quads only while that layer is current and its other quads only while t
 return every quad for a null Forge layer asking for the current declared layer first; define the consumer's bloom
 kinds (its main, fusion and heat-effect settings); submit a reactor ring as untextured opaque quads and heat particles
 as untextured alpha-blended quads, each with its validity and world; and do all of this with no provider installed,
-where the game draws the emissive quads in cutout and nothing glows.
+where the game draws the emissive quads in cutout, OrthLib draws the ring and the particles plainly, and nothing
+glows.
 
 ## Registered semantic oracles
 
@@ -54,20 +60,33 @@ where the game draws the emissive quads in cutout and nothing glows.
    changes nothing.
 9. `supports` answers false for every capability with no provider, and the provider's set with one.
 10. A contribution is retired at the client tick after its `valid()` answers false, when its world unloads, or when its
-    lease closes; with no provider none is ever drawn and retirement still happens.
-11. `valid()` and `write` exceptions are caught at the boundary, reported once per contribution, and retire that
-    contribution only. A membership exception answers false and is reported once per layer.
+    lease closes, with a provider or without; a retired contribution is not drawn again.
+11. `valid()`, `world()`, `shouldDraw` and `write` exceptions are caught at the boundary, whether the provider or
+    OrthLib draws, reported once per contribution, and retire that contribution only. A membership exception answers
+    false and is reported once per layer.
 12. Absence is a full implementation: with no provider every operation answers with its usual result types, never a
-    `null` or an exception because the provider is absent.
+    `null` or an exception because the provider is absent, and the contributions are drawn plainly as oracle 13
+    states.
+13. At the end of each world pass (Forge's `RenderWorldLastEvent`, after its other handlers), unless the provider
+    marked that pass with `drawingContributions()`, OrthLib draws every live contribution whose world is the client
+    world or none and whose `shouldDraw` answers true, in registration order, into the game's `Tessellator` buffer
+    begun in its layout and primitive. `OPAQUE` draws with blending off and depth writes on; `ALPHA` with source alpha
+    and one minus source alpha, `ADDITIVE` with source alpha and one, both without depth writes;
+    `POSITION_TEXTURE_COLOR` with the blocks atlas and `POSITION_COLOR` untextured; all with lighting and the lightmap
+    off. State changes go through `GlStateManager` and are put back after the pass, an error included. The mark is
+    made on the client thread only, is idempotent within a pass, and clears at the end of every pass, so a registered
+    provider that does not mark a pass leaves it to OrthLib. A throwing source, or one that leaves the buffer so that
+    it cannot be drawn, is reported once and retired, its vertices discarded; errors propagate.
 
 ## Limits and evidence
 
 Limits as the design states. Unit tests in core cover the registry, keys, definitions, versions,
 snapshots, leases, limits and the provider rules with zero exceptions to the oracles; root tests cover the
 currentness table with an injected Forge layer, the provider scopes, registration, the thread checks, membership
-containment, absence and contribution retirement with a fake world and ticks. Installed evidence comes from the
-provider's verification (Quadrature P3-V1) and from the consumer running with no provider installed, which must show
-its emissive textures drawn full-bright in cutout and no glow.
+containment, absence, the absence drawing through a recorded fake of the game's drawing, and contribution retirement
+with a fake world and ticks. Installed evidence comes from the provider's verification (Quadrature P3-V1) and from
+the consumer running with no provider installed, which must show its emissive textures drawn full-bright in cutout,
+its reactor ring and heat particles drawn plainly, and no glow.
 
 ## Result (21 November 2026)
 

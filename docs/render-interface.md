@@ -1,23 +1,26 @@
 # Render interface
 
-Version 1.0, designed 21 November 2026 and revised the same day by research P3-R2 (interface stability). A
-renderer-agnostic interface through which a mod declares terrain layers and emissive geometry without owning a
+Version 1.0, designed 21 November 2026, revised the same day by research P3-R2 (interface stability) and amended the
+same day, before any release and within 1.0, so that contributions are drawn plainly wherever no provider draws them.
+A renderer-agnostic interface through which a mod declares terrain layers and emissive geometry without owning a
 render pass. A renderer that takes over the game's chunk system implements it as the *provider* and draws what is
 declared. Wherever the provider is not meshing, OrthLib's *absence answers* make the game draw a declared layer's
-geometry in the game layer it falls back to; with no provider, nothing glows. The consumer's code is the same either
-way. The [acceptance profile](acceptance/r4-render-interface.md) registers its oracles.
+geometry in the game layer it falls back to, and in every frame in which the provider does not draw the emissive
+contributions, OrthLib draws them plainly. With no provider, everything appears and nothing glows. The consumer's
+code is the same either way. The [acceptance profile](acceptance/r4-render-interface.md) registers its oracles.
 
 GTCEu: Reloaded's bloom and emissive textures are the first consumer; Quadrature, which takes over the game's chunk
 system in cubic worlds, is the first provider. The consumer keeps its effect policy (which blocks glow, its colors and
-its settings); the provider owns every pass, framebuffer, program and GL call; OrthLib owns the contract and the
-absence answers.
+its settings); the provider owns every pass, framebuffer and program; OrthLib owns the contract and the absence
+answers, whose plain drawing of contributions goes through the game's own fixed-function drawing, with no pass,
+framebuffer or program of its own.
 
 ## Layers
 
 | Package | Holds | Never holds |
 | --- | --- | --- |
 | `dev.orthlib.api.render` (core) | Keys, definitions, the interface version, capabilities, admission outcomes, the registry of declarations and its snapshots, and `RenderProvider` (what a provider implements) | Minecraft, Forge, GL or loader types |
-| `dev.orthlib.client.render` (root) | `RenderInterface`, the Minecraft-typed entry; the provider's `ProviderHandle` and `ProviderScope`; `FrameView`; `EmissiveSource`; the client-tick retirement | Render passes, framebuffers, programs, GL calls or consumer policy |
+| `dev.orthlib.client.render` (root) | `RenderInterface`, the Minecraft-typed entry; the provider's `ProviderHandle` and `ProviderScope`; `FrameView`; `EmissiveSource`; the client-tick retirement; the absence drawing of contributions through the game's `Tessellator` and `GlStateManager` | Render passes, framebuffers, programs, GL state of its own or consumer policy |
 
 ## Version and capabilities
 
@@ -97,9 +100,10 @@ the client thread, and answers the `Contribution` lease or `Admission.Exhausted`
 
 The provider draws each live contribution through `writeContribution`, which skips a source that names a world other
 than the frame's (a source with no world is drawn in any), then asks `shouldDraw` and calls `write`, into the scene
-and into its kind's glow. Without a provider, contributions are admitted and never drawn. In both cases OrthLib
-retires a contribution when its lease closes, when `valid()` answers false at a client tick, or when its world
-unloads.
+and into its kind's glow, in the frames it marks with `drawingContributions()`. In every other frame, and in every
+frame with no provider, OrthLib draws the contributions plainly at the end of the world pass, by the same rules,
+without glow (see [Absence](#absence)). In all cases OrthLib retires a contribution when its lease closes, when
+`valid()` answers false at a client tick, or when its world unloads.
 
 ## Provider
 
@@ -120,6 +124,12 @@ its handle never closes.
 - `snapshot()` reads the declarations: immutable, layers and kinds in key order, contributions in registration
   order, with a generation that changes with every declaration or retirement.
 - `writeContribution(contribution, buffer, frame)` draws a contribution inside OrthLib's exception boundary.
+- `drawingContributions()` marks the frame as the provider's: the provider calls it in each frame in which it draws
+  the live contributions itself, on the client thread, before the frame's world pass ends. OrthLib reads and clears
+  the mark at the end of every world pass, so each pass decides afresh: a pass the provider has not marked, such as a
+  frame of a world its own terrain does not draw, gets the absence drawing, and a mark made after a pass has ended
+  counts for the next. Calling it again in the same pass changes nothing. A frame has one world pass, or two in the
+  game's anaglyph mode, each marked on its own.
 
 Scopes are thread-local, nest, and close in reverse order on the thread that opened them; the innermost decides.
 Closing one out of order or on another thread throws `IllegalStateException` and changes nothing; closing one again
@@ -137,22 +147,60 @@ what it cannot draw.
 | `providing`, `meshing` | Any thread; per thread | Constant time; `meshing` sets and restores Forge's layer on that thread | Thread-local: other threads never see a scope | Closing out of order or on another thread: thrown, nothing changed; a null layer: thrown | Meshing a retired layer makes nothing current |
 | `snapshot` | Any thread, concurrently | Constant time | One volatile reference; a held snapshot stays whole | — | It lists entries that were live at its generation; their handles say whether they still are |
 | `writeContribution` | Client thread | Calls the source's `world`, `shouldDraw` and `write`; the cost is the source's, its buffer bounded by the provider | — | Wrong thread or a null: thrown before the source is called. The source's exception: contained, reported once, that contribution retired; errors propagate | A retired contribution answers `false` and its source is not called |
+| `drawingContributions` | Client thread, in each frame the provider draws the contributions, before the world pass ends | Calls nothing; constant time; idempotent within a pass | One flag, read and cleared on the client thread at the end of every world pass | Wrong thread: thrown, nothing changed | — |
+| The absence drawing, at the end of each world pass the provider has not marked | Client thread, at Forge's `RenderWorldLastEvent`, after the event's other handlers | Calls each live contribution's `world`, `shouldDraw` and `write` at most once a pass, in registration order, and draws what each writes with one draw through the game's `Tessellator`; state through `GlStateManager`, put back after the pass; one `glGetInteger` in a pass that binds the blocks atlas | Reads one snapshot; a contribution retired during the pass is skipped | The source's exception: contained, reported once, that contribution retired and its vertices discarded; a source that leaves the buffer undrawable is retired the same way; errors propagate after the buffer is discarded and the state put back | A retired contribution is skipped and its source is not called |
 | Membership predicates | Any thread, concurrently, as the provider or the game meshes | Pure, fast, non-blocking; may read the interface, never change it | — | An exception answers `false` where it is thrown and is reported once per layer; the layer stays live | Stays callable: closing does not wait for calls in progress |
-| `EmissiveSource` methods | Client thread: `valid()` at OrthLib's client tick, the others as the provider draws | Fast, non-blocking; may read the interface and close their own lease | — | An exception: contained, reported once, that contribution retired | Not called once retired |
+| `EmissiveSource` methods | Client thread: `valid()` at OrthLib's client tick, the others as the provider or the absence drawing draws | Fast, non-blocking; may read the interface and close their own lease | — | An exception: contained, reported once, that contribution retired | Not called once retired |
 
 ## Limits
 
 At most 32 declared layers, 32 bloom kinds and 4,096 live contributions (`maxLayers()`, `maxKinds()`,
 `maxContributions()`); a key is at most 128 characters. Reaching a limit answers `Admission.Exhausted` and changes
 nothing; retired entries do not count. A contribution's buffer is bounded by the provider, which reports and skips a
-source that writes more than it allows.
+source that writes more than it allows. The absence drawing writes each contribution into the game's own buffer,
+which grows as it does for the game's drawing.
 
 ## Absence
 
 Absence is a full implementation, not a missing one. With no provider, or on a thread outside the provider's scopes,
 every operation answers with its usual result types: declarations, kinds and contributions are admitted, the
 currentness queries give the absence answers, `supports` answers false, `provider()` is empty, and contributions are
-retired as usual and never drawn. Nothing answers `null` or throws because a provider is absent.
+retired as usual. Nothing answers `null` or throws because a provider is absent. Declared layers are drawn plainly
+by the game in their fallback layer, and contributions are drawn plainly by OrthLib: everything appears, nothing
+glows.
+
+**The absence drawing.** At the end of each world pass the provider has not marked with `drawingContributions()`,
+which is every pass with no provider, OrthLib draws the live contributions. It runs at Forge's `RenderWorldLastEvent`,
+after the event's other handlers, on the client thread. Its frame is the client world, viewed from the render view
+entity, with the camera at that entity's position interpolated at the event's partial tick. The world pass draws
+terrain and entities relative to that same point, under a model-view that holds the camera's orientation, eye height
+and view bobbing but no translation into the world, so a source's camera-relative positions land where the pass
+draws. In registration order, each
+contribution whose source names the client world or none and whose `shouldDraw` answers true is drawn: OrthLib
+begins the game's `Tessellator` buffer in the contribution's layout and primitive, the source writes into it, and
+OrthLib draws it with this state:
+
+| Shape | State |
+| --- | --- |
+| `OPAQUE` | Blending off, depth writes on |
+| `ALPHA` | Blending on, color factors source alpha and one minus source alpha, depth writes off |
+| `ADDITIVE` | Blending on, color factors source alpha and one, depth writes off |
+| `POSITION_TEXTURE_COLOR` | Texturing on, with the blocks atlas bound |
+| `POSITION_COLOR` | Texturing off |
+| Every shape | Standard lighting and the lightmap off, so vertex colors show full-bright |
+
+Every change goes through the game's `GlStateManager`, and OrthLib reads no state but the texture binding. Where the
+event is posted, the world pass leaves blending off with the color factors of `ALPHA` and the alpha factors one and
+zero, depth writes on, standard lighting and the lightmap off, and the default texture unit active with texturing
+on. OrthLib sets what each contribution needs and, after the pass's last contribution, puts each item it set back to
+that state; it reads the binding once, with `glGetInteger`, before it first binds the atlas in a pass, and binds it
+back. The alpha factors stay one and zero, and depth testing, culling, alpha testing, fog and shading stay as the
+pass leaves them: culling on, the alpha test passing above 0.1, fog off, flat shading.
+
+A source's exception is contained as in `writeContribution`: reported once, that contribution retired, the vertices
+it wrote discarded, and the next contribution drawn. A source that leaves the buffer so that it cannot be drawn, for
+instance by finishing it itself, is retired and reported the same way. Errors propagate, after the buffer is
+discarded and the state put back.
 
 ## Not in version 1
 
@@ -167,4 +215,7 @@ Original. The consumer's behavior was read from GTCEu: Reloaded's sources at com
 The registry follows OrthLib's own random-tick registry: immutable snapshots, identity-safe leases, namespaced keys.
 The stability rules follow research P3-R2, which read the Java Language Specification's chapter 13 and tested them by
 compiling and running on Temurin 25 and 26; refusing a second provider follows the behavior of Fabric's
-`RendererAccess`, with no code taken from it.
+`RendererAccess`, with no code taken from it. Forge documents no state for `RenderWorldLastEvent`; the state the
+absence drawing relies on, and the camera it takes, were read from the game's `EntityRenderer.renderWorldPass`,
+`orientCamera` and `RenderGlobal` in the pinned Cleanroom 0.7.14-alpha's classes and in Forge 14.23.5.2847's patch
+to `EntityRenderer`.
