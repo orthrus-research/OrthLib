@@ -1,0 +1,59 @@
+# R4 render interface acceptance profile
+
+Registered before implementation, 21 November 2026. Platform: `verification/platform.json`; ordinary Java 26
+bytecode, no preview flags. Design: [render interface](../render-interface.md), version 1.
+
+## Consumer obligations
+
+Read-only consumer reference: GTCEu: Reloaded commit `8ca6b98c9a14531c4d49cb242ae28769766396c1`, the
+commit Riven pins. Source is behavior reference only; the implementation is independently authored. The
+consumer's migration is separate (Quadrature's plan, work order P3-B3).
+
+| File | SHA-256 |
+| --- | --- |
+| `gregtech/client/utils/BloomEffectUtil.java` | `e3d65900f7c24cab486066a77eec2c71c88a08834a47a65999c22a02a622c381` |
+| `gregtech/client/utils/IBloomEffect.java` | `1929b6f30b95c94ce531040078564b9cd0a5abe58b299e3f06fcdb551619493d` |
+| `gregtech/client/renderer/IRenderSetup.java` | `3702a0aacd2efdf6707ce3d81bd17a79d9412ecaf8865a13a87312e97bb8b15f` |
+| `gregtech/client/utils/EffectRenderContext.java` | `e80349ce2a68a25518a3a4dd9d5193d8eb5535728687ccc9ead2b7410d109a53` |
+| `gregtech/mixins/minecraft/BlockRenderLayerMixin.java` | `1c67028e34139d068a0058640cde6078e396ca85a0b513f5ff881c472a467bad` |
+| `gregtech/mixins/minecraft/EntityRendererMixin.java` | `15f3e04bba1fe472c559db6108241a89518dd2f52186ef7698694d1f1117699d` |
+| `gregtech/client/renderer/handler/MetaTileEntityRenderer.java` | `967d688f19b39aeb2e43c0b11a1c70f660111f7365ad710c69c7825e9e4c69d1` |
+| `gregtech/common/metatileentities/multi/electric/MetaTileEntityFusionReactor.java` | `e5e9b12bdcef7a46e88a791df8522065a4071c0c97a353dbd26ce68c67b79939` |
+| `gregtech/client/particle/GTOverheatParticle.java` | `aa29d9f29818007f19090154def1e9acfe70af31f3b329bb01cf0d0fe4090e20` |
+
+Required workflows: declare an emissive layer that falls back to cutout and state its blocks; emit a block's
+emissive quads only while that layer is current and its other quads only while their game layer is; define
+the consumer's bloom kinds (its main, fusion and heat-effect settings); submit a reactor ring as untextured
+opaque quads and heat particles as untextured alpha-blended quads, each with its validity and world; and do
+all of this with no provider installed, where the game draws the emissive quads in cutout and nothing glows.
+
+## Registered semantic oracles
+
+- Wrong thread rejects before any registry, snapshot or lease change. Misuse (a null, an invalid key, a
+  key already live, a bloom kind not defined, a definition outside its ranges) rejects before any change.
+- Admission beyond a limit rejects before any change; retired entries do not count against it.
+- Every registration publishes one new immutable snapshot with a new generation; a reader holding an older
+  snapshot keeps it whole. Snapshots list entries in key order, so registration order never changes them.
+- A lease's close removes exactly its own entry, by identity, and publishes a new snapshot; closing twice
+  does nothing; closing on the wrong thread rejects and leaves the entry live.
+- A key retired by its lease may be declared again; the new handle is distinct from the old one, and the
+  old handle answers `isCurrent` false in every state.
+- Exactly one provider: a second registration is refused with the first one's information and changes
+  nothing. A provider's lease close returns OrthLib to absence answers.
+- `isCurrent` and `gameLayerFor` answer as the design's table states in each of its three states, on any
+  thread, including a meshing scope opened on one thread being invisible to another.
+- A meshing scope restores the thread's previous state on normal and exceptional exit, and nests.
+- `supports` answers false for every capability with no provider, and the provider's set with one.
+- A contribution is retired at the client tick after its `valid()` answers false, when its world unloads,
+  or when its lease closes; with no provider none is ever drawn and retirement still happens.
+- `valid()` and `write` exceptions are caught at the boundary, reported once per contribution, and retire
+  that contribution only.
+
+## Limits and evidence
+
+Limits as the design states. Unit tests in core cover the registry, keys, definitions, versions,
+snapshots, leases, limits and the provider slot with zero exceptions to the oracles; root tests cover the
+currentness table with an injected Forge layer, the meshing scope, the thread checks and contribution
+retirement with a fake world and ticks. Installed evidence comes from the provider's verification
+(Quadrature P3-V1) and from the consumer running with no provider installed, which must show its emissive
+textures drawn full-bright in cutout and no glow.
