@@ -1,6 +1,7 @@
 <p align="center"><img src=".github/assets/banner.svg" alt="OrthLib by Orthrus Research" width="100%"></p>
 
-**Status:** private and forthcoming. No license is granted yet; see [NOTICE](NOTICE).
+**Status:** forthcoming. Licensed under the [Apache License 2.0](LICENSE); see [NOTICE](NOTICE) for the parts under
+their own licenses.
 
 OrthLib is a **CleanroomMC-only Minecraft 1.12.2 mod/library**, starting with
 OrthLib-owned presentation, validation and lifecycle contracts. Its platform
@@ -208,8 +209,8 @@ The extraction derives from the Signal repository at
 `7f3783c19aeb548cc1a1b24c11102340db93cee8`, active target
 `targets/cleanroom-0.7.7`. [Extraction notes](docs/signal-core-extraction.md)
 record the mapping and API changes. The tagged Cleanroom reference is under
-`reference/Cleanroom` and is excluded from Git. No public publishing or release
-license is configured; see [NOTICE](NOTICE). The new independently authored
+`reference/Cleanroom` and is excluded from Git. The adapted Signal portions keep
+Signal's MIT notice in [NOTICE](NOTICE); no public publishing is configured yet. The new independently authored
 contracts and public-API integration are mapped in
 [consumer infrastructure provenance](docs/provenance/consumer-infrastructure.md)
 and [0.5 capability provenance](docs/provenance/capabilities-0.5.md).

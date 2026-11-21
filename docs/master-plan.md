@@ -443,9 +443,10 @@ OrthLib with no remaining CCL consumers.
 Preserve the distinction between independently implemented and adapted source.
 The handoff records CCL's LGPL-2.1 provenance; record any actual adaptation and
 its applicable notices explicitly. Do not call source-informed work a verified
-clean-room separation process. [NOTICE](../NOTICE) continues to describe the
-current private project and unselected public release license. License selection
-and publication remain separate release decisions.
+clean-room separation process. OrthLib is licensed under the Apache License 2.0
+(2026-11-21, so that LGPL-3.0 GTCEu: Reloaded may depend on it); [NOTICE](../NOTICE)
+records the parts under their own licenses. Publication remains a separate release
+decision.
 
 ## Decisions to resolve during implementation design
 
