@@ -1,7 +1,9 @@
 # R4 render interface acceptance profile
 
-Registered before implementation, 21 November 2026. Platform: `verification/platform.json`; ordinary Java 26
-bytecode, no preview flags. Design: [render interface](../render-interface.md), version 1.
+Registered before implementation, 21 November 2026, and amended the same day, before the implementation was
+committed, with the design changes of research P3-R2: currentness by thread and provider scope, the provider's
+handle, exactly one provider, typed limits and binary stability. Platform: `verification/platform.json`; ordinary
+Java 26 bytecode, no preview flags. Design: [render interface](../render-interface.md), version 1.0.
 
 ## Consumer obligations
 
@@ -22,38 +24,70 @@ consumer's migration is separate (Quadrature's plan, work order P3-B3).
 | `gregtech/client/particle/GTOverheatParticle.java` | `aa29d9f29818007f19090154def1e9acfe70af31f3b329bb01cf0d0fe4090e20` |
 
 Required workflows: declare an emissive layer that falls back to cutout and state its blocks; emit a block's
-emissive quads only while that layer is current and its other quads only while their game layer is; define
-the consumer's bloom kinds (its main, fusion and heat-effect settings); submit a reactor ring as untextured
-opaque quads and heat particles as untextured alpha-blended quads, each with its validity and world; and do
-all of this with no provider installed, where the game draws the emissive quads in cutout and nothing glows.
+emissive quads only while that layer is current and its other quads only while their game layer is, with models that
+return every quad for a null Forge layer asking for the current declared layer first; define the consumer's bloom
+kinds (its main, fusion and heat-effect settings); submit a reactor ring as untextured opaque quads and heat particles
+as untextured alpha-blended quads, each with its validity and world; and do all of this with no provider installed,
+where the game draws the emissive quads in cutout and nothing glows.
 
 ## Registered semantic oracles
 
-- Wrong thread rejects before any registry, snapshot or lease change. Misuse (a null, an invalid key, a
-  key already live, a bloom kind not defined, a definition outside its ranges) rejects before any change.
-- Admission beyond a limit rejects before any change; retired entries do not count against it.
-- Every registration publishes one new immutable snapshot with a new generation; a reader holding an older
-  snapshot keeps it whole. Snapshots list entries in key order, so registration order never changes them.
-- A lease's close removes exactly its own entry, by identity, and publishes a new snapshot; closing twice
-  does nothing; closing on the wrong thread rejects and leaves the entry live.
-- A key retired by its lease may be declared again; the new handle is distinct from the old one, and the
-  old handle answers `isCurrent` false in every state.
-- Exactly one provider: a second registration is refused with the first one's information and changes
-  nothing. A provider's lease close returns OrthLib to absence answers.
-- `isCurrent` and `gameLayerFor` answer as the design's table states in each of its three states, on any
-  thread, including a meshing scope opened on one thread being invisible to another.
-- A meshing scope restores the thread's previous state on normal and exceptional exit, and nests.
-- `supports` answers false for every capability with no provider, and the provider's set with one.
-- A contribution is retired at the client tick after its `valid()` answers false, when its world unloads,
-  or when its lease closes; with no provider none is ever drawn and retirement still happens.
-- `valid()` and `write` exceptions are caught at the boundary, reported once per contribution, and retire
-  that contribution only.
+1. Wrong thread rejects before any registry, snapshot or lease change. Misuse (a null, an invalid key, a key already
+   live, a bloom kind not defined, a definition outside its ranges) rejects before any change.
+2. Admission beyond a limit answers `Admission.Exhausted` and changes nothing; retired entries do not count against
+   it.
+3. Every registration publishes one new immutable snapshot with a new generation; a reader holding an older snapshot
+   keeps it whole. Snapshots list layers and kinds in key order, so registration order never changes them, and
+   contributions in registration order.
+4. A lease's close removes exactly its own entry, by identity, and publishes a new snapshot; closing twice does
+   nothing; closing on the wrong thread rejects and leaves the entry live.
+5. A key retired by its lease may be declared again; the new handle is distinct from the old one, and the old handle
+   answers `isCurrent` false in every state.
+6. Exactly one provider: a second registration throws `IllegalStateException` naming both and changes nothing, as do
+   registration once mod loading has completed and, with `IllegalArgumentException`, a provider of another major
+   version. The provider stays registered.
+7. `isCurrent`, `gameLayerFor` and `currentDeclaredLayer` answer as the design's table states for each innermost scope
+   (none, `providing`, `meshing`), on any thread, in constant time with no allocation; a scope opened on one thread is
+   invisible to another, and a registered provider changes nothing on a thread without its scopes.
+8. Provider scopes restore the thread's previous state, and `meshing` Forge's layer, on normal and exceptional exit;
+   they nest and close in reverse order on their own thread, and closing out of order or on another thread throws and
+   changes nothing.
+9. `supports` answers false for every capability with no provider, and the provider's set with one.
+10. A contribution is retired at the client tick after its `valid()` answers false, when its world unloads, or when its
+    lease closes; with no provider none is ever drawn and retirement still happens.
+11. `valid()` and `write` exceptions are caught at the boundary, reported once per contribution, and retire that
+    contribution only. A membership exception answers false and is reported once per layer.
+12. Absence is a full implementation: with no provider every operation answers with its usual result types, never a
+    `null` or an exception because the provider is absent.
 
 ## Limits and evidence
 
 Limits as the design states. Unit tests in core cover the registry, keys, definitions, versions,
-snapshots, leases, limits and the provider slot with zero exceptions to the oracles; root tests cover the
-currentness table with an injected Forge layer, the meshing scope, the thread checks and contribution
-retirement with a fake world and ticks. Installed evidence comes from the provider's verification
-(Quadrature P3-V1) and from the consumer running with no provider installed, which must show its emissive
-textures drawn full-bright in cutout and no glow.
+snapshots, leases, limits and the provider rules with zero exceptions to the oracles; root tests cover the
+currentness table with an injected Forge layer, the provider scopes, registration, the thread checks, membership
+containment, absence and contribution retirement with a fake world and ticks. Installed evidence comes from the
+provider's verification (Quadrature P3-V1) and from the consumer running with no provider installed, which must show
+its emissive textures drawn full-bright in cutout and no glow.
+
+## Result (21 November 2026)
+
+Unit evidence. On Temurin 26.0.2.1+1 a forced aggregate build (`gradlew.bat build --rerun-tasks`) passed with every
+test run: core 328, 38 of them in `dev.orthlib.api.render`; root 126, 52 of them in `dev.orthlib.client.render`; MUI
+9, testkit 11, mixinkit 10. `rootBuild` passed.
+
+| Oracle | Covered by |
+| --- | --- |
+| 1 | `RenderRegistryTest` (thread, nulls, live keys, kind references), `RenderDefinitionsTest` (keys and ranges), `RenderInterfaceThreadTest`, `ProviderRegistrationTest` |
+| 2 | `RenderRegistryTest` (each limit, retired entries), `AbsenceTest` (through `RenderInterface`) |
+| 3 | `RenderRegistryTest` (generations, held snapshots, key and registration order, snapshot invariants), `ProviderRegistrationTest` |
+| 4 | `RenderRegistryTest`, `RenderInterfaceThreadTest` |
+| 5 | `RenderRegistryTest`, `CurrentnessTest` (the old handle in every scope) |
+| 6 | `RenderRegistryTest`, `ProviderRegistrationTest` (second provider, major version, loading complete) |
+| 7 | `CurrentnessTest` (each innermost scope, any thread, invisibility to other threads, a provider without scopes, no allocation over six million queries) |
+| 8 | `ProviderScopeTest`, `CurrentnessTest` |
+| 9 | `ProviderRegistrationTest`, `AbsenceTest` |
+| 10 | `RetirementTest`, `AbsenceTest` |
+| 11 | `ContributionWriteTest`, `RetirementTest`, `MembershipTest` |
+| 12 | `AbsenceTest`, `ProviderRegistrationTest` |
+
+Installed evidence is open: the provider's verification and the consumer running with no provider installed.

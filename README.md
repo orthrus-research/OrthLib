@@ -103,6 +103,8 @@ ordinary JVM tests and tooling; it is not a promise of Java 8 or stock Forge sup
 | `core`, geometry | Bounded surface picking over ordered indexed boxes with explicit inside-origin, tie and affine-transform semantics. |
 | `core`, mesh | Immutable bounded planar quads, materials and descriptions with explicit transform and culling policy. |
 | `core`, world | Bounded owner-thread observations and complete-prefix vertical queries with typed unavailable, exhausted, cancelled and stale outcomes. |
+| `core`, `dev.orthlib.api.render` | Render interface 1.0: namespaced keys, layer and bloom-kind definitions, capability constants, typed admission at limits, an atomic registry of declared layers, bloom kinds and emissive contributions with generation-numbered immutable snapshots and identity-safe leases, and exactly one provider. |
+| `dev.orthlib.client.render` | The Minecraft-typed render interface: currentness by calling thread and provider scope with absence answers, the provider's handle and scopes, the emissive source boundary, and client-tick and world-unload retirement, which Forge registers on the physical client only. |
 | `dev.orthlib.client.program` | Context-owned program replacement, complete typed uniforms, nested generation pins and explicit retirement. |
 | `dev.orthlib.client.mesh` | Atlas-bound native models and request admission into host-owned buffers; native lighting, cancellation and upload retain their owners. |
 | Optional `mui` artifact | Dynamic approved image/region/color bindings, explicit native theme selection and native fallbacks; no widget or texture ownership. |
@@ -118,7 +120,8 @@ New consumer examples: [resource/task lifetimes](docs/resource-task-lifetimes.md
 [documents and persistence](docs/documents-and-persistence.md), and
 [MUI integration](docs/mui-integration.md). Capability examples cover
 [program resources](docs/program-resources.md), [local picking](docs/local-picking.md),
-[mesh execution](docs/mesh-execution.md) and [world observation](docs/world-observation.md). The development APIs remain subject
+[mesh execution](docs/mesh-execution.md), [world observation](docs/world-observation.md) and the
+[render interface](docs/render-interface.md). The development APIs remain subject
 to review before a stable release; consumer migrations are separate work.
 
 FACE tokens require a consumer-supplied allowlist. OrthLib owns no font IDs,

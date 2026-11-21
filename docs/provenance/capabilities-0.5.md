@@ -1,6 +1,6 @@
 # Capability provenance for 0.5
 
-The new program, picking, mesh and world contracts are OrthLib APIs. Their behavior
+The new program, picking, mesh, world and render interface contracts are OrthLib APIs. Their behavior
 references identify actual consumer needs; they do not create a dependency on
 the reference project or preserve its types and facade. Existing Signal
 adaptation provenance and `NOTICE` remain unchanged.
@@ -13,6 +13,7 @@ adaptation provenance and `NOTICE` remain unchanged.
 | Rendering feasibility | The reference inventory maps Reloaded behavior to native seams. Fixtures use selected Cleanroom/Minecraft APIs and remain separate from production artifacts. A source occurrence is not implemented coverage; see [rendering seams](../rendering-seams.md). |
 | Mesh execution | Machine body/overlay and independent plate workflows establish the first shared geometry and material requirements. OrthLib's bounded descriptions and request admission are independently authored; shipped native builders pack ITEM quads and the native block renderer retains lighting/AO ownership. [Mesh qualification](../mesh-validation.md) records exported, native and lifecycle evidence. The private packing experiment is separate development code and is not a production dependency. |
 | Rendering coverage | The [source dispositions](../acceptance/r3-dispositions.md) retain the exact Reloaded behavior references. Development fixtures exercise OrthLib exports and supplied native public seams; consumer geometry, policy and adapters remain fixture-owned. Arbitrary native facade attributes use the native quad/consumer seam without expanding the planar mesh contract. [Native coverage evidence](../rendering-coverage-validation.md) distinguishes accepted profiles from incomplete work and failed attempts. |
+| Render interface | GTCEu: Reloaded's bloom layer, bloom tickets and fallbacks at `8ca6b98c9a14531c4d49cb242ae28769766396c1` (files and hashes in the [R4 profile](../acceptance/r4-render-interface.md)) identify the consumer workflows, read as behavior only. The contract, absence answers, provider scopes and retirement are independently authored from the [design](../render-interface.md); the registry follows OrthLib's random-tick registry. No consumer or renderer code is copied. |
 | Structural tooling and experiments | The Class-File API audit and isolated Java 26 experiments are development tools. Official API specifications and pinned JMH inputs are recorded with their individual profiles and receipts. Preview/incubator artifacts and JMH dependencies are excluded from production source sets. |
 
 Consumer migration, owner repairs, final CCL removal and release-license selection
