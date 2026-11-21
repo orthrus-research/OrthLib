@@ -8,8 +8,8 @@ import net.minecraft.client.renderer.BufferBuilder;
 
 /**
  * What the registered provider, and only it, holds: the operations that state what a thread is meshing, read the
- * declarations and draw contributions. Returned once, by {@link RenderInterface#registerProvider}; a provider stays
- * registered, so the handle never closes.
+ * declarations, draw contributions and mark the frames in which it draws them. Returned once, by
+ * {@link RenderInterface#registerProvider}; a provider stays registered, so the handle never closes.
  */
 public final class ProviderHandle {
 
@@ -57,5 +57,19 @@ public final class ProviderHandle {
      */
     public boolean writeContribution(Contribution<EmissiveSource> contribution, BufferBuilder buffer, FrameView view) {
         return host.writeContribution(contribution, buffer, view);
+    }
+
+    /**
+     * Marks the current frame as one in which the provider draws the live contributions itself, so OrthLib does not
+     * draw them plainly. The provider calls it in each frame in which it draws them, on the client thread, before the
+     * frame's world pass ends. OrthLib reads and clears the mark at the end of every world pass (Forge's
+     * {@code RenderWorldLastEvent}): each pass decides afresh, a pass the provider has not marked is drawn by OrthLib,
+     * and a call after a pass has ended counts for the next. Calling it again in the same pass changes nothing.
+     * Constant time.
+     *
+     * @throws IllegalStateException off the client thread; nothing changes
+     */
+    public void drawingContributions() {
+        host.markDrawnByProvider();
     }
 }

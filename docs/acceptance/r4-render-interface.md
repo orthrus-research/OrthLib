@@ -90,9 +90,11 @@ its reactor ring and heat particles drawn plainly, and no glow.
 
 ## Result (21 November 2026)
 
-Unit evidence. On Temurin 26.0.2.1+1 a forced aggregate build (`gradlew.bat build --rerun-tasks`) passed with every
-test run: core 328, 38 of them in `dev.orthlib.api.render`; root 126, 52 of them in `dev.orthlib.client.render`; MUI
-9, testkit 11, mixinkit 10. `rootBuild` passed.
+Unit evidence, for the amended profile. On Temurin 26.0.2.1+1 a forced aggregate build
+(`gradlew.bat build --rerun-tasks`) passed with every test run: core 328, 38 of them in `dev.orthlib.api.render`; root
+142, 68 of them in `dev.orthlib.client.render`; MUI 9, testkit 11, mixinkit 10. `rootBuild` passed. The first
+implementation's run, with root 126 and 52 of them in `dev.orthlib.client.render`, covered oracles 1 to 12 as first
+amended.
 
 | Oracle | Covered by |
 | --- | --- |
@@ -105,8 +107,9 @@ test run: core 328, 38 of them in `dev.orthlib.api.render`; root 126, 52 of them
 | 7 | `CurrentnessTest` (each innermost scope, any thread, invisibility to other threads, a provider without scopes, no allocation over six million queries) |
 | 8 | `ProviderScopeTest`, `CurrentnessTest` |
 | 9 | `ProviderRegistrationTest`, `AbsenceTest` |
-| 10 | `RetirementTest`, `AbsenceTest` |
-| 11 | `ContributionWriteTest`, `RetirementTest`, `MembershipTest` |
-| 12 | `AbsenceTest`, `ProviderRegistrationTest` |
+| 10 | `RetirementTest` (with a provider and without, drawn until retired), `AbsenceTest`, `AbsenceDrawingTest` (retired before and during a pass) |
+| 11 | `ContributionWriteTest`, `AbsenceDrawingTest`, `RetirementTest`, `MembershipTest` |
+| 12 | `AbsenceTest` (the consumer's workflow, its ring and particles drawn plainly), `ProviderRegistrationTest` |
+| 13 | `AbsenceDrawingTest` (no provider, a provider that does not mark, a marked frame and the next, marking twice, a mark in a frame with nothing to draw, marks and pass ends off the client thread, worlds, `shouldDraw`, no frame, each failure and an error with the buffer discarded and the state put back, all twelve shapes' states in registration order), through a recorded fake of the game's drawing |
 
 Installed evidence is open: the provider's verification and the consumer running with no provider installed.

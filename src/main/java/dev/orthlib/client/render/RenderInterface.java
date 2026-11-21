@@ -24,7 +24,7 @@ import org.jspecify.annotations.Nullable;
  * The render interface's client entry, version 1.0 (docs/render-interface.md). Consumers declare layers, define bloom
  * kinds and contribute emissive geometry here; one renderer registers as the provider and draws them. A consumer's
  * code is the same with a provider or without one: without one, every call answers with the same result types (the
- * absence answers), and nothing glows. Client side only.
+ * absence answers), OrthLib draws the contributions plainly, and nothing glows. Client side only.
  *
  * <p><b>Which layer is current</b> depends on the calling thread and the provider scopes open on it, never on the
  * world: the same block code runs in the game's chunk rebuild, in the provider's meshing and in mods' own previews.
@@ -52,6 +52,11 @@ import org.jspecify.annotations.Nullable;
  * client thread; any other thread is refused with {@link IllegalStateException} before anything changes. Reaching a
  * limit returns {@link Admission.Exhausted}. A membership predicate that throws answers false where it throws and is
  * reported once.
+ *
+ * <p><b>Drawing.</b> The provider draws the live contributions, with their glow, in the frames it marks with
+ * {@link ProviderHandle#drawingContributions()}. At the end of every other world pass, and of every pass with no
+ * provider, OrthLib draws them plainly through the game's own fixed-function drawing: everything appears, nothing
+ * glows.
  *
  * <p><b>Retirement.</b> OrthLib retires a contribution when its lease closes, at the end of the client tick after its
  * source's {@code valid()} answers false, and when the client world its source names unloads, with or without a
@@ -112,8 +117,9 @@ public final class RenderInterface {
     }
 
     /**
-     * Registers emissive geometry that is not terrain, on the client thread. Without a provider it is accepted and
-     * never drawn. The admitted handle is the lease.
+     * Registers emissive geometry that is not terrain, on the client thread. The provider draws it in the frames it
+     * marks; OrthLib draws it plainly in every other frame, and in every frame without a provider. The admitted handle
+     * is the lease.
      *
      * @return the handle, or {@link Admission.Exhausted} if {@link #maxContributions()} contributions are live
      * @throws IllegalArgumentException if {@code kind} is retired or not this interface's
@@ -197,6 +203,10 @@ public final class RenderInterface {
 
     static void retireWorld(World world) {
         host.retireWorld(world);
+    }
+
+    static void endWorldPass(float partialTicks) {
+        host.endWorldPass(partialTicks);
     }
 
     private static BlockRenderLayer gameLayer(GameLayer layer) {

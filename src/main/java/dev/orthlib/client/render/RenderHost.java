@@ -26,8 +26,8 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * The state behind {@link RenderInterface}: its registry and what it reads from the game (the client thread, whether
- * mod loading has completed, Forge's current layer) and where it reports a consumer's failure. The game has one;
- * tests build their own.
+ * mod loading has completed, Forge's current layer), the game's drawing it draws contributions through where the
+ * provider does not, and where it reports a consumer's failure. The game has one; tests build their own.
  */
 final class RenderHost {
 
@@ -38,17 +38,39 @@ final class RenderHost {
         void set(@Nullable BlockRenderLayer layer);
     }
 
+    /**
+     * The game's own fixed-function drawing, through which OrthLib draws contributions plainly at the end of a world
+     * pass the provider has not marked. Client thread.
+     */
+    interface GameDrawing {
+        /** The frame the world pass drew, at {@code partialTicks}; {@code null} without a client world or view entity. */
+        @Nullable FrameView frame(float partialTicks);
+
+        /** Sets {@code state} and returns the game's buffer, begun in its mode and vertex format. */
+        BufferBuilder begin(PlainState state);
+
+        /** Draws the vertices written since {@link #begin}, or discards them; either way the buffer is free again. */
+        void end(boolean draw);
+
+        /** Puts back the state {@link #begin} changed; called once at the end of each world pass that called it. */
+        void restore();
+    }
+
     final RenderRegistry<IBlockState, EmissiveSource> registry;
     final ForgeLayer forgeLayer;
     private final BooleanSupplier clientThread;
     private final BooleanSupplier loadingComplete;
+    private final GameDrawing drawing;
     private final BiConsumer<String, Exception> failures;
+    // Whether the provider draws the contributions in the current world pass. Confined to the client thread.
+    private boolean drawnByProvider;
 
     RenderHost(BooleanSupplier clientThread, BooleanSupplier loadingComplete, ForgeLayer forgeLayer,
-            BiConsumer<String, Exception> failures) {
+            GameDrawing drawing, BiConsumer<String, Exception> failures) {
         this.clientThread = Objects.requireNonNull(clientThread);
         this.loadingComplete = Objects.requireNonNull(loadingComplete);
         this.forgeLayer = Objects.requireNonNull(forgeLayer);
+        this.drawing = Objects.requireNonNull(drawing);
         this.failures = Objects.requireNonNull(failures);
         this.registry = new RenderRegistry<>(this::requireClientThread);
     }
@@ -74,6 +96,7 @@ final class RenderHost {
                     ForgeHooksClient.setRenderLayer(layer);
                 }
             },
+            new FixedFunctionDrawing(),
             (message, failure) -> log.error(message, failure));
     }
 
@@ -123,20 +146,37 @@ final class RenderHost {
         Objects.requireNonNull(contribution);
         Objects.requireNonNull(buffer);
         Objects.requireNonNull(view);
-        if (!contribution.isLive()) return false;
-        EmissiveSource source = contribution.source();
-        String stage = "world";
+        return wanted(contribution, view) && written(contribution, buffer, view);
+    }
+
+    /** The provider states that it draws the contributions in the current world pass. */
+    void markDrawnByProvider() {
+        requireClientThread();
+        drawnByProvider = true;
+    }
+
+    /**
+     * At the end of each world pass: unless the provider marked it, draws every live contribution plainly through the
+     * game's drawing, in registration order. The mark is cleared either way, so each pass decides afresh.
+     */
+    void endWorldPass(float partialTicks) {
+        requireClientThread();
+        boolean marked = drawnByProvider;
+        drawnByProvider = false;
+        if (marked) return;
+        var contributions = registry.snapshot().contributions();
+        if (contributions.isEmpty()) return;
+        FrameView view = drawing.frame(partialTicks);
+        if (view == null) return;
+        boolean began = false;
         try {
-            World world = source.world();
-            if (world != null && world != view.world()) return false;
-            stage = "shouldDraw";
-            if (!source.shouldDraw(view)) return false;
-            stage = "write";
-            source.write(buffer, view);
-            return true;
-        } catch (Exception failure) {
-            retire(contribution, stage, failure);
-            return false;
+            for (var contribution : contributions) {
+                if (!wanted(contribution, view)) continue;
+                began = true;
+                draw(contribution, drawing.begin(PlainState.of(contribution.shape())), view);
+            }
+        } finally {
+            if (began) drawing.restore();
         }
     }
 
@@ -148,7 +188,7 @@ final class RenderHost {
             try {
                 valid = contribution.source().valid();
             } catch (Exception failure) {
-                retire(contribution, "valid", failure);
+                retire(contribution, threw("valid"), failure);
                 continue;
             }
             if (!valid) contribution.close();
@@ -164,17 +204,72 @@ final class RenderHost {
             try {
                 bound = contribution.source().world();
             } catch (Exception failure) {
-                retire(contribution, "world", failure);
+                retire(contribution, threw("world"), failure);
                 continue;
             }
             if (bound == world) contribution.close();
         }
     }
 
-    /** Retires a contribution whose source threw, then reports it; a retired contribution's source is not called again. */
-    private void retire(Contribution<EmissiveSource> contribution, String stage, Exception failure) {
+    /**
+     * Whether a contribution is to be written in this frame: it is live, its source names the frame's world or none,
+     * and its source's {@code shouldDraw} says so. A source's exception retires the contribution.
+     */
+    private boolean wanted(Contribution<EmissiveSource> contribution, FrameView view) {
+        if (!contribution.isLive()) return false;
+        EmissiveSource source = contribution.source();
+        String stage = "world";
+        try {
+            World world = source.world();
+            if (world != null && world != view.world()) return false;
+            stage = "shouldDraw";
+            return source.shouldDraw(view);
+        } catch (Exception failure) {
+            retire(contribution, threw(stage), failure);
+            return false;
+        }
+    }
+
+    /** Has the source write its vertices into {@code buffer}; its exception retires the contribution. */
+    private boolean written(Contribution<EmissiveSource> contribution, BufferBuilder buffer, FrameView view) {
+        try {
+            contribution.source().write(buffer, view);
+            return true;
+        } catch (Exception failure) {
+            retire(contribution, threw("write"), failure);
+            return false;
+        }
+    }
+
+    /**
+     * Has the source write into the game's begun buffer, then draws what it wrote, or discards it if the source threw.
+     * Either way the buffer is ended, an error included.
+     */
+    private void draw(Contribution<EmissiveSource> contribution, BufferBuilder buffer, FrameView view) {
+        boolean written = false;
+        try {
+            written = written(contribution, buffer, view);
+        } finally {
+            try {
+                drawing.end(written);
+            } catch (Exception failure) {
+                // The source left the buffer unusable, for instance by finishing it itself. One that threw is retired
+                // and reported already.
+                if (contribution.isLive()) {
+                    retire(contribution, "the buffer its source wrote into could not be drawn", failure);
+                }
+            }
+        }
+    }
+
+    private static String threw(String stage) {
+        return "its source threw from " + stage + "()";
+    }
+
+    /** Retires a contribution, then reports why; a retired contribution's source is not called again. */
+    private void retire(Contribution<EmissiveSource> contribution, String reason, Exception failure) {
         contribution.close();
-        report("Retired " + contribution + ": its source threw from " + stage + "()", failure);
+        report("Retired " + contribution + ": " + reason, failure);
     }
 
     /** Reporting never interrupts a frame, a tick or a meshing thread. */

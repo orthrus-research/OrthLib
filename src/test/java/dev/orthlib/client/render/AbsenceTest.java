@@ -16,8 +16,10 @@ import dev.orthlib.api.render.GameLayer;
 import dev.orthlib.api.render.LayerDefinition;
 import dev.orthlib.api.render.LayerRole;
 import dev.orthlib.client.render.RenderFixture.TestSource;
+import java.util.List;
 import java.util.Optional;
 import net.minecraft.util.BlockRenderLayer;
+import net.minecraft.world.World;
 import net.minecraftforge.event.world.WorldEvent;
 import net.minecraftforge.fml.common.gameevent.TickEvent;
 import org.junit.jupiter.api.AfterEach;
@@ -26,7 +28,8 @@ import org.junit.jupiter.api.Test;
 
 /**
  * The consumer's whole workflow with no provider installed: everything is admitted and answered with the same result
- * types, the game meshes the emissive layer in its cutout fallback, and nothing is drawn or glows.
+ * types, the game meshes the emissive layer in its cutout fallback, OrthLib draws the contributions plainly, and
+ * nothing glows.
  */
 class AbsenceTest {
 
@@ -61,19 +64,28 @@ class AbsenceTest {
         for (var capability : CAPABILITIES) assertFalse(RenderInterface.supports(capability), "Nothing glows");
         assertEquals(Optional.empty(), RenderInterface.provider());
 
-        var ringSource = new TestSource(world(true));
-        var particleSource = new TestSource(world(true));
+        World client = world(true);
+        fixture.drawing.world = client;
+        var ringSource = new TestSource(client);
+        var particleSource = new TestSource(client);
         var ring = contribute(OPAQUE_QUADS, main, ringSource);
         var particle = contribute(ALPHA_QUADS, heat, particleSource);
         assertTrue(ring.isLive() && particle.isLive(), "Contributions are accepted");
 
+        RenderFixture.endWorldPass(0.5f);
+        assertEquals(1, ringSource.writeCalls.get(), "The reactor ring is drawn");
+        assertEquals(1, particleSource.writeCalls.get(), "And so are the heat particles");
+        assertEquals(List.of(false, true), fixture.drawing.begun.stream().map(PlainState::blend).toList(),
+            "The ring opaque, the particles blended, both plainly: nothing glows");
+
         particleSource.valid = false;
         ContributionRetirement.clientTick(new TickEvent.ClientTickEvent(TickEvent.Phase.END));
         assertFalse(particle.isLive(), "Retirement happens without a provider");
-        ContributionRetirement.worldUnload(new WorldEvent.Unload(ringSource.world));
+        ContributionRetirement.worldUnload(new WorldEvent.Unload(client));
         assertFalse(ring.isLive());
-        assertEquals(0, ringSource.shouldDrawCalls.get() + ringSource.writeCalls.get()
-            + particleSource.shouldDrawCalls.get() + particleSource.writeCalls.get(), "Nothing is ever drawn");
+        RenderFixture.endWorldPass(0.5f);
+        assertEquals(2, ringSource.writeCalls.get() + particleSource.writeCalls.get(),
+            "A retired contribution is not drawn again");
     }
 
     @Test

@@ -4,8 +4,9 @@
  * {@link dev.orthlib.api.render.RenderProvider} and draws them. The {@link dev.orthlib.api.render.RenderRegistry}
  * admits declarations on its owner's thread, answers a full limit with a typed outcome, publishes immutable,
  * generation-numbered snapshots read on any thread and returns identity-safe leases. Consumers keep their effect
- * policy and the provider every pass, framebuffer, program and GL call; this package holds neither. The client entry,
- * with the Minecraft types and the absence answers, is {@code dev.orthlib.client.render.RenderInterface}.
+ * policy and the provider its passes, framebuffers and programs; this package holds neither. The client entry, with
+ * the Minecraft types, the absence answers and the drawing of contributions where no provider draws them, is
+ * {@code dev.orthlib.client.render.RenderInterface}.
  *
  * <p>Binary stability within major version 1: open-ended sets are final classes of constants
  * ({@link dev.orthlib.api.render.RenderCapability}), not enums; the version and limits are methods, not constants

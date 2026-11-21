@@ -6,8 +6,9 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * Emissive geometry that is not terrain, such as a machine's beam or a particle, written on request. Every method
- * runs on the client thread: {@link #valid()} at OrthLib's client tick, the others as the provider draws. A source
- * never begins, finishes or draws a buffer and makes no GL call.
+ * runs on the client thread: {@link #valid()} at OrthLib's client tick, the others as the provider draws, or as
+ * OrthLib draws in a frame the provider does not. A source never begins, finishes or draws a buffer and makes no GL
+ * call.
  *
  * <p>An exception from any method is caught at OrthLib's boundary, reported once, and retires that contribution only.
  */
@@ -26,8 +27,8 @@ public interface EmissiveSource {
     boolean shouldDraw(FrameView view);
 
     /**
-     * Writes the source's vertices into {@code buffer}, which the provider has begun in the contribution's layout
-     * and primitive, with positions relative to the frame's camera.
+     * Writes the source's vertices into {@code buffer}, which the provider, or OrthLib, has begun in the contribution's
+     * layout and primitive, with positions relative to the frame's camera.
      */
     void write(BufferBuilder buffer, FrameView view);
 }

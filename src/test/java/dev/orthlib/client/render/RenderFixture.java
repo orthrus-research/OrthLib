@@ -21,6 +21,7 @@ import dev.orthlib.api.render.RenderProvider;
 import dev.orthlib.api.render.RenderSnapshot;
 import dev.orthlib.api.render.VertexLayout;
 import java.lang.reflect.Field;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 import java.util.concurrent.Callable;
@@ -28,6 +29,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
+import java.util.function.Consumer;
 import java.util.function.Predicate;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.BufferBuilder;
@@ -38,11 +40,13 @@ import net.minecraft.world.DimensionType;
 import net.minecraft.world.World;
 import net.minecraft.world.WorldProvider;
 import net.minecraft.world.chunk.IChunkProvider;
+import net.minecraftforge.client.event.RenderWorldLastEvent;
 import org.jspecify.annotations.Nullable;
 
 /**
  * Installs a fresh host for one test, with the test's thread as the client thread, Forge's layer kept per thread as
- * Forge keeps it, a switch for mod loading having completed, and a failure log; restores the game's host after.
+ * Forge keeps it, a switch for mod loading having completed, a recorded fake of the game's drawing, and a failure
+ * log; restores the game's host after.
  */
 final class RenderFixture {
 
@@ -58,6 +62,7 @@ final class RenderFixture {
     final AtomicBoolean loadingComplete = new AtomicBoolean();
     /** Makes reporting itself fail. */
     volatile boolean reportsFail;
+    final FakeDrawing drawing = new FakeDrawing();
     final RenderHost host;
     private final RenderHost game = RenderInterface.host;
 
@@ -73,7 +78,7 @@ final class RenderFixture {
             public void set(@Nullable BlockRenderLayer layer) {
                 FORGE.set(layer);
             }
-        }, (message, failure) -> {
+        }, drawing, (message, failure) -> {
             if (reportsFail) throw new IllegalStateException("The log is gone");
             failures.add(message);
         });
@@ -167,6 +172,20 @@ final class RenderFixture {
         return result.get();
     }
 
+    /** Ends the current world pass, as the game does by posting its last world event at the given partial tick. */
+    static void endWorldPass(float partialTicks) {
+        AbsenceDrawing.worldPassEnd(new RenderWorldLastEvent(null, partialTicks));
+    }
+
+    /** Writes one quad, untextured or with blocks-atlas coordinates, as a source does into a buffer begun for it. */
+    static void quad(BufferBuilder buffer, boolean textured) {
+        for (int corner = 0; corner < 4; corner++) {
+            buffer.pos(corner & 1, 0, corner >> 1);
+            if (textured) buffer.tex(0.25, 0.5);
+            buffer.color(255, 128, 0, 255).endVertex();
+        }
+    }
+
     /** An emissive source that counts its calls and fails where told. */
     static final class TestSource implements EmissiveSource {
         volatile boolean valid = true;
@@ -176,6 +195,8 @@ final class RenderFixture {
         volatile @Nullable RuntimeException failWorld;
         volatile @Nullable RuntimeException failShouldDraw;
         volatile @Nullable Throwable failWrite;
+        /** What the source writes into the buffer it is given, before failing where told. */
+        volatile @Nullable Consumer<BufferBuilder> vertices;
         final AtomicInteger validCalls = new AtomicInteger();
         final AtomicInteger shouldDrawCalls = new AtomicInteger();
         final AtomicInteger writeCalls = new AtomicInteger();
@@ -209,11 +230,65 @@ final class RenderFixture {
         @Override
         public void write(BufferBuilder buffer, FrameView view) {
             writeCalls.incrementAndGet();
+            Consumer<BufferBuilder> writes = vertices;
+            if (writes != null) writes.accept(buffer);
             Throwable failure = failWrite;
             if (failure instanceof RuntimeException exception) throw exception;
             if (failure instanceof Error error) throw error;
             written = buffer;
             writtenView = view;
+        }
+    }
+
+    /**
+     * The game's drawing, recorded: the frame it reports, from a client world a test may change or remove; the state
+     * each contribution is begun in; the vertex count of each draw and the number of discards; and each restore. Its
+     * buffer is a real one, begun and finished as the game's is, so a source that finishes it itself makes the draw
+     * throw as the game's does.
+     */
+    static final class FakeDrawing implements RenderHost.GameDrawing {
+        static final double CAMERA_X = 8.5;
+        static final double CAMERA_Y = 70.25;
+        static final double CAMERA_Z = -12.75;
+
+        final BufferBuilder buffer = new BufferBuilder(256);
+        final Entity viewer = viewer();
+        volatile @Nullable World world = world(true);
+        final List<PlainState> begun = new ArrayList<>();
+        final List<Integer> drawn = new ArrayList<>();
+        int discarded;
+        int restored;
+
+        @Override
+        public @Nullable FrameView frame(float partialTicks) {
+            World client = world;
+            return client == null ? null : new FrameView(partialTicks, CAMERA_X, CAMERA_Y, CAMERA_Z, viewer, client);
+        }
+
+        @Override
+        public BufferBuilder begin(PlainState state) {
+            begun.add(state);
+            buffer.begin(state.mode(), state.format());
+            return buffer;
+        }
+
+        @Override
+        public void end(boolean draw) {
+            try {
+                buffer.finishDrawing();
+                if (draw) {
+                    drawn.add(buffer.getVertexCount());
+                } else {
+                    discarded++;
+                }
+            } finally {
+                buffer.reset();
+            }
+        }
+
+        @Override
+        public void restore() {
+            restored++;
         }
     }
 

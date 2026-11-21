@@ -148,14 +148,19 @@ class RetirementTest {
     }
 
     @Test
-    void withNoProviderAContributionIsNeverDrawnAndStillRetired() {
-        var source = new TestSource(world(true));
+    void withNoProviderAContributionIsDrawnUntilItIsRetired() {
+        var source = new TestSource(fixture.drawing.world);
         var contribution = contribute(OPAQUE_QUADS, main, source);
-        for (int i = 0; i < 3; i++) tick(TickEvent.Phase.END);
+        for (int i = 0; i < 3; i++) {
+            tick(TickEvent.Phase.END);
+            RenderFixture.endWorldPass(0.5f);
+        }
+        assertEquals(3, source.writeCalls.get(), "OrthLib draws it plainly in every frame");
         source.valid = false;
         tick(TickEvent.Phase.END);
         assertFalse(contribution.isLive());
-        assertEquals(0, source.shouldDrawCalls.get() + source.writeCalls.get(), "OrthLib never draws a contribution itself");
+        RenderFixture.endWorldPass(0.5f);
+        assertEquals(3, source.writeCalls.get(), "A retired contribution is not drawn again");
     }
 
     @Test

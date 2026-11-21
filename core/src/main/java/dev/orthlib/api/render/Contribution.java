@@ -2,8 +2,8 @@ package dev.orthlib.api.render;
 
 /**
  * An emissive contribution's handle and lease: geometry that is not terrain, written by its source into a buffer
- * the provider has begun in the contribution's shape, drawn into the scene and into its bloom kind's glow. Handles
- * compare by identity.
+ * begun in the contribution's shape. The provider draws it into the scene and into its bloom kind's glow; in a frame
+ * the provider does not draw it in, OrthLib's client draws it plainly, without glow. Handles compare by identity.
  *
  * <p>Closing the handle retires the contribution, on the registry's thread (another thread is refused and the
  * contribution stays live); closing it again does nothing. Retirement also happens when OrthLib's client finds the

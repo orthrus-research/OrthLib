@@ -5,8 +5,10 @@ import net.minecraft.entity.Entity;
 import net.minecraft.world.World;
 
 /**
- * The frame a provider is drawing, as its emissive sources see it: the partial tick, the camera's position (vertices
- * are written relative to it), the entity the frame is viewed from and the world drawn. Valid for that frame.
+ * The frame being drawn, as emissive sources see it: the partial tick, the camera's position (vertices are written
+ * relative to it), the entity the frame is viewed from and the world drawn. Valid for that frame. Where OrthLib draws
+ * the contributions, the camera is the render view entity's position interpolated at the partial tick, the point the
+ * game's world pass draws terrain and entities around, and the world is the client world.
  */
 public record FrameView(float partialTicks, double cameraX, double cameraY, double cameraZ, Entity viewer, World world) {
 
