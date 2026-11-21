@@ -23,6 +23,8 @@ sys.path.insert(0, str(ROOT / 'verification'))
 from evidence_inputs import source_digest, source_inputs
 from platform_target import load_target, resolve_jdk, validate_classfile, validate_runtime_properties
 
+_EXE = '.exe' if os.name == 'nt' else ''  # the JDK's launchers carry .exe only on Windows
+
 INJECTIONS = ('JAVA_TOOL_OPTIONS', '_JAVA_OPTIONS', 'JDK_JAVA_OPTIONS', 'JDK_AOT_VM_OPTIONS', 'CLASSPATH')
 PROBES = {'geometry': 'GeometryConsumerProbe', 'ray': 'RayAdmissionProbe'}
 
@@ -205,7 +207,7 @@ def main():
             'The installable SRG artifact is remapped; its separately executed lane and '
             'per-mapping baseline delta establish its qualification.')
         jdk = Path(resolve_jdk(target)['home'])
-        java, javac = jdk / 'bin/java.exe', jdk / 'bin/javac.exe'
+        java, javac = jdk / f'bin/java{_EXE}', jdk / f'bin/javac{_EXE}'
         result['jdkExecutables'] = {'java': describe(java), 'javac': describe(javac)}
         require(result['jdkExecutables']['java']['sha256'] == build['jdk']['javaExecutableSha256']
                 and result['jdkExecutables']['javac']['sha256'] == build['jdk']['javacExecutableSha256'],

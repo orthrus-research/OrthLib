@@ -62,6 +62,13 @@ The aggregate `build` also compiles and tests the MUI adapter. For a fresh build
 receipt binding sources, target, artifacts and test reports, use
 `python verification/build_receipt.py --run-id <fresh-run-id> --profile all`.
 
+### Continuous integration
+
+The jobs in `actions.toml` (`root`, then `all`) are the checks a change must pass. Workbench runs them from a
+clean clone on the pinned JDK, `wb run ci.run project=orthlib`, and `wb run ci.hook project=orthlib` installs the
+pre-push hook that refuses a commit whose tree has not passed them. Without Workbench,
+`orthrus-tools actions run ci` runs the same jobs in a checkout.
+
 The active development candidate is `build/libs/orthlib-0.5.0-dev.jar`. It embeds the core
 classes; install only that JAR for the mod. `core/build/libs/orthlib-core-0.5.0-dev.jar`
 is the separately testable data library, not an additional mod to install beside

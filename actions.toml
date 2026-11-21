@@ -1,0 +1,27 @@
+# OrthLib's jobs. Workbench runs them from a clean clone on the pinned Temurin 26.0.2.1+1
+# (`wb run ci.run project=orthlib`), and its pre-push hook refuses a commit whose tree has not passed them.
+# Without Workbench: `orthrus-tools actions run ci` in a checkout, with JAVA_HOME at that JDK.
+[settings]
+name = "orthlib"
+workflow = "ci"
+identity_files = ["{env.JAVA_HOME}/release"]
+
+[workflows]
+ci = ["root", "all"]
+
+[jobs.root]
+description = "Build and test root, core, testkit and mixinkit on their own (rootBuild), so optional MUI work cannot block them"
+locks = ["gradle"]
+memory = 6
+steps = [{ name = "rootBuild", run = ["bash", "gradlew", "rootBuild", "--no-daemon", "--console=plain"] }]
+
+[jobs.all]
+description = "The aggregate build with every focused test, the MUI adapter included; its result is reported as it is"
+needs = ["root"]
+locks = ["gradle"]
+memory = 6
+steps = [{ name = "build", run = ["bash", "gradlew", "build", "--no-daemon", "--console=plain"] }]
+
+[[quick.orthlib]]
+paths = ["docs/**", "*.md", "LICENSE", "NOTICE", "evidence/**"]
+jobs = []

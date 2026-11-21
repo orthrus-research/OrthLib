@@ -4,8 +4,8 @@ OrthLib is owned by Orthrus Research and managed by Zestehl. `origin` is
 `https://github.com/orthrus-research/OrthLib`. Auxiliary worktrees stay under
 `.worktrees/`.
 
-As of 9 November 2026 work happens on `main` with no retained auxiliary
-worktree: the October contracts branches were retired, and
+Live auxiliary worktrees are whatever `git worktree list` shows; do not rely on a list here. On 9 November
+2026 the October contracts branches were retired, and
 `feat/world-compatibility` and `feat/sampledtrack-nits` landed on `main`; their
 histories are archived outside the repository. The 6 November implementation
 was qualified through detached snapshots, listed here by name because evidence

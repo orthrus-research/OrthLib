@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 import struct
 import subprocess
@@ -10,6 +11,8 @@ import tempfile
 import unittest
 import warnings
 import zipfile
+
+_EXE = '.exe' if os.name == 'nt' else ''  # the JDK's launchers carry .exe only on Windows
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "verification"))
@@ -74,8 +77,8 @@ class ClassFileAuditTest(unittest.TestCase):
         cls.work = Path(cls.temporary.name)
         target = load_target(ROOT)
         jdk = resolve_jdk(target)
-        cls.java = Path(jdk["home"]) / "bin/java.exe"
-        javac = Path(jdk["home"]) / "bin/javac.exe"
+        cls.java = Path(jdk["home"]) / f"bin/java{_EXE}"
+        javac = Path(jdk["home"]) / f"bin/javac{_EXE}"
         cls.scanner = cls.work / "scanner"
         cls.classes = cls.work / "classes"
         cls.scanner.mkdir()

@@ -15,6 +15,8 @@ import subprocess
 import sys
 import zipfile
 
+_EXE = '.exe' if os.name == 'nt' else ''  # the JDK's launchers carry .exe only on Windows
+
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 GROUPS = ('geometry', 'items', 'surfaces', 'support', 'lifetime', 'composition', 'nested_items', 'render_edges', 'item_transparency', 'effect_failures', 'world_lighting', 'tile_failures', 'surface_lifecycle')
@@ -268,7 +270,7 @@ def validate_launch_binding(run: Path, plan: dict, acceptance: dict, runtime: di
     integer(plan.get('timeoutSeconds'), 'Coverage process timeout', 60, 900)
     argument_path = run / 'evidence/java.args'
     if (plan['argumentFile']['path'] != str(argument_path)
-            or plan.get('argv') != [str(Path(plan['java']['home']) / 'bin/java.exe'), '@' + str(argument_path)]):
+            or plan.get('argv') != [str(Path(plan['java']['home']) / f'bin/java{_EXE}'), '@' + str(argument_path)]):
         raise ValueError('Actual coverage launch does not use the checked pinned JDK/argument file')
     candidates = plan['candidateArtifacts']
     installed = plan['installedArtifacts']

@@ -20,6 +20,8 @@ ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / 'verification'))
 from platform_target import load_target, resolve_jdk, target_identity, verify_jdk
 
+_EXE = '.exe' if os.name == 'nt' else ''  # the JDK's launchers carry .exe only on Windows
+
 DEPENDENCIES = [
     ('org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar', 'jmh-core'),
     ('org/openjdk/jmh/jmh-generator-annprocess/1.37/jmh-generator-annprocess-1.37.jar', 'jmh-processor'),
@@ -100,8 +102,8 @@ def prepare(args, run):
     shutil.copyfile(PROFILE, run / 'registered-profile.md')
     snapshot = sources()
     classpath = os.pathsep.join([str(core_copy), *(entry['path'] for entry in dependencies)])
-    java = str(Path(jdk['home']) / 'bin/java.exe')
-    javac = str(Path(jdk['home']) / 'bin/javac.exe')
+    java = str(Path(jdk['home']) / f'bin/java{_EXE}')
+    javac = str(Path(jdk['home']) / f'bin/javac{_EXE}')
     flags = ['--release', '26', '--add-modules', 'jdk.incubator.vector', '-Xlint:all,-processing',
              '-cp', classpath, '-processorpath', classpath,
              '-processor', 'org.openjdk.jmh.generators.BenchmarkProcessor', '-d', str(run / 'classes')]
@@ -159,7 +161,7 @@ def verify(run):
 
 
 def jmh(manifest, run, phase):
-    java = str(Path(manifest['jdk']['home']) / 'bin/java.exe')
+    java = str(Path(manifest['jdk']['home']) / f'bin/java{_EXE}')
     argv = [java, '--add-modules=jdk.incubator.vector', '-cp', manifest['classpath'], 'org.openjdk.jmh.Main',
             r'.*TransformBench\.scalar' if phase == 'calibration' else r'.*TransformBench\.(scalar|vector)',
             '-f', '3', '-wi', '3', '-i', '5', '-w', '300ms', '-r', '300ms', '-t', '1',
