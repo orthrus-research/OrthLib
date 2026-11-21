@@ -67,7 +67,7 @@ glows.
 12. Absence is a full implementation: with no provider every operation answers with its usual result types, never a
     `null` or an exception because the provider is absent, and the contributions are drawn plainly as oracle 13
     states.
-13. At the end of each world pass (Forge's `RenderWorldLastEvent`, after its other handlers), unless the provider
+13. At the end of each world pass (Forge's `RenderWorldLastEvent`, before its other handlers), unless the provider
     marked that pass with `drawingContributions()`, OrthLib draws every live contribution whose world is the client
     world or none and whose `shouldDraw` answers true, in registration order, into the game's `Tessellator` buffer
     begun in its layout and primitive. `OPAQUE` draws with blending off and depth writes on; `ALPHA` with source alpha

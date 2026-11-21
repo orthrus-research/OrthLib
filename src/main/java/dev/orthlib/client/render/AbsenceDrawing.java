@@ -20,10 +20,13 @@ public final class AbsenceDrawing {
     private AbsenceDrawing() {}
 
     /**
-     * At the end of the world pass, after the event's other handlers: draws the contributions unless the provider
-     * marked the pass, and clears the mark. An event posted off the client thread draws nothing.
+     * At the end of the world pass, before the event's other handlers: draws the contributions unless the provider
+     * marked the pass, and clears the mark. First, because the state there is the state the world pass leaves, which
+     * no other handler has changed yet, and because the contributions are part of the world, as a provider draws them
+     * within the world pass, beneath what other handlers draw over the world. An event posted off the client thread
+     * draws nothing.
      */
-    @SubscribeEvent(priority = EventPriority.LOWEST)
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void worldPassEnd(RenderWorldLastEvent event) {
         if (RenderInterface.onClientThread()) RenderInterface.endWorldPass(event.getPartialTicks());
     }
