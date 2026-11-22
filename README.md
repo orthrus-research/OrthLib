@@ -1,20 +1,28 @@
 <p align="center"><img src=".github/assets/banner.svg" alt="OrthLib by Orthrus Research" width="100%"></p>
 
-**Status:** forthcoming. Licensed under the [Apache License 2.0](LICENSE); see [NOTICE](NOTICE) for the parts under
-their own licenses.
+<p align="center">
+<a href="#status"><img alt="Status: forthcoming" src="https://img.shields.io/badge/status-forthcoming-000000?style=flat-square&labelColor=000000"></a>
+<a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-000000?style=flat-square&labelColor=000000"></a>
+<a href="https://discord.gg/qCVqhXtSzR"><img alt="Discord" src="https://img.shields.io/badge/discord-join-000000?style=flat-square&labelColor=000000"></a>
+</p>
 
 OrthLib is a **CleanroomMC-only Minecraft 1.12.2 mod/library**, starting with
 OrthLib-owned presentation, validation and lifecycle contracts. Its platform
 policy pins **Java 26, the latest released CleanroomMC and its supplied LWJGL
 3.x**, with no support for earlier targets or other loaders.
 
-The [master plan 2](docs/master-plan-2.md) sequences rendering, geometry and world
+## Status
+
+Forthcoming: the repository is private until its first release, and the development candidate is
+0.5.0-dev. The [master plan 2](docs/master-plan-2.md) sequences rendering, geometry and world
 services around that policy; the [critique](docs/master-plan-critique.md) explains
 the revision. The selected target is **Temurin 26.0.2.1+1, Cleanroom 0.7.14-alpha
 and CleanroomGradle 0.23.0**, pinned in [the platform manifest](verification/platform.json).
 The build and verification harness now use that target. Earlier Java 25 receipts
 remain historical evidence only. Gradle remains
 pinned to 9.8.1 with the official distribution checksum.
+
+## What OrthLib provides
 
 The library provides immutable visual contracts, atomic leased registration,
 bounded decoding, guarded state changes and consumer-owned execution policies.
@@ -44,8 +52,7 @@ the completed plan and its conditional boundaries.
 full-footprint containment and owner-supplied loaded-only block observations.
 Signal menus, MUI widgets, GTCEu machine behavior and renderers belong to future consumers.
 
-
-## Build
+## Building from source
 
 Use the exact Temurin JDK recorded in the platform manifest. The build rejects
 a different runtime vendor/build and compiles production classes with `--release 26`:
@@ -210,6 +217,17 @@ The world-contract slice has its own [build and consumer receipt](evidence/world
 and [reproduction instructions](docs/world-contracts.md). It adds no Minecraft or
 Cubature adapter and does not qualify gameplay on either runtime.
 
+## Community
+
+Questions and discussion: [Discord](https://discord.gg/qCVqhXtSzR). Bugs and requests: this repository's issues. Security
+and private matters: admin@orthrus.cc. More about OrthLib:
+[orthrus.cc/projects/orthlib](https://orthrus.cc/projects/orthlib).
+
+## License
+
+OrthLib is offered under the [Apache License 2.0](LICENSE); see [NOTICE](NOTICE) for the parts under
+their own licenses.
+
 ## Source provenance
 
 The extraction derives from the Signal repository at
@@ -221,3 +239,9 @@ Signal's MIT notice in [NOTICE](NOTICE); no public publishing is configured yet.
 contracts and public-API integration are mapped in
 [consumer infrastructure provenance](docs/provenance/consumer-infrastructure.md)
 and [0.5 capability provenance](docs/provenance/capabilities-0.5.md).
+
+---
+
+<sub>OrthLib is an [Orthrus Research](https://orthrus.cc) project ·
+[All projects](https://orthrus.cc/projects) · [Texts](https://orthrus.cc/texts) ·
+[Discord](https://discord.gg/qCVqhXtSzR)</sub>
