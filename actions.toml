@@ -13,6 +13,8 @@ ci = ["root", "all"]
 description = "Build and test root, core, testkit and mixinkit on their own (rootBuild), so optional MUI work cannot block them"
 locks = ["gradle"]
 memory = 6
+# What it builds: kept by Workbench with its SHA-256 once the job passes, so consumers take these bytes.
+artifacts = ["build/libs/*.jar"]
 steps = [{ name = "rootBuild", run = ["bash", "gradlew", "rootBuild", "--no-daemon", "--console=plain"] }]
 
 [jobs.all]
