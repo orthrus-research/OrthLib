@@ -1,0 +1,37 @@
+# OrthLib's checks and the files its root build makes. Workbench runs them from a clean clone on the pinned Temurin
+# 26.0.2.1+1; a push needs the gate's checks passed, and OrthLib's set-named branch moves only by landing (wb land).
+schema = 1
+gate = ["root", "all"]
+
+[project]
+name = "orthlib"
+
+# What the root build makes, kept by Workbench with their SHA-256 once the check passes; consumers take these bytes.
+[artifacts.mod]
+check = "root"
+file = "build/libs/orthlib-*-dev.jar"
+
+[artifacts.mcp]
+check = "root"
+file = "build/libs/orthlib-*-mcp.jar"
+
+[artifacts.sources]
+check = "root"
+file = "build/libs/orthlib-*-sources.jar"
+
+[artifacts.mixinkit]
+check = "root"
+file = "mixinkit/build/libs/orthlib-mixinkit-*-dev.jar"
+
+[checks.root]
+description = "Build and test root, core, testkit and mixinkit on their own (rootBuild), so optional MUI work cannot block them"
+locks = ["gradle"]
+memory = 6
+steps = [{ name = "rootBuild", run = ["bash", "gradlew", "rootBuild", "--no-daemon", "--console=plain"] }]
+
+[checks.all]
+description = "The aggregate build with every focused test, the MUI adapter included; its result is reported as it is"
+needs = ["root"]
+locks = ["gradle"]
+memory = 6
+steps = [{ name = "build", run = ["bash", "gradlew", "build", "--no-daemon", "--console=plain"] }]

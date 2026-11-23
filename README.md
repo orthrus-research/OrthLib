@@ -71,10 +71,11 @@ receipt binding sources, target, artifacts and test reports, use
 
 ### Continuous integration
 
-The jobs in `actions.toml` (`root`, then `all`) are the checks a change must pass. Workbench runs them from a
-clean clone on the pinned JDK, `wb run ci.run project=orthlib`, and `wb run ci.hook project=orthlib` installs the
-pre-push hook that refuses a commit whose tree has not passed them. Without Workbench,
-`orthrus-tools actions run ci` runs the same jobs in a checkout.
+The gate's checks in `project.toml` (`root`, then `all`) are the checks a change must pass. Workbench runs them
+from a clean clone on the pinned JDK (`wb check` in a worktree), and the pre-push hook refuses a commit whose tree
+has not passed them. `main` is OrthLib's set-named branch: it moves only by landing (`wb land`), which records the
+commit and the SHA-256 of its JARs in the Set; a plain push to it is refused. Without Workbench,
+`orthrus-tools actions run gate` runs the same checks in a checkout.
 
 The active development candidate is `build/libs/orthlib-0.5.0-dev.jar`. It embeds the core
 classes; install only that JAR for the mod. `core/build/libs/orthlib-core-0.5.0-dev.jar`
