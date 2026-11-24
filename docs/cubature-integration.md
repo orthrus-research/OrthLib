@@ -14,9 +14,10 @@ participant is registered.
 The selected external input is Cubature commit
 `c3e240d12da170d3e3df33fa0644828d40d0b6f5`, runtime SHA-256
 `a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18`.
-The build reads it from the local input cache
-`.local/owner-qualification/cubature-c3e240d/` ([T1 random-tick owners](acceptance/t1-random-tick-owners.md)
-says how to fill it).
+The build takes Cubature as the set names it for OrthLib, from the Store by its
+SHA-256. A hold `cubature:mod@orthlib` is to keep OrthLib on these bytes while the
+rest of the set moves on; until it is landed, `cubatureBuild` compiles against
+Cubature's line.
 The exact sources JAR has SHA-256
 `5b1b62002a49b45b5a2e22ead1d36f53b79e0236a67695a4cb7fc1297f1ca234`;
 all 416 Java entries match the clean owner checkout byte for byte. See

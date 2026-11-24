@@ -1,18 +1,12 @@
 plugins {
     id 'java-library'
     id 'com.cleanroommc.cleanroomgradle'
+    id 'set.cleanroom'
 }
 
-ext.orthlibPlatform = new groovy.json.JsonSlurper().parse(file('verification/platform.json'))
-ext.cleanroom_version = orthlibPlatform.cleanroom.version
-if (orthlibPlatform.schema != 1 || orthlibPlatform.java.major != 26 || orthlibPlatform.preview != false) {
-    throw new GradleException('The production build requires the pinned Java 26 platform without preview features.')
-}
-if (System.getProperty('java.runtime.version') != orthlibPlatform.java.runtimeVersion ||
-        System.getProperty('java.vendor') != orthlibPlatform.java.vendor) {
-    throw new GradleException("Run Gradle with ${orthlibPlatform.java.vendor} ${orthlibPlatform.java.runtimeVersion}; " +
-        "observed ${System.getProperty('java.vendor')} ${System.getProperty('java.runtime.version')}.")
-}
+// The platform (Java, Cleanroom and its LWJGL, the JDK builds) comes from the set, which set.base reads and checks
+// the JDK against; set.cleanroom sets cleanroom_version from it.
+def javaFeature = set.platform().java as int
 
 group = 'dev.orthlib'
 version = mod_version
@@ -22,16 +16,8 @@ allprojects {
     repositories { mavenCentral() }
     plugins.withId('java') {
         java.toolchain {
-            languageVersion = JavaLanguageVersion.of(rootProject.orthlibPlatform.java.major as int)
+            languageVersion = JavaLanguageVersion.of(javaFeature)
             vendor = JvmVendorSpec.ADOPTIUM
-        }
-        tasks.withType(JavaCompile).configureEach {
-            doFirst {
-                def selected = javaCompiler.get().metadata
-                if (selected.javaRuntimeVersion != rootProject.orthlibPlatform.java.runtimeVersion) {
-                    throw new GradleException("Compiler JDK differs from the platform lock: ${selected.javaRuntimeVersion}")
-                }
-            }
         }
     }
     tasks.withType(Test).configureEach {
@@ -40,9 +26,6 @@ allprojects {
             jvmArgs '--illegal-final-field-mutation=deny'
         }
         doFirst {
-            if (javaLauncher.get().metadata.javaRuntimeVersion != rootProject.orthlibPlatform.java.runtimeVersion) {
-                throw new GradleException('Test launcher JDK differs from the platform lock.')
-            }
             def ioDirectory = new File(temporaryDir, 'io')
             ioDirectory.mkdirs()
             systemProperty 'java.io.tmpdir', ioDirectory.absolutePath
@@ -96,7 +79,7 @@ tasks.named('sourcesJar') { dependsOn 'generateModConstants' }
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-    options.release = orthlibPlatform.java.major as int
+    options.release = javaFeature
     options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
 }
 
@@ -111,8 +94,8 @@ jar {
     // One runtime JAR; core also builds alone for consumers and dependency-isolation tests.
     from(project(':core').sourceSets.main.output)
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib',
-        'Implementation-Version': project.version, 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id,
+        'Implementation-Version': project.version, 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest,
         // CleanMix registers the vanilla random-tick adapter's Mixin configuration before world classes load.
         'MixinConnector': 'dev.orthlib.mixin.OrthLibMixinConnector')
     from('NOTICE') { into 'META-INF' }
@@ -193,10 +176,10 @@ dependencies {
     muiTestRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
-// Optional owner integration is explicitly requested via cubatureBuild. Its exact
-// external artifact is independently qualified; the regular/root builds do not require it.
-def cubatureInput = providers.gradleProperty('orthlibCubatureJar').orElse(
-    layout.projectDirectory.file('.local/owner-qualification/cubature-c3e240d/Cubature-cleanroom.jar').asFile.absolutePath)
+// Optional owner integration is explicitly requested via cubatureBuild. The Cubature it compiles against is the file
+// the set names for OrthLib, from the Store by its SHA-256 (or a stand-in); setVerify re-hashes it before any compile.
+// The closure keeps it lazy: the regular and root builds never ask the Store for it.
+def cubatureInput = files({ set.jar('cubature') })
 dependencies {
     cubatureCompileOnly files(cubatureInput)
     cubatureTestImplementation files(cubatureInput)
@@ -204,17 +187,6 @@ dependencies {
     cubatureTestImplementation 'org.junit.jupiter:junit-jupiter:6.0.3'
     cubatureTestRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
-tasks.register('verifyCubatureIdentity') {
-    inputs.file(cubatureInput)
-    doLast {
-        def input = file(cubatureInput.get())
-        def actual = java.security.MessageDigest.getInstance('SHA-256').digest(input.bytes).encodeHex().toString()
-        if (actual != 'a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18') {
-            throw new GradleException('Cubature input differs from the qualified owner artifact lock.')
-        }
-    }
-}
-tasks.named('compileCubatureJava') { dependsOn 'verifyCubatureIdentity' }
 tasks.register('cubatureTest', Test) {
     testClassesDirs = sourceSets.cubatureTest.output.classesDirs
     classpath = sourceSets.cubatureTest.runtimeClasspath + configurations._cleanroomUserdevNatives
@@ -227,8 +199,8 @@ def cubatureJar = tasks.register('cubatureJar', Jar) {
     from sourceSets.cubature.output
     from('NOTICE') { into 'META-INF' }
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib Cubature integration',
-        'Implementation-Version': project.version, 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id)
+        'Implementation-Version': project.version, 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest)
 }
 def reobfCubatureJar = extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
     .classes('reobfCubatureJar', cubatureJar) {
@@ -287,8 +259,8 @@ tasks.register('muiJar', Jar) {
     from sourceSets.mui.output
     from('NOTICE') { into 'META-INF' }
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib MUI integration',
-        'Implementation-Version': project.version, 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id,
+        'Implementation-Version': project.version, 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest,
         'OrthLib-MUI-Baseline': '3.1.6-f2aa7210')
 }
 
@@ -314,8 +286,8 @@ tasks.register('nativeProbeJar', Jar) {
 tasks.register('platformProbeJar', Jar) {
     archiveClassifier = 'platform-probe-mcp'
     from sourceSets.platformProbe.output
-    manifest.attributes('ModType': 'CRL', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id)
+    manifest.attributes('ModType': 'CRL', 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest)
 }
 def reobfPlatformProbeJar = extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
     .classes('reobfPlatformProbeJar', tasks.named('platformProbeJar')) {
@@ -325,13 +297,12 @@ def reobfPlatformProbeJar = extensions.getByType(net.minecraftforge.renamer.grad
     }
 
 tasks.register('worldProbeJar', Jar) {
-    dependsOn 'verifyCubatureIdentity'
     archiveClassifier = 'world-probe-mcp'
     // Installed alongside the separately built platform probe, adapter and exact owner.
     from sourceSets.worldProbe.output
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib World Probe',
-        'Implementation-Version': '1', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id)
+        'Implementation-Version': '1', 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest)
 }
 extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
     .classes('reobfWorldProbeJar', tasks.named('worldProbeJar')) {
@@ -344,8 +315,8 @@ tasks.register('chunkProbeJar', Jar) {
     archiveClassifier = 'chunk-probe-mcp'
     from sourceSets.chunkProbe.output
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib Chunk Probe',
-        'Implementation-Version': '1', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id)
+        'Implementation-Version': '1', 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest)
 }
 extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
     .classes('reobfChunkProbeJar', tasks.named('chunkProbeJar')) {
@@ -358,8 +329,8 @@ tasks.register('meshProbeJar', Jar) {
     archiveClassifier = 'mesh-probe-mcp'
     from sourceSets.meshProbe.output
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib Mesh Probe',
-        'Implementation-Version': '1', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id)
+        'Implementation-Version': '1', 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest)
 }
 extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
     .classes('reobfMeshProbeJar', tasks.named('meshProbeJar')) {
@@ -372,8 +343,8 @@ tasks.register('coverageProbeJar', Jar) {
     archiveClassifier = 'coverage-probe-mcp'
     from sourceSets.coverageProbe.output
     manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib Coverage Probe',
-        'Implementation-Version': '1', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-        'OrthLib-Platform': orthlibPlatform.id)
+        'Implementation-Version': '1', 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest)
 }
 extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
     .classes('reobfCoverageProbeJar', tasks.named('coverageProbeJar')) {
@@ -395,8 +366,8 @@ extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
         archiveClassifier = "${capability}-probe-mcp"
         from sourceSets.platformProbe.output
         from fixture.output
-        manifest.attributes('ModType': 'CRL', 'OrthLib-Java-Version': orthlibPlatform.java.major.toString(),
-            'OrthLib-Platform': orthlibPlatform.id)
+        manifest.attributes('ModType': 'CRL', 'OrthLib-Java-Version': javaFeature.toString(),
+            'OrthLib-Platform': set.platformDigest)
     }
     extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
         .classes("reobf${capability.capitalize()}ProbeJar", archive) {

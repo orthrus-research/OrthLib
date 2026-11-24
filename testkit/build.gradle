@@ -16,7 +16,7 @@ dependencies {
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-    options.release = rootProject.orthlibPlatform.java.major as int
+    options.release = set.platform().java as int
     options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
 }
 

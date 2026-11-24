@@ -17,8 +17,9 @@ Forthcoming: the repository is private until its first release, and the developm
 0.5.0-dev. The [master plan 2](docs/master-plan-2.md) sequences rendering, geometry and world
 services around that policy; the [critique](docs/master-plan-critique.md) explains
 the revision. The selected target is **Temurin 26.0.2.1+1, Cleanroom 0.7.14-alpha
-and CleanroomGradle 0.23.0**, pinned in [the platform manifest](verification/platform.json).
-The build and verification harness now use that target. Earlier Java 25 receipts
+and CleanroomGradle 0.23.0**. The build takes them from the platform of the set it
+resolves; [the platform manifest](verification/platform.json) names the same target for the
+verification harness. Earlier Java 25 receipts
 remain historical evidence only. Gradle remains
 pinned to 9.8.1 with the official distribution checksum.
 

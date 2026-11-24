@@ -35,8 +35,8 @@ committed on named local branches under `.worktrees/`, based on the working
 branch tip, so a commit identifies the tested source.
 
 The current [master plan 2](master-plan-2.md) pins Java 26 and the latest released
-CleanroomMC. The build/harness now read the exact Java 26 target from
-`verification/platform.json`; [P0 validation](p0-validation.md) records the
+CleanroomMC. The build reads the Java 26 target from the set's platform and the
+verification harness from `verification/platform.json`; [P0 validation](p0-validation.md) records the
 current checks. Root runtime, optional MUI runtime, standalone
 core and development-only testkit artifacts are distinct; see the root README.
 Userdev checks create fresh project-owned `run/native/<id>` directories;
