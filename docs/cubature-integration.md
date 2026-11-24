@@ -11,13 +11,10 @@ worlds through Cubature's public `ICubicRandomTickListener`. Its mod,
 `orthlib_cubature`, binds one listener to each cubic server world only while a
 participant is registered.
 
-The selected external input is Cubature commit
-`c3e240d12da170d3e3df33fa0644828d40d0b6f5`, runtime SHA-256
-`a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18`.
-The build takes Cubature as the set names it for OrthLib, from the Store by its
-SHA-256. A hold `cubature:mod@orthlib` is to keep OrthLib on these bytes while the
-rest of the set moves on; until it is landed, `cubatureBuild` compiles against
-Cubature's line.
+The selected external input is the Cubature the set holds for OrthLib, the hold
+`cubature:mod@orthlib`, which records its commit and the runtime JAR's SHA-256.
+The build takes it as the set names it for OrthLib, from the Store by that
+SHA-256, so OrthLib stays on these bytes while the rest of the set moves on.
 The exact sources JAR has SHA-256
 `5b1b62002a49b45b5a2e22ead1d36f53b79e0236a67695a4cb7fc1297f1ca234`;
 all 416 Java entries match the clean owner checkout byte for byte. See
