@@ -7,17 +7,19 @@ gate = ["root", "all"]
 name = "orthlib"
 
 # What the root build makes, kept by Workbench with their SHA-256 once the check passes; consumers take these bytes.
+# Each pattern ends in the version's -dev, so a stand-in folder after a full assemble (which also writes the MUI
+# adapter's -dev-mui-mcp and -dev-mui-sources files) still has exactly one file for each.
 [artifacts.mod]
 check = "root"
 file = "build/libs/orthlib-*-dev.jar"
 
 [artifacts.mcp]
 check = "root"
-file = "build/libs/orthlib-*-mcp.jar"
+file = "build/libs/orthlib-*-dev-mcp.jar"
 
 [artifacts.sources]
 check = "root"
-file = "build/libs/orthlib-*-sources.jar"
+file = "build/libs/orthlib-*-dev-sources.jar"
 
 [artifacts.mixinkit]
 check = "root"
