@@ -53,7 +53,7 @@ class EnclosingMemberTest(unittest.TestCase):
 
 class PermalinkTest(unittest.TestCase):
     def test_round_trip(self):
-        url = workspace.permalink("orthrus-research/Cubature", "7c43f694f7e8bc374fb2d2975e1d08f96f6b8346", "src/A.java", 39)
+        url = workspace.permalink("orthrus-research/Cubature", "0123456789abcdef0123456789abcdef01234567", "src/A.java", 39)
         match = workspace.PERMALINK.fullmatch(url)
         self.assertEqual((match["repository"], match["path"], match["line"]), ("orthrus-research/Cubature", "src/A.java", "39"))
 
