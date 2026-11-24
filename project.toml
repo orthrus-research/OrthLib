@@ -27,11 +27,11 @@ file = "mixinkit/build/libs/orthlib-mixinkit-*-dev.jar"
 description = "Build and test root, core, testkit and mixinkit on their own (rootBuild), so optional MUI work cannot block them"
 locks = ["gradle"]
 memory = 6
-steps = [{ name = "rootBuild", run = ["bash", "gradlew", "rootBuild", "--no-daemon", "--console=plain"] }]
+steps = [{ name = "rootBuild", run = ["bash", "gradlew", "rootBuild", "--console=plain"] }]
 
 [checks.all]
 description = "The aggregate build with every focused test, the MUI adapter included; its result is reported as it is"
 needs = ["root"]
 locks = ["gradle"]
 memory = 6
-steps = [{ name = "build", run = ["bash", "gradlew", "build", "--no-daemon", "--console=plain"] }]
+steps = [{ name = "build", run = ["bash", "gradlew", "build", "--console=plain"] }]
