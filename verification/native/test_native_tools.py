@@ -4,6 +4,7 @@ from __future__ import annotations
 from copy import deepcopy
 import hashlib
 import json
+import os
 from pathlib import Path
 import struct
 import sys
@@ -49,17 +50,33 @@ def target_fixture() -> dict:
             "runtimeVersion": "26.0.2.1+1",
             "vendor": "Eclipse Adoptium",
         },
-        "cleanroom": {
-            "version": "0.7.14-alpha",
-            "commit": "a2d896c13355371b8f7c9b6ed807166cc4b1b3a2",
-        },
-        "cleanroomGradle": {
-            "version": "0.23.0",
-            "commit": "02fa296bd5efe96139f0dc0ff30e092348b7dabb",
-        },
+        "cleanroom": {"version": "0.7.14-alpha"},
+        "cleanroomGradle": {"version": "0.23.0"},
         "lwjgl": {"version": "3.4.3"},
         "preview": False,
     }
+
+
+def set_fixture() -> dict:
+    """The part of a set's set.json the target is read from."""
+    release = "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/"
+    return {"schema": 1, "projects": {}, "platform": {
+        "java": 26,
+        "jdk": {"26": {"build": "26.0.2.1+1",
+                       "linux": {"url": release + "OpenJDK26U-jdk_x64_linux_hotspot_26.0.2.1_1.tar.gz", "sha256": "0" * 64},
+                       "windows": {"url": release + "OpenJDK26U-jdk_x64_windows_hotspot_26.0.2.1_1.zip", "sha256": "1" * 64}}},
+        "cleanroom": {"version": "0.7.14-alpha", "lwjgl": "3.4.3"},
+        "cleanroomgradle": "0.23.0",
+        "gradle": {"version": "9.8.1"},
+    }}
+
+
+def write_set(root: Path, document: dict) -> dict:
+    """A set export beside root, and the environment that names it as a job's GRADLE_OPTS does."""
+    folder = root / "set-export"
+    folder.mkdir(exist_ok=True)
+    (folder / "set.json").write_text(json.dumps(document), encoding="utf-8")
+    return {"GRADLE_OPTS": f"-Dorg.gradle.project.set.dir={folder.as_posix()}"}
 
 
 def classfile_fixture(major: int = 70, minor: int = 0) -> bytes:
@@ -70,45 +87,61 @@ def classfile_fixture(major: int = 70, minor: int = 0) -> bytes:
 
 
 class PlatformTargetTest(unittest.TestCase):
-    def test_target_identity_covers_exact_manifest_bytes(self) -> None:
+    def test_target_is_the_platform_of_the_set(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
-            manifest = root / "verification/platform.json"
-            manifest.parent.mkdir()
-            content = (json.dumps(target_fixture(), indent=2) + "\n").encode()
-            manifest.write_bytes(content)
-            target = load_target(root)
-            identity = target_identity(root, target)
-            self.assertEqual(target_fixture(), target)
-            self.assertEqual(target["id"], identity["id"])
-            self.assertEqual(hashlib.sha256(content).hexdigest(), identity["sha256"])
-            manifest.write_bytes(content + b"\n")
-            self.assertNotEqual(identity["sha256"], target_identity(root, load_target(root))["sha256"])
+            document = set_fixture()
+            with patch.dict(os.environ, write_set(root, document)):
+                target = load_target(root)
+                identity = target_identity(root, target)
+                self.assertEqual(target_fixture(), target)
+                self.assertEqual(target["id"], identity["id"])
+                document["platform"]["gradle"]["version"] = "9.8.2"
+                write_set(root, document)
+                self.assertNotEqual(identity["sha256"], target_identity(root, load_target(root))["sha256"])
 
-    def test_invalid_or_legacy_target_is_rejected(self) -> None:
+    def test_the_set_is_found_by_its_mark(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            exports = root / "sets"
+            (exports / "abc123").mkdir(parents=True)
+            (exports / "abc123/set.json").write_text(json.dumps(set_fixture()), encoding="utf-8")
+            (root / ".set").write_text(json.dumps({"set": "abc123"}), encoding="utf-8")
+            checkout = root / "orthlib"
+            checkout.mkdir()
+            home = root / "gradle-home"
+            home.mkdir()
+            (home / "gradle.properties").write_text(f"set.home={exports.as_posix()}\n", encoding="utf-8")
+            with patch.dict(os.environ, {"GRADLE_OPTS": "", "GRADLE_USER_HOME": str(home)}):
+                self.assertEqual(target_fixture(), load_target(checkout))
+            nowhere = {"GRADLE_OPTS": "", "GRADLE_USER_HOME": str(root / "none")}
+            with patch.dict(os.environ, nowhere), self.assertRaises(ValueError):
+                load_target(checkout)
+
+    def test_invalid_or_legacy_platform_is_rejected(self) -> None:
         mutations = {
-            "legacy_java": lambda t: t["java"].update(major=25),
-            "legacy_bytecode": lambda t: t["java"].update(classfileMajor=69),
-            "preview_flag": lambda t: t.update(preview=True),
-            "preview_bytecode": lambda t: t["java"].update(classfileMinor=65535),
-            "bad_commit": lambda t: t["cleanroom"].update(commit="main"),
-            "missing_runtime": lambda t: t["java"].pop("runtimeVersion"),
-            "missing_vendor": lambda t: t["java"].pop("vendor"),
-            "wrong_schema": lambda t: t.update(schema=2),
-            "machine_jdk_location": lambda t: t["java"].update(defaultHome="C:/jdk26"),
+            "legacy_java": lambda d: d["platform"].update(java=25),
+            "missing_jdk": lambda d: d["platform"]["jdk"].clear(),
+            "inexact_runtime": lambda d: d["platform"]["jdk"]["26"].update(build="26"),
+            "unknown_vendor": lambda d: [system.update(url="https://example.test/jdk.zip")
+                                         for system in d["platform"]["jdk"]["26"].values() if isinstance(system, dict)],
+            "missing_cleanroom": lambda d: d["platform"].pop("cleanroom"),
+            "loose_cleanroom": lambda d: d["platform"]["cleanroom"].update(version="0.7"),
+            "loose_lwjgl": lambda d: d["platform"]["cleanroom"].update(lwjgl="3"),
+            "missing_cleanroomgradle": lambda d: d["platform"].pop("cleanroomgradle"),
+            "no_platform": lambda d: d.pop("platform"),
         }
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
-            manifest = root / "verification/platform.json"
-            manifest.parent.mkdir()
             for name, mutate in mutations.items():
-                target = target_fixture()
-                mutate(target)
-                manifest.write_text(json.dumps(target), encoding="utf-8")
-                with self.subTest(name=name), self.assertRaises(ValueError):
+                document = set_fixture()
+                mutate(document)
+                environment = write_set(root, document)
+                with self.subTest(name=name), patch.dict(os.environ, environment), self.assertRaises(ValueError):
                     load_target(root)
-            manifest.write_text("{", encoding="utf-8")
-            with self.assertRaises(ValueError):
+            environment = write_set(root, set_fixture())
+            (root / "set-export/set.json").write_text("{", encoding="utf-8")
+            with patch.dict(os.environ, environment), self.assertRaises(ValueError):
                 load_target(root)
 
     def test_classfile_requires_exact_major_and_nonpreview_minor(self) -> None:
@@ -228,8 +261,7 @@ class NativeToolsTest(unittest.TestCase):
                 path.write_text("fixture", encoding="utf-8")
             for relative in INPUT_TREES:
                 (root / relative).mkdir(parents=True, exist_ok=True)
-            manifest = root / "verification/platform.json"
-            manifest.write_text(json.dumps(target_fixture()), encoding="utf-8")
+            self.enterContext(patch.dict(os.environ, write_set(root, set_fixture())))
             platform = target_identity(root, load_target(root))
             run = root / "run/native/fixture"
             evidence = run / "evidence"

@@ -5,7 +5,7 @@ from the OrthLib mod, core, MUI adapter and testkit artifacts. It creates a fres
 `run/native/<run-id>/client` and a sibling evidence directory. It never opens a
 player world or connects to a server.
 
-After a build on the exact Java 26 target in `verification/platform.json`, with
+After a build on the exact Java 26 target of the set's platform, with
 source edits stopped for the duration of the run:
 
 ```powershell

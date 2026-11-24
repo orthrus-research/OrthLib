@@ -14,6 +14,9 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / 'verification'))
+from platform_target import load_target  # noqa: E402
+
 OLD_ROOT = '8a789b7eb5f969939f542bdc3a35675a71bcd8ba411baa824c7380f46fc1d390'
 OLD_SIDECAR = 'f5a0022f6ec43603b4ceb367cd7ad6890b7102877c2d5d4dc95970e7d8e8099e'
 APPROVED_SECTIONS = {
@@ -128,7 +131,7 @@ def validate_build(path, bound):
         source = (base / name).resolve(strict=True)
         require(source.is_relative_to(base), 'Source escapes build workspace')
         bound.file({'path': str(source), 'sha256': value})
-    require(read_json(base / 'verification/platform.json') == build['target'], 'Build target lock differs')
+    require(load_target(base) == build['target'], 'Build target differs from the set the build names')
     bound.tree(build['artifacts'], base)
     bound.tree(build['tests'], base)
     bound.file(build['log'], base)
@@ -153,7 +156,7 @@ def validate_build(path, bound):
 def validate_sources(old, new):
     roots = ('core/src/main/', 'src/main/', 'src/mui/', 'src/cubature/', 'testkit/src/main/')
     configurations = {'.gitignore', 'build.gradle', 'core/build.gradle', 'testkit/build.gradle',
-        'settings.gradle', 'gradle.properties', 'verification/platform.json', 'gradle/wrapper/gradle-wrapper.properties'}
+        'settings.gradle', 'gradle.properties', 'gradle/wrapper/gradle-wrapper.properties'}
     select = lambda source: {k: v for k, v in source.items() if k.startswith(roots) or k in configurations}
     before, after = select(old['source']['files']), select(new['source']['files'])
     require(before.keys() == after.keys(), 'Production/configuration source inventory changed')

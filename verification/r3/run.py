@@ -18,7 +18,7 @@ import zipfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "verification"))
-from platform_target import load_target, resolve_jdk, verify_jdk, validate_classfile
+from platform_target import load_target, resolve_jdk, set_file, verify_jdk, validate_classfile
 
 
 def read(path):
@@ -45,8 +45,7 @@ def record(path):
 
 def sources():
     paths = [*HERE.glob("*.py"), *HERE.glob("*.json"), *HERE.glob("src/**/*.java"),
-             *HERE.glob("native/**/*.java"), ROOT / "verification/platform.json",
-             ROOT / "verification/platform_target.py"]
+             *HERE.glob("native/**/*.java"), ROOT / "verification/platform_target.py"]
     return {str(p.relative_to(ROOT).as_posix()): sha(p) for p in sorted(set(paths))}
 
 
@@ -175,7 +174,7 @@ def main():
                "minecraftLaunched": False, "glContextCreated": False, "fullPackQualified": False}
     try:
         target = load_target(ROOT)
-        receipt["platform"] = {"target": target, **record(ROOT / "verification/platform.json")}
+        receipt["platform"] = {"target": target, **record(set_file(ROOT))}
         receipt["jdk"] = resolve_jdk(target)
         jdk = Path(receipt["jdk"]["home"])
         jdk_inputs = [jdk / "bin/java.exe", jdk / "bin/javac.exe", jdk / "release", jdk / "lib/modules", jdk / "bin/server/jvm.dll"]

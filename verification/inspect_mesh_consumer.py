@@ -14,7 +14,7 @@ from urllib.request import url2pathname
 import zipfile
 
 from evidence_inputs import source_digest, source_inputs
-from platform_target import load_target, resolve_jdk, target_identity, validate_classfile, verify_jdk
+from platform_target import load_target, resolve_jdk, set_file, target_identity, validate_classfile, verify_jdk
 
 ROOT = Path(__file__).resolve().parents[1]
 CORE_CHECKS = (
@@ -320,7 +320,7 @@ def main() -> int:
         result.update(platform=identity, jdk=jdk, exports=inspect_exports(core, artifact, target))
         inputs = {"coreArtifact": describe(core), "rootArtifact": describe(artifact),
                   "consumer": describe(ROOT / "verification/MeshConsumerProbe.java"),
-                  "runner": describe(Path(__file__)), "platform": describe(ROOT / "verification/platform.json"),
+                  "runner": describe(Path(__file__)), "platform": describe(set_file(ROOT)),
                   "platformHelper": describe(ROOT / "verification/platform_target.py"),
                   "sourceHelper": describe(ROOT / "verification/evidence_inputs.py"),
                   "profile": describe(ROOT / "docs/acceptance/r2-exported.md"),

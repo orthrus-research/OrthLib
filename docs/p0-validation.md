@@ -1,8 +1,7 @@
 # P0 Java 26 platform qualification
 
 P0 passed on 6 November 2026 for the tested Windows 11 x64 environment. The build
-and verification harness have migrated to the exact target in
-[`verification/platform.json`](../verification/platform.json): Temurin
+and verification harness have migrated to the exact target of the set's platform: Temurin
 26.0.2.1+1, Cleanroom 0.7.14-alpha, CleanroomGradle 0.23.0 and supplied LWJGL
 3.4.3. Production classes require 70.0; preview bytecode is rejected. The current
 artifact version is 0.4.0-dev.

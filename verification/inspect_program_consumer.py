@@ -11,7 +11,7 @@ import re
 import subprocess
 import zipfile
 
-from platform_target import load_target, resolve_jdk, target_identity, validate_classfile, verify_jdk
+from platform_target import load_target, resolve_jdk, set_file, target_identity, validate_classfile, verify_jdk
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -51,7 +51,7 @@ def main() -> int:
         for name in program_classes:
             validate_classfile(archive.read(name), target)
     retained_inputs = {"artifact": describe(artifact), "consumer": describe(ROOT / "verification/ProgramConsumerProbe.java"),
-                       "runner": describe(Path(__file__)), "platform": describe(ROOT / "verification/platform.json")}
+                       "runner": describe(Path(__file__)), "platform": describe(set_file(ROOT))}
     build = None
     if args.build_receipt:
         receipt = json.loads(args.build_receipt.read_text(encoding="utf-8"))

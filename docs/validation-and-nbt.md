@@ -102,8 +102,8 @@ material ownership belong to the consuming adapter or mod.
 
 ## Verification boundary
 
-Current compilation and runtime requirements are pinned to Java 26 in the
-[platform manifest](../verification/platform.json). The [implementation handoff](master-plan-2-completion.md)
+Current compilation and runtime requirements are the set's platform (Java 26), which the
+build and the verification harness read. The [implementation handoff](master-plan-2-completion.md)
 links current aggregate regression evidence; older results below retain their
 original toolchain and artifact identities.
 

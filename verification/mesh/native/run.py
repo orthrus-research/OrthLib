@@ -63,7 +63,7 @@ def timestamp():
 def source_files():
     paths = [*HERE.glob("*.py"), *HERE.glob("*.json"), *HERE.glob("*.md"), *HERE.glob("inputs/*"), *HERE.glob("src/**/*.java"),
              HERE.parent / "dependencies.json", HERE.parent / "native-plan-profile.json",
-             ROOT / "verification/platform.json", ROOT / "verification/platform_target.py"]
+             ROOT / "verification/platform_target.py"]
     for folder in ("core/src/main/java/dev/orthlib/api/mesh", "core/src/main/java/dev/orthlib/api/geometry",
                    "src/main/java/dev/orthlib/client/mesh"):
         paths.extend((ROOT / folder).rglob("*.java"))

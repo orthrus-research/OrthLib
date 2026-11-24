@@ -5,8 +5,11 @@ import java.security.MessageDigest
 
 gradle.projectsEvaluated {
     def project = gradle.rootProject
-    def targetFile = project.file('verification/platform.json')
-    def target = new JsonSlurper().parse(targetFile)
+    // The target is the platform of the set this build reads (verification/platform_target.py builds the same id),
+    // and its identity the set's platform digest.
+    def set = project.extensions.getByName('set')
+    def targetId = "orthlib-p0-java${set.platform().java}-cleanroom-${set.platform().cleanroom.version}".toString()
+    def platform = [id: targetId, sha256: set.platformDigest]
     def scenario = project.findProperty('orthlibNativeScenario')?.toString()
     def runId = project.findProperty('orthlibNativeRunId')?.toString()
     if (!(scenario in ['mui', 'base']) || runId == null || !(runId ==~ /[A-Za-z0-9][A-Za-z0-9._-]{0,79}/)) {
@@ -39,14 +42,13 @@ gradle.projectsEvaluated {
         systemProperty 'orthlib.verify.scenario', scenario
         systemProperty 'orthlib.verify.output', new File(runRoot, 'evidence').absolutePath
         systemProperty 'orthlib.verify.exit', 'true'
-        systemProperty 'orthlib.verify.targetId', target.id
-        systemProperty 'orthlib.verify.targetSha256', sha256(targetFile)
+        systemProperty 'orthlib.verify.targetId', targetId
+        systemProperty 'orthlib.verify.targetSha256', platform.sha256
         args '--width', '1280', '--height', '720'
         doFirst {
             def plan = new JsonSlurper().parse(new File(runRoot, 'launch.json'))
-            def platform = [id: target.id, sha256: sha256(targetFile)]
             if (plan.schema != 2 || plan.runId != runId || plan.scenario != scenario ||
-                plan.platform != platform || plan.target != target) {
+                plan.platform != platform || plan.target?.id != targetId) {
                 throw new GradleException('Native launch plan identity mismatch.')
             }
             def currentPaths = [] as Set

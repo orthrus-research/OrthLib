@@ -33,7 +33,7 @@ describe an external dependency's bytes, not an OrthLib compatibility lane.
 OrthLib's own source, tests, tools and runtime remain Java 26 only.
 
 Riven's current `docs/RUNTIME.md` selects Cleanroom 0.7.9-alpha. OrthLib's
-[platform lock](../verification/platform.json) selects 0.7.14-alpha and exact
+platform (the set's) selects 0.7.14-alpha and exact
 Temurin 26.0.2.1+1. Historical Riven runtime evidence cannot qualify the pinned
 owner on this OrthLib target. Owner sources were inspected without builds or
 launches. Any later native receipt must identify the exact adapter, owner JAR,

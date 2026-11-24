@@ -36,7 +36,7 @@ def write(path: Path, value):
 
 def source_hashes():
     paths = [*HERE.glob("*.py"), *HERE.glob("*.json"), *HERE.glob("src/**/*.java"),
-             ROOT / "verification/platform.json", ROOT / "verification/platform_target.py"]
+             ROOT / "verification/platform_target.py"]
     return {str(path.relative_to(ROOT)).replace("\\", "/"): digest(path) for path in sorted(paths)}
 
 

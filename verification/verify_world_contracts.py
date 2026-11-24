@@ -15,9 +15,10 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 from evidence_inputs import source_digest, source_inputs
+from platform_target import load_target
 
-# The Java release comes from the single target lock, verification/platform.json.
-JAVA_RELEASE = json.loads((Path(__file__).resolve().parent / 'platform.json').read_text(encoding='utf-8'))['java']['major']
+# The Java release comes from the platform of the set this checkout builds from.
+JAVA_RELEASE = load_target(Path(__file__).resolve().parents[1])['java']['major']
 CLASS_FILE_MAJOR = JAVA_RELEASE + 44
 WORLD_PACKAGE = 'dev/orthlib/api/world/'
 FOREIGN_PACKAGES = ('net/minecraft/', 'net/minecraftforge/', 'org/lwjgl/')

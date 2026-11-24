@@ -1,8 +1,13 @@
 # Focused verification
 
-All active verification uses the exact Java 26 JDK, Cleanroom release and supplied
-LWJGL version declared in `platform.json`. Stop source edits during a build or
-native run. Use a fresh run identifier for every invocation.
+All active verification uses the exact Java 26 JDK, Cleanroom release, CleanroomGradle
+and supplied LWJGL version of the set this checkout builds from: `platform_target.py`
+reads the set's `set.json` (its lines and platform) where the build does, from the
+`set.dir` Gradle property (a Workbench job passes it in `GRADLE_OPTS`) or the
+worktree's `.set` file under the Gradle home's `set.home`. A receipt's platform
+identity is the SHA-256 of that platform, the value the JARs carry as
+`OrthLib-Platform`. Stop source edits during a build or native run. Use a fresh run
+identifier for every invocation.
 
 Capture the aggregate build, including the actual optional MUI adapter tests:
 
@@ -40,7 +45,7 @@ The reference fixture is independent of build qualification. From the pinned JDK
 compile it against the exported core and Gson:
 
 ```powershell
-$env:JAVA_HOME = $env:ORTHLIB_JAVA_HOME   # the exact JDK verification/platform.json names
+$env:JAVA_HOME = $env:ORTHLIB_JAVA_HOME   # the exact JDK the set's platform names
 .\gradlew.bat :core:jar :core:writeVerificationClasspath
 $orthVersion = (Get-Content gradle.properties -Raw | ConvertFrom-StringData).mod_version
 $orthCoreJar = Join-Path 'core\build\libs' ('orthlib-core-' + $orthVersion + '.jar')

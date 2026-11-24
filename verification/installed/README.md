@@ -2,8 +2,8 @@
 
 This harness runs the root OrthLib SRG artifact with an opt-in SRG platform probe
 through the released Cleanroom Foundation bootstrap. It does not call `runClient`
-or use the Gradle userdev runtime. The current exact platform comes from
-`verification/platform.json`.
+or use the Gradle userdev runtime. The current exact platform is the platform
+of the set this checkout builds from (`verification/platform_target.py`).
 The bootstrap uses Foundation's normal default class loader; it does not opt into
 the alternative `foundation.loadsall` loader.
 

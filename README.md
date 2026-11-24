@@ -18,8 +18,8 @@ Forthcoming: the repository is private until its first release, and the developm
 services around that policy; the [critique](docs/master-plan-critique.md) explains
 the revision. The selected target is **Temurin 26.0.2.1+1, Cleanroom 0.7.14-alpha
 and CleanroomGradle 0.23.0**. The build takes them from the platform of the set it
-resolves; [the platform manifest](verification/platform.json) names the same target for the
-verification harness. Earlier Java 25 receipts
+resolves, and the verification harness reads the same platform from that set
+(`verification/platform_target.py`). Earlier Java 25 receipts
 remain historical evidence only. Gradle remains
 pinned to 9.8.1 with the official distribution checksum.
 

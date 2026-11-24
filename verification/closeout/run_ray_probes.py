@@ -21,7 +21,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'verification'))
 from evidence_inputs import source_digest, source_inputs
-from platform_target import load_target, resolve_jdk, validate_classfile, validate_runtime_properties
+from platform_target import load_target, resolve_jdk, set_file, validate_classfile, validate_runtime_properties
 
 _EXE = '.exe' if os.name == 'nt' else ''  # the JDK's launchers carry .exe only on Windows
 
@@ -184,7 +184,7 @@ def main():
                     'Consumer source is not bound to build')
         result['sourceInputs'] = [describe(path) for path in source_paths + [Path(__file__),
             ROOT / 'verification/evidence_inputs.py', ROOT / 'verification/platform_target.py',
-            candidate / 'verification/platform.json']]
+            set_file(candidate)]]
         artifacts = {}
         for role in ('core', 'runtime', 'development'):
             row = build['artifacts'][role]
