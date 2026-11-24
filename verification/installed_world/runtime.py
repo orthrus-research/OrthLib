@@ -15,15 +15,20 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "verification"))
 from evidence_inputs import source_inputs, source_digest
-from platform_target import load_target, resolve_jdk, target_identity, verify_jdk, validate_classfile
+from platform_target import held, load_target, resolve_jdk, target_identity, verify_jdk, validate_classfile
 from installed import runtime as base
 
 RUNS = ROOT / "run/installed-world"
-CUBATURE_SHA256 = "a8709af51acbd5f1b8d8d17f2e22e2563906d3ded190c6e9eeab54f4846bab18"
-CUBATURE_COMMIT = "c3e240d12da170d3e3df33fa0644828d40d0b6f5"
+# The Cubature of the adapter's native qualification: the set holds it for OrthLib, by commit and SHA-256.
+CUBATURE_HOLD = "cubature:mod@orthlib"
 ROLES = {"orthlib", "probe", "worldProbe", "adapter", "cubature"}
 read, write, digest, describe = base.read, base.write, base.digest, base.describe
 verify_record, source_path = base.verify_record, base.source_path
+
+
+def cubature() -> dict:
+    """The held Cubature's commit, SHA-256 and file name, read from the set this checkout builds from."""
+    return held(ROOT, CUBATURE_HOLD, "mod")
 
 
 def run_path(run_id: str) -> Path:
@@ -57,9 +62,10 @@ def inspect_artifact(path: Path, role: str, target: dict, version: str) -> dict:
     if role not in ROLES or path.suffix != ".jar" or "-mcp" in path.stem.lower() or "userdev" in path.stem.lower():
         raise ValueError("Select an installable SRG artifact with a known world-fixture role")
     if role == "cubature":
-        if digest(path) != CUBATURE_SHA256:
-            raise ValueError("Cubature must match the exact current owner runtime pin")
-        return {"role": role, "ownerCommit": CUBATURE_COMMIT, **describe(path)}
+        owner = cubature()
+        if digest(path) != owner["sha256"]:
+            raise ValueError(f"Cubature must match the exact current owner runtime the set holds ({CUBATURE_HOLD})")
+        return {"role": role, "ownerCommit": owner["commit"], **describe(path)}
     with zipfile.ZipFile(path) as archive:
         names = archive.namelist()
         if len(names) != len(set(names)):
@@ -237,7 +243,7 @@ def verify_plan(run: Path, plan: dict, *, before_launch: bool) -> None:
     for inventory in (plan["candidateArtifacts"], plan["installedArtifacts"]):
         if len(inventory) != len(ROLES) or {row["role"] for row in inventory} != ROLES:
             raise ValueError("World artifact role inventory differs")
-        if next(row["sha256"] for row in inventory if row["role"] == "cubature") != CUBATURE_SHA256:
+        if next(row["sha256"] for row in inventory if row["role"] == "cubature") != cubature()["sha256"]:
             raise ValueError("Cubature runtime identity differs")
     original = {row["role"]: row for row in plan["candidateArtifacts"]}
     if any(any(row[key] != original[row["role"]][key] for key in ("sha256", "bytes")) for row in plan["installedArtifacts"]):

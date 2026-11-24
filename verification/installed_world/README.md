@@ -2,16 +2,19 @@
 
 This separate W0 harness uses the exact installed Cleanroom runtime cache and
 Java lock. It installs only the root OrthLib JAR, platform probe, world probe,
-optional Cubature adapter, and pinned external Cubature runtime. All OrthLib
-classes must be ordinary Java 26 bytecode. The owner JAR is admitted by its exact
-SHA-256; its historical build toolchain is not an OrthLib support lane.
+optional Cubature adapter, and the external Cubature runtime the set holds for
+OrthLib (`cubature:mod@orthlib`). All OrthLib classes must be ordinary Java 26
+bytecode. The owner JAR is admitted by the exact SHA-256 that hold names, and its
+commit is recorded from it; its historical build toolchain is not an OrthLib
+support lane.
 
 Build the SRG artifacts with the pinned JDK, then preserve their source generation
 until collection. These example names must match the actual build output:
 
 ```powershell
 $runtime = '.local/installed-runtime/orthlib-p0-java26-cleanroom-0.7.14-alpha/runtime.json'
-$owner = '.local/owner-qualification/cubature-c3e240d/Cubature-cleanroom.jar'
+# The held Cubature, in the Store's files/ by the SHA-256 set.json's cubature:mod@orthlib names:
+$owner = '<store>/files/<sha256>/Cubature-cleanroom.jar'
 python verification/installed_world/runtime.py prepare w0-server-001 --scenario server `
   --runtime $runtime --candidate build/libs/orthlib-0.5.0-dev.jar `
   --probe build/libs/orthlib-0.5.0-dev-platform-probe.jar `

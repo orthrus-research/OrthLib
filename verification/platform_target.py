@@ -52,6 +52,19 @@ def set_file(root: Path) -> Path:
     return path
 
 
+def held(root: Path, key: str, artifact: str) -> dict:
+    """One artifact of a hold in the set this checkout builds from, as ``{"commit", "sha256", "file"}``: an input
+    OrthLib's evidence stays on until it is requalified, such as the Cubature of the adapter's native qualification
+    (``cubature:mod@orthlib``)."""
+    document = json.loads(set_file(root).read_text(encoding="utf-8"))
+    try:
+        hold = document["holds"][key]
+        entry = hold["artifacts"][artifact]
+        return {"commit": str(hold["commit"]), "sha256": str(entry["sha256"]), "file": str(entry["file"])}
+    except (KeyError, TypeError):
+        raise ValueError(f"The set holds no {artifact} for {key}") from None
+
+
 def target_of(document: dict) -> dict:
     """The production target the set's platform names: its Java and exact JDK build, Cleanroom, CleanroomGradle and
     the loader-supplied LWJGL. OrthLib ships ordinary bytecode for that Java, never preview."""
