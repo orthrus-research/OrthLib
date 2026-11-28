@@ -53,6 +53,32 @@ the completed plan and its conditional boundaries.
 full-footprint containment and owner-supplied loaded-only block observations.
 Signal menus, MUI widgets, GTCEu machine behavior and renderers belong to future consumers.
 
+## Depending on OrthLib
+
+From its first release, OrthLib is published as `cc.orthrus:orthlib` at
+[maven.orthrus.cc](https://maven.orthrus.cc). A build compiles against the production JAR and runs its
+development client and tests on the JAR that names Minecraft by development names (classifier `mcp`):
+
+```groovy
+repositories {
+    maven {
+        url = 'https://maven.orthrus.cc'
+        content { includeGroupAndSubgroups 'cc.orthrus' }
+    }
+}
+
+dependencies {
+    compileOnly 'cc.orthrus:orthlib:<version>'
+    runtimeOnly 'cc.orthrus:orthlib:<version>:mcp'
+    testCompileOnly 'cc.orthrus:orthlib:<version>:mcp'
+}
+```
+
+The POM declares no dependencies: core is inside the JAR, and Minecraft, Cleanroom and their libraries come
+with the game. Players install the production JAR as a mod. The Maven group names where OrthLib is published;
+its Java packages stay `dev.orthlib.*`. `.\gradlew.bat publishToMavenLocal` puts the same publication in the
+local Maven repository, to try a consumer against a build of your own.
+
 ## Building from source
 
 Use the exact Temurin JDK recorded in the platform manifest. The build rejects

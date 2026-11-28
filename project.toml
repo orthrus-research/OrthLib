@@ -21,6 +21,12 @@ file = "build/libs/orthlib-*-dev-mcp.jar"
 check = "root"
 file = "build/libs/orthlib-*-dev-sources.jar"
 
+# The Maven POM of cc.orthrus:orthlib (build.gradle, publishing). A publish to https://maven.orthrus.cc takes mod,
+# mcp, sources and this; Workbench names it orthlib-<version>.pom.
+[artifacts.pom]
+check = "root"
+file = "build/publications/orthlib/pom-default.xml"
+
 [artifacts.mixinkit]
 check = "root"
 file = "mixinkit/build/libs/orthlib-mixinkit-*-dev.jar"

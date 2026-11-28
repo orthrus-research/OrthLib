@@ -1,5 +1,6 @@
 plugins {
     id 'java-library'
+    id 'maven-publish'
     id 'com.cleanroommc.cleanroomgradle'
     id 'set.cleanroom'
 }
@@ -106,6 +107,48 @@ jar {
 sourcesJar {
     from(project(':core').sourceSets.main.allSource)
     from('NOTICE') { into 'META-INF' }
+}
+
+// The Maven publication: cc.orthrus:orthlib, as https://maven.orthrus.cc serves it. Three JARs: the production JAR,
+// which a build compiles against; the JAR that names Minecraft by development names (classifier mcp), which a
+// development client and tests run; and the sources. The POM declares no dependencies: core is inside the JAR, and
+// Minecraft, Cleanroom and their libraries come with the game. There is no Gradle module file, so a classifier picks
+// a JAR the same way in Gradle and in Maven. Nothing here uploads: Workbench publishes the files CI keeps
+// (project.toml), this POM among them, and publishToMavenLocal puts the same layout in the local Maven repository.
+publishing {
+    publications {
+        orthlib(MavenPublication) {
+            artifactId = 'orthlib'
+            artifact tasks.named('reobfJar').get()
+            artifact tasks.named('jar')
+            artifact tasks.named('sourcesJar')
+            pom {
+                name = 'OrthLib'
+                description = 'A CleanroomMC-only library mod for Minecraft 1.12.2: presentation, validation and ' +
+                    'lifecycle contracts, and the render interface.'
+                url = 'https://orthrus.cc/projects/orthlib'
+                licenses {
+                    license {
+                        name = 'Apache-2.0'
+                        url = 'https://www.apache.org/licenses/LICENSE-2.0'
+                        distribution = 'repo'
+                    }
+                }
+                organization {
+                    name = 'Orthrus Research'
+                    url = 'https://orthrus.cc'
+                }
+                developers {
+                    developer {
+                        id = 'orthrus-research'
+                        name = 'Orthrus Research'
+                        url = 'https://orthrus.cc'
+                    }
+                }
+                // The scm block joins when the repository is public; until then its address answers no one.
+            }
+        }
+    }
 }
 
 test {
@@ -386,8 +429,10 @@ tasks.register('rootCheck') {
 }
 tasks.register('rootAssemble') {
     group = 'build'
-    description = 'Assembles root, core, testkit and mixinkit without optional adapters or fixtures.'
-    dependsOn 'jar', 'reobfJar', 'sourcesJar', ':core:assemble', ':testkit:assemble', ':mixinkit:assemble'
+    description = 'Assembles root, core, testkit and mixinkit, and the Maven POM, without optional adapters or ' +
+        'fixtures.'
+    dependsOn 'jar', 'reobfJar', 'sourcesJar', 'generatePomFileForOrthlibPublication', ':core:assemble',
+        ':testkit:assemble', ':mixinkit:assemble'
 }
 tasks.register('rootBuild') {
     group = 'build'
