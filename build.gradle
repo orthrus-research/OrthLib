@@ -8,7 +8,9 @@ plugins {
 // the JDK against; set.cleanroom sets cleanroom_version from it.
 def javaFeature = set.platform().java as int
 
-group = 'dev.orthlib'
+// The Maven group is Orthrus Research's, the one https://maven.orthrus.cc and Maven Central publish under. The
+// Java packages stay dev.orthlib.*: the group names where a JAR is published, not the code in it.
+group = 'cc.orthrus'
 version = mod_version
 base.archivesName = 'orthlib'
 
