@@ -7,29 +7,30 @@ gate = ["root", "all"]
 name = "orthlib"
 
 # What the root build makes, kept by Workbench with their SHA-256 once the check passes; consumers take these bytes.
-# Each pattern ends in the version's -dev, so a stand-in folder after a full assemble (which also writes the MUI
-# adapter's -dev-mui-mcp and -dev-mui-sources files) still has exactly one file for each.
+# The build puts each file alone in a folder of build/publication (publicationFiles in build.gradle), so each glob
+# finds exactly one file whatever the version is, a -dev build's or a release's, and in a stand-in folder after a
+# full assemble, whose build/libs also holds the MUI adapter's files.
 [artifacts.mod]
 check = "root"
-file = "build/libs/orthlib-*-dev.jar"
+file = "build/publication/mod/*.jar"
 
 [artifacts.mcp]
 check = "root"
-file = "build/libs/orthlib-*-dev-mcp.jar"
+file = "build/publication/mcp/*.jar"
 
 [artifacts.sources]
 check = "root"
-file = "build/libs/orthlib-*-dev-sources.jar"
+file = "build/publication/sources/*.jar"
 
 # The Maven POM of cc.orthrus:orthlib (build.gradle, publishing). A publish to https://maven.orthrus.cc takes mod,
 # mcp, sources and this; Workbench names it orthlib-<version>.pom.
 [artifacts.pom]
 check = "root"
-file = "build/publications/orthlib/pom-default.xml"
+file = "build/publication/pom/pom-default.xml"
 
 [artifacts.mixinkit]
 check = "root"
-file = "mixinkit/build/libs/orthlib-mixinkit-*-dev.jar"
+file = "build/publication/mixinkit/*.jar"
 
 [checks.root]
 description = "Build and test root, core, testkit and mixinkit on their own (rootBuild), so optional MUI work cannot block them"

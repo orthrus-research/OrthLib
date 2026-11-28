@@ -151,6 +151,18 @@ publishing {
     }
 }
 
+// The files CI keeps (project.toml), each alone in a folder of build/publication, so the glob that finds it matches
+// exactly one file whatever the version is, a -dev build's or a release's: build/libs also holds the adapters' and
+// fixtures' JARs, which share every prefix. A Sync, so a file of an earlier version never lingers beside it.
+def publicationFiles = tasks.register('publicationFiles', Sync) {
+    into layout.buildDirectory.dir('publication')
+    into('mod') { from(tasks.named('reobfJar')) { include '*.jar' } }
+    into('mcp') { from(tasks.named('jar')) }
+    into('sources') { from(tasks.named('sourcesJar')) }
+    into('pom') { from(tasks.named('generatePomFileForOrthlibPublication')) }
+    into('mixinkit') { from({ project(':mixinkit').tasks.named('jar') }) }
+}
+
 test {
     useJUnitPlatform()
     classpath += configurations._cleanroomUserdevNatives
@@ -429,10 +441,10 @@ tasks.register('rootCheck') {
 }
 tasks.register('rootAssemble') {
     group = 'build'
-    description = 'Assembles root, core, testkit and mixinkit, and the Maven POM, without optional adapters or ' +
+    description = 'Assembles root, core, testkit and mixinkit, and the files CI keeps, without optional adapters or ' +
         'fixtures.'
-    dependsOn 'jar', 'reobfJar', 'sourcesJar', 'generatePomFileForOrthlibPublication', ':core:assemble',
-        ':testkit:assemble', ':mixinkit:assemble'
+    dependsOn 'jar', 'reobfJar', 'sourcesJar', publicationFiles, ':core:assemble', ':testkit:assemble',
+        ':mixinkit:assemble'
 }
 tasks.register('rootBuild') {
     group = 'build'
@@ -444,8 +456,9 @@ tasks.named('check') { dependsOn 'muiTest' }
 // limited to shipped root/core/testkit/mixinkit and MUI; owner adapters and native fixtures
 // have explicit build/qualification tasks and must not become mandatory inputs.
 tasks.named('assemble') {
-    setDependsOn(['jar', 'reobfJar', 'sourcesJar', ':core:assemble', ':testkit:assemble', ':mixinkit:assemble',
-                  reobfMuiJar, 'muiSourcesJar'])
+    // publicationFiles too, so a folder assembled in full serves as a stand-in: the set finds its files there.
+    setDependsOn(['jar', 'reobfJar', 'sourcesJar', publicationFiles, ':core:assemble', ':testkit:assemble',
+                  ':mixinkit:assemble', reobfMuiJar, 'muiSourcesJar'])
 }
 
 cleanroom {
