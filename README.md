@@ -81,6 +81,11 @@ local Maven repository, to try a consumer against a build of your own.
 
 ## Building from source
 
+The build reads the set: `set.pin` names the revision of
+[orthrus-set](https://github.com/orthrus-research/orthrus-set) it builds against, which `settings.gradle` clones once
+into the Gradle user home (a Workbench worktree's `.set`, or `-Pset.dir=<clone of the Set>`, comes first). The Java 8
+toolchain the reobfuscation needs is downloaded from the platform's JDK builds when the machine lacks it.
+
 Use the exact Temurin JDK recorded in the platform manifest. The build rejects
 a different runtime vendor/build and compiles production classes with `--release 26`:
 
