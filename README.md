@@ -13,8 +13,8 @@ policy pins **Java 26, the latest released CleanroomMC and its supplied LWJGL
 
 ## Status
 
-Forthcoming: the repository is private until its first release, and the development candidate is
-0.5.0-dev. The [master plan 2](docs/master-plan-2.md) sequences rendering, geometry and world
+Forthcoming: the repository is private until its first release, 0.5.0 ([changelog](CHANGELOG.md)).
+The [master plan 2](docs/master-plan-2.md) sequences rendering, geometry and world
 services around that policy; the [critique](docs/master-plan-critique.md) explains
 the revision. The selected target is **Temurin 26.0.2.1+1, Cleanroom 0.7.14-alpha
 and CleanroomGradle 0.23.0**. The build takes them from the platform of the set it
@@ -109,17 +109,17 @@ has not passed them. `main` is OrthLib's set-named branch: it moves only by land
 commit and the SHA-256 of its JARs in the Set; a plain push to it is refused. Without Workbench,
 `orthrus-tools actions run gate` runs the same checks in a checkout.
 
-The active development candidate is `build/libs/orthlib-0.5.0-dev.jar`. It embeds the core
-classes; install only that JAR for the mod. `core/build/libs/orthlib-core-0.5.0-dev.jar`
+The release is `build/libs/orthlib-0.5.0.jar`. It embeds the core
+classes; install only that JAR for the mod. `core/build/libs/orthlib-core-0.5.0.jar`
 is the separately testable data library, not an additional mod to install beside
 OrthLib. A matching sources JAR is produced. Dependencies are resolved through
 the declared repositories; no local Signal/MUI/GTCEu binary is required to build.
-`testkit/build/libs/orthlib-testkit-0.5.0-dev.jar` and
-`mixinkit/build/libs/orthlib-mixinkit-0.5.0-dev.jar` are separate development libraries;
+`testkit/build/libs/orthlib-testkit-0.5.0.jar` and
+`mixinkit/build/libs/orthlib-mixinkit-0.5.0.jar` are separate development libraries;
 they are excluded from both runtime artifacts.
 
 Consumers using the optional MUI bridge also install
-`build/libs/orthlib-0.5.0-dev-mui.jar` and exact external CleanroomMC MUI 3.1.6.
+`build/libs/orthlib-0.5.0-mui.jar` and exact external CleanroomMC MUI 3.1.6.
 The adapter is absent from the root/core artifacts and has no automatic hooks.
 The build verifies the official MUI archive hashes and produces separate MCP
 development and remapped installable artifacts. See the [integration example](docs/mui-integration.md).

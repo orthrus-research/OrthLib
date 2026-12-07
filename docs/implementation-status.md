@@ -6,8 +6,9 @@ The [7 November completion audit](master-plan-2-closeout.md) repairs ray
 normalization admission, passes 351 aggregate tests, exported regressions and
 five fresh installed profiles, and records the exact changed-class inheritance.
 Earlier counts and artifact identities below remain those of their named runs.
-The active development candidate is 0.5.0-dev; P0's 0.4.0-dev artifacts and
-receipts remain preserved. Source and artifact hashes identify each qualification.
+The release is 0.5.0, cut from the 0.5.0-dev line; the qualifications below name
+the 0.5.0-dev artifacts they ran on, and P0's 0.4.0-dev artifacts and receipts remain preserved.
+Source and artifact hashes identify each qualification.
 The [0.5 capability report](capabilities-validation.md) records the first frozen
 candidate's build, exported consumers and installed native profiles.
 It also records a later aggregate-build isolation check: explicit `assemble`
