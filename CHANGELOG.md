@@ -17,7 +17,8 @@ Build:
   the public Set, so a plain clone builds with `./gradlew build`; `-Pset.dir=<clone of orthrus-set>` still overrides it.
 - One version catalog (`gradle/libs.versions.toml`) holds the dependency versions, and the compiler settings are set
   once for every project.
-- Two first builds at once no longer break the Set's clone, and a failed fetch names the URL and `-Pset.dir`.
+- Two first builds at once no longer break the Set's clone, and a failed fetch names the URL and `-Pset.dir`. The clone runs
+  through `providers.exec`, so a first build on a fresh Gradle user home passes under the configuration cache.
 - The Cubature adapter is a declared artifact (`cubature-adapter`, the `cubature` check in `project.toml`, now part of the gate), built from
   the Cubature the Set names, so the Set no longer needs a held adapter built against an older Cubature.
 - The build reads the project version when it configures, not inside task actions, which Gradle 10 rejects

@@ -20,24 +20,55 @@ pluginManagement {
         if (pin.set == null || pin.url == null) throw new GradleException("${pinFile} must name the Set's revision (\"set\") and URL (\"url\"). Or pass -Pset.dir=<clone of the Set>.")
         if (!(pin.set ==~ /[0-9a-f]{40}/)) throw new GradleException("${pinFile}: \"set\" must be a full commit id")
         dir = new File(gradle.gradleUserHomeDir, "caches/orthrus-set/${pin.set}")
-        if (!new File(dir, 'set.json').file) {
-            // A folder of our own, so two first builds at once never delete each other's clone; whoever renames first wins.
-            File part = new File(dir.path + '.part-' + UUID.randomUUID())
-            part.parentFile.mkdirs()
-            try {
-                [['git', 'clone', '--quiet', '--no-checkout', pin.url as String, part.path],
-                 ['git', '-C', part.path, 'checkout', '--quiet', '--detach', pin.set as String]].each { command ->
-                    def process = new ProcessBuilder(command).redirectErrorStream(true).start()
-                    String output = process.inputStream.text
-                    if (process.waitFor() != 0) {
-                        throw new GradleException("The Set at ${pin.url} (${pin.set}) could not be fetched: ${command.join(' ')} failed: ${output}\nPass -Pset.dir=<clone of the Set> to build without fetching it.")
-                    }
-                }
-                if (!part.renameTo(dir) && !new File(dir, 'set.json').file) throw new GradleException("Cannot move ${part} to ${dir}")
-            } finally {
-                part.deleteDir()
-            }
+        // The clone runs through providers.exec, which the configuration cache accepts (a process started straight from this
+        // script is refused, so a stranger's first build would fail). The program below does nothing once the clone is there,
+        // so a cached build never fetches. It is Java run from source, so it needs only the JDK and git, on any system.
+        String fetch = '''
+import java.io.File;
+import java.nio.file.*;
+import java.util.UUID;
+
+public class FetchSet {
+    static void run(String... command) throws Exception {
+        Process process = new ProcessBuilder(command).redirectErrorStream(true).start();
+        String output = new String(process.getInputStream().readAllBytes());
+        if (process.waitFor() != 0) throw new Exception(String.join(" ", command) + " failed: " + output);
+    }
+
+    static void delete(Path path) throws Exception {
+        if (!Files.exists(path)) return;
+        try (var walk = Files.walk(path)) {
+            for (Path p : walk.sorted(java.util.Comparator.reverseOrder()).toList()) { p.toFile().setWritable(true); Files.delete(p); }
         }
+    }
+
+    public static void main(String[] args) throws Exception {
+        File dir = new File(args[0]);
+        if (new File(dir, "set.json").isFile()) return;
+        // A folder of our own, so two first builds at once never delete each other's clone; whoever renames first wins.
+        File part = new File(dir.getPath() + ".part-" + UUID.randomUUID());
+        part.getParentFile().mkdirs();
+        try {
+            run("git", "clone", "--quiet", "--no-checkout", args[1], part.getPath());
+            run("git", "-C", part.getPath(), "checkout", "--quiet", "--detach", args[2]);
+            if (!part.renameTo(dir) && !new File(dir, "set.json").isFile()) throw new Exception("Cannot move " + part + " to " + dir);
+        } catch (Exception e) {
+            System.err.println(e.getMessage());
+            System.exit(1);
+        } finally {
+            delete(part.toPath());
+        }
+    }
+}
+'''
+        File fetchFile = new File(dir.parentFile, 'FetchSet.java')
+        dir.parentFile.mkdirs()
+        if (!fetchFile.file || fetchFile.text != fetch) fetchFile.text = fetch
+        def fetched = providers.exec {
+            commandLine(new File(System.getProperty('java.home'), 'bin/java').path, fetchFile.path, dir.path, pin.url as String, pin.set as String)
+            ignoreExitValue = true
+        }
+        if (fetched.result.get().exitValue != 0) throw new GradleException("The Set at ${pin.url} (${pin.set}) could not be fetched: ${fetched.standardError.asText.get()}\nPass -Pset.dir=<clone of the Set> to build without fetching it.")
     }
     gradle.ext.setDir = dir.path
     def set = json.parse(new File(dir, 'set.json'))
