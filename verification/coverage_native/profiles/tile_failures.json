@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "name": "coverage-tile_failures",
+  "group": "tile_failures",
+  "enabled": true,
+  "artifactClassifier": "coverage-probe",
+  "extensions": [],
+  "activeProcessorCount": 2,
+  "checks": [
+    "coverage_root_loaded",
+    "coverage_exact_java",
+    "coverage_exact_cleanroom",
+    "coverage_mapping_srg",
+    "coverage_optional_absent",
+    "coverage_context",
+    "coverage_lwjgl",
+    "coverage_integrated_world",
+    "coverage_real_client_world",
+    "coverage_scene_completed",
+    "coverage_world_retired",
+    "coverage_main_menu_return",
+    "coverage_native_capture",
+    "coverage_no_gl_error",
+    "coverage_tile_failures_native_tiles",
+    "coverage_tile_failures_normal_body_dispatch",
+    "coverage_tile_failures_normal_body_stage",
+    "coverage_tile_failures_normal_body_prefix",
+    "coverage_tile_failures_normal_body_state",
+    "coverage_tile_failures_normal_body_batch",
+    "coverage_tile_failures_normal_body_recovery_callbacks",
+    "coverage_tile_failures_normal_body_recovery_geometry",
+    "coverage_tile_failures_normal_body_recovery_pixels",
+    "coverage_tile_failures_normal_body_recovery_state",
+    "coverage_tile_failures_normal_cover_dispatch",
+    "coverage_tile_failures_normal_cover_stage",
+    "coverage_tile_failures_normal_cover_prefix",
+    "coverage_tile_failures_normal_cover_state",
+    "coverage_tile_failures_normal_cover_batch",
+    "coverage_tile_failures_normal_cover_recovery_callbacks",
+    "coverage_tile_failures_normal_cover_recovery_geometry",
+    "coverage_tile_failures_normal_cover_recovery_pixels",
+    "coverage_tile_failures_normal_cover_recovery_state",
+    "coverage_tile_failures_fast_body_dispatch",
+    "coverage_tile_failures_fast_body_stage",
+    "coverage_tile_failures_fast_body_prefix",
+    "coverage_tile_failures_fast_body_state",
+    "coverage_tile_failures_fast_body_batch",
+    "coverage_tile_failures_fast_body_recovery_callbacks",
+    "coverage_tile_failures_fast_body_recovery_geometry",
+    "coverage_tile_failures_fast_body_recovery_pixels",
+    "coverage_tile_failures_fast_body_recovery_state",
+    "coverage_tile_failures_fast_cover_dispatch",
+    "coverage_tile_failures_fast_cover_stage",
+    "coverage_tile_failures_fast_cover_prefix",
+    "coverage_tile_failures_fast_cover_state",
+    "coverage_tile_failures_fast_cover_batch",
+    "coverage_tile_failures_fast_cover_recovery_callbacks",
+    "coverage_tile_failures_fast_cover_recovery_geometry",
+    "coverage_tile_failures_fast_cover_recovery_pixels",
+    "coverage_tile_failures_fast_cover_recovery_state",
+    "coverage_tile_failures_plans_retired",
+    "coverage_tile_failures_atlas_borrowed"
+  ],
+  "cases": [
+    "normal_body",
+    "normal_cover",
+    "fast_body",
+    "fast_cover"
+  ],
+  "screenshots": [
+    "screenshots/tile_failures-recovery_normal_body.png",
+    "screenshots/tile_failures-recovery_normal_cover.png",
+    "screenshots/tile_failures-recovery_fast_body.png",
+    "screenshots/tile_failures-recovery_fast_cover.png",
+    "screenshots/main-menu.png"
+  ],
+  "captureShapes": {
+    "screenshots/tile_failures-recovery_normal_body.png": [
+      960,
+      540
+    ],
+    "screenshots/tile_failures-recovery_normal_cover.png": [
+      960,
+      540
+    ],
+    "screenshots/tile_failures-recovery_fast_body.png": [
+      960,
+      540
+    ],
+    "screenshots/tile_failures-recovery_fast_cover.png": [
+      960,
+      540
+    ],
+    "screenshots/main-menu.png": [
+      960,
+      540
+    ]
+  },
+  "artifacts": [
+    "data/tile_failures-tile_failures.json"
+  ],
+  "requiredClasses": [
+    "dev.orthlib.verification.coverage.tilefailures.TileFailuresScenario",
+    "dev.orthlib.verification.coverage.tilefailures.FailureModels",
+    "dev.orthlib.verification.coverage.tilefailures.FailurePixels",
+    "dev.orthlib.verification.coverage.tilefailures.BatchLightingState"
+  ],
+  "matrixGroups": [
+    "R3-04",
+    "R3-05",
+    "R3-13"
+  ],
+  "scope": "Four explicit public native dispatcher failure calls; four subsequent automatic world recovery frames. Consumer staging prevents partial append, native dispatcher owns batch lifecycle. No native transactional renderer or owner migration claim."
+}

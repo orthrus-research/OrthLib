@@ -1,0 +1,26 @@
+.gradle/
+.local/
+.worktrees/
+# Workbench's marker of the Set a worktree builds against.
+.set
+**/build/
+reference/
+run/
+runs/
+.idea/
+*.iml
+__pycache__/
+logs/
+
+# Raw run output: kept locally, not committed (summaries are)
+evidence/**/*.log
+# Three build logs are kept as part of the earliest evidence.
+!evidence/mui-compile-probe.log
+!evidence/reusable-contracts-build.log
+!evidence/world-contracts-build.log
+evidence/**/*.png
+evidence/**/*.zip
+verification/**/*.log
+verification/**/*.zip
+verification/**/*.stdout
+verification/**/*.stderr

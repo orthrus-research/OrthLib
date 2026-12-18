@@ -1,0 +1,9 @@
+[
+  {
+    "modid": "orthlib_platform_probe",
+    "name": "OrthLib Platform Probe",
+    "description": "Opt-in isolated platform qualification fixture; excluded from production artifacts.",
+    "version": "1",
+    "mcversion": "1.12.2"
+  }
+]

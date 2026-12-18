@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "artifactClassifier": "coverage-probe",
+  "extensions": [],
+  "activeProcessorCount": 2,
+  "name": "coverage-nested_items",
+  "group": "nested_items",
+  "checks": [
+    "coverage_root_loaded",
+    "coverage_exact_java",
+    "coverage_exact_cleanroom",
+    "coverage_mapping_srg",
+    "coverage_optional_absent",
+    "coverage_context",
+    "coverage_lwjgl",
+    "coverage_integrated_world",
+    "coverage_real_client_world",
+    "coverage_scene_completed",
+    "coverage_world_retired",
+    "coverage_main_menu_return",
+    "coverage_native_capture",
+    "coverage_no_gl_error",
+    "coverage_nested_items_native_contexts",
+    "coverage_nested_items_override_empty",
+    "coverage_nested_items_override_a_b",
+    "coverage_nested_items_draw_order",
+    "coverage_nested_items_outer_transform_only",
+    "coverage_nested_items_native_tool_transforms",
+    "coverage_nested_items_native_tool_sources",
+    "coverage_nested_items_gui_pixels",
+    "coverage_nested_items_override_failure",
+    "coverage_nested_items_post_selected_failure",
+    "coverage_nested_items_next_unrelated",
+    "coverage_nested_items_borrowed_cleanup",
+    "coverage_nested_items_resource_reload",
+    "coverage_nested_items_plan_retirement",
+    "coverage_nested_items_borrowed_atlas",
+    "coverage_nested_items_context_empty",
+    "coverage_nested_items_gl_error"
+  ],
+  "cases": [
+    "contexts/gui_empty",
+    "contexts/gui_selected_a",
+    "contexts/gui_selected_b",
+    "contexts/first_person",
+    "contexts/third_person",
+    "contexts/dropped",
+    "contexts/gui_reload",
+    "faults/override_failure",
+    "faults/post_selected_failure"
+  ],
+  "screenshots": [
+    "screenshots/nested_items-next_baseline.png",
+    "screenshots/nested_items-override_failure.png",
+    "screenshots/nested_items-next_override_failure.png",
+    "screenshots/nested_items-post_selected_failure.png",
+    "screenshots/nested_items-next_post_selected_failure.png",
+    "screenshots/nested_items-gui_empty.png",
+    "screenshots/nested_items-next_gui_empty.png",
+    "screenshots/nested_items-gui_selected_a.png",
+    "screenshots/nested_items-next_gui_selected_a.png",
+    "screenshots/nested_items-gui_selected_b.png",
+    "screenshots/nested_items-next_gui_selected_b.png",
+    "screenshots/nested_items-first_person.png",
+    "screenshots/nested_items-next_first_person.png",
+    "screenshots/nested_items-third_person.png",
+    "screenshots/nested_items-next_third_person.png",
+    "screenshots/nested_items-dropped.png",
+    "screenshots/nested_items-next_dropped.png",
+    "screenshots/nested_items-gui_reload.png",
+    "screenshots/nested_items-next_gui_reload.png",
+    "screenshots/main-menu.png"
+  ],
+  "captureShapes": {
+    "screenshots/nested_items-next_baseline.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-override_failure.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-next_override_failure.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-post_selected_failure.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-next_post_selected_failure.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-gui_empty.png": [
+      960,
+      540
+    ],
+    "screenshots/nested_items-next_gui_empty.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-gui_selected_a.png": [
+      960,
+      540
+    ],
+    "screenshots/nested_items-next_gui_selected_a.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-gui_selected_b.png": [
+      960,
+      540
+    ],
+    "screenshots/nested_items-next_gui_selected_b.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-first_person.png": [
+      960,
+      540
+    ],
+    "screenshots/nested_items-next_first_person.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-third_person.png": [
+      960,
+      540
+    ],
+    "screenshots/nested_items-next_third_person.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-dropped.png": [
+      960,
+      540
+    ],
+    "screenshots/nested_items-next_dropped.png": [
+      256,
+      256
+    ],
+    "screenshots/nested_items-gui_reload.png": [
+      960,
+      540
+    ],
+    "screenshots/nested_items-next_gui_reload.png": [
+      256,
+      256
+    ],
+    "screenshots/main-menu.png": [
+      960,
+      540
+    ]
+  },
+  "artifacts": [
+    "data/nested_items-contexts.json"
+  ],
+  "requiredClasses": [
+    "dev.orthlib.verification.coverage.items.NestedItemsScenario",
+    "dev.orthlib.verification.coverage.items.NestedItemModels",
+    "dev.orthlib.verification.coverage.items.NestedPixelChecks",
+    "dev.orthlib.verification.coverage.items.NestedItemsScenario$ActualGuiScreen",
+    "dev.orthlib.verification.coverage.items.ItemPixelChecks",
+    "dev.orthlib.client.mesh.MeshPlan",
+    "net.minecraft.client.renderer.RenderItem",
+    "net.minecraft.client.renderer.ItemRenderer",
+    "net.minecraft.client.renderer.entity.layers.LayerHeldItem",
+    "net.minecraft.client.renderer.entity.RenderEntityItem"
+  ],
+  "matrixGroups": [
+    "R3-06",
+    "R3-13"
+  ],
+  "scope": "C08/AUD-05 supplied selected A/B/empty stacks, native null-world/entity override resolution, retained frame order, native tool transforms, actual GUI/both-hand first/third-person/dropped/reload routes and two injected faults with next-item pixels. Opaque untextured composition only; C13 transparency, consumer selection policy and literal CCL DEFAULT_TOOL compatibility are separate."
+}

@@ -1,0 +1,9 @@
+{
+  "mappings": {
+    "dev/orthlib/testkit/mixin/fixture/mixin/SubjectMixin": {
+      "Ldev/orthlib/testkit/mixin/fixture/Subject;describe(I)Ljava/lang/String;": "Ldev/orthlib/testkit/mixin/fixture/Subject;m_1(I)Ljava/lang/String;",
+      "Ldev/orthlib/testkit/mixin/fixture/Subject;slots:[I": "Ldev/orthlib/testkit/mixin/fixture/Subject;f_1:[I",
+      "Ldev/orthlib/testkit/mixin/fixture/Subject;limit:I": "Ldev/orthlib/testkit/mixin/fixture/Subject;f_2{,1}:I"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+  "consumerRoot": "<gtceur>",
+  "inventory": {
+    "path": "evidence\\rendering-obligations\\r0-inventory-20261106-03\\obligations.json",
+    "sha256": "0b5921c1f9b0502c4376b79e06d3a78570798b4ffad4b69906d3fd8879536a18"
+  },
+  "files": [
+    {
+      "path": "src/main/java/gregtech/api/cover/CoverUtil.java",
+      "sha256": "0942fc3d118a0f7eb210a9bf881468cdd8fcc09621b0a6e7677937e03a197d7c",
+      "line": 13,
+      "member": "public static Cuboid6 getCoverPlateBox(",
+      "matchesInventory": true
+    },
+    {
+      "path": "src/main/java/gregtech/api/cover/CoverHolder.java",
+      "sha256": "10a27df56304678b04ed09a22b0f9021b0d9b6727a163b8304b60a5f5a05e185",
+      "line": 118,
+      "member": "default void renderCovers(",
+      "matchesInventory": true
+    },
+    {
+      "path": "src/main/java/gregtech/client/utils/RenderUtil.java",
+      "sha256": "1ff81b836e8d3994f092dd007e8b650d900de515ce3add9ea182335e5f8472e7",
+      "line": 270,
+      "member": "public static Matrix4 adjustTrans(",
+      "matchesInventory": true
+    },
+    {
+      "path": "src/main/java/gregtech/api/metatileentity/MetaTileEntity.java",
+      "sha256": "7b0b4b935d5d31166259aad1bbd71583e60619837a370995885af51be389cf98",
+      "line": 766,
+      "member": "public double getCoverPlateThickness(",
+      "matchesInventory": true
+    },
+    {
+      "path": "src/main/java/gregtech/api/pipenet/tile/PipeCoverableImplementation.java",
+      "sha256": "c702737686be2089693726b705a1a0211ec01cd14710a1d4c754a290b0837807",
+      "line": 144,
+      "member": "public double getCoverPlateThickness(",
+      "matchesInventory": true
+    }
+  ],
+  "policy": {
+    "sides": [
+      "DOWN",
+      "UP",
+      "NORTH",
+      "SOUTH",
+      "WEST",
+      "EAST"
+    ],
+    "thicknesses": [
+      {
+        "value": 0.0,
+        "role": "base machine default and absence branch"
+      },
+      {
+        "value": 0.015625,
+        "role": "1/64 thin positive adverse input, not a claim of an actual catalog thickness"
+      },
+      {
+        "value": 0.0625,
+        "role": "1/16 native owner pipe cover cap"
+      }
+    ],
+    "layers": [
+      "SOLID",
+      "CUTOUT_MIPPED",
+      "CUTOUT",
+      "TRANSLUCENT"
+    ],
+    "paintArgb": [
+      "ff3a7cb1",
+      "ffb26319"
+    ],
+    "coverArgb": "ffffffff",
+    "frontOutwardOffset": 0.001,
+    "backOffset": 0.0,
+    "backRotation": "Exact mathematical half-turn about block center: X axis for UP/DOWN, Y axis otherwise, following inward unit translation of the original face. This is independently expressed fixture geometry, not executed donor parity.",
+    "platePolicy": "Six outward quads when cover exists, layer admitted and thickness positive; consumer collision bounds exist for present positive thickness independent of rendering layer.",
+    "backPolicy": "Only present, layer-admitted, zero-thickness covers with holderBacks and coverBacks both true."
+  },
+  "provenance": "Behavior inspection only. No donor implementation copied; no owner project changed."
+}

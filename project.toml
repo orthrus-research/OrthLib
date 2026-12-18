@@ -1,0 +1,138 @@
+# The maintainers' gate manifest, read by Workbench, the tool they land changes with. You do not need it to build:
+# ./gradlew build is the public build (README, "Building from source"), and each check below is one command you can run
+# from a clone.
+#   root      ./gradlew rootBuild        root, core, testkit and mixinkit and their tests, without the MUI adapter
+#   all       ./gradlew build            the aggregate build, the MUI adapter included
+#   cubature  ./gradlew cubatureBuild    the optional Cubature adapter, against the Cubature the Set pins
+#   probe     ./gradlew writerProbeBuild the plain writer's pixel probe, a client fixture (outside the gate)
+# Workbench runs them from a clean clone on the pinned Temurin 26.0.2.1+1. The [launch.*] tables below are Workbench's
+# game launches.
+schema = 1
+gate = ["root", "all", "cubature"]
+
+[project]
+name = "orthlib"
+
+# The files the builds make, kept with their SHA-256 once their check passes. Every file is
+# <name>-<version>[-classifier].jar in its module's build/libs; each glob picks one file by name whatever the version is
+# (a version starts with a digit and does not end in s or p). The keys are fixed names.
+[artifacts.mod]
+check = "root"
+file = "build/libs/orthlib-[0-9]*[!sp].jar"
+
+# The deobfuscated development jar: Minecraft by development names.
+[artifacts.mcp]
+check = "root"
+file = "build/libs/orthlib-[0-9]*-mcp.jar"
+
+[artifacts.sources]
+check = "root"
+file = "build/libs/orthlib-[0-9]*-sources.jar"
+
+# The Maven POM of cc.orthrus:orthlib (build.gradle, publishing), alone in its folder. A publish to
+# https://maven.orthrus.cc takes mod, mcp, sources and this; it is named orthlib-<version>.pom there.
+[artifacts.pom]
+check = "root"
+file = "build/publication/pom/pom-default.xml"
+
+[artifacts.mixinkit]
+check = "root"
+file = "mixinkit/build/libs/orthlib-mixinkit-[0-9]*[!sp].jar"
+
+# The optional Cubature adapter (orthlib-cubature, a mod of its own), built against the Cubature the Set names for
+# OrthLib.
+[artifacts.cubature-adapter]
+check = "cubature"
+file = "build/libs/orthlib-cubature-[0-9]*[!sp].jar"
+
+# The plain writer's pixel probe (O4): a client fixture for the writer-probe launch, never in a production artifact
+# (src/writerProbe). The item-probe launch below uses it too: the jar carries both probes.
+[artifacts.writer-probe]
+check = "probe"
+file = "build/libs/orthlib-writer-probe-[0-9]*[!sp].jar"
+
+[checks.root]
+description = "Build and test root, core, testkit and mixinkit on their own (rootBuild), so optional MUI work cannot block them"
+locks = ["gradle"]
+memory = 6
+steps = [{ name = "rootBuild", run = ["bash", "gradlew", "rootBuild", "--console=plain"] }]
+
+[checks.all]
+description = "The aggregate build with every focused test, the MUI adapter included; its result is reported as it is"
+needs = ["root"]
+locks = ["gradle"]
+memory = 6
+steps = [{ name = "build", run = ["bash", "gradlew", "build", "--console=plain"] }]
+
+[checks.cubature]
+description = "Build and test the Cubature adapter (cubatureBuild) against the Cubature the Set names, in the gate"
+locks = ["gradle"]
+memory = 6
+steps = [{ name = "cubatureBuild", run = ["bash", "gradlew", "cubatureBuild", "--console=plain"] }]
+
+[checks.probe]
+description = "Build the plain writer's pixel probe, a client fixture for the writer-probe launch"
+locks = ["gradle"]
+memory = 6
+steps = [{ name = "writerProbeBuild", run = ["bash", "gradlew", "writerProbeBuild", "--console=plain"] }]
+
+# OrthLib's probe world: a Cleanroom client and an idle local server on a flat world, the base of OrthLib's probe
+# launches.
+[launch.probe-world]
+summary = "OrthLib's probe world: a Cleanroom client and an idle local server on a flat world"
+player = "OrthLibProbe"
+installer = ["{java}", "-jar", "{installer}", "server", "--dir", "{target}", "--version", "{version}", "--no-gui",
+             "--yes", "--no-provision-java", "--java", "{java}", "--memory", "{memory}"]
+memory = "2G"
+jvm_profile = { name = "orthlib-probe-g1", collector = "G1", initialHeapMiB = 512, maxHeapMiB = 3072, arguments = ["-Xms512M", "-Xmx3G"] }
+jvm_args_file = "# OrthLib's probe profile: the same heap on server and client.\n"
+eula = "eula=true\n"
+server = ["{java}", "{jvm}", "{profile}", "-Djava.io.tmpdir={game}/java-tmp", "-Dfile.encoding=UTF-8",
+          "-Djava.awt.headless=true", "@user_jvm_args.txt",
+          "@{game}/libraries/com/cleanroommc/cleanroom/{version}/{args_file}", "nogui"]
+client = ["{java}", "{jvm}", "{profile}", "-Djava.io.tmpdir={game}/java-tmp", "-Dfile.encoding=UTF-8",
+          "--enable-native-access=ALL-UNNAMED", "-Djava.library.path={game}/natives", "-cp", "{classpath}",
+          "{main_class}", "{tweakers}", "--username", "{player}", "--uuid", "{player_uuid}", "--accessToken", "0",
+          "--userType", "legacy", "--versionType", "custom", "--version", "Cleanroom-{version}", "--gameDir", "{game}",
+          "--assetsDir", "{assets}", "--assetIndex", "{asset_index}", "--width", "1280", "--height", "720",
+          "--server", "127.0.0.1", "--port", "{port}"]
+
+# Cleanroom asks for confirmation when Fugue and Scalar are missing; this game loads neither.
+[launch.probe-world.files.both]
+"config/forge_early.cfg" = "general {\n    B:DISABLE_PATCH_MOD_CHECK=true\n}\n"
+
+[launch.probe-world.files.server]
+"server.properties" = "server-ip=127.0.0.1\nserver-port={port}\nonline-mode=false\nmax-players=1\nspawn-protection=0\nlevel-type=FLAT\ngenerate-structures=false\nmotd=OrthLib probe\n"
+
+[launch.probe-world.files.client]
+"options.txt" = "guiScale:2\nfullscreen:false\npauseOnLostFocus:false\nmaxFps:30\nrenderDistance:2\nsoundCategory_master:0.0\ntutorialStep:none\n"
+
+# The plain writer's pixels against the game's own path: OrthLib and its writer probe on the probe world.
+# `wb play orthlib:writer-probe --tour verification/writer-probe/tour.json --desktop hidden` plays it: the tour's
+# "writer" view (x < 50) draws a grid of the probe's part through PlainWriter, its "game" view through a GL matrix and
+# Forge's renderQuadColor, and the probe files both captures and writes writer-probe.json, their comparison per cell,
+# into the session folder.
+[launch.writer-probe]
+base = "orthlib:probe-world"
+members = ["orthlib:mod@both", "orthlib:writer-probe@client"]
+jvm = { client = ["-Dorthlib.writerProbe.out={session}"] }
+
+[launch.writer-probe.tour]
+setup = ["gamerule doDaylightCycle false", "time set 6000", "weather clear 1000000"]
+captured = "OrthLib writer probe view captured"
+capture_timeout = 300
+
+# Items posed by N7 against the game's own (O7): OrthLib and its probe jar on the probe world.
+# `wb play orthlib:item-probe --tour verification/item-probe/tour.json --desktop hidden` plays it: the tour's "orthlib"
+# view (x < 50) draws a grid of items posed by ItemTransforms, its "game" view the same items posed by the game's own item
+# models, and the probe files both captures and writes item-probe.json, their comparison per cell, into the session
+# folder.
+[launch.item-probe]
+base = "orthlib:probe-world"
+members = ["orthlib:mod@both", "orthlib:writer-probe@client"]
+jvm = { client = ["-Dorthlib.itemProbe.out={session}"] }
+
+[launch.item-probe.tour]
+setup = ["gamerule doDaylightCycle false", "time set 6000", "weather clear 1000000"]
+captured = "OrthLib item probe view captured"
+capture_timeout = 300

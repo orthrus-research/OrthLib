@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "orthlib_native_probe",
+    "name": "OrthLib Native Probe",
+    "description": "Opt-in isolated native verification fixture. Excluded from OrthLib runtime artifacts.",
+    "version": "1",
+    "mcversion": "1.12.2",
+    "clientSideOnly": true
+  }
+]

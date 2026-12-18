@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "name": "program",
+  "enabled": true,
+  "extensions": [
+    "program"
+  ],
+  "artifactClassifier": "program-probe",
+  "checks": [
+    "program_context_available",
+    "program_initial_publish",
+    "program_gui_pixels",
+    "program_optional_uniform_absent",
+    "program_uniform_defaults",
+    "program_required_uniform_rejected",
+    "program_uniform_type_rejected",
+    "program_callback_exception_restores",
+    "program_compile_failure_retains",
+    "program_link_failure_retains",
+    "program_uniform_layout_failure_retains",
+    "program_requested_applied_generations",
+    "program_failure_intermediates_released",
+    "program_nested_reload_restores_pin",
+    "program_stale_borrow_rejected",
+    "program_replacement_pixels",
+    "program_nested_close_restores_pin",
+    "program_closed_acquisition_rejected",
+    "program_nested_uniform_restore",
+    "program_borrowed_prior_binding",
+    "program_wrong_thread_rejected",
+    "program_wrong_context_rejected",
+    "program_full_image_pixels",
+    "program_borrowed_framebuffer_preserved",
+    "program_retirement_drain",
+    "program_repeat_close_idempotent",
+    "program_native_state_restored",
+    "program_no_gl_error",
+    "program_uniform_types",
+    "program_bounded_admission",
+    "program_context_loss_abandons",
+    "program_context_loss_rejects"
+  ],
+  "screenshots": [
+    "screenshots/program-gui.png",
+    "screenshots/program-replacement.png",
+    "screenshots/program-full-image.png",
+    "screenshots/main-menu.png"
+  ]
+}

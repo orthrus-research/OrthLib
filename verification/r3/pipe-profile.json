@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "profile": "R3-07 and R3-08 pipe numeric preparation",
+  "registeredBeforeExecution": true,
+  "javaMajor": 26,
+  "preview": false,
+  "productionChanges": false,
+  "ownerCodeExecuted": false,
+  "nativeExecuted": false,
+  "sourceInputs": "verification/r3/pipe-inputs.json",
+  "scope": "Exported pure mesh API expresses independently authored pipe inputs; source-selected policy is a fixture, not an OrthLib pipe-network service.",
+  "caseCounts": {
+    "distinctThicknesses": 8,
+    "typeAliases": 27,
+    "baseMaskCases": 512,
+    "terminalVariantCases": 768,
+    "borderOrientationCases": 96,
+    "borderBlockedButDisconnectedCases": 96,
+    "frameCoverMaskCases": 64,
+    "borderConnectedButUnblockedCases": 96
+  },
+  "enumeration": {
+    "base": "8 thicknesses x all 64 connected masks with smaller=covered=0",
+    "terminal": "8 thicknesses x 6 directions x 4 connected classes {none,direction,allExceptDirection,all} x 4 flags {neither,smaller,covered,both}; flags on disconnected sides must have no effect",
+    "border": "6 faces x 16 desired four-border masks; independent frozen direction table versus geometric basis projection",
+    "blockedDisconnected": "same 96 face/mask cases with no connected bits, expected no overlay",
+    "frame": "all 64 six-face covered masks; full cover yields an empty list/Optional.empty, never an invalid empty MeshDefinition",
+    "connectedUnblocked": "The same 96 cases with all directions connected and only the selected border/normal directions blocked; unrelated connected-but-unblocked directions must not add borders."
+  },
+  "numericTolerances": {
+    "frozenFloatBounds": "exact bit equality before double widening",
+    "quadCoordinates": "exact equality to frozen endpoint doubles and decimal cover/frame planes",
+    "normals": "absolute error <=1e-12",
+    "area": "absolute error <=1e-12",
+    "uv": "absolute error <=1e-12 for local conventional cube coordinates"
+  },
+  "oracles": [
+    "Closed-form total faces: 6+4*connectedCount for thickness<1 with connections; 6 for no connections or thickness 1",
+    "Closed-form open faces: 6 for no connections, otherwise connectedCount-smallConnectedCount plus 1 for exactly one connection",
+    "Independent min/max rectangle corner set, face plane, rectangle area and outward signed area, not production vertex order",
+    "Exact material role OPEN/SIDE; smaller cap takes precedence over cover shift",
+    "Explicit 96-case border table, independent vector-basis implementation",
+    "Frame 6-popcount(mask), exact inset bounds and selected face set",
+    "Immutability of fixture collections and admitted MeshDefinition vertex/material counts"
+  ],
+  "limitations": [
+    "No runtime loader/GL/lighting/atlas/color or native item/capability qualification",
+    "No actual owner method execution, source transplantation or migration",
+    "No restrictor sprite material/overlay rendering proof; this corpus checks border selection only",
+    "Full-thickness zero-area donor face handling needs explicit owner acceptance before parity claim",
+    "Long-distance networks are excluded by inspected type hierarchy, not assumed another thickness",
+    "Fixture face order is central exposed faces followed by connected-arm surfaces; donor vertex-order parity and additional restrictor/material overlay draws are not claimed."
+  ]
+}

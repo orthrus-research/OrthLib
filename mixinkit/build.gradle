@@ -1,0 +1,45 @@
+plugins { id 'java-library' }
+
+group = rootProject.group
+version = rootProject.version
+base.archivesName = 'orthlib-mixinkit'
+
+java {
+    withSourcesJar()
+}
+
+repositories {
+    maven {
+        url = 'https://maven.cleanroommc.com'
+        content {
+            includeModule('com.cleanroommc', 'cleanmix')
+            includeModule('com.cleanroommc', 'mixinextras-common')
+        }
+    }
+}
+
+dependencies {
+    // The Mixin and MixinExtras builds the pinned Cleanroom release supplies, and the libraries it runs them on.
+    implementation libs.cleanmix
+    implementation libs.mixinextras.common
+    implementation libs.asm
+    implementation libs.asm.tree
+    implementation libs.asm.commons
+    implementation libs.asm.util
+    implementation libs.asm.analysis
+    implementation libs.gson
+    implementation libs.guava
+    testImplementation libs.junit.jupiter
+    testRuntimeOnly libs.junit.platform.launcher
+}
+
+test {
+    useJUnitPlatform()
+    def temporaryDirectory = layout.buildDirectory.dir('test-tmp')
+    systemProperty 'java.io.tmpdir', temporaryDirectory.get().asFile.absolutePath
+    doFirst { temporaryDirectory.get().asFile.mkdirs() }
+    // Mixin reads a refmap by letting Gson write the reader's final fields. The root build denies such
+    // writes to keep its own fixtures honest; this module must allow them for the library it hosts.
+    jvmArgs '--enable-final-field-mutation=ALL-UNNAMED'
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}

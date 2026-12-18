@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "name": "chunk",
+  "enabled": true,
+  "artifactClassifier": "chunk-probe",
+  "extensions": [],
+  "activeProcessorCount": 2,
+  "checks": [
+    "chunk_root_loaded",
+    "chunk_exact_java",
+    "chunk_exact_cleanroom",
+    "chunk_mapping_srg",
+    "chunk_optional_absent",
+    "chunk_context",
+    "chunk_lwjgl",
+    "chunk_integrated_world",
+    "chunk_real_client_world",
+    "chunk_capture_owner_thread",
+    "chunk_worker_thread",
+    "chunk_live_reads",
+    "chunk_lit_layer",
+    "chunk_upload_owner_thread",
+    "chunk_uploaded_vbo",
+    "chunk_superseded_not_published",
+    "chunk_replacement_published",
+    "chunk_reload_generation",
+    "chunk_reload_stale_not_published",
+    "chunk_world_retired",
+    "chunk_retired_not_published",
+    "chunk_buffers_deleted",
+    "chunk_workers_stopped",
+    "chunk_no_gl_error",
+    "chunk_main_menu_return",
+    "chunk_native_capture"
+  ],
+  "screenshots": [
+    "screenshots/chunk-world.png",
+    "screenshots/chunk-main-menu.png"
+  ],
+  "receiptProtocol": {
+    "worldLoaded": true,
+    "returnedToMainMenu": true,
+    "stalePreparations": 3,
+    "stalePublications": 0,
+    "liveVbos": 0,
+    "framebufferWidth": 960,
+    "framebufferHeight": 540
+  }
+}

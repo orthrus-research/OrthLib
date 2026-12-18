@@ -1,0 +1,17 @@
+# Provenance of the CodeChickenLib replacement pieces
+
+Each OrthLib piece that takes over a job GTCEuR does with CodeChickenLib (CCL)
+gets a note here (GTCEuR Handbook, Chapter 33, "Licensing"). The pieces are
+OrthLib contracts written for OrthLib. Their writers do not open CCL's sources or
+decompiled bodies. GTCEuR's callers are read only for the behaviour they need,
+and none of their code is copied: it is LGPL-3.0, and some of it is itself copied
+from CCL or other mods. Expected values in tests are computed independently of
+both CCL and the code under test.
+
+| Piece | Note |
+| --- | --- |
+| N1: composition, the 24 orientations and UV turns | `Affine3.then` and `inverse` are ordinary affine algebra. The 24 orientations are generated at class load by closing the identity under the three right-handed axis quarter turns; no table of them is typed in. The face-to-facing table is read from the game's `EnumFacing.getFacingFromAxis`. The UV turn moves UVs around a quad's corners, and the tests pin it against the game's `FaceBakery` and `BlockFaceUV`. Tests use an integer oracle of all signed permutation matrices with determinant +1, Rodrigues' formula and the game's own methods. See the [O1 profile](../acceptance/o1-orientations.md). |
+| N3: the part catalog and the selecting model | Written from the game's `IBakedModel` contract and the order of calls in `BlockRendererDispatcher.renderBlock`, read in the pinned jar's bytecode, and from OrthLib's own mesh plan and render interface. The catalog bakes with `MeshPlan`'s code. Tests draw through the game's own dispatcher and compare against a `MeshPlan` baked from the same description. See the [O3 profile](../acceptance/o3-part-catalog.md). |
+| N4: the plain writer | Written from the game's `BufferBuilder` element methods and Forge's batched block-entity pass and `LightUtil.diffuseLight`, read in the pinned jar's bytecode, and from OrthLib's mesh plan and part catalog. The normal is mapped by the cofactor matrix, ordinary linear algebra. Tests write the expected vertices through the game's own buffer from the parts' descriptions, with `MeshQuad.transformed` for positions, winding and normals. See the [O4 profile](../acceptance/o4-plain-writer.md). |
+| N5: plate projection | Written from the recorded behaviour of OrthLib's R3 facade fixture and its hand vectors, which were themselves written from behaviour with no donor code. GTCEuR's `FacadeRenderer`, whose facade code its comments credit to ThermalDynamics, was not opened for N5. The sprite UVs go through the game's `TextureAtlasSprite`. Tests use the fixture's hand tables, copied, and the game's `BufferBuilder` through the plain writer. See the [O5 profile](../acceptance/o5-plate-projection.md). |
+| N7: item camera transforms | Written from the game's model deserializers (`ItemCameraTransforms`, `ItemTransformVec3f`), `ModelBlock`'s parent rule and Forge's perspective handling, read in the pinned jars' bytecode. The values are read at run time from the game's own model files; none is typed into OrthLib. CCL's `TransformUtils` constants were neither opened nor compared. Tests read the game's model files from its client jar and run its own `ModelBlock.getAllTransforms` and `ForgeHooksClient.handlePerspective`, beside an independent Gson reading. `BuiltInItemModel` extends the game's `BuiltInModel`; its need was read in the bytecode of `ItemModelMesher.getParticleIcon` and `ParticleBreaking`, and its test draws the game's own particle. See the [O7 profile](../acceptance/o7-item-transforms.md). |

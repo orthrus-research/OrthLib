@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "profile": "R3 independent numeric fixture preparation",
+  "registeredAt": "2026-11-06",
+  "platform": "verification/platform.json",
+  "productionApiChanged": false,
+  "nativeQualification": false,
+  "consumerMigration": false,
+  "families": ["geometry-profile.json", "color-profile.json", "pipe-profile.json", "cover-profile.json"],
+  "execution": {
+    "coreArtifact": "exact exported core JAR matched to a passing source-bound build receipt",
+    "productionSourcesOnClasspath": false,
+    "modes": ["mixed-1", "mixed-2", "interpreter"],
+    "maximumChecksPerProcess": 2000000,
+    "expectedFamilyChecks": {"geometry": 9580, "color": 9079, "pipe": 132272, "cover": 96919, "runtime": 1},
+    "processTimeoutSeconds": 120,
+    "preview": false,
+    "incubator": false,
+    "finalFieldMutation": "deny",
+    "negativeHarnessCases": ["false-assertion", "duplicate-id", "nonfinite-near"]
+  },
+  "oracles": {
+    "allowedFailures": 0,
+    "integerAndPolicy": "exact",
+    "floating": "per-family predeclared tolerance; nonfinite actual/expected values always reject",
+    "determinism": "identical assertion stream digest and per-family counts in both fresh mixed JVMs and interpreter",
+    "bounds": "consumer policy chooses absence or omits explicitly registered zero-area faces; no degenerate geometry admitted to manufacture coverage"
+  },
+  "nativeColor": {
+    "optionalExecution": "standalone MeshPlan.bake CPU-only, against exported MCP artifact plus hashed external JARs",
+    "doesNotLaunchMinecraft": true,
+    "doesNotCreateGlContext": true,
+    "observedFormatRequired": "ITEM POSITION/FLOAT3, COLOR/UBYTE4, UV/FLOAT2, NORMAL/BYTE3, PADDING/BYTE1; 28 bytes",
+    "byteOrder": "actual ByteOrder.nativeOrder recorded; RGBA color byte sequence compared independently of logical tint ARGB",
+    "allowedByteErrors": 0,
+    "expectedChecks": 12964,
+    "countAndFormatReview": "Before run003, require every declared ITEM element property and exact family counts; run002 remains prior color-element evidence.",
+    "futureNativeGates": ["tint callbacks", "blend framebuffer", "AO/lightmap/emissive", "resource reload", "native item/chunk dispatch"]
+  }
+}

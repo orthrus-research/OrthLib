@@ -1,0 +1,381 @@
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+    id 'com.cleanroommc.cleanroomgradle'
+    id 'set.cleanroom'
+}
+
+// The platform (Java, Cleanroom and its LWJGL, the JDK builds) comes from the Set, the shared build logic and platform
+// manifest that set.base reads (settings.gradle) and checks the JDK against; set.cleanroom sets cleanroom_version from it.
+def javaFeature = set.platform().java as int
+
+// The Maven group is Orthrus Research's, the one https://maven.orthrus.cc and Maven Central publish under. The
+// Java packages stay dev.orthlib.*: the group names where a JAR is published, not the code in it.
+group = 'cc.orthrus'
+version = mod_version
+base.archivesName = 'orthlib'
+
+allprojects {
+    repositories { mavenCentral() }
+    plugins.withId('java') {
+        java.toolchain {
+            languageVersion = JavaLanguageVersion.of(javaFeature)
+            vendor = JvmVendorSpec.ADOPTIUM
+        }
+    }
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = javaFeature
+        options.compilerArgs.addAll(['-Xlint:all,-processing,-serial'])
+    }
+    tasks.withType(Test).configureEach {
+        if (name == 'test') {
+            // Owned fixtures must not depend on reflective writes to final fields.
+            jvmArgs '--illegal-final-field-mutation=deny'
+        }
+        doFirst {
+            def ioDirectory = new File(temporaryDir, 'io')
+            ioDirectory.mkdirs()
+            systemProperty 'java.io.tmpdir', ioDirectory.absolutePath
+        }
+    }
+}
+
+repositories {
+    maven {
+        url = 'https://maven.cleanroommc.com'
+        content { includeModule('com.cleanroommc', 'modularui') }
+    }
+}
+
+java {
+    withSourcesJar()
+}
+
+// Configured first, so the tasks and outputs read below exist.
+evaluationDependsOn(':core')
+evaluationDependsOn(':mixinkit')
+
+dependencies {
+    implementation cleanroom.userdev(cleanroom_version)
+    implementation project(':core')
+    compileOnly libs.jspecify
+    testCompileOnly libs.jspecify
+    testImplementation libs.junit.jupiter
+    testRuntimeOnly libs.junit.platform.launcher
+}
+
+def constantsDirectory = layout.buildDirectory.dir('generated/sources/orthlib')
+// Read at configuration time: a task action that reaches for `project` fails under Gradle 10.
+def modVersion = project.version.toString()
+def cleanroomVersion = cleanroom_version.toString()
+tasks.register('generateModConstants') {
+    inputs.properties(modVersion: modVersion, cleanroomVersion: cleanroomVersion)
+    outputs.dir(constantsDirectory)
+    doLast {
+        def destination = constantsDirectory.get().file('dev/orthlib/OrthLibBuild.java').asFile
+        destination.parentFile.mkdirs()
+        destination.setText("""package dev.orthlib;
+
+/** Build constants. VERSION is public so OrthLib's separately packaged adapters declare the same version. */
+public final class OrthLibBuild {
+    public static final String VERSION = \"${modVersion}\";
+    static final String CLEANROOM = \"${cleanroomVersion}\";
+    private OrthLibBuild() {}
+}
+""", 'UTF-8')
+    }
+}
+sourceSets.main.java.srcDir(constantsDirectory)
+tasks.named('compileJava') { dependsOn 'generateModConstants' }
+tasks.named('sourcesJar') { dependsOn 'generateModConstants' }
+
+processResources {
+    inputs.properties(version: modVersion, cleanroom: cleanroomVersion)
+    filesMatching('mcmod.info') {
+        expand(version: modVersion, cleanroom: cleanroomVersion)
+    }
+}
+
+jar {
+    // One runtime JAR; core also builds alone for consumers and dependency-isolation tests.
+    from(project(':core').sourceSets.main.output)
+    manifest.attributes('ModType': 'CRL', 'Implementation-Title': 'OrthLib',
+        'Implementation-Version': project.version, 'OrthLib-Java-Version': javaFeature.toString(),
+        'OrthLib-Platform': set.platformDigest,
+        // CleanMix registers the vanilla random-tick adapter's Mixin configuration before world classes load.
+        'MixinConnector': 'dev.orthlib.mixin.OrthLibMixinConnector')
+    from('NOTICE') { into 'META-INF' }
+}
+
+sourcesJar {
+    from(project(':core').sourceSets.main.allSource)
+    from('NOTICE') { into 'META-INF' }
+}
+
+// The Maven publication: cc.orthrus:orthlib, as https://maven.orthrus.cc serves it. Three JARs: the production JAR,
+// which a build compiles against; the JAR that names Minecraft by development names (classifier mcp), which a
+// development client and tests run; and the sources. The POM declares no dependencies: core is inside the JAR, and
+// Minecraft, Cleanroom and their libraries come with the game. There is no Gradle module file, so a classifier picks
+// a JAR the same way in Gradle and in Maven. Nothing here uploads: the maintainers publish the files their CI keeps
+// (project.toml), this POM among them, and publishToMavenLocal puts the same layout in the local Maven repository.
+// The optional adapters are separate mods with their own base names (orthlib-mui, orthlib-cubature) and are not part
+// of this publication.
+publishing {
+    publications {
+        orthlib(MavenPublication) {
+            artifactId = 'orthlib'
+            artifact tasks.named('reobfJar').get()
+            artifact tasks.named('jar')
+            artifact tasks.named('sourcesJar')
+            pom {
+                name = 'OrthLib'
+                description = 'A CleanroomMC-only library mod for Minecraft 1.12.2: presentation, validation and ' +
+                    'lifecycle contracts, and the render interface.'
+                url = 'https://orthrus.cc/projects/orthlib'
+                licenses {
+                    license {
+                        name = 'Apache-2.0'
+                        url = 'https://www.apache.org/licenses/LICENSE-2.0'
+                        distribution = 'repo'
+                    }
+                }
+                organization {
+                    name = 'Orthrus Research'
+                    url = 'https://orthrus.cc'
+                }
+                developers {
+                    developer {
+                        id = 'orthrus-research'
+                        name = 'Orthrus Research'
+                        url = 'https://orthrus.cc'
+                    }
+                }
+            }
+        }
+    }
+}
+
+// The POM CI keeps (project.toml) goes alone into build/publication/pom, where its name does not change with the version.
+// The jars it keeps are the ones in each module's build/libs. A Sync, so a POM of an earlier build never lingers.
+def publicationFiles = tasks.register('publicationFiles', Sync) {
+    into layout.buildDirectory.dir('publication')
+    into('pom') { from(tasks.named('generatePomFileForOrthlibPublication')) }
+}
+
+test {
+    useJUnitPlatform()
+    classpath += configurations._cleanroomUserdevNatives
+    // The game's own client jar, kept by the Cleanroom Gradle plugin; the item transform tests read its model files.
+    systemProperty 'orthlib.gameClientJar',
+        new File(gradle.gradleUserHomeDir, 'caches/cleanroom_gradle/versions/1.12.2/client.jar').absolutePath
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}
+
+tasks.named('check') { dependsOn ':core:check', ':testkit:check', ':mixinkit:check' }
+tasks.named('assemble') { dependsOn ':core:assemble', ':testkit:assemble', ':mixinkit:assemble' }
+
+// Optional integration: none of these dependencies enter the root mod or core JAR. A source set sees the classes and
+// classpath of the ones it builds on (main, unless it builds on an adapter, which already carries it).
+def sourceSetOn = { String name, SourceSet... bases ->
+    sourceSets.create(name) { source ->
+        bases.each { base ->
+            source.compileClasspath += base.output + base.compileClasspath
+            source.runtimeClasspath += base.output + base.runtimeClasspath
+        }
+    }
+}
+sourceSetOn('platformProbe', sourceSets.main)
+sourceSetOn('programProbe', sourceSets.main, sourceSets.platformProbe)
+sourceSetOn('renderProbe', sourceSets.main, sourceSets.platformProbe)
+sourceSetOn('chunkProbe', sourceSets.main)
+sourceSetOn('meshProbe', sourceSets.main)
+sourceSetOn('writerProbe', sourceSets.main)
+sourceSetOn('coverageProbe', sourceSets.main).java.srcDir('verification/r3/src')
+sourceSetOn('cubature', sourceSets.main)
+sourceSetOn('cubatureTest', sourceSets.cubature)
+sourceSetOn('worldProbe', sourceSets.cubature, sourceSets.platformProbe)
+sourceSetOn('mui', sourceSets.main)
+sourceSetOn('muiTest', sourceSets.mui)
+sourceSetOn('nativeProbe', sourceSets.mui)
+
+dependencies {
+    muiImplementation(deobf("com.cleanroommc:modularui:${libs.versions.modularui.get()}".toString())) { transitive = false }
+    muiCompileOnly libs.jetbrains.annotations
+    muiTestImplementation libs.junit.jupiter
+    muiTestRuntimeOnly libs.junit.platform.launcher
+}
+
+// The optional Cubature adapter is built only by cubatureBuild. The Cubature it compiles against is the jar the Set
+// pins for OrthLib, fetched by its SHA-256 (or taken from a folder holding the same file); setVerify re-hashes it
+// before any compile. The closure keeps it lazy: the regular and root builds never ask for it.
+def cubatureInput = files({ set.jar('cubature') })
+dependencies {
+    cubatureCompileOnly files(cubatureInput)
+    cubatureTestImplementation files(cubatureInput)
+    worldProbeCompileOnly files(cubatureInput)
+    cubatureTestImplementation libs.junit.jupiter
+    cubatureTestRuntimeOnly libs.junit.platform.launcher
+}
+
+// Archive names. Every archive is <base>-<version>[-classifier].jar, the base the lowercase project name: orthlib for
+// the mod, orthlib-mui and orthlib-cubature for the optional adapters (each a mod of its own), orthlib-<name>-probe
+// for the fixtures. The -mcp archive names Minecraft by development names, -sources holds the sources, and the one
+// with no classifier is the remapped archive a game installs.
+def renamer = extensions.getByType(net.minecraftforge.renamer.gradle.RenamerExtension)
+def commonManifest = ['ModType': 'CRL', 'Implementation-Version': modVersion,
+                      'OrthLib-Java-Version': javaFeature.toString(), 'OrthLib-Platform': set.platformDigest]
+
+// <taskName>: the development archive of a source set (and any it builds on), <base>-<version>-mcp.jar.
+def developmentJar = { String taskName, String base, Map<String, String> manifestExtra, SourceSet... content ->
+    tasks.register(taskName, Jar) {
+        archiveBaseName = base
+        archiveClassifier = 'mcp'
+        content.each { from it.output }
+        manifest.attributes(commonManifest + manifestExtra)
+    }
+}
+// <taskName>: the remapped archive made from a development archive, <base>-<version>.jar.
+def remappedJar = { String taskName, Object development, String base, SourceSet compiledAgainst ->
+    renamer.classes(taskName, development) {
+        archiveClassifier.set('')
+        map.setFrom(tasks.named('reobfJar').map { it.map })
+        libraries.setFrom(compiledAgainst.compileClasspath)
+    }
+}
+def sourcesJarOf = { String taskName, String base, SourceSet source ->
+    tasks.register(taskName, Jar) {
+        archiveBaseName = base
+        archiveClassifier = 'sources'
+        from source.allSource
+        from('NOTICE') { into 'META-INF' }
+    }
+}
+
+// The optional Cubature adapter, a mod of its own: orthlib-cubature.
+def cubatureJar = developmentJar('cubatureJar', 'orthlib-cubature',
+    ['Implementation-Title': 'OrthLib Cubature integration'], sourceSets.cubature)
+cubatureJar.configure { from('NOTICE') { into 'META-INF' } }
+def reobfCubatureJar = remappedJar('reobfCubatureJar', cubatureJar, 'orthlib-cubature', sourceSets.cubature)
+sourcesJarOf('cubatureSourcesJar', 'orthlib-cubature', sourceSets.cubature)
+tasks.register('cubatureTest', Test) {
+    testClassesDirs = sourceSets.cubatureTest.output.classesDirs
+    classpath = sourceSets.cubatureTest.runtimeClasspath + configurations._cleanroomUserdevNatives
+    useJUnitPlatform()
+    jvmArgs '--illegal-final-field-mutation=deny', '--enable-native-access=ALL-UNNAMED'
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}
+tasks.register('cubatureBuild') {
+    group = 'build'
+    description = 'Qualifies the exact optional Cubature adapter at source/JVM level.'
+    dependsOn 'cubatureTest', reobfCubatureJar, 'cubatureSourcesJar'
+}
+
+// The optional MUI adapter, a mod of its own: orthlib-mui. Its two ModularUI binaries are checked against the digests
+// of the official release the integration baseline names.
+configurations {
+    muiPublishedRuntime { canBeConsumed = false; transitive = false }
+    muiPublishedDevelopment { canBeConsumed = false; transitive = false }
+}
+dependencies {
+    muiPublishedRuntime "com.cleanroommc:modularui:${libs.versions.modularui.get()}"
+    muiPublishedDevelopment "com.cleanroommc:modularui:${libs.versions.modularui.get()}:dev"
+}
+tasks.register('verifyMuiIdentity') {
+    description = 'Verifies the exact official MUI binaries selected by the integration baseline.'
+    // The files, versions and digests are read here, at configuration time: the action touches no project state.
+    // deobf() makes the plain coordinates resolve to the -dev jar in every configuration, so each distinct file that
+    // resolves is checked against the digest for its own name.
+    def version = libs.versions.modularui.get()
+    def resolved = [configurations.muiPublishedRuntime.incoming.files, configurations.muiPublishedDevelopment.incoming.files]
+    def expected = [("modularui-${version}.jar".toString()): '4c16829c70b322aab735e73f53608fcabbf1d14956d5365c0c2b911c4d4dca54',
+                    ("modularui-${version}-dev.jar".toString()): 'd9cb400fa2e57ae527adbb91180549f756cc3bcf3d23dcc51064cb1d8d3c5398']
+    inputs.files(resolved)
+    doLast {
+        resolved.collectMany { it.files as List }.toSet().each { file ->
+            def digest = expected[file.name]
+            def actual = java.security.MessageDigest.getInstance('SHA-256').digest(file.bytes).encodeHex().toString()
+            if (actual != digest) throw new GradleException("MUI baseline binary identity differs: ${file.name}")
+        }
+    }
+}
+tasks.named('compileMuiJava') { dependsOn 'verifyMuiIdentity' }
+
+tasks.register('muiTest', Test) {
+    description = 'Tests the optional MUI adapter against the exact supported external API.'
+    testClassesDirs = sourceSets.muiTest.output.classesDirs
+    classpath = sourceSets.muiTest.runtimeClasspath + configurations._cleanroomUserdevNatives
+    useJUnitPlatform()
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}
+def muiJar = developmentJar('muiJar', 'orthlib-mui',
+    ['Implementation-Title': 'OrthLib MUI integration',
+     'OrthLib-MUI-Baseline': "${libs.versions.modularui.get()}-${libs.versions.mui.baseline.commit.get()}".toString()],
+    sourceSets.mui)
+muiJar.configure { from('NOTICE') { into 'META-INF' } }
+def reobfMuiJar = remappedJar('reobfMuiJar', muiJar, 'orthlib-mui', sourceSets.mui)
+sourcesJarOf('muiSourcesJar', 'orthlib-mui', sourceSets.mui)
+
+// Fixtures: client and server probes the verification tools install beside the mod. Each is orthlib-<name>-probe,
+// as a development archive and a remapped one. They are built on request and never reach a production archive.
+def probe = { String stem, String title, SourceSet fixture, SourceSet... alsoContent ->
+    def base = "orthlib-${stem}-probe".toString()
+    def taskStem = stem.split('-').collect { it.capitalize() }.join('')
+    taskStem = taskStem.substring(0, 1).toLowerCase() + taskStem.substring(1)
+    def extra = title == null ? [:] : ['Implementation-Title': title]
+    def development = developmentJar("${taskStem}ProbeJar", base, extra, (alsoContent + [fixture]) as SourceSet[])
+    remappedJar("reobf${taskStem.capitalize()}ProbeJar", development, base, fixture)
+}
+probe('platform', null, sourceSets.platformProbe)
+probe('world', 'OrthLib World Probe', sourceSets.worldProbe)
+probe('chunk', 'OrthLib Chunk Probe', sourceSets.chunkProbe)
+probe('mesh', 'OrthLib Mesh Probe', sourceSets.meshProbe)
+probe('coverage', 'OrthLib Coverage Probe', sourceSets.coverageProbe)
+probe('native', null, sourceSets.nativeProbe)
+// The program and render probes carry the platform probe's classes too.
+probe('program', null, sourceSets.programProbe, sourceSets.platformProbe)
+probe('render', null, sourceSets.renderProbe, sourceSets.platformProbe)
+
+// The plain writer's pixel probe (O4): a client fixture for the writer-probe launch, never in a production artifact.
+// writerProbeBuild builds it: orthlib-writer-probe-<version>.jar in build/libs (the writer-probe artifact).
+probe('writer', 'OrthLib Writer Probe', sourceSets.writerProbe)
+tasks.register('writerProbeBuild') {
+    group = 'build'
+    description = 'Builds the plain writer pixel probe into build/libs.'
+    dependsOn 'reobfWriterProbeJar'
+}
+
+def rootArchives = ['jar', 'reobfJar', 'sourcesJar', publicationFiles, ':core:assemble', ':testkit:assemble',
+                    ':mixinkit:assemble']
+tasks.register('rootCheck') {
+    group = 'verification'
+    description = 'Checks root, core, testkit and mixinkit independently of the optional MUI adapter.'
+    dependsOn 'test', ':core:check', ':testkit:check', ':mixinkit:check'
+}
+tasks.register('rootAssemble') {
+    group = 'build'
+    description = 'Assembles root, core, testkit and mixinkit, and the files CI keeps, without optional adapters or ' +
+        'fixtures.'
+    dependsOn rootArchives
+}
+tasks.register('rootBuild') {
+    group = 'build'
+    dependsOn 'rootCheck', 'rootAssemble'
+}
+
+tasks.named('check') { dependsOn 'muiTest' }
+// The remapping plugin registers every remapped archive with assemble. The normal build is limited to the shipped
+// root, core, testkit and mixinkit archives and the MUI adapter; the Cubature adapter and the fixtures have explicit
+// tasks and must not become mandatory inputs. publicationFiles is in the list because it makes the POM.
+tasks.named('assemble') {
+    setDependsOn(rootArchives + [reobfMuiJar, 'muiSourcesJar'])
+}
+
+cleanroom {
+    runs {
+        client { configure { maxHeapSize = '2G'; systemProperty 'foundation.loadsall', 'true' } }
+        server { configure { maxHeapSize = '2G'; systemProperty 'foundation.loadsall', 'true' } }
+    }
+}

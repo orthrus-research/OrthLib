@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "name": "coverage-items",
+  "group": "items",
+  "enabled": true,
+  "artifactClassifier": "coverage-probe",
+  "extensions": [],
+  "activeProcessorCount": 2,
+  "checks": [
+    "coverage_root_loaded",
+    "coverage_exact_java",
+    "coverage_exact_cleanroom",
+    "coverage_mapping_srg",
+    "coverage_optional_absent",
+    "coverage_context",
+    "coverage_lwjgl",
+    "coverage_integrated_world",
+    "coverage_real_client_world",
+    "coverage_scene_completed",
+    "coverage_world_retired",
+    "coverage_main_menu_return",
+    "coverage_native_capture",
+    "coverage_no_gl_error",
+    "coverage_items_baked_attributes",
+    "coverage_items_transform_matrix",
+    "coverage_items_tint_provider",
+    "coverage_items_tint_immutable",
+    "coverage_items_builtin_dispatch",
+    "coverage_items_builtin_fast",
+    "coverage_items_builtin_invalid",
+    "coverage_items_builtin_exception",
+    "coverage_items_borrowed_cleanup",
+    "coverage_items_next_unrelated",
+    "coverage_items_actual_gui",
+    "coverage_items_actual_first_person",
+    "coverage_items_actual_third_person",
+    "coverage_items_actual_dropped",
+    "coverage_items_actual_inventory",
+    "coverage_items_resource_reload",
+    "coverage_items_plan_retirement",
+    "coverage_items_borrowed_atlas",
+    "coverage_items_context_empty",
+    "coverage_items_gl_error"
+  ],
+  "cases": [
+    "gui",
+    "machine_first_person",
+    "machine_third_person",
+    "machine_dropped",
+    "pipe_first_person",
+    "pipe_third_person",
+    "pipe_dropped",
+    "facade_first_person",
+    "facade_third_person",
+    "facade_dropped",
+    "gui_reload"
+  ],
+  "screenshots": [
+    "screenshots/items-next_baseline.png",
+    "screenshots/items-tint_a.png",
+    "screenshots/items-next_tint_a.png",
+    "screenshots/items-tint_b.png",
+    "screenshots/items-next_tint_b.png",
+    "screenshots/items-fbo_builtin.png",
+    "screenshots/items-next_builtin.png",
+    "screenshots/items-fbo_fast.png",
+    "screenshots/items-next_fast.png",
+    "screenshots/items-fbo_invalid.png",
+    "screenshots/items-next_invalid.png",
+    "screenshots/items-fbo_exception.png",
+    "screenshots/items-next_exception.png",
+    "screenshots/items-gui.png",
+    "screenshots/items-next_gui.png",
+    "screenshots/items-machine_first_person.png",
+    "screenshots/items-next_machine_first_person.png",
+    "screenshots/items-machine_third_person.png",
+    "screenshots/items-next_machine_third_person.png",
+    "screenshots/items-machine_dropped.png",
+    "screenshots/items-next_machine_dropped.png",
+    "screenshots/items-pipe_first_person.png",
+    "screenshots/items-next_pipe_first_person.png",
+    "screenshots/items-pipe_third_person.png",
+    "screenshots/items-next_pipe_third_person.png",
+    "screenshots/items-pipe_dropped.png",
+    "screenshots/items-next_pipe_dropped.png",
+    "screenshots/items-facade_first_person.png",
+    "screenshots/items-next_facade_first_person.png",
+    "screenshots/items-facade_third_person.png",
+    "screenshots/items-next_facade_third_person.png",
+    "screenshots/items-facade_dropped.png",
+    "screenshots/items-next_facade_dropped.png",
+    "screenshots/items-gui_reload.png",
+    "screenshots/items-next_gui_reload.png",
+    "screenshots/main-menu.png"
+  ],
+  "captureShapes": {
+    "screenshots/items-next_baseline.png": [
+      256,
+      256
+    ],
+    "screenshots/items-tint_a.png": [
+      256,
+      256
+    ],
+    "screenshots/items-next_tint_a.png": [
+      256,
+      256
+    ],
+    "screenshots/items-tint_b.png": [
+      256,
+      256
+    ],
+    "screenshots/items-next_tint_b.png": [
+      256,
+      256
+    ],
+    "screenshots/items-fbo_builtin.png": [
+      256,
+      256
+    ],
+    "screenshots/items-next_builtin.png": [
+      256,
+      256
+    ],
+    "screenshots/items-fbo_fast.png": [
+      256,
+      256
+    ],
+    "screenshots/items-next_fast.png": [
+      256,
+      256
+    ],
+    "screenshots/items-fbo_invalid.png": [
+      256,
+      256
+    ],
+    "screenshots/items-next_invalid.png": [
+      256,
+      256
+    ],
+    "screenshots/items-fbo_exception.png": [
+      256,
+      256
+    ],
+    "screenshots/items-next_exception.png": [
+      256,
+      256
+    ],
+    "screenshots/items-gui.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_gui.png": [
+      256,
+      256
+    ],
+    "screenshots/items-machine_first_person.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_machine_first_person.png": [
+      256,
+      256
+    ],
+    "screenshots/items-machine_third_person.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_machine_third_person.png": [
+      256,
+      256
+    ],
+    "screenshots/items-machine_dropped.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_machine_dropped.png": [
+      256,
+      256
+    ],
+    "screenshots/items-pipe_first_person.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_pipe_first_person.png": [
+      256,
+      256
+    ],
+    "screenshots/items-pipe_third_person.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_pipe_third_person.png": [
+      256,
+      256
+    ],
+    "screenshots/items-pipe_dropped.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_pipe_dropped.png": [
+      256,
+      256
+    ],
+    "screenshots/items-facade_first_person.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_facade_first_person.png": [
+      256,
+      256
+    ],
+    "screenshots/items-facade_third_person.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_facade_third_person.png": [
+      256,
+      256
+    ],
+    "screenshots/items-facade_dropped.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_facade_dropped.png": [
+      256,
+      256
+    ],
+    "screenshots/items-gui_reload.png": [
+      960,
+      540
+    ],
+    "screenshots/items-next_gui_reload.png": [
+      256,
+      256
+    ],
+    "screenshots/main-menu.png": [
+      960,
+      540
+    ]
+  },
+  "artifacts": [
+    "data/items-contexts.json"
+  ],
+  "requiredClasses": [
+    "dev.orthlib.verification.coverage.items.ItemsScenario",
+    "dev.orthlib.verification.coverage.items.ItemModels",
+    "dev.orthlib.verification.coverage.items.ItemPixelChecks",
+    "dev.orthlib.verification.coverage.items.ItemsScenario$ActualGuiScreen"
+  ],
+  "matrixGroups": [
+    "R3-02",
+    "R3-04",
+    "R3-06",
+    "R3-13"
+  ],
+  "scope": "Machine/pipe/facade inputs through actual GUI, first/third-person held and dropped native routes, 54 separate transforms, immutable native tint and configured-FBO next-item comparisons. Raw arrays/filter/GUI-depth restoration is reconciled; other GL/lighting and owner-thread checks remain native assertions. No arbitrary inherited-state restoration, silhouette localization, full R3 closure or owner migration."
+}

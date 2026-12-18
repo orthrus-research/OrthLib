@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "inspectedOn": "2026-11-06",
+  "root": "<gtceur>",
+  "head": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+  "workingTreeFiles": [
+    {
+      "path": "<gtceur>\\src\\main\\java\\gregtech\\client\\renderer\\handler\\MetaTileEntityRenderer.java",
+      "member": "renderBlock",
+      "referenceLine": 94,
+      "sha256": "ba559254c8233ac57dccb1ad98406c11474a84deda116d23e46fe3f21764f347",
+      "bytes": 7414
+    },
+    {
+      "path": "<gtceur>\\src\\main\\java\\gregtech\\api\\metatileentity\\MetaTileEntity.java",
+      "member": "renderMetaTileEntity",
+      "referenceLine": 312,
+      "sha256": "7b0b4b935d5d31166259aad1bbd71583e60619837a370995885af51be389cf98",
+      "bytes": 68277
+    },
+    {
+      "path": "<gtceur>\\src\\main\\java\\gregtech\\client\\renderer\\texture\\Textures.java",
+      "member": "renderFace",
+      "referenceLine": 717,
+      "sha256": "d8d2b8b7c6929b15db1ea2e9d0147f27fdd4abbe93291c8aeb35fa6bbf34cfbd",
+      "bytes": 51675
+    },
+    {
+      "path": "<gtceur>\\src\\main\\java\\gregtech\\client\\renderer\\texture\\cube\\SimpleCubeRenderer.java",
+      "member": "renderOrientedState",
+      "referenceLine": 48,
+      "sha256": "0a323277405b04c72914abfc532b0aa4fc7cfe5860ff573e8e376f30e211b80f",
+      "bytes": 1914
+    }
+  ],
+  "provenance": "Read-only consumer behavior reference; no implementation copied",
+  "disposition": "Consumer retains validity, side/layer policy, material choice, DOWN UV mirror and model dispatch; OrthLib candidate describes admitted immutable faces and borrowed native emission",
+  "nativeGate": "R0 live chunk gate pending; no production API frozen"
+}

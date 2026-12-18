@@ -1,0 +1,11 @@
+# Prepared edits and owned quantities
+
+`ChangePlan` prepares no live mutations. Its consumer supplies at most 256 guards and 256 distinct `PreparedChange` objects, each capturing the exact prior state needed for recovery. Duplicate object identities are rejected. Execution checks every guard and freshness predicate before applying any edit. It is owner-thread confined and consumed before callbacks, so recursive or repeated execution cannot apply it twice. Prepared objects must not be shared with another live plan.
+
+Ordinary apply failure rolls back every entered change in reverse order, including the partially applied failing change. Each rollback is attempted even after another rollback throws. Results distinguish rejection, application, complete rollback and incomplete rollback. Failure exceptions are local diagnostics, not serialized status. Fatal `Error` propagates without a recovery guarantee; the plan remains consumed. Consumer callbacks must not swallow their own recovery failures, mutate live state during preflight or allow unrelated concurrent mutation. This is a reversible settings protocol, not an inventory transaction or ACID database.
+
+`Quantity<K>` uses exact nonnegative `long` amounts. Keys must be immutable stable identities supplied by the consumer. `OwnedRemainder` offers the outstanding quantity and subtracts only a checked amount actually accepted by the sink. Zero quantities skip the sink. A partial transfer retains the exact remainder.
+
+A throwing sink, impossible acceptance amount or reentrant settlement can leave external state changed. The tracker then records `UNCERTAIN` with the last-known quantity and refuses another offer. The consumer must inspect its authoritative ownership state and call `reconcile` with the actual remainder before retrying. Fatal errors propagate while retaining uncertainty. There is no blind refund, invented rollback, durable storage, item/fluid identity policy or guarantee about an arbitrary sink's honesty.
+
+These APIs are independent implementations informed by GTCEu configuration rollback (Q3) and pattern-buffer refund ownership (A6). The researched donor is `GregTechCEu/GregTech`, local integration commit `610848c9a669c4c98fdb8d6afa7ddff33dbfa0e0`, with product state `f05858afffd1b105421a538139720850510598f9`. No donor implementation is copied into these packages.

@@ -1,0 +1,30 @@
+# The versions this build repeats, in one place.
+[versions]
+asm = "9.10.1"
+cleanmix = "0.9.0"
+gson = "2.14.0"
+guava = "33.6.0-jre"
+jetbrains-annotations = "26.0.2"
+jspecify = "1.0.0"
+junit = "6.0.3"
+mixinextras = "0.5.6"
+# CleanroomMC ModularUI, the optional MUI adapter's exact baseline; the commit abbreviates in
+# the adapter jar's manifest.
+modularui = "3.1.6"
+mui-baseline-commit = "f2aa7210"
+
+[libraries]
+asm = { module = "org.ow2.asm:asm", version.ref = "asm" }
+asm-analysis = { module = "org.ow2.asm:asm-analysis", version.ref = "asm" }
+asm-commons = { module = "org.ow2.asm:asm-commons", version.ref = "asm" }
+asm-tree = { module = "org.ow2.asm:asm-tree", version.ref = "asm" }
+asm-util = { module = "org.ow2.asm:asm-util", version.ref = "asm" }
+cleanmix = { module = "com.cleanroommc:cleanmix", version.ref = "cleanmix" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+guava = { module = "com.google.guava:guava", version.ref = "guava" }
+jetbrains-annotations = { module = "org.jetbrains:annotations", version.ref = "jetbrains-annotations" }
+jspecify = { module = "org.jspecify:jspecify", version.ref = "jspecify" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+mixinextras-common = { module = "com.cleanroommc:mixinextras-common", version.ref = "mixinextras" }
+modularui = { module = "com.cleanroommc:modularui", version.ref = "modularui" }
