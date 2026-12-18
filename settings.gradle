@@ -30,6 +30,7 @@ pluginManagement {
                 new java.util.zip.ZipInputStream(URI.create(zip).toURL().openStream()).withCloseable { z ->
                     for (def e = z.nextEntry; e != null; e = z.nextEntry) {
                         File f = new File(part, e.name.substring(e.name.indexOf('/') + 1)) // drop the archive's top folder
+                        if (!f.toPath().normalize().startsWith(part.toPath())) throw new IOException("it names a path outside its folder: ${e.name}")
                         if (e.directory) f.mkdirs() else { f.parentFile.mkdirs(); java.nio.file.Files.copy(z, f.toPath()) }
                     }
                 }
