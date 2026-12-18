@@ -81,17 +81,16 @@ it. Nothing else is installed first, and no sibling checkout is needed.
 
 The platform (the JDK builds, Cleanroom, CleanroomGradle and the build plugins) comes from
 [orthrus-set](https://github.com/orthrus-research/orthrus-set), the shared build settings of Orthrus Research's mods.
-Clone it beside this repository and pass it to the build:
+`set.pin` names the revision of the Set this repository builds against, and a plain `./gradlew build` clones that
+revision into the Gradle user home by itself:
 
 ```bash
 export JAVA_HOME='<your JDK 26 home>'
 export PATH="$JAVA_HOME/bin:$PATH"
-git clone https://github.com/orthrus-research/orthrus-set.git ../orthrus-set
-./gradlew build -Pset.dir=../orthrus-set
+./gradlew build
 ```
 
-Once this repository commits a `set.pin` naming a revision of the Set, a plain `./gradlew build` clones that revision
-into the Gradle user home by itself. Until then every build follows the Set's current `main`. Use `gradlew.bat` on
+To build against a checkout of the Set instead, clone it and pass `-Pset.dir=<clone>`. Use `gradlew.bat` on
 Windows, with `$env:JAVA_HOME` and `$env:PATH` set the same way.
 
 Gradle must run on Java 26: another major is an error, and a different build of 26 only warns, unless you pass

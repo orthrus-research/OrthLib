@@ -13,8 +13,8 @@ Build:
   tests. The build runs under Gradle's configuration cache (`verifyMuiIdentity` and the generated constants no longer
   read project state when they run), and a task action no longer reads `Task.project`, which Gradle 10 rejects.
 - The files CI keeps are the jars in each module's `build/libs`, picked by name (`orthlib-[0-9]*[!sp].jar`, `-mcp`,
-  `-sources`); the copies under `build/publication` are gone except the POM. `set.pin` is no longer committed: build
-  with `-Pset.dir=<clone of orthrus-set>` until a public pin is.
+  `-sources`); the copies under `build/publication` are gone except the POM. `set.pin` is committed again and names
+  the public Set, so a plain clone builds with `./gradlew build`; `-Pset.dir=<clone of orthrus-set>` still overrides it.
 - One version catalog (`gradle/libs.versions.toml`) holds the dependency versions, and the compiler settings are set
   once for every project.
 - Two first builds at once no longer break the Set's clone, and a failed fetch names the URL and `-Pset.dir`.
