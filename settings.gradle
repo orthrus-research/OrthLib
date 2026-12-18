@@ -3,7 +3,7 @@ pluginManagement {
     def json = new groovy.json.JsonSlurper()
     // The Set (the shared build logic and platform manifest): -Pset.dir, a clone of it (a relative path is this folder's);
     // else the maintainers' .set file, which names a clone under set.home; else the revision and URL set.pin names,
-    // cloned once into the Gradle user home (this needs git). set.base reads the same.
+    // downloaded once into the Gradle user home. set.base reads the same.
     File dir = null
     if (prop('set.dir') != null) {
         dir = new File(prop('set.dir'))
@@ -20,55 +20,27 @@ pluginManagement {
         if (pin.set == null || pin.url == null) throw new GradleException("${pinFile} must name the Set's revision (\"set\") and URL (\"url\"). Or pass -Pset.dir=<clone of the Set>.")
         if (!(pin.set ==~ /[0-9a-f]{40}/)) throw new GradleException("${pinFile}: \"set\" must be a full commit id")
         dir = new File(gradle.gradleUserHomeDir, "caches/orthrus-set/${pin.set}")
-        // The clone runs through providers.exec, which the configuration cache accepts (a process started straight from this
-        // script is refused, so a stranger's first build would fail). The program below does nothing once the clone is there,
-        // so a cached build never fetches. It is Java run from source, so it needs only the JDK and git, on any system.
-        String fetch = '''
-import java.io.File;
-import java.nio.file.*;
-import java.util.UUID;
-
-public class FetchSet {
-    static void run(String... command) throws Exception {
-        Process process = new ProcessBuilder(command).redirectErrorStream(true).start();
-        String output = new String(process.getInputStream().readAllBytes());
-        if (process.waitFor() != 0) throw new Exception(String.join(" ", command) + " failed: " + output);
-    }
-
-    static void delete(Path path) throws Exception {
-        if (!Files.exists(path)) return;
-        try (var walk = Files.walk(path)) {
-            for (Path p : walk.sorted(java.util.Comparator.reverseOrder()).toList()) { p.toFile().setWritable(true); Files.delete(p); }
+        if (!new File(dir, 'set.json').file) {
+            // Download the revision's archive (GitHub and Forgejo serve <repo>/archive/<commit>.zip) and unpack it with plain
+            // Java IO: the configuration cache refuses a process such as git started during configuration, and a cached
+            // build never comes here. Unpack into a folder of our own, so two first builds at once never clash.
+            String zip = (pin.url as String).replaceFirst(/(\.git)?\/?$/, '') + "/archive/${pin.set}.zip"
+            File part = new File("${dir}.part-${UUID.randomUUID()}")
+            try {
+                new java.util.zip.ZipInputStream(URI.create(zip).toURL().openStream()).withCloseable { z ->
+                    for (def e = z.nextEntry; e != null; e = z.nextEntry) {
+                        File f = new File(part, e.name.substring(e.name.indexOf('/') + 1)) // drop the archive's top folder
+                        if (e.directory) f.mkdirs() else { f.parentFile.mkdirs(); java.nio.file.Files.copy(z, f.toPath()) }
+                    }
+                }
+                if (!new File(part, 'set.json').file) throw new IOException('it is not an archive of the Set')
+                if (!part.renameTo(dir) && !new File(dir, 'set.json').file) throw new IOException("cannot move ${part} to ${dir}")
+            } catch (IOException e) {
+                throw new GradleException("The Set at ${zip} could not be fetched: ${e}\nPass -Pset.dir=<clone of the Set> to build without fetching it.")
+            } finally {
+                part.deleteDir()
+            }
         }
-    }
-
-    public static void main(String[] args) throws Exception {
-        File dir = new File(args[0]);
-        if (new File(dir, "set.json").isFile()) return;
-        // A folder of our own, so two first builds at once never delete each other's clone; whoever renames first wins.
-        File part = new File(dir.getPath() + ".part-" + UUID.randomUUID());
-        part.getParentFile().mkdirs();
-        try {
-            run("git", "clone", "--quiet", "--no-checkout", args[1], part.getPath());
-            run("git", "-C", part.getPath(), "checkout", "--quiet", "--detach", args[2]);
-            if (!part.renameTo(dir) && !new File(dir, "set.json").isFile()) throw new Exception("Cannot move " + part + " to " + dir);
-        } catch (Exception e) {
-            System.err.println(e.getMessage());
-            System.exit(1);
-        } finally {
-            delete(part.toPath());
-        }
-    }
-}
-'''
-        File fetchFile = new File(dir.parentFile, 'FetchSet.java')
-        dir.parentFile.mkdirs()
-        if (!fetchFile.file || fetchFile.text != fetch) fetchFile.text = fetch
-        def fetched = providers.exec {
-            commandLine(new File(System.getProperty('java.home'), 'bin/java').path, fetchFile.path, dir.path, pin.url as String, pin.set as String)
-            ignoreExitValue = true
-        }
-        if (fetched.result.get().exitValue != 0) throw new GradleException("The Set at ${pin.url} (${pin.set}) could not be fetched: ${fetched.standardError.asText.get()}\nPass -Pset.dir=<clone of the Set> to build without fetching it.")
     }
     gradle.ext.setDir = dir.path
     def set = json.parse(new File(dir, 'set.json'))
