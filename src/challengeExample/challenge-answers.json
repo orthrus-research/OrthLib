@@ -1,0 +1,4 @@
+{ "version": 1, "answers": [
+  { "item": "minecraft:iron_helmet", "meta": "any", "where": ["head"],
+    "challenge": "orthlib:air", "share": 0.5,
+    "spend": { "durability": 1, "everyTicks": 100 } } ] }

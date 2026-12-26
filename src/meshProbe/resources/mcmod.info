@@ -1,0 +1,1 @@
+[{"modid":"orthlib_mesh_probe","name":"OrthLib Native Mesh Probe","version":"1","mcversion":"1.12.2","description":"Isolated native exported mesh verification fixture.","authorList":["Orthrus Research"],"dependencies":["orthlib"]}]

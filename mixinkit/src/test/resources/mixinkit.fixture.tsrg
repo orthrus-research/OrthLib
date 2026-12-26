@@ -1,0 +1,5 @@
+dev/orthlib/testkit/mixin/fixture/Subject dev/orthlib/testkit/mixin/fixture/Subject
+	slots f_1
+	limit f_2
+	describe (I)Ljava/lang/String; m_1
+	label ()Ljava/lang/String; m_2

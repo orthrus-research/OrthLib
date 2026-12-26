@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "R3-09-cover-numeric",
+  "registeredAtUtc": "2026-11-06T23:01:46.452884+00:00",
+  "status": "registered-before-jvm-execution",
+  "productionApiFrozen": false,
+  "target": "verification/platform.json",
+  "language": "ordinary Java26, no preview",
+  "groups": [
+    "R3-09"
+  ],
+  "matrix": {
+    "sides": 6,
+    "thicknesses": 3,
+    "presence": 2,
+    "layers": 4,
+    "layerAdmitted": 2,
+    "holderBacks": 2,
+    "coverBacks": 2,
+    "paintColors": 2,
+    "cases": 2304
+  },
+  "expectedTotals": {
+    "drawableCases": 576,
+    "plateQuads": 2304,
+    "frontQuads": 576,
+    "backQuads": 48,
+    "combinedQuads": 2928,
+    "collisionBounds": 768
+  },
+  "oracles": [
+    "Independent six-side extent table for plates, offset fronts and boundary backs",
+    "Every quad: all corners in expected planes and corner sets, polygon area and outward/inward normal",
+    "UV values derived from local coordinate axes; transformed back UV checked through independent inverse table",
+    "Materials remain painted plate versus neutral cover, with explicit -1 tint and diffuse flags; combined mesh preserves plate/front/back order",
+    "Truth-table consumer admission, no-output Optional, and collision independence from render layer"
+  ],
+  "tolerances": {
+    "absoluteCoordinate": 1e-12,
+    "absoluteNormal": 1e-12,
+    "absoluteArea": 1e-12,
+    "uv": 1e-12,
+    "countsAndMaterialInts": "exact"
+  },
+  "scopeLimits": [
+    "Pure exported mesh description construction only; no native bake, tint callback, lighting, layer state, draw, collision engine or load guarantee.",
+    "Zero thickness omits plate/collision geometry without constructing degenerate Bounds3; whole mesh absence is reserved for absent or layer-rejected covers. No empty MeshDefinition API is invented.",
+    "Layer admission and backside eligibility are fixture-owned policy; they do not become OrthLib APIs.",
+    "Back transform uses exact half-turn arithmetic; actual donor floating-rotation execution and full consumer migration remain untested."
+  ],
+  "execution": "Parent coordinates one source-bound exported-core run; no JVM/Gradle/Minecraft execution by this contribution.",
+  "publicFixtureApi": {
+    "cases": "CoverCases.cases(): List<CoverCases.Case>",
+    "caseFields": [
+      "id",
+      "input",
+      "fixture",
+      "expectedPlateQuads",
+      "expectedFrontQuads",
+      "expectedBackQuads",
+      "expectedCollision"
+    ],
+    "inputFields": [
+      "side",
+      "thickness",
+      "present",
+      "layer",
+      "layerAdmitted",
+      "holderBacks",
+      "coverBacks",
+      "plateArgb"
+    ],
+    "fixtureFields": [
+      "plateQuads",
+      "front",
+      "back",
+      "collisionBounds",
+      "mesh"
+    ],
+    "geometryOracle": "expectedPlateExtent(side,thickness), expectedFrontExtent(side), expectedBackExtent(side): Extent(Point3 minimum, Point3 maximum)",
+    "optionalOutput": "fixture.mesh() is Optional<MeshDefinition>; absence is a consumer result."
+  }
+}

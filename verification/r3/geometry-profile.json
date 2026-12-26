@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "group": "R3-01",
+  "registeredAt": "2026-11-06",
+  "status": "registered-before-execution",
+  "entrypoint": "dev.orthlib.verification.r3.GeometryCases.run(Checks)",
+  "plannedVerificationCalls": 9580,
+  "platformLock": "verification/platform.json",
+  "scope": "Exported pure-core mesh geometry and caller-side local-coordinate preparation; no native baker, framebuffer, dispatch or item-context claim",
+  "productionApi": [
+    "dev.orthlib.api.mesh.MeshVertex",
+    "dev.orthlib.api.mesh.MeshQuad",
+    "dev.orthlib.api.mesh.MeshDefinition",
+    "dev.orthlib.api.mesh.MeshMaterial",
+    "dev.orthlib.api.geometry.Affine3"
+  ],
+  "cases": {
+    "cuboidFaces": {
+      "bounds": [
+        [0, 0, 0, 1, 1, 1],
+        [-0.25, 0.125, -0.5, 0.75, 0.875, 0.25],
+        [-3, -2, -1, 2, 1, 3]
+      ],
+      "faces": 6,
+      "mirrorDownV": [false, true],
+      "combinations": 36,
+      "oracle": "Enumerate the four parametric corners on each fixed-axis plane; identify returned corners by coordinates rather than copying the implementation's vertex-order table. Independently calculate projected signed polygon area, outward axis normal and per-corner logical UVs. Only DOWN mirrors V about the supplied Z bounds."
+    },
+    "transforms": {
+      "properSignedAxisPermutations": 24,
+      "improperSignedAxisPermutations": 24,
+      "additionalExactMaps": 8,
+      "facesPerMap": 6,
+      "combinations": 336,
+      "additionalMaps": [
+        "Nonuniform positive scale (2,0.5,1.5)",
+        "Nonuniform reflected scale (-2,0.5,1.5)",
+        "X shear by +0.5 Y",
+        "Y shear by -0.25 Z",
+        "Z shear by +0.5 X",
+        "Upper triangular two-axis shear (X+=0.5Y+0.25Z,Y+=0.5Z)",
+        "Exact translation (-8.125,4.25,-2.5)",
+        "Reflected nonuniform sheared and translated affine map"
+      ],
+      "oracle": "Forward coordinates use ordinary scalar sums on exact binary inputs. Outward normals use a separately expressed cofactor inverse-transpose formula and normalization; do not call production Affine3.normal to obtain expected values. Match transformed vertices to original coordinate/UV pairs without assuming returned order. Check geometric normal, analytic tangent orthogonality, dominant-axis tie policy, material preservation and explicit cull-policy clearing."
+    },
+    "admission": [
+      "Inclusive local and UV bounds; one representable value beyond each signed bound rejects",
+      "NaN and both infinities rejected in coordinates, UVs and transforms",
+      "Duplicate, collinear, concave, self-crossing and nonplanar quad rejection",
+      "Relative plane residual accepted below and rejected above the documented threshold",
+      "Wrong vertex count, negative/absent material and missing material catalog",
+      "Singular affine map and transformed local-bound rejection",
+      "Represented double geometry collapsed by translation rejects",
+      "Defensive copies and unmodifiable exported collections",
+      "Signed-zero UV bits preserved by transformation"
+    ],
+    "precisionBoundary": {
+      "doubleAcceptedFloatCollapsed": true,
+      "meaning": "Core admits distinct double coordinates that collapse when explicitly narrowed to float. The fixture records this separation; it does not execute or certify native baker rejection.",
+      "worldOrigins": [-2147483648, -30000001, -17, -16, -1, 0, 15, 16, 1073741824, 2147483647],
+      "oracle": "Caller subtracts a floor-aligned section origin in long arithmetic before converting the bounded local integer plus binary fractional offsets. This is preparation guidance tested with explicit inputs, not a new world-coordinate API or native publication proof."
+    }
+  },
+  "tolerances": {
+    "exactBinaryPositionsAndUvsAbsolute": 0,
+    "normalizedNormalAbsolute": 2e-12,
+    "normalOrthogonalityAbsolute": 2e-12,
+    "planeResidualAcceptedInput": 1e-12,
+    "planeResidualRejectedInput": 1e-8
+  },
+  "bounds": {
+    "maximumQuadsRetainedPerCase": 12,
+    "maximumVerticesPerQuad": 4,
+    "maximumMapCount": 56,
+    "randomInput": false,
+    "threads": 1,
+    "executors": 0
+  },
+  "reusableSamples": {
+    "method": "GeometryCases.samples()",
+    "count": 12,
+    "schema": "Sample(id, definition, expectedVertices, expectedNormal, expectedLightFace)",
+    "expectedVertexOrder": "Unordered position/UV association set; winding is checked independently.",
+    "cases": "Six nonunit faces with DOWN V mirroring and the same six under the registered compound reflected affine map.",
+    "fixtureMaterial": "minecraft:blocks/stone, opaque white, no tint index, diffuse enabled"
+  },
+  "completionRequires": [
+    "Compile and execute against a source-bound exported Java 26 core artifact",
+    "All registered checks pass without skipped cases",
+    "Retain exact tool, profile, source, artifact and output identities"
+  ],
+  "separateNativeGates": [
+    "Float-baker collapse rejection",
+    "Actual native culling, ITEM normals and framebuffer UV orientation",
+    "BLOCK versus ITEM format and byte order",
+    "Live dispatch, resource generation, borrowed sink and item-context behavior"
+  ],
+  "provenance": "Independently authored parametric and analytic oracles from the public OrthLib contracts; no donor face-emission or existing benchmark kernel copied.",
+  "executed": false
+}

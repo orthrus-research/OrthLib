@@ -1,0 +1,4 @@
+// Retired compile sketch. The actual optional adapter supersedes this probe.
+throw new GradleException('The MUI baseline init script is retired. Use the pinned Java 26 aggregate build '
+        + '(python verification/build_receipt.py --profile all --run-id <fresh-id>) or the muiTest task. '
+        + 'See verification/README.md; historical receipts must not be overwritten.')

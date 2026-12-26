@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "profile": "R2 native ITEM preparation and actual plan boundary",
+  "registeredOn": "2026-11-06",
+  "productionAlternativeSelected": false,
+  "benchmarkClass": "dev.orthlib.verification.meshnative.NativePlanBenchmark",
+  "platformLock": "verification/platform.json",
+  "jmh": {
+    "version": "1.37",
+    "forks": 3,
+    "warmupIterations": 5,
+    "warmupSeconds": 0.5,
+    "measurementIterations": 5,
+    "measurementSeconds": 0.3,
+    "jvmArgs": [
+      "-Xms512m",
+      "-Xmx512m",
+      "-XX:+UseG1GC",
+      "--illegal-final-field-mutation=deny"
+    ],
+    "profiler": "gc",
+    "unit": "ns/op"
+  },
+  "gates": {
+    "maxRelativeConfidenceError": 0.2,
+    "maxPerForkFirstLastDrift": 0.15,
+    "minimumBenefit": 0.1,
+    "maximumAdverseRatio": 1.15,
+    "minimumAdverseNs": 50,
+    "driftDefinition": "maximum across forks of abs(mean(last2)-mean(first2))/mean(first2)",
+    "zeroCorrectnessFailures": true
+  },
+  "comparison": {
+    "strategyParameter": "strategy",
+    "reference": "NATIVE_BUILDER",
+    "candidate": "DIRECT_ITEM",
+    "scope": "Only the pack method compares equivalent packing stages; actual MeshPlan.bake and source admission are separate measurements. A stage ratio is not a whole-plan or game improvement."
+  },
+  "suites": {
+    "calibration": {
+      "warmupSeconds": 1.0,
+      "measurementIterations": 6,
+      "measurementSeconds": 0.5,
+      "cases": [
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "1",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "7",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        }
+      ]
+    },
+    "packing": {
+      "cases": [
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "1",
+            "materials": "1",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "1",
+            "materials": "1",
+            "strategy": "DIRECT_ITEM"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "1",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "1",
+            "materials": "32",
+            "strategy": "DIRECT_ITEM"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "6",
+            "materials": "1",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "6",
+            "materials": "1",
+            "strategy": "DIRECT_ITEM"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "6",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "6",
+            "materials": "32",
+            "strategy": "DIRECT_ITEM"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "256",
+            "materials": "1",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "256",
+            "materials": "1",
+            "strategy": "DIRECT_ITEM"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "256",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "256",
+            "materials": "32",
+            "strategy": "DIRECT_ITEM"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "4096",
+            "materials": "1",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "4096",
+            "materials": "1",
+            "strategy": "DIRECT_ITEM"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pack",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "DIRECT_ITEM"
+          },
+          "threads": 1
+        }
+      ]
+    },
+    "boundary": {
+      "cases": [
+        {
+          "benchmark": "planBake",
+          "params": {
+            "quads": "6",
+            "materials": "1",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "planBake",
+          "params": {
+            "quads": "6",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "planBake",
+          "params": {
+            "quads": "4096",
+            "materials": "1",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "planBake",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "sourceAdmission",
+          "params": {
+            "quads": "6",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "sourceAdmission",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "oneInFourRebake",
+          "params": {
+            "quads": "6",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "oneInFourRebake",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "selection",
+          "params": {
+            "quads": "6",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "selection",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pipe",
+          "params": {
+            "quads": "6",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        },
+        {
+          "benchmark": "pipe",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 1
+        }
+      ]
+    },
+    "concurrent": {
+      "cases": [
+        {
+          "benchmark": "pipe",
+          "params": {
+            "quads": "6",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 4
+        },
+        {
+          "benchmark": "pipe",
+          "params": {
+            "quads": "4096",
+            "materials": "32",
+            "strategy": "NATIVE_BUILDER"
+          },
+          "threads": 4
+        }
+      ]
+    }
+  },
+  "inputs": {
+    "quadCounts": [
+      1,
+      6,
+      256,
+      4096
+    ],
+    "materialCatalogSizes": [
+      1,
+      32
+    ],
+    "effectiveMaterialDiversity": "min(quads,materials)",
+    "geometry": "all six faces with nonunit and negative local bounds; every seventh quad applies reflection, shear and nonuniform scale before admission; calibration7 includes this adverse path",
+    "color": "distinct ARGB channels and endpoints, native tint indices, diffuse flags",
+    "uv": "native interpolated atlas UV including out-of-unit coordinates; finite outputs required"
+  },
+  "workAccounting": {
+    "pack": "Each strategy resolves the same declared sprite catalog, copies ITEM format, validates float geometry, samples and validates UVs, writes equal native words/metadata and returns equally grouped immutable native quads. No native AO/light computation is included.",
+    "planBake": "Actual exported MeshPlan.bake including source-independent admission, grouping, native packing, resource identity and owner checks. Geometry descriptions already admitted.",
+    "sourceAdmission": "Fresh MeshVertex/Point3, MeshQuad and MeshMaterial validation/copying plus MeshDefinition from the same detached primitive caller inputs. Prior affine transformation of detached coordinates is excluded.",
+    "oneInFourRebake": "Actual MeshPlan replacement on every fourth use while old plan remains live until replacement succeeds, then logical close; alternate atlas/sprite inputs. No GC reclamation inference.",
+    "selection": "Actual MeshPlan.select with real captured object identity triple in standalone host; no Minecraft request ownership claim.",
+    "pipe": "Actual packed native BakedQuad.pipe into a preallocated bounded per-worker native attribute sink, including all attribute writes. No world light/AO/buffer upload timing."
+  },
+  "retention": {
+    "method": "Java Instrumentation.getObjectSize plus bounded identity graph traversal in separate oracle JVM",
+    "include": "owned native quad arrays, model/list/format objects, headers, completed publication graph, source description graph separately; untimed maximum-capacity 16384 quad/material oracle",
+    "exclude": "explicitly borrowed atlas/sprite/owner callback objects, native global format elements, enum/class/global singleton objects",
+    "completedOldPlusNewPublicationGraph": "Union of two fully completed plan graphs before publication, with shared objects counted once; temporary construction staging is reported separately and this union is not construction peak",
+    "limitations": "reachable-owned graph accounting for this fixture is not physical GC reclamation, maximum heap or driver memory. All JMH timing is warmed steady-state construction/use, not process cold-start latency."
+  },
+  "selectionRule": "Keep shipped native builder unless all oracle gates pass, stable actual workload measurements demonstrate a concrete packing need, adverse costs are acceptable and installed exact-candidate qualification passes. No production change or broad performance claim is automatic."
+}

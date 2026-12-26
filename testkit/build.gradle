@@ -1,0 +1,23 @@
+plugins { id 'java-library' }
+
+group = rootProject.group
+version = rootProject.version
+base.archivesName = 'orthlib-testkit'
+
+java {
+    withSourcesJar()
+}
+
+dependencies {
+    api project(':core')
+    testImplementation libs.junit.jupiter
+    testRuntimeOnly libs.junit.platform.launcher
+}
+
+test {
+    useJUnitPlatform()
+    def temporaryDirectory = layout.buildDirectory.dir('test-tmp')
+    systemProperty 'java.io.tmpdir', temporaryDirectory.get().asFile.absolutePath
+    doFirst { temporaryDirectory.get().asFile.mkdirs() }
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+}

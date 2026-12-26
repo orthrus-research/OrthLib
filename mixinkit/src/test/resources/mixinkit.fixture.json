@@ -1,0 +1,6 @@
+{
+  "required": true, "package": "dev.orthlib.testkit.mixin.fixture.mixin", "compatibilityLevel": "JAVA_25", "minVersion": "0.8", "mixinextras": {"minVersion": "0.5.6"},
+  "refmap": "mixinkit.fixture.refmap.json",
+  "mixins": ["SubjectMixin"],
+  "injectors": {"defaultRequire": 1}
+}

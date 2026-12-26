@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "profile": "R2 actual native plan preparation and admission",
+  "registeredAt": "2026-11-06",
+  "state": "registered; benchmark implementation and measurements pending",
+  "productionReference": "MeshPlan.bake uses shipped UnpackedBakedQuad.Builder and LightUtil, eagerly stores ordinary BakedQuad ITEM data",
+  "exploratoryKernelUsedByProduction": false,
+  "platformLock": "verification/platform.json",
+  "sameTargetRequired": true,
+  "counts": [1, 6, 256, 4096],
+  "materialCatalogSizes": [1, 32],
+  "effectiveMaterialDiversity": "min(quadCount, materialCatalogSize)",
+  "primaryCases": ["one face", "six-face machine body", "body plus overlay", "independent plate"],
+  "adverseCases": ["nonunit and negative local bounds", "reflection and nonuniform transform", "large admitted mesh", "high material diversity", "one-in-four atlas invalidation", "four workers sharing immutable native data"],
+  "candidateRule": "No hand packing is selected. A direct ITEM constructor is an optional candidate only after exact native quad data/face/tint/material parity and a concrete construction or retention need are established.",
+  "separateCosts": [
+    "source geometry and material admission from identical caller inputs",
+    "native material lookup and atlas UV resolution",
+    "native builder construction and eager packing",
+    "optional equivalent direct ITEM construction if justified",
+    "retained owned object graph including arrays and headers, excluding explicitly borrowed sprite/atlas data",
+    "atlas invalidation and replacement preparation, including old-plus-new peak",
+    "plan selection and explicit capture admission",
+    "native quad production into a bounded recording native vertex consumer",
+    "actual native BlockModelRenderer borrowed-buffer emission and chunk rebuild/upload latency"
+  ],
+  "oracles": {
+    "packedQuadData": "exact equality of all qualified ITEM words against the shipped native builder; normal/padding must never be confused with BLOCK lightmap",
+    "metadata": "exact face, explicit cull bucket, tint index, diffuse flag and sprite identity",
+    "geometry": "finite float positions/UVs; reject collapse, reversal, invalid bounds and nonfinite native interpolation before publication",
+    "ownership": "no mutation of source descriptions, borrowed atlas/sprites/native views or foreign buffers; preflight rejection writes nothing; mid-call invalidation requires host discard",
+    "lighting": "native flat/smooth AO, tint and lightmap remain native; CPU packing parity is not lighting parity",
+    "retention": "count complete reachable owned graph and replacement staging separately from shared/borrowed inputs; payload-only counts cannot establish total retained heap"
+  },
+  "limits": {
+    "quads": 16384,
+    "materials": 16384,
+    "nativeItemWordsPerQuad": 28,
+    "maximumPackedVertexPayloadBytes": 1835008,
+    "nativeBufferOwnership": "borrowed, exclusively held by host during call; native capacity and setup costs recorded separately",
+    "unboundedCacheOrThreadLocal": false
+  },
+  "measurementRules": {
+    "cpuHarness": "JMH 1.37 on exact pinned Java 26, same source/artifact/input hashes and complete raw fork samples",
+    "quietWindow": "required before statistical timing",
+    "calibration": "register representative tiny/adverse/large actual native-plan rows and warmup before any comparison; require relative 99.9 percent confidence error <=20 percent and maximum per-fork first/last drift <=15 percent",
+    "minimumForks": 3,
+    "warmup": "at least five 500 ms iterations, increased only through a fresh preregistered calibration protocol",
+    "measurement": "at least five 300 ms iterations; CPU throughput, allocation and retained graph reported separately",
+    "benefit": "at least10 percent with nonoverlapping99.9 percent intervals for a named production workload",
+    "adverseRegression": "a regression exceeding both15 percent and50 ns rejects blanket adoption",
+    "noise": "candidate or reference CI/drift outside registration makes the comparison inconclusive",
+    "nativeTiming": "separate instrumented owner-thread/worker phases with scene/artifact/context identity; not substituted by JMH or screenshots",
+    "default": "retain shipped native construction and simplest sufficient representation unless the actual workload demonstrates a need and all numeric/resource gates pass"
+  }
+}

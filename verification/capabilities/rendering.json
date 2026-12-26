@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "name": "rendering",
+  "enabled": true,
+  "extensions": [
+    "rendering"
+  ],
+  "artifactClassifier": "render-probe",
+  "checks": [
+    "rendering_context",
+    "rendering_entry_gl_error",
+    "rendering_native_model",
+    "rendering_borrowed_buffer",
+    "rendering_vertex_attributes",
+    "rendering_negative_translation",
+    "rendering_ao_effect",
+    "rendering_view_bounds",
+    "rendering_cpu_state_unchanged",
+    "rendering_block_pixels",
+    "rendering_item_pixels",
+    "rendering_damage_sprite",
+    "rendering_damage_geometry",
+    "rendering_damage_pixels",
+    "rendering_translucent_cover",
+    "rendering_borrowed_atlas_alive",
+    "rendering_no_gl_error",
+    "rendering_state_restored",
+    "rendering_exception_restoration"
+  ],
+  "screenshots": [
+    "screenshots/rendering-block.png",
+    "screenshots/rendering-item.png",
+    "screenshots/rendering-damage.png",
+    "screenshots/rendering-cover.png",
+    "screenshots/main-menu.png"
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "modid": "somemod",
+    "name": "Some Mod",
+    "description": "The example mod of OrthLib's environmental challenges guide.",
+    "version": "1",
+    "mcversion": "1.12.2"
+  }
+]

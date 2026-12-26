@@ -1,0 +1,9 @@
+[
+  {
+    "modid": "orthlib_challenge_probe",
+    "name": "OrthLib Challenge Probe",
+    "description": "Opt-in fixture that plays the environmental challenge step; excluded from production artifacts.",
+    "version": "1",
+    "mcversion": "1.12.2"
+  }
+]

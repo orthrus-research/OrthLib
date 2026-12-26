@@ -1,0 +1,71 @@
+plugins { id 'java-library' }
+
+group = rootProject.group
+version = rootProject.version
+base.archivesName = 'orthlib-storage'
+
+java {
+    withSourcesJar()
+}
+
+// The notice travels with the jar Cubature embeds: the zstd encoder ports BSD-licensed libzstd code (NOTICE).
+tasks.named('jar') { from(rootProject.file('NOTICE')) { into 'META-INF' } }
+tasks.named('sourcesJar') { from(rootProject.file('NOTICE')) { into 'META-INF' } }
+
+dependencies {
+    // Pure Java: no Minecraft, Forge or Cleanroom dependency (docs/region-storage-format.md).
+    compileOnly libs.jspecify
+    testCompileOnly libs.jspecify
+    testImplementation libs.junit.jupiter
+    testRuntimeOnly libs.junit.platform.launcher
+    // libzstd through JNI, the zstd decoder's differential oracle. Test scope only: no build ships native code.
+    testImplementation libs.zstd.jni
+    // Jazzer, the zstd encoder's coverage-guided fuzzer. Test scope only, like zstd-jni.
+    testImplementation libs.jazzer.junit
+    // aircompressor, a pure-Java zstd encoder to compare ours with on Silesia. Test scope only; the bench uses its Java
+    // classes, never the native libraries the jar also carries.
+    testImplementation libs.aircompressor
+}
+
+test {
+    useJUnitPlatform()
+    testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+    // zstd-jni loads its library through JNI. The flag only lets test code do so; main code has no JNI.
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    // JAZZER_FUZZ=1 turns the Jazzer tests from regression runs into fuzzing; it must not leave the task up to date.
+    inputs.property('jazzerFuzz', providers.environmentVariable('JAZZER_FUZZ').orElse(''))
+    // A fuzzing run takes inputs of up to 300,000 bytes (libFuzzer's default stops at 4,096), so that it reaches past
+    // the 128 KiB block limit. Argument 0 stands for the program name, which libFuzzer skips.
+    if (providers.environmentVariable('JAZZER_FUZZ').present) {
+        systemProperty 'jazzer.internal.arg.0', 'fake_argv0'
+        systemProperty 'jazzer.internal.arg.1', '-max_len=300000'
+    }
+    // The zstd decoder's optional local runs (storage/src/test/java/dev/orthlib/storage/zstd/README.md).
+    ['zstd.corpus', 'zstd.decodecorpus', 'zstd.fuzz.executions', 'zstd.fuzz.threads', 'zstd.fuzz.seed', 'zstd.bench', 'zstd.qualify', 'zstd.qualify.sizes', 'zstd.encoder.fuzz.executions', 'zstd.silesia'].each { n ->
+        def v = providers.gradleProperty(n)
+        if (v.present) systemProperty n, v.get()
+    }
+    // The Silesia bench holds a 51 MB file several times over; the qualification bench keeps every codec's frames.
+    if (providers.gradleProperty('zstd.silesia').present || providers.gradleProperty('zstd.qualify').present) {
+        maxHeapSize = '2g'
+    }
+}
+
+// The power-loss simulation (docs/storage-powerloss-sim.md) runs its workload and verifier from the test classes in
+// JVMs of its own. Its harness asks for this task, which writes their classpath and the test JVM's java; nothing in the
+// build depends on it.
+def powerLossClasspath = sourceSets.test.runtimeClasspath
+def powerLossLauncher = tasks.named('test', Test).flatMap { it.javaLauncher }
+tasks.register('powerLossSimClasspath') {
+    description = 'Writes the classpath and the java of the power-loss simulation harness'
+    dependsOn 'testClasses'
+    def out = layout.buildDirectory.dir('powerloss-sim')
+    inputs.files(powerLossClasspath)
+    outputs.dir(out)
+    doLast {
+        def d = out.get().asFile
+        d.mkdirs()
+        new File(d, 'classpath.txt').text = powerLossClasspath.files.join(File.pathSeparator) + '\n'
+        new File(d, 'java.txt').text = powerLossLauncher.get().executablePath.asFile.absolutePath + '\n'
+    }
+}

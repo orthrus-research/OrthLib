@@ -1,0 +1,9 @@
+[
+  {
+    "modid": "orthlib_updates_probe",
+    "name": "OrthLib Updates Probe",
+    "description": "Opt-in fixture that plays the chunk updates in a running game; excluded from production artifacts.",
+    "version": "1",
+    "mcversion": "1.12.2"
+  }
+]

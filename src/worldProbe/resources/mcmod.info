@@ -1,0 +1,9 @@
+[
+  {
+    "modid": "orthlib_world_probe",
+    "name": "OrthLib World Probe",
+    "description": "Opt-in isolated native world qualification fixture with disposable storage; excluded from production artifacts.",
+    "version": "1",
+    "mcversion": "1.12.2"
+  }
+]

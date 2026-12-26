@@ -1,0 +1,412 @@
+{
+  "schema": 1,
+  "registeredBeforeExecution": true,
+  "consumerHead": "e966fcccd423444fb38dd90a61b142eb9f448f6c",
+  "sourcePins": {
+    "src/main/java/gregtech/client/renderer/pipe/PipeRenderer.java": {
+      "sha256": "e813180e79f5a482a1a6d638de2411ad3a39da5f448ed2a251552b55b7e63c3c",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/api/pipenet/block/BlockPipe.java": {
+      "sha256": "c810386d011364f11e5fc7b3a51588334fa15aafb6a180e198c6234f54e57737",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/api/pipenet/tile/TileEntityPipeBase.java": {
+      "sha256": "645042207fa3bb43bc339ebd28b5f0e6ecd5436b841fd7c388b7cb1beb8228bd",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/common/pipelike/cable/Insulation.java": {
+      "sha256": "40201fb0ebf986c34861e24d9a27973fb6a879b482bc1e9d4283b12bc0ee5cfd",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/common/pipelike/fluidpipe/FluidPipeType.java": {
+      "sha256": "2621de82c8b44425cdbb366043aaa46d76387ff692cdaf26d7f199d2ca555095",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java": {
+      "sha256": "69273fd8f760ee0539cdf1cfcfe08224c75521a5464f13ec9be24c39175a5361",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/common/pipelike/optical/OpticalPipeType.java": {
+      "sha256": "948d36d68aceba2ad13c6383021365d686be5425faca08a0a5e8df2cc82da9b1",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/common/pipelike/laser/LaserPipeType.java": {
+      "sha256": "e0502825c19a5bbb0b5f1e3548f6ecf540c55813e7ad78d8efd944ced8ebe30f",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/common/pipelike/itempipe/longdistance/LDItemPipeType.java": {
+      "sha256": "ca86e3cd00e6dc891dc6584504f40669177c20bc87f36216bcda1af0b4f16f03",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/common/pipelike/fluidpipe/longdistance/LDFluidPipeType.java": {
+      "sha256": "6d7cb34c11be13c20d255623121afe2a9a18e9bea84481978c9ddac9e3eb3e71",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/api/pipenet/longdist/LongDistancePipeType.java": {
+      "sha256": "6fffbfcd6553d86942bd06e6e0ccb7dee2b761ae585d8aaefb61b980044e6ad5",
+      "matchesR0Inventory": true
+    },
+    "src/main/java/gregtech/api/pipenet/longdist/BlockLongDistancePipe.java": {
+      "sha256": "06ca22a208f4189086feb0c86bb692d6135b05c16d4c116ce5c315ab6c7472ad",
+      "matchesR0Inventory": true
+    }
+  },
+  "nativeDirectionOrder": [
+    "DOWN",
+    "UP",
+    "NORTH",
+    "SOUTH",
+    "WEST",
+    "EAST"
+  ],
+  "thicknessAliases": [
+    {
+      "family": "Insulation",
+      "name": "WIRE_SINGLE",
+      "thicknessLiteral": "0.125f",
+      "thicknessBits": "3e000000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 11
+    },
+    {
+      "family": "Insulation",
+      "name": "WIRE_DOUBLE",
+      "thicknessLiteral": "0.25f",
+      "thicknessBits": "3e800000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 12
+    },
+    {
+      "family": "Insulation",
+      "name": "WIRE_QUADRUPLE",
+      "thicknessLiteral": "0.375f",
+      "thicknessBits": "3ec00000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 13
+    },
+    {
+      "family": "Insulation",
+      "name": "WIRE_OCTAL",
+      "thicknessLiteral": "0.5f",
+      "thicknessBits": "3f000000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 14
+    },
+    {
+      "family": "Insulation",
+      "name": "WIRE_HEX",
+      "thicknessLiteral": "0.75f",
+      "thicknessBits": "3f400000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 15
+    },
+    {
+      "family": "Insulation",
+      "name": "CABLE_SINGLE",
+      "thicknessLiteral": "0.25f",
+      "thicknessBits": "3e800000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 17
+    },
+    {
+      "family": "Insulation",
+      "name": "CABLE_DOUBLE",
+      "thicknessLiteral": "0.375f",
+      "thicknessBits": "3ec00000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 18
+    },
+    {
+      "family": "Insulation",
+      "name": "CABLE_QUADRUPLE",
+      "thicknessLiteral": "0.5f",
+      "thicknessBits": "3f000000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 19
+    },
+    {
+      "family": "Insulation",
+      "name": "CABLE_OCTAL",
+      "thicknessLiteral": "0.75f",
+      "thicknessBits": "3f400000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 20
+    },
+    {
+      "family": "Insulation",
+      "name": "CABLE_HEX",
+      "thicknessLiteral": "1.0f",
+      "thicknessBits": "3f800000",
+      "source": "src/main/java/gregtech/common/pipelike/cable/Insulation.java",
+      "line": 21
+    },
+    {
+      "family": "FluidPipeType",
+      "name": "TINY",
+      "thicknessLiteral": "0.25f",
+      "thicknessBits": "3e800000",
+      "source": "src/main/java/gregtech/common/pipelike/fluidpipe/FluidPipeType.java",
+      "line": 11
+    },
+    {
+      "family": "FluidPipeType",
+      "name": "SMALL",
+      "thicknessLiteral": "0.375f",
+      "thicknessBits": "3ec00000",
+      "source": "src/main/java/gregtech/common/pipelike/fluidpipe/FluidPipeType.java",
+      "line": 12
+    },
+    {
+      "family": "FluidPipeType",
+      "name": "NORMAL",
+      "thicknessLiteral": "0.5f",
+      "thicknessBits": "3f000000",
+      "source": "src/main/java/gregtech/common/pipelike/fluidpipe/FluidPipeType.java",
+      "line": 13
+    },
+    {
+      "family": "FluidPipeType",
+      "name": "LARGE",
+      "thicknessLiteral": "0.75f",
+      "thicknessBits": "3f400000",
+      "source": "src/main/java/gregtech/common/pipelike/fluidpipe/FluidPipeType.java",
+      "line": 14
+    },
+    {
+      "family": "FluidPipeType",
+      "name": "HUGE",
+      "thicknessLiteral": "0.875f",
+      "thicknessBits": "3f600000",
+      "source": "src/main/java/gregtech/common/pipelike/fluidpipe/FluidPipeType.java",
+      "line": 15
+    },
+    {
+      "family": "FluidPipeType",
+      "name": "QUADRUPLE",
+      "thicknessLiteral": "0.95f",
+      "thicknessBits": "3f733333",
+      "source": "src/main/java/gregtech/common/pipelike/fluidpipe/FluidPipeType.java",
+      "line": 17
+    },
+    {
+      "family": "FluidPipeType",
+      "name": "NONUPLE",
+      "thicknessLiteral": "0.95f",
+      "thicknessBits": "3f733333",
+      "source": "src/main/java/gregtech/common/pipelike/fluidpipe/FluidPipeType.java",
+      "line": 18
+    },
+    {
+      "family": "ItemPipeType",
+      "name": "SMALL",
+      "thicknessLiteral": "0.375f",
+      "thicknessBits": "3ec00000",
+      "source": "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java",
+      "line": 12
+    },
+    {
+      "family": "ItemPipeType",
+      "name": "NORMAL",
+      "thicknessLiteral": "0.5f",
+      "thicknessBits": "3f000000",
+      "source": "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java",
+      "line": 13
+    },
+    {
+      "family": "ItemPipeType",
+      "name": "LARGE",
+      "thicknessLiteral": "0.75f",
+      "thicknessBits": "3f400000",
+      "source": "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java",
+      "line": 14
+    },
+    {
+      "family": "ItemPipeType",
+      "name": "HUGE",
+      "thicknessLiteral": "0.875f",
+      "thicknessBits": "3f600000",
+      "source": "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java",
+      "line": 15
+    },
+    {
+      "family": "ItemPipeType",
+      "name": "RESTRICTIVE_SMALL",
+      "thicknessLiteral": "0.375f",
+      "thicknessBits": "3ec00000",
+      "source": "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java",
+      "line": 17
+    },
+    {
+      "family": "ItemPipeType",
+      "name": "RESTRICTIVE_NORMAL",
+      "thicknessLiteral": "0.5f",
+      "thicknessBits": "3f000000",
+      "source": "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java",
+      "line": 18
+    },
+    {
+      "family": "ItemPipeType",
+      "name": "RESTRICTIVE_LARGE",
+      "thicknessLiteral": "0.75f",
+      "thicknessBits": "3f400000",
+      "source": "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java",
+      "line": 19
+    },
+    {
+      "family": "ItemPipeType",
+      "name": "RESTRICTIVE_HUGE",
+      "thicknessLiteral": "0.875f",
+      "thicknessBits": "3f600000",
+      "source": "src/main/java/gregtech/common/pipelike/itempipe/ItemPipeType.java",
+      "line": 20
+    },
+    {
+      "family": "OpticalPipeType",
+      "name": "NORMAL",
+      "thicknessLiteral": "0.375f",
+      "thicknessBits": "3ec00000",
+      "source": "src/main/java/gregtech/common/pipelike/optical/OpticalPipeType.java",
+      "line": 12
+    },
+    {
+      "family": "LaserPipeType",
+      "name": "NORMAL",
+      "thicknessLiteral": "0.375f",
+      "thicknessBits": "3ec00000",
+      "source": "src/main/java/gregtech/common/pipelike/laser/LaserPipeType.java",
+      "line": 15
+    }
+  ],
+  "distinctThicknesses": [
+    {
+      "thickness": 0.125,
+      "thicknessBits": "3e000000",
+      "bodyMinimum": 0.4375,
+      "bodyMinimumBits": "3ee00000",
+      "bodyMaximum": 0.5625,
+      "bodyMaximumBits": "3f100000"
+    },
+    {
+      "thickness": 0.25,
+      "thicknessBits": "3e800000",
+      "bodyMinimum": 0.375,
+      "bodyMinimumBits": "3ec00000",
+      "bodyMaximum": 0.625,
+      "bodyMaximumBits": "3f200000"
+    },
+    {
+      "thickness": 0.375,
+      "thicknessBits": "3ec00000",
+      "bodyMinimum": 0.3125,
+      "bodyMinimumBits": "3ea00000",
+      "bodyMaximum": 0.6875,
+      "bodyMaximumBits": "3f300000"
+    },
+    {
+      "thickness": 0.5,
+      "thicknessBits": "3f000000",
+      "bodyMinimum": 0.25,
+      "bodyMinimumBits": "3e800000",
+      "bodyMaximum": 0.75,
+      "bodyMaximumBits": "3f400000"
+    },
+    {
+      "thickness": 0.75,
+      "thicknessBits": "3f400000",
+      "bodyMinimum": 0.125,
+      "bodyMinimumBits": "3e000000",
+      "bodyMaximum": 0.875,
+      "bodyMaximumBits": "3f600000"
+    },
+    {
+      "thickness": 0.875,
+      "thicknessBits": "3f600000",
+      "bodyMinimum": 0.0625,
+      "bodyMinimumBits": "3d800000",
+      "bodyMaximum": 0.9375,
+      "bodyMaximumBits": "3f700000"
+    },
+    {
+      "thickness": 0.949999988079071,
+      "thicknessBits": "3f733333",
+      "bodyMinimum": 0.025000005960464478,
+      "bodyMinimumBits": "3cccccd0",
+      "bodyMaximum": 0.9750000238418579,
+      "bodyMaximumBits": "3f79999a"
+    },
+    {
+      "thickness": 1.0,
+      "thicknessBits": "3f800000",
+      "bodyMinimum": 0.0,
+      "bodyMinimumBits": "00000000",
+      "bodyMaximum": 1.0,
+      "bodyMaximumBits": "3f800000"
+    }
+  ],
+  "bitFields": {
+    "connected": "bits 0..5 in native direction order",
+    "smallerNeighbor": "bits 6..11; set only on connected sides in native visual input",
+    "coveredEnd": "bits 12..17; set only on connected sides in native visual input",
+    "blocked": "separate bits 0..5; border overlay requires blocked AND connected"
+  },
+  "borderOrder": [
+    "TOP",
+    "BOTTOM",
+    "LEFT",
+    "RIGHT"
+  ],
+  "faceBorderDirections": {
+    "DOWN": [
+      "NORTH",
+      "SOUTH",
+      "WEST",
+      "EAST"
+    ],
+    "UP": [
+      "NORTH",
+      "SOUTH",
+      "WEST",
+      "EAST"
+    ],
+    "NORTH": [
+      "UP",
+      "DOWN",
+      "EAST",
+      "WEST"
+    ],
+    "SOUTH": [
+      "UP",
+      "DOWN",
+      "WEST",
+      "EAST"
+    ],
+    "WEST": [
+      "UP",
+      "DOWN",
+      "NORTH",
+      "SOUTH"
+    ],
+    "EAST": [
+      "UP",
+      "DOWN",
+      "SOUTH",
+      "NORTH"
+    ]
+  },
+  "frameBounds": [
+    0.001,
+    0.001,
+    0.001,
+    0.999,
+    0.999,
+    0.999
+  ],
+  "coveredTerminalPlanes": {
+    "negative": 0.001,
+    "positive": 0.999
+  },
+  "longDistanceDisposition": "LD item/fluid types derive LongDistancePipeType rather than IPipeType and expose no thickness. Their BlockLongDistancePipe extends native Block; they do not add a PipeRenderer thickness. Their network/block rendering is outside this custom pipe corpus.",
+  "fullThicknessDisposition": "At thickness 1.0 the owner connection boxes have zero longitudinal extent, and covered-terminal mutation can invert that box interval. This fixture omits zero-area lateral faces while retaining the valid terminal face; this is an explicit consumer composition boundary, not claimed native parity for degenerate donor faces.",
+  "frameMaskScope": "All 64 cover masks are independent fixture inputs. The owner visual-connection producer sets cover bits only on connected directions; the unconstrained matrix is not a claim of 64 reachable cover-only world states."
+}

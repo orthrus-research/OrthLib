@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "group": "R3-02",
+  "registeredAt": "2026-11-06",
+  "channels": [0, 1, 127, 128, 254, 255],
+  "channelTupleCount": 1296,
+  "logicalInput": "0xAARRGGBB for MeshMaterial; donor 0xRRGGBBAA is converted only in the fixture boundary",
+  "coreCases": ["all channel tuples preserve material ARGB", "native tint index -1/0/65535 and rejection outside range", "diffuse true/false retained independently of color", "colorByteOracle rejects ARGB and reversed bytes for asymmetric tuple"],
+  "standaloneNativeCases": ["one quad per channel tuple", "all four actual native vertices", "observed format color element and byte order", "tint indices and diffuse flags remain metadata", "definition/material list unchanged after baking", "retired plan rejects borrowing"],
+  "oracle": "Expected bytes are the original independent tuple r,g,b,a, not shifts of an observed packed result; compare the actual native color element bytewise",
+  "threshold": {"integer": "exact", "byte": "exact", "roundingErrorsAllowed": 0},
+  "notClaimed": ["multiply/replace operation API", "native tint callback output", "alpha blending", "per-vertex color input", "lightmap/emissive input", "installed renderer qualification"]
+}

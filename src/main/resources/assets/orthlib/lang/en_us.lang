@@ -1,0 +1,7 @@
+death.attack.orthlib.air=%1$s ran out of air
+death.attack.orthlib.air.player=%1$s ran out of air while fighting %2$s
+death.attack.orthlib.heat=%1$s died of heat
+death.attack.orthlib.heat.player=%1$s died of heat while fighting %2$s
+orthlib.config.title=OrthLib
+orthlib.config.edge_strength=Screen edges, percent
+orthlib.config.edge_strength.tooltip=How strongly the edges of the screen darken or redden in a dangerous place. 0 turns that off.
