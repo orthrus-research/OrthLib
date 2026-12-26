@@ -91,7 +91,7 @@ for suite in $(find verification -name 'test_*.py' -printf '%h\n' | sort -u); do
 done
 ```
 
-[CI](.github/workflows/build.yml) runs the three builds and the tool tests on pull requests and pushes to `main`.
+[CI](.github/workflows/build.yml) runs the three builds and the tool tests when someone starts it.
 Maintainers land `main` with Workbench ([project.toml](project.toml)); you do not need it to contribute.
 [verification/README.md](verification/README.md) describes the qualification tools, some of which need runtimes this
 repository does not carry.
