@@ -10,7 +10,7 @@
  * the Minecraft types, the absence answers and the drawing of contributions where no provider draws them, is
  * {@code dev.orthlib.client.render.RenderInterface}.
  *
- * <p>Version 1.2 is not final until the first OrthLib release that names it. After that release, additions only.
+ * <p>Version 1.2 is final since OrthLib 0.7.1. From there, additions only.
  *
  * <p>Binary stability within major version 1: open-ended sets are final classes of constants
  * ({@link dev.orthlib.api.render.RenderCapability}), not enums; the version and limits are methods, not constants

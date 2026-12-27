@@ -6,7 +6,7 @@ import net.minecraft.world.IBlockAccess;
 
 /**
  * Which layers a block draws in at one position, where its state cannot say. A {@code Block} implements it. Added in
- * render interface 1.2, which is not final until the first OrthLib release that names it. A dedicated server loads it,
+ * render interface 1.2, final since OrthLib 0.7.1. A dedicated server loads it,
  * and OrthLib never calls it there.
  *
  * <p>The block's answers by state ({@code canRenderInLayer} and a declared layer's membership) stay and must allow

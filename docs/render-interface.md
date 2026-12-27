@@ -1,6 +1,6 @@
 # Render interface
 
-Version 1.2, not final until the first OrthLib release that names it. Version 1.0 was designed 21 November 2026, revised the same day by research P3-R2 (interface stability)
+Version 1.2, final since OrthLib 0.7.1. Version 1.0 was designed 21 November 2026, revised the same day by research P3-R2 (interface stability)
 and amended the same day, before any release and within 1.0, so that contributions are drawn plainly wherever no
 provider draws them. Version 1.1, of 13 December 2026, adds one query, `isMeshing()` (OrthLib step O4). Version 1.2 adds
 [connection rules and block appearance](#connected-textures), and [layers by position](#layers-by-position).
@@ -113,8 +113,8 @@ without glow (see [Absence](#absence)). In all cases OrthLib retires a contribut
 
 ## Connected textures
 
-Added in version 1.2, which is not final until the first OrthLib release that names it. After that release, only
-additions. A provider that states `CONNECTED_TEXTURES` draws connected textures and asks two things of mods:
+Added in version 1.2, final since OrthLib 0.7.1; from there, only additions. A provider that states
+`CONNECTED_TEXTURES` draws connected textures and asks two things of mods:
 
 - **A connection rule**, `ConnectionRule.joins(world, pos, state, other, otherState, face)`: whether the face of
   `pos` joins `other`. A mod declares it under a `RenderKey` with `declareConnectionRule`, on the client thread, at

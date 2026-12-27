@@ -13,7 +13,7 @@ no other loader.
 ## Status
 
 Forthcoming. The APIs are still under review before a stable release, and consumers move to them separately.
-`main` is at version 0.7.1-dev; published builds of `cc.orthrus:orthlib` are at
+The latest version is 0.7.1; published builds of `cc.orthrus:orthlib` are at
 [maven.orthrus.cc](https://maven.orthrus.cc). [CHANGELOG.md](CHANGELOG.md) lists what each version changed.
 
 ## What OrthLib provides

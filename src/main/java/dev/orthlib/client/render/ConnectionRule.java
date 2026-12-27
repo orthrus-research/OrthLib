@@ -7,8 +7,8 @@ import net.minecraft.world.IBlockAccess;
 
 /**
  * A mod's rule for whether one block's face joins a neighbor in a connected texture. Declare it with
- * {@link RenderInterface#declareConnectionRule}. Added in interface version 1.2, which is not final until the first
- * OrthLib release that names it. Client side only.
+ * {@link RenderInterface#declareConnectionRule}. Added in interface version 1.2, final since OrthLib 0.7.1.
+ * Client side only.
  *
  * <p><b>Threads and purity.</b> It is called on any thread, concurrently. It is pure, fast and does not block. An
  * answer may be cached within one cube build, never longer. After a change it reads, the mod calls

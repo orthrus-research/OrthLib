@@ -1,14 +1,12 @@
 # Changelog
 
-## 0.7.1-dev (unreleased)
+## 0.7.1 (2026-12-26)
 
-`main` now carries the in-dev version 0.7.1-dev between releases, so a build of main no longer shares a name with the
-0.6.0 release. The number moved from 0.7.0-dev.1 because builds already named 0.7.0-dev and 0.7.0-dev.1 lack parts of
-what is listed here, and a mod that needs them can now ask for `[0.7.1,)`, which Cleanroom also takes 0.7.1-dev to meet.
-This section lists what `main` has gained since 0.6.0.
+This section lists what OrthLib has gained since 0.6.0; there is no 0.7.0 release. A mod that needs any of it asks for
+`[0.7.1,)`. Builds named 0.7.0-dev, 0.7.0-dev.1 and 0.7.1-dev can lack parts of it, and Cleanroom takes a 0.7.1-dev
+build to meet that line too, so replace such a build with this release.
 
-Render interface 1.2 ([connected textures](docs/render-interface.md#connected-textures)), not final until the first
-release that names it:
+Render interface 1.2 ([connected textures](docs/render-interface.md#connected-textures)), final with this release:
 - Connection rules: `RenderInterface.declareConnectionRule` and `maxConnectionRules()` (256), `ConnectionRule`,
   `ProviderHandle.connectionRules()`, and in the core `DeclaredRule` and `RuleSnapshot`.
 - Block appearance: `BlockAppearance`, in `dev.orthlib.minecraft.appearance` on the common side, with the guarded
@@ -34,6 +32,11 @@ Environmental challenges:
 - The sound of a stage just reached is played at once; it used to wait for the period of a lower stage's sound. The same stage's
   sound does not play again within 100 ticks when a load comes back to it.
 - OrthLib now has language entries of its own, for the death messages of its two challenges and its settings.
+
+Region storage:
+- A new library in plain Java, `orthlib-storage` (`dev.orthlib.storage`), region storage format 1.1: the on-disk format
+  Cubature uses for its worlds ([region storage format](docs/region-storage-format.md)). Cubature carries it in its own
+  jar; it is not in the OrthLib mod jar.
 
 Chunk updates:
 - [Chunk updates](docs/chunk-updates.md), `dev.orthlib.minecraft.updates`, version 0.1, which may still change: a tile

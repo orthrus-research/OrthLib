@@ -28,8 +28,7 @@ import org.jspecify.annotations.Nullable;
  * code is the same with a provider or without one: without one, every call answers with the same result types (the
  * absence answers), OrthLib draws the contributions plainly, and nothing glows. Client side only.
  *
- * <p>Version 1.2 adds connection rules for connected textures. It is not final until the first OrthLib release that
- * names it.
+ * <p>Version 1.2 adds connection rules for connected textures. It is final since OrthLib 0.7.1.
  *
  * <p><b>Which layer is current</b> depends on the calling thread and the provider scopes open on it, never on the
  * world: the same block code runs in the game's chunk rebuild, in the provider's meshing and in mods' own previews.

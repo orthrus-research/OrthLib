@@ -8,7 +8,7 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * What a block shows on a face, for connected textures. A {@code Block} implements it. Added in render interface 1.2,
- * which is not final until the first OrthLib release that names it. A dedicated server loads it, and OrthLib never
+ * final since OrthLib 0.7.1. A dedicated server loads it, and OrthLib never
  * calls it there.
  *
  * <p>Providers and rules call {@link #shown}, never {@link #appearance}.

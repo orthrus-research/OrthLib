@@ -80,9 +80,8 @@ This facility is in OrthLib from 0.7.1 on:
     dependencies = "required-after:orthlib@[0.7.1,)",
 ```
 
-Cleanroom takes a 0.7.1-dev build to meet `[0.7.1,)` too, so the same line serves before and after the release. Do not ask
-for `[0.7.1-dev,)`: it refuses 0.7.1 itself. A 0.7.1-dev build made before this facility also meets the line and
-then fails on the missing class, so until 0.7.1 is out, build and ship against a commit of OrthLib that has it.
+Do not ask for `[0.7.1-dev,)`: it refuses 0.7.1 itself. Cleanroom takes a 0.7.1-dev build to meet `[0.7.1,)` too, and one
+made before this facility then fails on the missing class, so build and ship against 0.7.1 or later.
 
 If OrthLib is optional for your mod, keep every class that names `ChunkUpdating` out of reach while OrthLib is absent.
 
