@@ -147,5 +147,5 @@ move that already changed the target. These are standalone JVM/filesystem checks
 they do not qualify game saves, native loader integration or full-pack behavior.
 
 The APIs are new OrthLib implementations. Candidate consumer seams were inspected
-read-only: GuideGTR's strict UTF-8 page and item-index loaders, and Riven's mapping
+read-only: a guide mod's strict UTF-8 page and item-index loaders, and Riven's mapping
 and persisted definition files. Neither consumer is modified or migrated here.

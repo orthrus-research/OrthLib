@@ -52,21 +52,56 @@ final class PowerLossIo implements StorageIo {
         // data null: a truncate to sizeAfter
     }
 
+    /**
+     * One file's bytes. Copies of a node share the two arrays, so nothing writes into {@code disk} or {@code cache}
+     * directly: a writer takes {@link #ownDisk} or {@link #ownCache}, which copies an array that may be shared.
+     */
     private static final class Node {
         byte[] disk = new byte[0];
         long diskSize;
         byte[] cache = new byte[0];
         long cacheSize;
         boolean entryDurable;
+        /** Whether another node, or this node's other field, may hold the same array. */
+        private boolean diskShared;
+        private boolean cacheShared;
 
         Node copy() {
             Node n = new Node();
-            n.disk = disk.clone();
+            diskShared = true;
+            cacheShared = true;
+            n.diskShared = true;
+            n.cacheShared = true;
+            n.disk = disk;
             n.diskSize = diskSize;
-            n.cache = cache.clone();
+            n.cache = cache;
             n.cacheSize = cacheSize;
             n.entryDurable = entryDurable;
             return n;
+        }
+
+        /** The cache becomes what is on the disk, as after a power loss. */
+        void cacheFromDisk() {
+            cache = disk;
+            diskShared = true;
+            cacheShared = true;
+            cacheSize = diskSize;
+        }
+
+        /** The disk bytes to write into: at least {@code size} long, and no one else's. */
+        byte[] ownDisk(long size) {
+            byte[] b = ensure(disk, size);
+            disk = b == disk && diskShared ? b.clone() : b;
+            diskShared = false;
+            return disk;
+        }
+
+        /** The cache bytes to write into: at least {@code size} long, and no one else's. */
+        byte[] ownCache(long size) {
+            byte[] b = ensure(cache, size);
+            cache = b == cache && cacheShared ? b.clone() : b;
+            cacheShared = false;
+            return cache;
         }
     }
 
@@ -397,8 +432,7 @@ final class PowerLossIo implements StorageIo {
                 continue;
             }
             n.entryDurable = true;
-            n.cache = n.disk.clone();
-            n.cacheSize = n.diskSize;
+            n.cacheFromDisk();
             out.put(e.getKey(), n);
         }
         return carry(new PowerLossIo(out, d, new ArrayList<>()));
@@ -421,13 +455,12 @@ final class PowerLossIo implements StorageIo {
         if (d.data() == null) {
             n.diskSize = Math.min(n.diskSize, d.sizeAfter());
             if (n.disk.length > n.diskSize) {
-                Arrays.fill(n.disk, (int) n.diskSize, n.disk.length, (byte) 0);
+                Arrays.fill(n.ownDisk(0), (int) n.diskSize, n.disk.length, (byte) 0);
             }
             return;
         }
         long at = d.sector() * Format.SECTOR;
-        n.disk = ensure(n.disk, at + Format.SECTOR);
-        System.arraycopy(d.data(), 0, n.disk, (int) at, Format.SECTOR);
+        System.arraycopy(d.data(), 0, n.ownDisk(at + Format.SECTOR), (int) at, Format.SECTOR);
         long end = Math.min(at + Format.SECTOR, d.sizeAfter());
         n.diskSize = Math.max(n.diskSize, end);
     }
@@ -588,8 +621,8 @@ final class PowerLossIo implements StorageIo {
                     return -1;
                 }
                 int len = (int) Math.min(dst.remaining(), n.cacheSize - position);
-                byte[] c = ensure(n.cache, n.cacheSize);
-                n.cache = c;
+                // A file longer than its array (setLength) grows it; otherwise the array is only read, and stays shared.
+                byte[] c = n.cache.length >= n.cacheSize ? n.cache : n.ownCache(n.cacheSize);
                 dst.put(c, (int) position, len);
                 return len;
             }
@@ -617,8 +650,7 @@ final class PowerLossIo implements StorageIo {
                     src.position(src.limit());
                     return len;
                 }
-                n.cache = ensure(n.cache, end + Format.SECTOR);
-                src.get(n.cache, (int) position, len);
+                src.get(n.ownCache(end + Format.SECTOR), (int) position, len);
                 n.cacheSize = Math.max(n.cacheSize, end);
                 for (long s = position / Format.SECTOR; s * Format.SECTOR < end; s++) {
                     byte[] data = Arrays.copyOfRange(n.cache, (int) (s * Format.SECTOR),
@@ -688,7 +720,7 @@ final class PowerLossIo implements StorageIo {
                 failIf(mutate("truncate", path));
                 interrupted();
                 n.cacheSize = size;
-                Arrays.fill(n.cache, (int) size, n.cache.length, (byte) 0);
+                Arrays.fill(n.ownCache(0), (int) size, n.cache.length, (byte) 0);
                 dirty.add(new Dirty(path, -1, null, size));
             }
         }
@@ -743,10 +775,8 @@ final class PowerLossIo implements StorageIo {
     /** Overwrites bytes in both the cache and the disk, as media corruption would. */
     synchronized void corrupt(Path p, long at, byte[] bytes) {
         Node n = files.get(p);
-        n.cache = ensure(n.cache, at + bytes.length);
-        n.disk = ensure(n.disk, at + bytes.length);
-        System.arraycopy(bytes, 0, n.cache, (int) at, bytes.length);
-        System.arraycopy(bytes, 0, n.disk, (int) at, bytes.length);
+        System.arraycopy(bytes, 0, n.ownCache(at + bytes.length), (int) at, bytes.length);
+        System.arraycopy(bytes, 0, n.ownDisk(at + bytes.length), (int) at, bytes.length);
     }
 
     /** Adds a file that is already durable with {@code bytes}, its directory entry too (a group copied in). */

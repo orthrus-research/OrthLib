@@ -188,6 +188,6 @@ separate qualification lanes.
 
 These are new OrthLib implementations built on the existing `GuardedOwner`
 contract. Existing `RegistrationHandle`, `ReleaseBatch` and `SnapshotEditSession`
-informed the ownership boundaries and remain unchanged. GuideGTR's explicit
-page/scene disposal and recipe-provider generation checks supplied consumer
-motivation; no GuideGTR implementation or native policy was moved into core.
+informed the ownership boundaries and remain unchanged. A guide mod's
+explicit page/scene disposal and recipe-provider generation checks supplied consumer
+motivation; no guide mod implementation or native policy was moved into core.

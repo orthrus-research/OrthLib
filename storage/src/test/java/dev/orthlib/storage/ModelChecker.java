@@ -12,8 +12,13 @@ import java.util.List;
 import java.util.Map;
 import java.util.Random;
 import java.util.Set;
+import java.util.SplittableRandom;
 import java.util.TreeMap;
 import java.util.concurrent.Callable;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 import java.util.function.UnaryOperator;
 import org.jspecify.annotations.Nullable;
 
@@ -36,6 +41,9 @@ import org.jspecify.annotations.Nullable;
  * failing writes, truncates, creations and directory syncs, an interrupt before any operation, and an {@link Error}
  * in a publish. A step can also close the group cleanly and open it again. A script marked live must end with its last
  * round committed in full and the process lock still held.
+ *
+ * <p>The crash points of a script's first phase run on several threads ({@link #THREADS}), each with a checker and a
+ * random source of its own; their reports are merged in crash order, so the number of threads changes nothing.
  */
 final class ModelChecker {
     static final Path ROOT = Path.of("/mem");
@@ -46,6 +54,13 @@ final class ModelChecker {
     /** Records of exactly one sector (32-byte header + 480 bytes), so a power loss can keep any one of them. */
     static final int VALUE_BYTES = 480;
     private static final int EXHAUSTIVE = 10;
+    private static final long SEED = 20261219;
+    /**
+     * At most 8 threads and at most half the cores, so that a build does not take the whole machine; the system
+     * property {@code model.threads} asks for fewer.
+     */
+    private static final int THREADS = Math.max(1, Math.min(Integer.getInteger("model.threads", 8),
+            Math.min(8, Runtime.getRuntime().availableProcessors() / 2)));
 
     /**
      * The group's configuration beyond the defaults, and the I/O bug planted in the double. {@code fromV1}: the world
@@ -247,7 +262,7 @@ final class ModelChecker {
     private final int secondBranches;
     private final Setup setup;
     private final boolean wide;
-    private final Random random = new Random(20261219);
+    private final Random random;
 
     ModelChecker(PlantedBug bug, StorageConfig.WriteCodec codec, int secondBranches) {
         this(bug, codec, secondBranches, Setup.PLAIN, true);
@@ -260,6 +275,22 @@ final class ModelChecker {
         this.secondBranches = secondBranches;
         this.setup = setup;
         this.wide = wide;
+        this.random = new Random(SEED);
+    }
+
+    /**
+     * The checker of one crash point of {@code s}. Its samples come from the script's name and the crash number alone:
+     * the same in any order and on any thread, and different from script to script and from crash to crash.
+     */
+    private ModelChecker(ModelChecker c, Script s, int crash) {
+        this.bug = c.bug;
+        this.codec = c.codec;
+        this.secondBranches = c.secondBranches;
+        this.setup = c.setup;
+        this.wide = c.wide;
+        // Mixed first: java.util.Random's first draws from neighbouring seeds are alike.
+        long key = (long) s.name().hashCode() << 32 | crash;
+        this.random = new Random(new SplittableRandom(SEED ^ key).nextLong());
     }
 
     /** An {@link Error} out of a publish, after the round's commit point. */
@@ -817,14 +848,41 @@ final class ModelChecker {
         Report report = new Report();
         PowerLossIo base = fresh();
         Model empty = start(base);
-        report.ops = dryRun(base, s, s.first(), Faults.NONE, empty);
+        List<String> ops = dryRun(base, s, s.first(), Faults.NONE, empty);
         int n = dryRun(base, s, s.first(), s.faults(), empty).size();
-        // The run with the faults and no crash, then a crash before every operation from the first fault on.
-        runOnce(base, s, Integer.MAX_VALUE, empty, report);
-        for (int k = s.from(); k <= n; k++) {
-            runOnce(base, s, k, empty, report);
+        List<Future<Report>> parts = new ArrayList<>();
+        try (ExecutorService pool = Executors.newFixedThreadPool(THREADS)) {
+            // The run with the faults and no crash, then a crash before every operation from the first fault on.
+            parts.add(submit(pool, base, s, Integer.MAX_VALUE, empty));
+            for (int k = s.from(); k <= n; k++) {
+                parts.add(submit(pool, base, s, k, empty));
+            }
         }
+        for (Future<Report> part : parts) {
+            report.add(result(part));
+        }
+        report.ops = ops;
         return report;
+    }
+
+    /** One crash point on the pool. {@code base} and {@code empty} are shared: a run only copies them. */
+    private Future<Report> submit(ExecutorService pool, PowerLossIo base, Script s, int crash, Model empty) {
+        return pool.submit(() -> {
+            Report report = new Report();
+            new ModelChecker(this, s, crash).runOnce(base, s, crash, empty, report);
+            return report;
+        });
+    }
+
+    /** A crash point's report; what its run threw fails the script. */
+    private static Report result(Future<Report> part) {
+        try {
+            return part.get();
+        } catch (InterruptedException e) {
+            throw new AssertionError(e);
+        } catch (ExecutionException e) {
+            throw new AssertionError(e.getCause());
+        }
     }
 
     private void runOnce(PowerLossIo base, Script s, int crash, Model empty, Report report) throws IOException {

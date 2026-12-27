@@ -55,9 +55,9 @@ No full-pack, physical-input, human visual acceptance, server synchronization or
 dedicated-server qualification is inferred. The normal OrthLib runtime installs
 no probe listeners or fixture content.
 
-Workflow reference: GuideGTR's `tools/native` and isolated client verification
+Workflow reference: a guide mod's `tools/native` and isolated client verification
 use the same source-bound, fresh-run evidence pattern. This fixture uses its own
-namespace, panels, procedural PNGs, manifests and assertions. No GuideGTR or
+namespace, panels, procedural PNGs, manifests and assertions. No guide mod or
 Signal instance or content is modified.
 
 Tool regression checks:

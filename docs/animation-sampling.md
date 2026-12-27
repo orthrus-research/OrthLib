@@ -1,6 +1,6 @@
 # Absolute-time animation sampling
 
-GuideGTR needs camera and annotation-opacity samples that can be evaluated after
+A guide mod needs camera and annotation-opacity samples that can be evaluated after
 arbitrary seeks without advancing a global clock or replaying callbacks. MUI
 already supplies easing curves and elapsed-time UI animators. Its GUI-driven
 animator lifecycle does not supply this pure value-track contract.
@@ -20,6 +20,6 @@ default linear curve (or sharing one curve instance) can be equal.
 Curves are supplied by consumers;
 OrthLib introduces no easing catalog, event manager or platform dependency.
 
-GuideGTR supplies camera types, its MUI curve binding, lesson clock, annotation
-schema, cue policy and rendering. Core contains no Minecraft, MUI or GL types.
-The sampler is independently authored; GuideNH remains reference material.
+The guide mod supplies camera types, its MUI curve binding, lesson clock,
+annotation schema, cue policy and rendering. Core contains no Minecraft, MUI or
+GL types. The sampler is independently authored; GuideNH remains reference material.
